@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- «Присоединиться к игре» windows (2026-12-15); machine-prepared, needs review by a native speaker -->
+    <string name="mb_stream_same_wifi">ᱵᱟᱨᱭᱟ ᱯᱷᱚᱱ ᱫᱚ ᱢᱤᱫ Wi-Fi ᱟᱨᱵᱟᱝ ᱦᱚᱴᱥᱯᱚᱴ ᱨᱮ ᱛᱟᱦᱮᱸ ᱞᱟᱹᱠᱛᱤᱭᱟ ᱾</string>
+    <string name="mb_stream_pick_note">ᱡᱟᱦᱟᱸ ᱜᱮᱢ ᱨᱮ ᱥᱮᱞᱮᱫᱽ ᱥᱟᱱᱟᱢ ᱠᱟᱱᱟ ᱚᱱᱟ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+    <string name="mb_stream_looking">«ᱠᱷᱮᱞ ᱯᱚᱨᱥᱟᱨ» ᱥᱟᱶ ᱜᱮᱢ ᱪᱟᱞᱟᱜ ᱯᱷᱚᱱ ᱥᱮᱸᱫᱽᱨᱟ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ</string>
+    <string name="mb_stream_manual_note">ᱡᱩᱫᱤ ᱜᱮᱢ ᱟᱡ ᱛᱮ ᱵᱟᱝ ᱧᱟᱢ ᱮᱱᱟ</string>
+    <string name="mb_stream_addr_note">ᱜᱮᱢ ᱯᱷᱚᱱ ᱨᱮᱭᱟᱜ ᱴᱷᱤᱠᱟᱹᱱᱟ, ᱡᱮᱞᱮᱠᱟ %1$s</string>
+    <string name="mb_stream_next">ᱛᱟᱭᱚᱢ</string>
+    <string name="mb_stream_connect">ᱡᱩᱲᱟᱹᱣ</string>
+</resources>

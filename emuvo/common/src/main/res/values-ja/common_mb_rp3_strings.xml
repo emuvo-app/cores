@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · 通信で接続</string>
+    <string name="mb_rp_link_places">枠: %1$d · スマホ1台につき1人</string>
+    <string name="mb_rp_link_peer_note">自分のスマホで遊んでいます</string>
+    <string name="mb_rp_link_one">この枠は通信でつないだ別のスマホだけが遊べます。配信は見るだけです。</string>
+    <string name="mb_rp_link_next">このゲームを開いた別のスマホが次のプレイヤーになります</string>
+    <string name="mb_rp_watch_only">スマホは見るだけ — 画面と音、プレイヤーなし</string>
+</resources>

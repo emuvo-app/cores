@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">دوربین گوشی دیگر را به اینجا بگیرید</string>
+    <string name="mb_ph_nowifi">Wi-Fi نیست</string>
+    <string name="mb_ph_nowifi_n">به Wi-Fi وصل شوید یا نقطه اتصال را روشن کنید — کد QR خودش می‌آید</string>
+    <string name="mb_ph_open_wifi">باز کردن Wi-Fi</string>
+    <string name="mb_ph_wifi">همان Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi هست · اینترنت لازم نیست</string>
+    <string name="mb_ph_wifi_no">یا نقطه اتصال این گوشی</string>
+    <string name="mb_ph_scan">کد QR را اسکن کنید</string>
+    <string name="mb_ph_scan_n">صفحه‌ای با دکمه‌ها باز می‌شود — برنامه لازم نیست</string>
+    <string name="mb_ph_hold">گوشی را افقی نگه دارید</string>
+    <string name="mb_ph_hold_n">هر گوشی — جای خالی بعدی</string>
+</resources>

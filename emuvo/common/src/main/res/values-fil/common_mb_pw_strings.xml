@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fil: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Sino ang naglalaro · %1$d</string>
+    <string name="mb_pw_you">Manlalaro 1 · ikaw</string>
+    <string name="mb_pw_touch">Mga button sa screen</string>
+    <string name="mb_pw_src_pad">%1$s · gamepad</string>
+    <string name="mb_pw_src_stream">%1$s · pag-stream</string>
+    <string name="mb_pw_src_phone">%1$s · telepono bilang gamepad</string>
+    <string name="mb_pw_src_net">%1$s · laro sa network</string>
+    <string name="mb_pw_src_via">Sa pamamagitan ng %1$s</string>
+    <string name="mb_pw_phone_n">Telepono %1$d</string>
+    <string name="mb_pw_free">Bakanteng puwesto</string>
+    <string name="mb_pw_free_n">%1$d pa sa %2$d</string>
+    <string name="mb_pw_over">Nanonood nang walang puwesto: %1$d</string>
+    <string name="mb_pw_over_n">Puno na ang lahat ng %1$d puwesto</string>
+    <string name="mb_pw_ways">Maglaro nang sabay</string>
+    <string name="mb_pw_pads_n">Nakakonekta: %1$d</string>
+    <string name="mb_pw_watching">Nanonood: %1$d · may sariling manlalaro ang bawat isa</string>
+    <string name="mb_pw_watching_some">Nanonood: %1$d · naglalaro: %2$d</string>
+    <string name="mb_pw_net_on">Tumatakbo · %1$d telepono</string>
+</resources>

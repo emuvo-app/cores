@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack az: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Bu oyunda oyunçular: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s özü işə düşəcək</string>
+    <string name="mb_rp_tap_off">%1$s lazım deyil</string>
+    <string name="mb_rp_tap_two">iki × %1$s</string>
+    <string name="mb_rp_auto">Avtomatik, oyun siyahısına görə</string>
+    <string name="mb_rp_phone_note">Brauzerdə səhifə, QR kod ilə</string>
+    <string name="mb_rp_stream_note">Şəkil və səs digər telefonlara</string>
+    <string name="mb_rp_watching">Baxır: %1$d · hər kəsin öz oyunçusu, səslə</string>
+    <string name="mb_rp_stream_only">Baxır: %1$d · yalnız şəkil və səs</string>
+    <string name="mb_rp_net_on">Gedir · %1$d telefon · birbaşa</string>
+    <string name="mb_rp_net_off">%1$d telefona qədər · hamı üçün bir PIN</string>
+    <string name="mb_rp_more">%1$s · orada daha bir oyunçu</string>
+    <string name="mb_rp_link_gba">Link kabeli</string>
+    <string name="mb_rp_link_nds">DS simsiz</string>
+    <string name="mb_rp_link_on">Gedir · konsollar qoşulub</string>
+    <string name="mb_rp_link_off">Bir Wi-Fi-da %1$d telefona qədər</string>
+    <string name="mb_rp_one_each">%1$s: hər konsola bir oyunçu</string>
+</resources>

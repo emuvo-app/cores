@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fa: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">با هم: %1$d گوشی (شما بازیکن ۱ هستید). گوشی‌های بیشتر: PIN %2$s</string>
+    <string name="mb_net_on_player">با هم (شما بازیکن %1$d هستید)</string>
+</resources>

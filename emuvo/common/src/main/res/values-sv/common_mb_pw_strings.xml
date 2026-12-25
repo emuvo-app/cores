@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sv: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Vem spelar · %1$d</string>
+    <string name="mb_pw_you">Spelare 1 · du</string>
+    <string name="mb_pw_touch">Knappar på skärmen</string>
+    <string name="mb_pw_src_pad">%1$s · handkontroll</string>
+    <string name="mb_pw_src_stream">%1$s · sändning</string>
+    <string name="mb_pw_src_phone">%1$s · telefon som handkontroll</string>
+    <string name="mb_pw_src_net">%1$s · nätverksspel</string>
+    <string name="mb_pw_src_via">Via %1$s</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Ledig plats</string>
+    <string name="mb_pw_free_n">%1$d till av %2$d</string>
+    <string name="mb_pw_over">Tittar utan plats: %1$d</string>
+    <string name="mb_pw_over_n">Alla %1$d platser upptagna</string>
+    <string name="mb_pw_ways">Spela tillsammans</string>
+    <string name="mb_pw_pads_n">Anslutna: %1$d</string>
+    <string name="mb_pw_watching">Tittar: %1$d · var och en sin spelare</string>
+    <string name="mb_pw_watching_some">Tittar: %1$d · spelar: %2$d</string>
+    <string name="mb_pw_net_on">Pågår · %1$d telefoner</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Ki játszik</string>
+    <string name="mb_psp_this_phone">Ez a telefon · %1$s</string>
+    <string name="mb_psp_off_line">A hálózati játék ki van kapcsolva</string>
+    <string name="mb_psp_need_wifi">Wi-Fi szükséges</string>
+    <string name="mb_psp_off">Ki</string>
+    <string name="mb_psp_no_wifi">Nincs Wi-Fi</string>
+    <string name="mb_psp_created_by">Létrehozta: %1$s</string>
+    <string name="mb_psp_connected">Csatlakozva</string>
+    <string name="mb_psp_waiting_at">Várunk · cím: %1$s</string>
+    <string name="mb_psp_joined_to">Csatlakozva ehhez: %1$s</string>
+    <string name="mb_psp_others">Többi telefon</string>
+    <string name="mb_psp_hint">Hány játékos — maga a játék dönti el (PSP: legfeljebb 16).</string>
+    <string name="mb_psp_created_at">Létrehozva · cím: %1$s</string>
+    <string name="mb_psp_way">Hálózati játék (Ad Hoc)</string>
+    <string name="mb_psp_s2">Az egyik létrehozza a játékot</string>
+    <string name="mb_psp_s2_me">Te hoztad létre · a játék ugyanonnan folytatódott</string>
+    <string name="mb_psp_s2n">A játék újraindul, a haladás megmarad</string>
+    <string name="mb_psp_create">Létrehozás</string>
+    <string name="mb_psp_s3">A többiek csatlakoznak</string>
+    <string name="mb_psp_s3_host">A többi telefonon: Játékosok → Csatlakozás</string>
+    <string name="mb_psp_s3n">A játékot futtató telefonok listája magától megjelenik</string>
+    <string name="mb_psp_s4">Többjátékos mód a játék saját menüjében</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Multiplayer» — minden játék másként nevezi</string>
+</resources>

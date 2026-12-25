@@ -1,0 +1,34 @@
+{
+  "_comment": "Release 1.0 (owner, 2026-12-07/08): one source tree, two build configurations. This file is the only place that says what each edition contains: platforms (Platform ids), feature modules, the native cores of the base module game_retro, and feature flags. Moving a platform or a feature from development to production = adding it here (after its checks), no code change. Read by settings.gradle, app/build.gradle, common/build.gradle, tools/cores/place-cores.sh and tools/ci/edition-composition.py. Choose the edition with -PmbEdition=prod|dev (CI job line ORG_GRADLE_PROJECT_mbEdition=...); default: gradle.properties.",
+  "prod": {
+    "title": "Production (Release 1.0)",
+    "platforms": ["java", "gba", "psx", "md", "snes", "psp", "n64", "nds", "dc", "ps2", "gc", "wii"],
+    "modules": ["game_retro", "core_psp", "core_ps2", "core_ps2_armsx2", "core_dolphin", "core_n64", "core_nds", "core_dc"],
+    "game_retro_cores": ["mgba", "gpsp", "pcsx_rearmed", "clownmdemu", "bsnes", "swanstation"],
+    "features": {"pc_prototype": false, "safe_mode": false, "rewind": false, "input_plus": false, "input_plus_all_engines": false, "skins_extra": false, "players_extended": true, "collections": false, "skins": false, "triforce": false, "java_layout_finish": false, "readd_lost_file": true, "move_games": false, "undo_lines": false, "bg_colours": false, "ui_sounds": false}
+  },
+  "dev": {
+    "title": "Development (all platforms)",
+    "platforms": ["*"],
+    "modules": ["game_retro", "core_psp", "core_ps2", "core_ps2_armsx2", "core_dolphin", "core_n64", "core_nds", "core_dc",
+                "core_retro_b", "core_retro_c", "core_retro_d", "core_scummvm", "core_arcade", "core_x360", "core_3ds", "core_vita", "core_wiiu", "core_ps3", "core_symbian", "core_pcsdl"],
+    "game_retro_cores": ["mgba", "gpsp", "pcsx_rearmed", "clownmdemu", "bsnes", "swanstation", "dosbox_pure", "fceumm", "gearsystem"],
+    "features": {"pc_prototype": "with -PmbPcPrototype=true only", "safe_mode": true, "rewind": false, "input_plus": true, "input_plus_all_engines": true, "skins_extra": true, "players_extended": true, "collections": true, "skins": true, "triforce": true, "java_layout_finish": true, "readd_lost_file": true, "move_games": true, "undo_lines": true, "bg_colours": true, "ui_sounds": true}
+  },
+  "all_modules": ["game_retro", "core_psp", "core_ps2", "core_ps2_armsx2", "core_dolphin", "core_n64", "core_nds", "core_dc",
+                  "core_retro_b", "core_retro_c", "core_retro_d", "core_scummvm", "core_arcade", "core_x360", "core_3ds", "core_vita", "core_wiiu", "core_ps3", "core_symbian", "core_pcsdl", "core_pc", "pc_data"],
+  "module_cores": {
+    "core_retro_b": ["beetle_wswan", "beetle_ngp", "geargrafx", "beetle_vb", "pokemini", "stella", "prosystem", "atari800", "handy", "gearcoleco", "freeintv", "freechaf", "o2em", "uzem", "beetle_pcfx", "blastem"],
+    "core_retro_c": ["geolith", "neocd", "virtualjaguar", "yabause"],
+    "core_retro_d": ["fuse", "vice_x64sc", "puae", "fake08", "vecx", "crocods", "openmsx", "applewin", "arduous", "vemulator", "vxpemu", "wie", "vice_x128", "vice_xvic", "vice_xplus4", "hatari", "minivmac", "np2kai", "prboom", "tyrquake", "boom3", "tic80", "easyrpg", "onscripter"],
+    "core_scummvm": ["scummvm"],
+    "core_3ds": ["azahar"],
+    "core_vita": ["vita3k"],
+    "core_wiiu": ["cemu"],
+    "core_ps3": ["armsx3"],
+    "core_symbian": ["eka2l1"],
+    "core_pcsdl": ["fheroes2", "openlara", "ikemen", "krkrsdl2", "vanillaconquer", "openttd", "openrct2", "ruffle", "openxcom", "love", "openbor", "cloudpilot", "alephone", "vcmi"],
+    "core_arcade": ["mame_compact", "mbarcade"],
+    "core_pc": ["box64"]
+  }
+}

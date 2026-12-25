@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values/mb_ui_styles.xml: used by the game modules (common) -->
+<resources>
+    <style name="MbUiOverlay" parent="">
+        <item name="colorAccent">@color/mb_ui_accent</item>
+        <item name="colorControlActivated">@color/mb_ui_accent</item>
+        <item name="colorControlNormal">@color/mb_ui_text_dim</item>
+        <item name="colorControlHighlight">@color/mb_ui_fill_pressed</item>
+        <item name="android:textColorPrimary">@color/mb_ui_text</item>
+        <item name="android:textColorSecondary">@color/mb_ui_text_dim</item>
+        <item name="android:textColorHint">@color/mb_ui_text_hint</item>
+        <item name="android:textColorLink">@color/mb_ui_accent</item>
+        <item name="alertDialogTheme">@style/MbUiDialog</item>
+    </style>
+    <style name="MbUiDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/mb_ui_dialog_bg</item>
+        <item name="colorAccent">@color/mb_ui_accent</item>
+        <item name="colorControlActivated">@color/mb_ui_accent</item>
+        <item name="colorControlNormal">@color/mb_ui_text_dim</item>
+        <item name="colorControlHighlight">@color/mb_ui_fill_pressed</item>
+        <item name="android:textColorPrimary">@color/mb_ui_text</item>
+        <item name="android:textColorSecondary">@color/mb_ui_text_dim</item>
+        <item name="android:textColorAlertDialogListItem">@color/mb_ui_text</item>
+        <item name="android:textColorHint">@color/mb_ui_text_hint</item>
+        <item name="android:windowAnimationStyle">@style/MbUiDialogMotion</item>
+    </style>
+    <!-- the same for android.app.AlertDialog (the engines' game screens; owner, 2026-11-29: their
+         dialogs in Emuvo's look, not Android's grey) -->
+    <style name="MbUiDialogFw" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/mb_ui_dialog_bg</item>
+        <item name="android:colorAccent">@color/mb_ui_accent</item>
+        <item name="android:colorControlActivated">@color/mb_ui_accent</item>
+        <item name="android:colorControlNormal">@color/mb_ui_text_dim</item>
+        <item name="android:colorControlHighlight">@color/mb_ui_fill_pressed</item>
+        <item name="android:textColorPrimary">@color/mb_ui_text</item>
+        <item name="android:textColorSecondary">@color/mb_ui_text_dim</item>
+        <item name="android:textColorAlertDialogListItem">@color/mb_ui_text</item>
+        <item name="android:textColorHint">@color/mb_ui_text_hint</item>
+        <item name="android:windowAnimationStyle">@style/MbUiDialogMotion</item>
+    </style>
+    <!-- dialogs and menus grow in and fade out (common/Motion; Android's animation scale applies) -->
+    <style name="MbUiDialogMotion">
+        <item name="android:windowEnterAnimation">@anim/mb_dialog_in</item>
+        <item name="android:windowExitAnimation">@anim/mb_dialog_out</item>
+    </style>
+</resources>

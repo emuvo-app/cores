@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Spolu: telefónov %1$d (ste hráč 1). Ďalšie telefóny: PIN %2$s</string>
+    <string name="mb_net_on_player">Spolu (ste hráč %1$d)</string>
+</resources>

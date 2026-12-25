@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Molempien puhelinten on oltava samassa Wi-Fi-verkossa tai hotspotissa.</string>
+    <string name="mb_stream_pick_note">Valitse peli, johon haluat liittyä</string>
+    <string name="mb_stream_looking">Etsitään puhelinta, jossa on käynnissä peli ja ”Pelin lähetys” päällä</string>
+    <string name="mb_stream_manual_note">Jos peliä ei löytynyt automaattisesti</string>
+    <string name="mb_stream_addr_note">Pelipuhelimen osoite, esim. %1$s</string>
+    <string name="mb_stream_next">Seuraava</string>
+    <string name="mb_stream_connect">Yhdistä</string>
+</resources>

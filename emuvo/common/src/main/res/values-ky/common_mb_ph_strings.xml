@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Башка телефондун камерасын бул жерге буруңуз</string>
+    <string name="mb_ph_nowifi">Wi-Fi жок</string>
+    <string name="mb_ph_nowifi_n">Wi-Fi\'га туташыңыз же хотспотту күйгүзүңүз — QR-код өзү чыгат</string>
+    <string name="mb_ph_open_wifi">Wi-Fi ачуу</string>
+    <string name="mb_ph_wifi">Ошол эле Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi бар · интернет керек эмес</string>
+    <string name="mb_ph_wifi_no">же бул телефондун хотспоту</string>
+    <string name="mb_ph_scan">QR-кодду сканерлеңиз</string>
+    <string name="mb_ph_scan_n">Баскычтары бар бет ачылат — колдонмо керек эмес</string>
+    <string name="mb_ph_hold">Телефонду туурасынан кармаңыз</string>
+    <string name="mb_ph_hold_n">Ар бир телефон — кийинки бош орун</string>
+</resources>

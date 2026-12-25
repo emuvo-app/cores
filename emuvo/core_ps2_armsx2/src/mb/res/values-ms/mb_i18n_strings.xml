@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Enjin PS2 ARMSX2 tiada dalam binaan ini.</string>
+    <string name="mb_armsx2_game_missing">Fail permainan tidak dapat ditemui.</string>
+    <string name="mb_armsx2_boot_failed">Permainan tidak dapat dimulakan: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Tidak dapat menyimpan</string>
+    <string name="mb_armsx2_state_loaded">Dimuatkan</string>
+    <string name="mb_armsx2_no_state">Tiada apa-apa disimpan dalam slot ini</string>
+    <string name="mb_armsx2_no_picture">Permainan tidak menunjukkan gambar: core tidak dapat memulakan cakera atau BIOS. Cuba fail permainan atau BIOS lain, atau Menu → Laporkan masalah.</string>
+</resources>

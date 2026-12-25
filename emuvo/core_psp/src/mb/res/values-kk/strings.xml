@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_psp_no_state">Жылдам сақтау әлі жоқ</string>
+    <string name="mb_psp_state_loaded">Жүктелді</string>
+    <string name="mb_psp_state_save_failed">Сақтау мүмкін болмады</string>
+    <string name="mb_psp_game_missing">Ойын файлы табылмады</string>
+</resources>

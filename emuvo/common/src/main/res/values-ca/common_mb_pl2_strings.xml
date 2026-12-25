@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Toca un jugador per triar el seu comandament o telèfon</string>
+    <string name="mb_pl2_pad_note">Bluetooth o USB</string>
+    <string name="mb_pl2_qr_s1">Connecta el segon telèfon a la mateixa Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">o al punt d\'accés d\'aquest telèfon; no cal internet</string>
+    <string name="mb_pl2_qr_s2">Escaneja el codi QR amb la seva càmera</string>
+    <string name="mb_pl2_qr_s3">Aguanta\'l en horitzontal: serà el jugador següent</string>
+    <string name="mb_pl2_qr_browser">o obre l\'adreça en un navegador</string>
+    <string name="mb_pl2_room">Places lliures: %1$d de %2$d · obert %3$d min més</string>
+    <string name="mb_pl2_wifi">Configuració de la Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">PIN per al segon telèfon</string>
+    <string name="mb_pl2_h_other">A l\'altre telèfon</string>
+    <string name="mb_pl2_net_o1">Obre el mateix joc</string>
+    <string name="mb_pl2_net_o2">⋮ → Jugadors → Joc en xarxa → Uneix-t\'hi</string>
+    <string name="mb_pl2_net_o3">Tria aquest telèfon o introdueix el PIN</string>
+    <string name="mb_pl2_net_host_n">Ets el jugador 1</string>
+    <string name="mb_pl2_net_join_n">Ets el jugador 2</string>
+    <string name="mb_pl2_h_need">Què cal</string>
+    <string name="mb_pl2_need_wifi">Tots dos telèfons a la mateixa Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">o un comparteix el punt d\'accés</string>
+    <string name="mb_pl2_need_file">El mateix fitxer del joc als dos telèfons</string>
+    <string name="mb_pl2_need_roles">Un crea la partida i l\'altre s\'hi uneix</string>
+    <string name="mb_pl2_need_roles_n">El joc torna a començar a tots dos telèfons</string>
+    <string name="mb_pl2_stream_o1">Obre Emuvo → + → «Uneix-te a un joc»</string>
+    <string name="mb_pl2_stream_o2">Tria aquest joc i introdueix el PIN</string>
+    <string name="mb_pl2_pad_how">Com connectar</string>
+    <string name="mb_pl2_pad_s1">Mantén premut el botó d’emparellament fins que el llum parpellegi</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — el botó de la vora superior · altres — consulta el manual</string>
+    <string name="mb_pl2_pad_s2">Toca\'l a la llista</string>
+    <string name="mb_pl2_pad_s3">Fet: el comandament serà el jugador següent</string>
+    <string name="mb_pl2_pad_usb">Un comandament USB es connecta automàticament</string>
+</resources>

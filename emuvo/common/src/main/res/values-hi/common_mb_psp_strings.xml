@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">कौन खेल रहा है</string>
+    <string name="mb_psp_this_phone">यह फ़ोन · %1$s</string>
+    <string name="mb_psp_off_line">नेटवर्क पर खेल बंद है</string>
+    <string name="mb_psp_need_wifi">Wi-Fi चाहिए</string>
+    <string name="mb_psp_off">बंद</string>
+    <string name="mb_psp_no_wifi">Wi-Fi नहीं</string>
+    <string name="mb_psp_created_by">%1$s ने बनाया</string>
+    <string name="mb_psp_connected">जुड़ा है</string>
+    <string name="mb_psp_waiting_at">इंतज़ार · पता %1$s</string>
+    <string name="mb_psp_joined_to">%1$s से जुड़ा</string>
+    <string name="mb_psp_others">दूसरे फ़ोन</string>
+    <string name="mb_psp_hint">कितने खिलाड़ी — गेम खुद तय करता है (PSP: 16 तक)।</string>
+    <string name="mb_psp_created_at">बना · पता %1$s</string>
+    <string name="mb_psp_way">नेटवर्क पर खेल (Ad Hoc)</string>
+    <string name="mb_psp_s2">एक गेम बनाता है</string>
+    <string name="mb_psp_s2_me">आपने बनाया · गेम वहीं से चला</string>
+    <string name="mb_psp_s2n">गेम फिर शुरू होगा, प्रगति बनी रहेगी</string>
+    <string name="mb_psp_create">बनाएँ</string>
+    <string name="mb_psp_s3">बाकी जुड़ते हैं</string>
+    <string name="mb_psp_s3_host">दूसरे फ़ोनों पर: खिलाड़ी → शामिल हों</string>
+    <string name="mb_psp_s3n">गेम वाले फ़ोनों की सूची अपने आप दिखेगी</string>
+    <string name="mb_psp_s4">गेम के अपने मेन्यू में मल्टीप्लेयर</string>
+    <string name="mb_psp_s4n">Ad Hoc / «मल्टीप्लेयर» — हर गेम का नाम अलग</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">כוונו לכאן את המצלמה של הטלפון השני</string>
+    <string name="mb_ph_nowifi">אין Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">התחברו ל-Wi-Fi או הפעילו נקודה חמה — קוד ה-QR יופיע מעצמו</string>
+    <string name="mb_ph_open_wifi">פתיחת Wi-Fi</string>
+    <string name="mb_ph_wifi">אותו Wi-Fi</string>
+    <string name="mb_ph_wifi_n">יש Wi-Fi · לא צריך אינטרנט</string>
+    <string name="mb_ph_wifi_no">או הנקודה החמה של הטלפון הזה</string>
+    <string name="mb_ph_scan">סרקו את קוד ה-QR</string>
+    <string name="mb_ph_scan_n">נפתח דף עם כפתורים — לא צריך אפליקציה</string>
+    <string name="mb_ph_hold">החזיקו את הטלפון לרוחב</string>
+    <string name="mb_ph_hold_n">כל טלפון — המקום הפנוי הבא</string>
+</resources>

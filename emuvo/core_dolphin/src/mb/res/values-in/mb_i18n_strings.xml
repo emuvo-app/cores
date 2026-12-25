@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Tidak ada simpanan di slot ini</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">File game tidak ditemukan</string>
+    <string name="mb_dolphin_alert_title">Tidak dapat memulai game</string>
+    <string name="mb_dolphin_bad_disc">File ini bukan disk GameCube atau Wii, atau rusak. Salin game lagi dari disk Anda sendiri.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopi mungkin tidak berfungsi dengan OpenGL pada chip grafis ponsel ini. Disarankan Vulkan (Backend Video).</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · ସଂଯୋଗରେ</string>
+    <string name="mb_rp_link_places">ସ୍ଥାନ: %1$d · ପ୍ରତି ଫୋନରେ ଜଣେ ଖେଳାଳି</string>
+    <string name="mb_rp_link_peer_note">ନିଜ ଫୋନରେ ଖେଳୁଛି</string>
+    <string name="mb_rp_link_one">ଏହି ସ୍ଥାନରେ କେବଳ ଅନ୍ୟ ଫୋନ୍ ସଂଯୋଗରେ ଖେଳିପାରିବ। ପ୍ରସାରଣ କେବଳ ଦେଖିବା ପାଇଁ।</string>
+    <string name="mb_rp_link_next">ଏହି ଗେମ୍ ଥିବା ଅନ୍ୟ ଫୋନ୍ ପରବର୍ତ୍ତୀ ଖେଳାଳି ହେବ</string>
+    <string name="mb_rp_watch_only">ଫୋନ୍ କେବଳ ଦେଖେ — ଛବି ଓ ଶବ୍ଦ, ଖେଳାଳି ନୁହେଁ</string>
+</resources>

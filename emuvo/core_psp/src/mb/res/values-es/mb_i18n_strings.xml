@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_psp_no_state">Aún no hay guardado rápido</string>
+    <string name="mb_psp_state_loaded">Cargado</string>
+    <string name="mb_psp_state_save_failed">No se pudo guardar</string>
+    <string name="mb_psp_game_missing">No se encontró el archivo del juego</string>
+</resources>

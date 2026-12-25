@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_psp_no_state">अभी कोई क्विक सेव नहीं</string>
+    <string name="mb_psp_state_loaded">लोड हुआ</string>
+    <string name="mb_psp_state_save_failed">सेव नहीं हो सका</string>
+    <string name="mb_psp_game_missing">गेम फ़ाइल नहीं मिली</string>
+</resources>

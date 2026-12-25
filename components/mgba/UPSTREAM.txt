@@ -1,0 +1,8 @@
+component: mgba
+kind: lock
+upstream: https://github.com/libretro/mgba.git
+commit: 7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6
+cores.lock: https://github.com/libretro/mgba.git                 7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6  MPL-2.0 [API 23: runs on Android 6]
+licences (archive): MPL-2.0
+note: GBA; MPL-2.0 (file-level copyleft); no Emuvo patch
+upstream tree: MISSING (not in this repository; not downloaded)

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Kosong · ketik</string>
+    <string name="mb_pw_pick_hint">Ketik tempat di kiri untuk memilih siapa yang bermain</string>
+    <string name="mb_pw_slot_how">Pemain %1$d · cara menyambung</string>
+    <string name="mb_pw_slot_one">Pemain 1 · bermain dengan apa</string>
+    <string name="mb_pw_touch_way">Butang skrin</string>
+    <string name="mb_pw_touch_note">Bermain pada skrin telefon ini</string>
+    <string name="mb_pw_pad_way">Gamepad</string>
+    <string name="mb_pw_pad_note">Tekan butang pada gamepad yang dikehendaki</string>
+    <string name="mb_pw_phone_note">Kod QR untuk tempat ini</string>
+    <string name="mb_pw_net_note">Telefon lain dengan permainan ini</string>
+    <string name="mb_pw_press_any">Tekan mana-mana butang pada gamepad</string>
+    <string name="mb_pw_will_be">Ia akan menjadi pemain %1$d</string>
+    <string name="mb_pw_new_pad">Gamepad Bluetooth baharu</string>
+    <string name="mb_pw_new_pad_note">Jika belum disambungkan ke telefon</string>
+    <string name="mb_pw_give_head">Beri tempat</string>
+    <string name="mb_pw_give_row">Menjadi pemain %1$d, %2$s akan menunggu</string>
+    <string name="mb_pw_free_place">Kosongkan tempat</string>
+    <string name="mb_pw_free_note">Yang bermain akan menunggu</string>
+    <string name="mb_pw_src_chosen">Tempat dipilih: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Batal</string>
+</resources>

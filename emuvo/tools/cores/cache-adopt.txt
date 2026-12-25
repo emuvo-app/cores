@@ -1,0 +1,21 @@
+# NIGHT 07 §11.1: caches built under the earlier key (cores.lock line only) taken over once by the new key
+# (tools/mac/core-key.sh), for exactly these sources (core_key_inputs). Recorded 2026-12-06 from 04c7a11a: every
+# core's sources then were those of its cached build (each lock line was bumped after the last functional change
+# of tools/cores/<dir>; 8b1c6b72 changed only comments there). A later change of the sources gives another hash:
+# that core is built again. Do not add lines by hand.
+mgba a6e51d631a02
+gpsp dff912c0b6da
+pcsx_rearmed 92e91467121f
+swanstation c59a4eb58045
+clownmdemu cf845f02b979
+dosbox_pure 455b2892477c
+bsnes 72a2424e12d3
+ppsspp f35b12870743
+mupen64plus_next_gles3 402d2a9e33c3
+melondsds 6d4bf2429a77
+flycast_engine fb8954dc075b
+play 9fd0c06218db
+play_engine 953e5463dea1
+dolphin_engine 74f9ab6be2aa
+armsx2 d0420534e1a5
+box64 c1e693469f51

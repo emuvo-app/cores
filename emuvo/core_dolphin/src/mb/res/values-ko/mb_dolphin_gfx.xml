@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">그래픽 오류</string>
+    <string name="mb_dolphin_gfx_text">에뮬레이터에서 프로세서와 그래픽의 동기화가 어긋났습니다. 게임이 멈출 수 있습니다. 보통 이 게임의 «Dual Core»를 끄면 해결됩니다. 조금 느려지지만 이 오류는 없어집니다.</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core»가 이미 꺼져 있는데도 그래픽 동기화가 다시 어긋났습니다. 이 게임은 아직 에뮬레이터에서 잘 실행되지 않는 것 같습니다. 알려 주시면 확인하겠습니다.</string>
+    <string name="mb_dolphin_gfx_continue">그대로 계속</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core 끄고 다시 시작</string>
+    <string name="mb_dolphin_gfx_off">이 게임의 «Dual Core»를 껐습니다</string>
+    <string name="mb_dolphin_gfx_off_note">게임을 다시 시작합니다. 게임 저장과 슬롯은 그대로입니다.</string>
+    <string name="mb_dolphin_gfx_done">%1$s의 «Dual Core» 꺼짐 · «게임 설정»에서 켤 수 있습니다</string>
+</resources>

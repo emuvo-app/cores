@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Motorul PS2 ARMSX2 lipsește din această versiune.</string>
+    <string name="mb_armsx2_game_missing">Fișierul jocului nu poate fi găsit.</string>
+    <string name="mb_armsx2_boot_failed">Jocul nu a putut porni: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Nu s-a putut salva</string>
+    <string name="mb_armsx2_state_loaded">Încărcat</string>
+    <string name="mb_armsx2_no_state">Nu este nimic salvat în acest slot</string>
+    <string name="mb_armsx2_no_picture">Jocul nu afișează nicio imagine: core-ul nu a putut porni discul sau BIOS-ul. Încercați alt fișier de joc sau alt BIOS ori Meniu → Raportați o problemă.</string>
+</resources>

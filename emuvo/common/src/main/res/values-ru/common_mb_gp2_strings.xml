@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- (2026-12-21) the premium gamepad pages: «Стики и курки» as a page, «Настроить геймпад», the gamepad tab -->
+<resources>
+    <string name="mb_tune_how">Как это работает</string>
+    <string name="mb_tune_inverse">Наоборот</string>
+    <string name="mb_tune_lr">⇄ Лево-право</string>
+    <string name="mb_tune_ud">⇅ Верх-низ</string>
+    <string name="mb_tune_left">Левый стик</string>
+    <string name="mb_tune_right">Правый стик</string>
+    <string name="mb_tune_trigger_label">Курок</string>
+    <string name="mb_tune_pressed">Нажат</string>
+    <string name="mb_tune_not_pressed">Ещё не нажат</string>
+    <string name="mb_pad_setup_standard">↺ Стандартное</string>
+    <string name="mb_gpx_title">ГЕЙМПАД</string>
+    <string name="mb_gp_hint_off">Включите геймпад и подключите его по Bluetooth или кабелем — Emuvo найдёт его сам</string>
+    <string name="mb_gp_hint_on">Подключён · кнопки %1$s уже назначены</string>
+    <string name="mb_gp_setup_sub">Какая кнопка геймпада — какая кнопка %1$s</string>
+    <string name="mb_gp_tune_off">Доступно, когда геймпад подключён</string>
+    <string name="mb_pe_hidden_keys">Скрытые кнопки</string>
+</resources>

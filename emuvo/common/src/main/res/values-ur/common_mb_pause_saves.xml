@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pause menu «Сохранение» (owner 2026-12-15 «Енгіз», EMUVO_PAUSE_MENU.html) -->
+<resources>
+    <string name="mb_pause_saves">محفوظات</string>
+    <string name="mb_pause_restart">دوبارہ شروع</string>
+    <string name="mb_slot_save">محفوظ کریں</string>
+    <string name="mb_slot_load">لوڈ کریں</string>
+    <string name="mb_slot_today">آج، %1$s</string>
+    <string name="mb_slot_yesterday">کل، %1$s</string>
+</resources>

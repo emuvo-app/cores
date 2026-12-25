@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">ارتعاش</string>
+    <string name="mb_hap_master">ارتعاش</string>
+    <string name="mb_hap_master_note">بند: کچھ بھی نہیں تھرتھرائے گا — بٹن، گیمز، گیم پیڈ</string>
+    <string name="mb_hap_buttons">اسکرین کے بٹن</string>
+    <string name="mb_hap_button_strength">بٹنوں کے ارتعاش کی شدت</string>
+    <string name="mb_hap_light">ہلکا</string>
+    <string name="mb_hap_medium">درمیانہ</string>
+    <string name="mb_hap_strong">تیز</string>
+    <string name="mb_hap_no_strength">یہ فون شدت تبدیل نہیں کر سکتا</string>
+    <string name="mb_hap_rumble">گیمز میں ارتعاش کی شدت</string>
+    <string name="mb_hap_rumble_note">فون اور گیم پیڈ کی موٹریں، ارتعاش والے ہر کنسول کے لیے</string>
+    <string name="mb_hap_rumble_note_pad">گیم پیڈ کی موٹریں؛ اس فون کی موٹر کی ایک ہی شدت ہے</string>
+</resources>

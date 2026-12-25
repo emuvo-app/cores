@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- (lint MissingPermission, night 6) the permissions this library's own code uses (PadRumble, Entitlements);
+     the app declares the same ones, so the merged manifest is unchanged -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- (2026-12-13) the phones with the same game hear each other on the Wi-Fi (LanPresence): some phones (Samsung)
+         drop broadcast packets unless an app holds a multicast lock -->
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE" />
+</manifest>

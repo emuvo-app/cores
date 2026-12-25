@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PLATFORM EXPANSION PACKAGE C+D (2026-12-07): disk swap in the pause menu. MASTER-04 pack C+D: machine-prepared, needs review by a native speaker -->
+<resources>
+    <string name="mb_pkgcd_disk">更换光盘</string>
+    <string name="mb_pkgcd_disk_n">第 %1$d 张，共 %2$d 张</string>
+</resources>

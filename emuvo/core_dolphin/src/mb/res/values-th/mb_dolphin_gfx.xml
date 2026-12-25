@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">ข้อผิดพลาดด้านกราฟิก</string>
+    <string name="mb_dolphin_gfx_text">อีมูเลเตอร์สูญเสียการซิงก์ระหว่างโปรเซสเซอร์กับกราฟิก เกมอาจค้าง โดยปกติการปิด «Dual Core» สำหรับเกมนี้จะช่วยได้ — เกมจะช้าลงเล็กน้อยแต่ไม่มีข้อผิดพลาดนี้</string>
+    <string name="mb_dolphin_gfx_again">อีมูเลเตอร์สูญเสียการซิงก์กราฟิกอีกครั้ง แม้ «Dual Core» จะปิดอยู่แล้ว ดูเหมือนเกมนี้ยังทำงานได้ไม่ดีในอีมูเลเตอร์ แจ้งเรา — เราจะตรวจสอบ</string>
+    <string name="mb_dolphin_gfx_continue">เล่นต่อแบบนี้</string>
+    <string name="mb_dolphin_gfx_fix">ปิด Dual Core แล้วเริ่มใหม่</string>
+    <string name="mb_dolphin_gfx_off">ปิด «Dual Core» สำหรับเกมนี้แล้ว</string>
+    <string name="mb_dolphin_gfx_off_note">เกมกำลังเริ่มใหม่ เซฟของเกมและช่องของคุณยังอยู่</string>
+    <string name="mb_dolphin_gfx_done">ปิด «Dual Core» สำหรับ %1$s แล้ว · เปิดได้ใน «การตั้งค่าเกม»</string>
+</resources>

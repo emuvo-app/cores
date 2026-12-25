@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_nav_select">Tria</string>
+    <string name="mb_nav_back">Enrere</string>
+    <string name="mb_nav_tabs">Pestanyes</string>
+</resources>

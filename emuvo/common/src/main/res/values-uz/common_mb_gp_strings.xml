@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uz: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Boshqa oʻyinchilar uchun faqat shuncha joy ochiq</string>
+    <string name="mb_gp_auto_list">Avtomatik, oʻyinlar roʻyxatidan (%1$d)</string>
+    <string name="mb_gp_line">Bu oʻyindagi oʻyinchilar: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d oʻyinchi</item>
+        <item quantity="other">%d oʻyinchi</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Avtomatik (%1$d)</string>
+    <string name="mb_gp_players_title">Bu oʻyindagi oʻyinchilar</string>
+</resources>

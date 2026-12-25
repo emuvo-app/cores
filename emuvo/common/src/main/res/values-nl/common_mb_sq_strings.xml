@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Scherm</string>
+    <string name="mb_sq_close">Sluiten</string>
+    <string name="mb_sq_restart">Geldt na het herstarten van het spel</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">Beeld draaien</string>
+</resources>

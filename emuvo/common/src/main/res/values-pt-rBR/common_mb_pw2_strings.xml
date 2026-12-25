@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Quem joga · %1$d de %2$d</string>
+    <string name="mb_pw_waiting">Esperando vaga · %1$d</string>
+    <string name="mb_pw_waits">Esperando · vagas no jogo: %1$d</string>
+    <string name="mb_pw_src_list">Vagas no jogo: %1$d — da lista de jogos</string>
+    <string name="mb_pw_src_most">Vagas no jogo: %1$d — fora da lista, máximo do console</string>
+    <string name="mb_pw_give">Jogador %1$d · %2$s — ceder a vaga</string>
+    <string name="mb_pw_becomes">será o jogador %1$d</string>
+    <string name="mb_pw_take">%1$s — ocupar uma vaga</string>
+    <string name="mb_pw_instead">No lugar do jogador %1$d</string>
+    <string name="mb_pw_will_wait">%1$s vai esperar</string>
+</resources>

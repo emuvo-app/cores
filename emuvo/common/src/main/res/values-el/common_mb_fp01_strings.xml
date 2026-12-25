@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Η θέση %1$d είναι κλειδωμένη</string>
+    <string name="mb_fp_locked_note">Αυτή η αποθήκευση προστατεύεται από αντικατάσταση. Επιλέξτε άλλη θέση ή ξεκλειδώστε την αν θέλετε πραγματικά να την αντικαταστήσετε.</string>
+    <string name="mb_fp_unlock_save">Ξεκλείδωμα και αποθήκευση</string>
+    <string name="mb_fp_other_slot">Άλλη θέση</string>
+    <string name="mb_fp_locked_short">Η θέση είναι κλειδωμένη</string>
+    <string name="mb_fp_no_copy_title">Δεν υπάρχει αντίγραφο της θέσης</string>
+    <string name="mb_fp_no_copy_space">Δεν υπάρχει αρκετός ελεύθερος χώρος για να κρατηθεί η τρέχουσα αποθήκευση για αναίρεση. Αποθήκευση παρ’ όλα αυτά; Η τρέχουσα αποθήκευση θα αντικατασταθεί οριστικά.</string>
+    <string name="mb_fp_no_copy_error">Η τρέχουσα αποθήκευση δεν αντιγράφηκε για αναίρεση. Αποθήκευση παρ’ όλα αυτά; Η τρέχουσα αποθήκευση θα αντικατασταθεί οριστικά.</string>
+    <string name="mb_fp_save_anyway">Αποθήκευση παρ’ όλα αυτά</string>
+    <string name="mb_fp_undo_save">Αναίρεση αποθήκευσης (θέση %1$d)</string>
+    <string name="mb_fp_undo_save_done">Θέση %1$d: επέστρεψε η προηγούμενη αποθήκευση</string>
+    <string name="mb_fp_undo_load">Αναίρεση φόρτωσης (πίσω εκεί που ήσασταν)</string>
+    <string name="mb_fp_undo_load_done">Το παιχνίδι επέστρεψε στη στιγμή πριν από τη φόρτωση</string>
+    <string name="mb_fp_undo_failed">Η αναίρεση δεν ήταν δυνατή</string>
+    <string name="mb_fp_other_engine">Αυτή η θέση αποθηκεύτηκε από άλλον εξομοιωτή (%1$s): δεν μπορεί να φορτωθεί εδώ</string>
+    <string name="mb_fp_loaded_no_undo">Φορτώθηκε (χωρίς επιστροφή: το σημείο επαναφοράς δεν κρατήθηκε)</string>
+    <string name="mb_fp_no_restore_point">Η αναίρεση φόρτωσης δεν θα είναι δυνατή: το σημείο επαναφοράς δεν κρατήθηκε</string>
+    <string name="mb_fp_safe_on">Ασφαλής λειτουργία: οι ρυθμίσεις του παιχνιδιού δεν χρησιμοποιούνται αυτή τη φορά</string>
+    <string name="mb_fp_slots_title">Αποθηκεύσεις σε θέσεις</string>
+    <string name="mb_fp_slot_resume">Σημείο συνέχισης</string>
+    <string name="mb_fp_slots_none">Δεν υπάρχουν ακόμη αποθηκεύσεις σε θέσεις</string>
+    <string name="mb_fp_slots_java">Τα παιχνίδια Java κρατούν μόνα τους τα δεδομένα τους (χωρίς θέσεις)</string>
+    <string name="mb_fp_act_rename">Μετονομασία</string>
+    <string name="mb_fp_act_lock">Κλείδωμα</string>
+    <string name="mb_fp_act_unlock">Ξεκλείδωμα</string>
+    <string name="mb_fp_act_previous">Επαναφορά προηγούμενης έκδοσης</string>
+    <string name="mb_fp_act_delete">Διαγραφή (με δυνατότητα επαναφοράς)</string>
+    <string name="mb_fp_trash_title">Διαγραμμένες αποθηκεύσεις</string>
+    <string name="mb_fp_trash_restore">Επαναφορά</string>
+    <string name="mb_fp_done">Έγινε</string>
+    <string name="mb_fp_locked_cannot_delete">Η θέση είναι κλειδωμένη: ξεκλειδώστε την πρώτα</string>
+    <string name="mb_fp_restore_occupied">Η θέση είναι ξανά κατειλημμένη: διαγράψτε πρώτα εκείνη την αποθήκευση</string>
+    <string name="mb_fp_no_space">Δεν υπάρχει αρκετός ελεύθερος χώρος: τίποτα δεν άλλαξε</string>
+    <string name="mb_fp_failed">Δεν έγινε: τίποτα δεν άλλαξε</string>
+    <string name="mb_fp_label_hint">Όνομα αποθήκευσης</string>
+    <string name="mb_fp_slot_locked_note">Κλειδωμένη: φορτώνεται και εξάγεται, δεν αντικαθίσταται ούτε διαγράφεται</string>
+    <string name="mb_fp_import_locked">Οι κλειδωμένες αποθηκεύσεις δεν αντικαταστάθηκαν: %1$d</string>
+    <string name="mb_fp_delete_locked">Το παιχνίδι έχει κλειδωμένες αποθηκεύσεις: διατηρούνται. Ξεκλειδώστε τις στις Αποθηκεύσεις για να τις διαγράψετε.</string>
+    <string name="mb_fp_safe_failed_title">Το παιχνίδι δεν ξεκίνησε την τελευταία φορά</string>
+    <string name="mb_fp_safe_failed_note">Έκλεισε κατά την εκκίνηση. Μπορείτε να το ξεκινήσετε μία φορά με ασφαλείς ρυθμίσεις: οι ρυθμίσεις, οι αποθηκεύσεις, το BIOS και το παιχνίδι δεν αλλάζουν.</string>
+    <string name="mb_fp_safe_failed_again">Απέτυχε και η ασφαλής εκκίνηση: η αιτία μάλλον δεν είναι στις ρυθμίσεις. Αναφέρετε το πρόβλημα για να ελεγχθεί.</string>
+    <string name="mb_fp_safe_start">Ασφαλής εκκίνηση</string>
+    <string name="mb_fp_normal_start">Κανονική εκκίνηση</string>
+    <string name="mb_fp_safe_row_note">Μία φορά, με ασφαλείς ρυθμίσεις: οι ρυθμίσεις και οι αποθηκεύσεις σας μένουν ως έχουν</string>
+    <string name="mb_fp_safe_keep">Διατήρηση ασφαλών ρυθμίσεων για το παιχνίδι</string>
+    <string name="mb_fp_safe_keep_note">Οι δικές του ρυθμίσεις εικόνας και εξομοιωτή επαναφέρονται (κρατιέται αντίγραφο)</string>
+    <string name="mb_fp_safe_keep_confirm">Επαναφορά των δικών του ρυθμίσεων εικόνας και εξομοιωτή;</string>
+    <string name="mb_fp_safe_keep_done">Οι ασφαλείς ρυθμίσεις είναι πλέον οι ρυθμίσεις του παιχνιδιού</string>
+    <string name="mb_fp_reset">Επαναφορά</string>
+    <string name="mb_fp_import_slots_full">Και οι τρεις θέσεις είναι κατειλημμένες: διαγράψτε πρώτα μία στις Αποθηκεύσεις (τίποτα δεν αντικαταστάθηκε)</string>
+</resources>

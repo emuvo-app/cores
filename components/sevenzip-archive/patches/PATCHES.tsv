@@ -1,0 +1,2 @@
+force-included header (-include, every 7-Zip C++ file)	tools/archive/sz_compat.h	yes
+file list (only these 7-Zip files are compiled)	tools/archive/sevenzip-sources.txt	yes

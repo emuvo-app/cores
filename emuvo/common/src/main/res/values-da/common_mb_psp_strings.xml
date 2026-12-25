@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Hvem spiller</string>
+    <string name="mb_psp_this_phone">Denne telefon · %1$s</string>
+    <string name="mb_psp_off_line">Netværksspil er slået fra</string>
+    <string name="mb_psp_need_wifi">Wi-Fi kræves</string>
+    <string name="mb_psp_off">Fra</string>
+    <string name="mb_psp_no_wifi">Intet Wi-Fi</string>
+    <string name="mb_psp_created_by">Oprettet af %1$s</string>
+    <string name="mb_psp_connected">Forbundet</string>
+    <string name="mb_psp_waiting_at">Venter · adresse %1$s</string>
+    <string name="mb_psp_joined_to">Forbundet til %1$s</string>
+    <string name="mb_psp_others">Andre telefoner</string>
+    <string name="mb_psp_hint">Hvor mange spillere — det bestemmer spillet selv (PSP: op til 16).</string>
+    <string name="mb_psp_created_at">Oprettet · adresse %1$s</string>
+    <string name="mb_psp_way">Netværksspil (Ad Hoc)</string>
+    <string name="mb_psp_s2">Én opretter spillet</string>
+    <string name="mb_psp_s2_me">Oprettet af dig · spillet fortsatte fra samme sted</string>
+    <string name="mb_psp_s2n">Spillet genstarter, fremskridtet bevares</string>
+    <string name="mb_psp_create">Opret</string>
+    <string name="mb_psp_s3">De andre deltager</string>
+    <string name="mb_psp_s3_host">På de andre telefoner: Spillere → Deltag</string>
+    <string name="mb_psp_s3n">Listen over telefoner med spillet vises af sig selv</string>
+    <string name="mb_psp_s4">Multiplayer i spillets egen menu</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Multiplayer» — hvert spil kalder det noget forskelligt</string>
+</resources>

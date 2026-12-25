@@ -1,0 +1,8 @@
+component: ppsspp
+kind: lock
+upstream: https://github.com/hrydgard/ppsspp.git
+commit: fa50bb1976065c4f8b1b47af227d367fe9771555
+cores.lock: https://github.com/hrydgard/ppsspp.git                 fa50bb1976065c4f8b1b47af227d367fe9771555  GPL-2.0-or-later (stable v1.20.4: Android engine with MbBridge only, build 10: setSpeed in percent (UI-45, 2026-11-30 — the cached build 9 predated it: slow-down buttons gave 200 %, MANUAL-16); renamed names; 2× button, perf recorder, diagnostics, shader cache, no PPSSPP look while a game starts)
+licences (archive): GPL-2.0 GPL-3.0 LGPL-2.1
+note: PSP engine libppsspp_jni.so + PPSSPP Java/res/assets; ppsspp-mb.patch + mb_bridge.*; GPL-3.0 parts in PPSSPP (libkirk, xBRZ, ...)
+upstream tree: MISSING (not in this repository; not downloaded)

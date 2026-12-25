@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_yes">Sí</string>
+    <string name="mb_notice_no">No</string>
+    <string name="mb_notice_saved_slot">Desat a la ranura %1$d</string>
+    <string name="mb_notice_loaded_slot">Ranura %1$d carregada</string>
+    <string name="mb_notice_save_failed">No s\'ha pogut desar a la ranura %1$d. Prova una altra ranura.</string>
+    <string name="mb_ff_off">desactivat</string>
+    <string name="mb_ff_on">Avanç ràpid %1$s</string>
+    <string name="mb_state_confirm_save">Vols sobreescriure la ranura %1$d?</string>
+    <string name="mb_state_confirm_save_note">Se substituirà la desada d\'aquesta ranura.</string>
+    <string name="mb_state_confirm_save_yes">Sobreescriu</string>
+    <string name="mb_state_confirm_load">Vols carregar la ranura %1$d?</string>
+    <string name="mb_state_confirm_load_note">Es perdrà el que hagis jugat des d\'aquella desada.</string>
+    <string name="mb_state_confirm_load_yes">Carrega</string>
+    <string name="mb_state_confirm_never">No ho tornis a preguntar</string>
+    <string name="mb_state_confirm_never_note">Desar i carregar ja no preguntaran. Per tornar a activar la pregunta: Configuració → Partides desades i fitxers → Confirma la sobreescriptura i la càrrega de desades.</string>
+    <string name="mb_shot_saved">Captura desada: %1$s</string>
+    <string name="mb_shot_failed">No s\'ha pogut fer la captura</string>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_title">Emuvo</string>
+</resources>

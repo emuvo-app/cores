@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Бул уячада сактоо жок</string>
+    <string name="mb_dolphin_menu">Меню</string>
+    <string name="mb_dolphin_game_missing">Оюн файлы табылган жок</string>
+    <string name="mb_dolphin_alert_title">Оюнду иштетүү мүмкүн эмес</string>
+    <string name="mb_dolphin_bad_disc">Бул файл GameCube же Wii диски эмес же бузулган. Оюнду өзүңүздүн дискиңизден кайра көчүрүңүз.</string>
+    <string name="mb_dolphin_stereo_vulkan">Бул телефондун графикалык чибинде OpenGL менен стереоскопия иштебеши мүмкүн. Vulkan сунушталат (Видео бэкенди).</string>
+</resources>

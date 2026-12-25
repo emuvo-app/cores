@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Ito ang magiging susunod na bakanteng player</string>
+    <string name="mb_net_search_title">Naghahanap ng network game…</string>
+    <string name="mb_net_searching">Naghahanap…</string>
+    <string name="mb_net_manual_note">Kung wala sa listahan ang phone</string>
+    <string name="mb_net_none_h">Kung walang tao</string>
+    <string name="mb_net_none_s1">Sa kabilang phone, i-tap ang “%1$s”</string>
+    <string name="mb_net_none_s2n">O sa hotspot ng isa sa mga phone</string>
+    <string name="mb_net_cancel_game">Kanselahin ang laro</string>
+    <string name="mb_net_back_to_game">Bumalik sa laro</string>
+</resources>

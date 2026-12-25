@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Postat će sljedeći slobodni igrač</string>
+    <string name="mb_net_search_title">Traži se mrežna igra…</string>
+    <string name="mb_net_searching">Traženje…</string>
+    <string name="mb_net_manual_note">Ako telefona nema na popisu</string>
+    <string name="mb_net_none_h">Ako nikoga nema</string>
+    <string name="mb_net_none_s1">Na drugom telefonu dodirnite „%1$s”</string>
+    <string name="mb_net_none_s2n">Ili na pristupnu točku jednog od telefona</string>
+    <string name="mb_net_cancel_game">Otkaži igru</string>
+    <string name="mb_net_back_to_game">Natrag u igru</string>
+</resources>

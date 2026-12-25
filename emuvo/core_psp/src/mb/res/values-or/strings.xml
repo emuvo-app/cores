@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_psp_no_state">ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କ୍ୱିକ୍ ସେଭ୍ ନାହିଁ</string>
+    <string name="mb_psp_state_loaded">ଲୋଡ୍ ହେଲା</string>
+    <string name="mb_psp_state_save_failed">ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="mb_psp_game_missing">ଗେମ୍ ଫାଇଲ୍ ମିଳିଲା ନାହିଁ</string>
+</resources>

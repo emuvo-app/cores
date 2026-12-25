@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Det går inte att gå längre tillbaka</string>
+    <string name="mb_tune_how">Så fungerar det</string>
+    <string name="mb_tune_inverse">Omvänt</string>
+    <string name="mb_tune_lr">⇄ Vänster-höger</string>
+    <string name="mb_tune_ud">⇅ Upp-ned</string>
+    <string name="mb_tune_left">Vänster spak</string>
+    <string name="mb_tune_right">Höger spak</string>
+    <string name="mb_tune_trigger_label">Avtryckare</string>
+    <string name="mb_tune_pressed">Nedtryckt</string>
+    <string name="mb_tune_not_pressed">Inte nedtryckt</string>
+    <string name="mb_pad_setup_standard">↺ Standard</string>
+    <string name="mb_gpx_title">HANDKONTROLL</string>
+    <string name="mb_gp_hint_off">Slå på handkontrollen och anslut den via Bluetooth eller kabel — Emuvo hittar den själv</string>
+    <string name="mb_gp_hint_on">Ansluten · knapparna för %1$s är redan inställda</string>
+    <string name="mb_gp_setup_sub">Vilken knapp på handkontrollen som är vilken %1$s-knapp</string>
+    <string name="mb_gp_tune_off">Tillgängligt när en handkontroll är ansluten</string>
+    <string name="mb_pe_hidden_keys">Dolda knappar</string>
+    <string name="mb_nav_sections">Avsnitt</string>
+    <string name="mb_stream_pin_busy">För många felaktiga PIN-koder på speltelefonen. Försök igen om %1$d s.</string>
+    <string name="mb_save_no_space_progress">För lite utrymme: spelets framsteg sparades inte. Frigör utrymme på enheten.</string>
+    <string name="mb_stream_pin_locked">För många felaktiga PIN-koder på speltelefonen. Försök igen om %1$s</string>
+    <string name="mb_stream_q_res">Upplösning</string>
+    <string name="mb_stream_q_done">Klar</string>
+    <string name="mb_stream_q_fast_note">mindre fördröjning</string>
+    <string name="mb_stream_q_high_note">bättre bild</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · fördröjning ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Svagt nätverk: %1$s tills vidare</string>
+    <string name="mb_stream_weak30">Svagt nätverk: %1$s · 30 fps tills vidare</string>
+    <string name="mb_stream_split">Hur spelet delar skärmen</string>
+    <string name="mb_stream_show">Visa</string>
+    <string name="mb_stream_fill">Fyll</string>
+    <string name="mb_stream_fit">Anpassa</string>
+    <string name="mb_stream_part_n">Del %1$d</string>
+    <string name="mb_stream_split_found">Det verkar som att spelet delar skärmen så här — kontrollera</string>
+    <string name="mb_ss_on_tv">Spel på tv:n</string>
+    <string name="mb_ss_title">Andra skärm (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Spel i helskärm på tv:n</string>
+    <string name="mb_ss_full_note">Spelet är på tv:n utan svarta kanter, telefonen är handkontroll.</string>
+    <string name="mb_ss_mirror">Spegla telefonens skärm</string>
+    <string name="mb_ss_mirror_note">Som tidigare: tv:n visar det telefonen visar.</string>
+    <string name="mb_ss_ask">Fråga vid anslutning</string>
+    <string name="mb_ss_connected">Tv ansluten</string>
+    <string name="mb_ss_play_full">Spela i helskärm</string>
+    <string name="mb_ss_no">Nej</string>
+    <string name="mb_eng_missing">%1$s: spelskärmen saknas i den här versionen.</string>
+    <string name="mb_eng_no_picture">Spelet visar ingen bild. Meny → Rapportera ett problem.</string>
+    <string name="mb_eng_no_states">Den här emulatorn kan inte spara spelets läge: spara i själva spelet.</string>
+</resources>

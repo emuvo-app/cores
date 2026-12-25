@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Bu versiyada “BIOS ilə” PS2 mühərriki yoxdur.</string>
+    <string name="mb_armsx2_game_missing">Oyun faylı tapılmır.</string>
+    <string name="mb_armsx2_boot_failed">Oyunu başlatmaq mümkün olmadı: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Saxlamaq mümkün olmadı</string>
+    <string name="mb_armsx2_state_loaded">Yükləndi</string>
+    <string name="mb_armsx2_no_state">Bu slotda heç nə saxlanılmayıb</string>
+    <string name="mb_armsx2_no_picture">Oyun təsvir göstərmir: nüvə diski və ya BIOS-u başlada bilmədi. Başqa oyun faylı və ya BIOS sınayın, yaxud Menyu → Problem barədə bildir.</string>
+</resources>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 02 (2026-12-08) -->
+<resources>
+    <string name="mb_fp2_section">Turbo, macros, hotkeys</string>
+    <string name="mb_fp2_turbo">Turbo</string>
+    <string name="mb_fp2_macros">Macros</string>
+    <string name="mb_fp2_combos">Hotkey combinations</string>
+    <string name="mb_fp2_combo_hint">Held with the hotkey button, a button does its action instead of the game\'s press</string>
+    <string name="mb_fp2_screen_actions">Action buttons on the screen</string>
+    <string name="mb_fp2_off">Off</string>
+    <string name="mb_fp2_on">On</string>
+    <string name="mb_fp2_turbo_hold">While held · %1$d/s</string>
+    <string name="mb_fp2_turbo_toggle">Press on / off · %1$d/s</string>
+    <string name="mb_fp2_turbo_hold_m">While held</string>
+    <string name="mb_fp2_turbo_toggle_m">Press on / press off</string>
+    <string name="mb_fp2_rate">Presses per second</string>
+    <string name="mb_fp2_rate_n">%1$d per second</string>
+    <string name="mb_fp2_macro_n">Macro %1$d</string>
+    <string name="mb_fp2_macro_empty">Not set</string>
+    <string name="mb_fp2_macro_buttons">Buttons</string>
+    <string name="mb_fp2_macro_add">Add a button</string>
+    <string name="mb_fp2_macro_mode">Mode</string>
+    <string name="mb_fp2_macro_together">Together</string>
+    <string name="mb_fp2_macro_sequence">One after another</string>
+    <string name="mb_fp2_macro_delay">Delay: %1$d ms</string>
+    <string name="mb_fp2_ms">%1$d ms</string>
+    <string name="mb_fp2_on_screen">On-screen button</string>
+    <string name="mb_fp2_macro_clear">Delete the macro</string>
+    <string name="mb_fp2_combo_mod">Hotkey button</string>
+    <string name="mb_fp2_hk_quick_save">Quick save</string>
+    <string name="mb_fp2_hk_quick_load">Quick load</string>
+    <string name="mb_fp2_hk_screenshot">Screenshot</string>
+    <string name="mb_fp2_hk_swap_screens">Swap screens</string>
+    <string name="mb_fp2_hk_toggle_pad">Show / hide controls</string>
+    <string name="mb_fp2_hk_rewind">Rewind</string>
+    <string name="mb_fp2_short_save">Save</string>
+    <string name="mb_fp2_short_load">Load</string>
+    <string name="mb_fp2_net_off">Turbo and macros are off in a network game</string>
+    <string name="mb_fp2_rewind_too_big">Rewind is off for this game: its state is too big for the memory chosen</string>
+    <string name="mb_fp2_rewind_net">Rewind is off in a network game</string>
+    <string name="mb_fp2_rewind_note">Hold the Rewind button (on the screen, on a gamepad or as a hotkey) to step the game back. Kept in memory only: saves and slots are not touched</string>
+    <string name="mb_fp2_rewind_len">Rewind length</string>
+    <string name="mb_fp2_rewind_mem">Memory for Rewind</string>
+    <string name="mb_fp2_rewind_mem_note">More memory keeps more steps; on a weak phone choose less</string>
+    <string name="mb_fp2_seconds">%1$d s</string>
+    <string name="mb_fp2_mb">%1$d MB</string>
+    <string name="mb_fp2_java_speed_na">The speed of this game cannot change: it could not be prepared for it</string>
+    <string name="mb_fp2_java_speed_note">A gamepad button set to Speed-up or Slow-down (Controls) turns it on and off: the game\'s own time runs at this speed</string>
+    <string name="mb_rewind_end">Can\'t go back any further</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack tr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Birlikte: %1$d telefon (1. oyuncusunuz). Daha fazla telefon: PIN %2$s</string>
+    <string name="mb_net_on_player">Birlikte (%1$d. oyuncusunuz)</string>
+</resources>

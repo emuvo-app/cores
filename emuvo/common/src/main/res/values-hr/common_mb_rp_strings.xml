@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Igrača u ovoj igri: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s se uključuje sam</string>
+    <string name="mb_rp_tap_off">%1$s nije potreban</string>
+    <string name="mb_rp_tap_two">dva × %1$s</string>
+    <string name="mb_rp_auto">Automatski, prema popisu igara</string>
+    <string name="mb_rp_phone_note">Stranica u pregledniku, putem QR koda</string>
+    <string name="mb_rp_stream_note">Slika i zvuk na druge telefone</string>
+    <string name="mb_rp_watching">Gledaju: %1$d · svatko ima svog igrača, sa zvukom</string>
+    <string name="mb_rp_stream_only">Gledaju: %1$d · samo slika i zvuk</string>
+    <string name="mb_rp_net_on">U tijeku · telefona: %1$d · izravno</string>
+    <string name="mb_rp_net_off">Do %1$d telefona · jedan PIN za sve</string>
+    <string name="mb_rp_more">%1$s · tamo još jedan igrač</string>
+    <string name="mb_rp_link_gba">Link kabel</string>
+    <string name="mb_rp_link_nds">DS bežična veza</string>
+    <string name="mb_rp_link_on">U tijeku · konzole povezane</string>
+    <string name="mb_rp_link_off">Do %1$d telefona na jednom Wi-Fiju</string>
+    <string name="mb_rp_one_each">%1$s: jedan igrač po konzoli</string>
+</resources>

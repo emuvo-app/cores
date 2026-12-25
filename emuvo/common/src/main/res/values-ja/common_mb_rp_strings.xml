@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ja: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">このゲームのプレイヤー数: %1$d</string>
+    <string name="mb_rp_tap_on">%1$sは自動でオンになります</string>
+    <string name="mb_rp_tap_off">%1$s 不要</string>
+    <string name="mb_rp_tap_two">2 × %1$s</string>
+    <string name="mb_rp_auto">自動、ゲームリストに基づく</string>
+    <string name="mb_rp_phone_note">ブラウザのページ、QRコードで</string>
+    <string name="mb_rp_stream_note">映像と音声を他の端末へ</string>
+    <string name="mb_rp_watching">観戦: %1$d · それぞれに自分のプレイヤー、音声付き</string>
+    <string name="mb_rp_stream_only">観戦: %1$d · 映像と音声のみ</string>
+    <string name="mb_rp_net_on">接続中 · 端末%1$d台 · 直接</string>
+    <string name="mb_rp_net_off">最大%1$d台 · 全員で1つのPIN</string>
+    <string name="mb_rp_more">%1$s · そこにもう1人</string>
+    <string name="mb_rp_link_gba">通信ケーブル</string>
+    <string name="mb_rp_link_nds">DSワイヤレス</string>
+    <string name="mb_rp_link_on">接続中 · 本体を接続済み</string>
+    <string name="mb_rp_link_off">1つのWi-Fiで最大%1$d台</string>
+    <string name="mb_rp_one_each">%1$s: 本体1台につき1人</string>
+</resources>

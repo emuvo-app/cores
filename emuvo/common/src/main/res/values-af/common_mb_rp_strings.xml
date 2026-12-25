@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Spelers in hierdie speletjie: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s skakel self aan</string>
+    <string name="mb_rp_tap_off">%1$s nie nodig nie</string>
+    <string name="mb_rp_tap_two">twee × %1$s</string>
+    <string name="mb_rp_auto">Outomaties, volgens die speletjielys</string>
+    <string name="mb_rp_phone_note">’n Bladsy in die blaaier, via QR-kode</string>
+    <string name="mb_rp_stream_note">Beeld en klank na ander fone</string>
+    <string name="mb_rp_watching">Kyk: %1$d · elkeen sy eie speler, met klank</string>
+    <string name="mb_rp_stream_only">Kyk: %1$d · net beeld en klank</string>
+    <string name="mb_rp_net_on">Aan die gang · %1$d fone · direk</string>
+    <string name="mb_rp_net_off">Tot %1$d fone · een PIN vir almal</string>
+    <string name="mb_rp_more">%1$s · nog ’n speler daar</string>
+    <string name="mb_rp_link_gba">Link-kabel</string>
+    <string name="mb_rp_link_nds">DS draadloos</string>
+    <string name="mb_rp_link_on">Aan die gang · konsoles gekoppel</string>
+    <string name="mb_rp_link_off">Tot %1$d fone op een Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: een speler per konsole</string>
+</resources>

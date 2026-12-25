@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Nicio salvare în acest slot</string>
+    <string name="mb_dolphin_menu">Meniu</string>
+    <string name="mb_dolphin_game_missing">Fișierul jocului nu a fost găsit</string>
+    <string name="mb_dolphin_alert_title">Jocul nu poate porni</string>
+    <string name="mb_dolphin_bad_disc">Acest fișier nu este un disc GameCube sau Wii sau este deteriorat. Copiați din nou jocul de pe propriul disc.</string>
+    <string name="mb_dolphin_stereo_vulkan">Este posibil ca stereoscopia să nu funcționeze cu OpenGL pe cipul grafic al acestui telefon. Se recomandă Vulkan (Motor video).</string>
+</resources>

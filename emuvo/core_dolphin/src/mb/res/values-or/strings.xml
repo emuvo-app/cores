@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_dolphin_no_state">ଏହି ସ୍ଲଟରେ କୌଣସି ସେଭ୍ ନାହିଁ</string>
+    <string name="mb_dolphin_menu">ମେନୁ</string>
+    <string name="mb_dolphin_game_missing">ଗେମ୍ ଫାଇଲ୍ ମିଳିଲା ନାହିଁ</string>
+    <string name="mb_dolphin_alert_title">ଗେମ୍ ଆରମ୍ଭ ହୋଇପାରିବ ନାହିଁ</string>
+    <string name="mb_dolphin_bad_disc">ଏହି ଫାଇଲ୍ GameCube କିମ୍ବା Wii ଡିସ୍କ ନୁହେଁ, କିମ୍ବା ନଷ୍ଟ ହୋଇଛି। ଆପଣଙ୍କ ନିଜ ଡିସ୍କରୁ ଗେମ୍ ପୁଣି କପି କରନ୍ତୁ।</string>
+    <string name="mb_dolphin_stereo_vulkan">ଏହି ଫୋନର ଗ୍ରାଫିକ୍ସ ଚିପରେ OpenGL ସହ ଷ୍ଟିରିଓସ୍କୋପି କାମ କରିନପାରେ। Vulkan ସୁପାରିଶ କରାଯାଏ (Video Backend)।</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Piliin</string>
+    <string name="mb_nav_back">Bumalik</string>
+    <string name="mb_nav_tabs">Mga tab</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fa: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">چه کسی بازی می‌کند · %1$d</string>
+    <string name="mb_pw_you">بازیکن ۱ · شما</string>
+    <string name="mb_pw_touch">دکمه‌های صفحه</string>
+    <string name="mb_pw_src_pad">%1$s · دسته بازی</string>
+    <string name="mb_pw_src_stream">%1$s · پخش</string>
+    <string name="mb_pw_src_phone">%1$s · گوشی به‌جای دسته</string>
+    <string name="mb_pw_src_net">%1$s · بازی شبکه‌ای</string>
+    <string name="mb_pw_src_via">از طریق %1$s</string>
+    <string name="mb_pw_phone_n">گوشی %1$d</string>
+    <string name="mb_pw_free">جای خالی</string>
+    <string name="mb_pw_free_n">%1$d دیگر از %2$d</string>
+    <string name="mb_pw_over">تماشا بدون جا: %1$d</string>
+    <string name="mb_pw_over_n">همه %1$d جا پر است</string>
+    <string name="mb_pw_ways">بازی با هم</string>
+    <string name="mb_pw_pads_n">وصل‌شده: %1$d</string>
+    <string name="mb_pw_watching">تماشا: %1$d · هر کس بازیکن خودش</string>
+    <string name="mb_pw_watching_some">تماشا: %1$d · بازی: %2$d</string>
+    <string name="mb_pw_net_on">در جریان · %1$d گوشی</string>
+</resources>

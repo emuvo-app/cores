@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">選擇 Wi-Fi</string>
+    <string name="mb_tg_hotspot">熱點</string>
+    <string name="mb_tg_hotspot_hint">開啟熱點後按「返回」即可回到遊戲</string>
+    <string name="mb_tg_help_title">兩人怎麼一起玩</string>
+    <string name="mb_tg_h1">1. 兩人連同一個 Wi-Fi</string>
+    <string name="mb_tg_h1n">通常是家裡的 Wi-Fi：兩人都連上。沒有 Wi-Fi 時，一人點「熱點」，另一人在「選擇 Wi-Fi」裡選它。</string>
+    <string name="mb_tg_h2">2. 兩人都開啟遊戲</string>
+    <string name="mb_tg_h2n">同一個遊戲。在它的選單裡選多人遊戲（可能叫「Bluetooth」「Ad Hoc」「Wireless」）。</string>
+    <string name="mb_tg_h3">3. 一人「建立」，另一人「尋找」</string>
+    <string name="mb_tg_h3n">在遊戲自己的選單裡（可能叫「伺服器」/「用戶端」、「Host」/「Join」）。朋友會出現在左側的「玩家」中。</string>
+    <string name="mb_tg_ok">知道了</string>
+    <string name="mb_tg_you">你</string>
+    <string name="mb_tg_friend">朋友</string>
+    <string name="mb_tg_pic_multi">多人遊戲</string>
+    <string name="mb_tg_pic_create">建立</string>
+    <string name="mb_tg_pic_find">尋找</string>
+    <string name="mb_tg_sub_java">Java · 透過 Wi-Fi 的藍牙</string>
+    <string name="mb_tg_sub_psp">PSP · 透過 Wi-Fi 的 Ad Hoc</string>
+    <string name="mb_tg_same_file">兩支手機上是同一個遊戲檔案。</string>
+    <string name="mb_tg_here">線上 · 同一個遊戲</string>
+    <string name="mb_tg_appear">會自動出現在這裡</string>
+    <string name="mb_tg_s2">另一人開啟同一個遊戲</string>
+    <string name="mb_tg_s2n">他會自動出現在左側</string>
+    <string name="mb_tg_s2_done">%1$s 在這裡</string>
+    <string name="mb_tg_s3">在遊戲自己的選單裡選多人遊戲</string>
+    <string name="mb_tg_s3n_java">一人「建立」，另一人「尋找」</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">खाली · टैप करें</string>
+    <string name="mb_pw_pick_hint">बाईं ओर किसी जगह पर टैप करके चुनें कि कौन खेलेगा</string>
+    <string name="mb_pw_slot_how">खिलाड़ी %1$d · कैसे जोड़ें</string>
+    <string name="mb_pw_slot_one">खिलाड़ी 1 · किससे खेलें</string>
+    <string name="mb_pw_touch_way">स्क्रीन बटन</string>
+    <string name="mb_pw_touch_note">इस फ़ोन की स्क्रीन से खेलें</string>
+    <string name="mb_pw_pad_way">गेमपैड</string>
+    <string name="mb_pw_pad_note">मनचाहे गेमपैड का बटन दबाएँ</string>
+    <string name="mb_pw_phone_note">इस जगह के लिए QR कोड</string>
+    <string name="mb_pw_net_note">इस गेम वाला दूसरा फ़ोन</string>
+    <string name="mb_pw_press_any">गेमपैड का कोई भी बटन दबाएँ</string>
+    <string name="mb_pw_will_be">यह खिलाड़ी %1$d बनेगा</string>
+    <string name="mb_pw_new_pad">नया Bluetooth गेमपैड</string>
+    <string name="mb_pw_new_pad_note">अगर फ़ोन से अभी नहीं जुड़ा</string>
+    <string name="mb_pw_give_head">जगह दें</string>
+    <string name="mb_pw_give_row">खिलाड़ी %1$d बनेगा, %2$s इंतज़ार करेगा</string>
+    <string name="mb_pw_free_place">जगह खाली करें</string>
+    <string name="mb_pw_free_note">जो खेल रहा है, इंतज़ार करेगा</string>
+    <string name="mb_pw_src_chosen">चुनी जगहें: %1$d · ऑटो — %2$d</string>
+    <string name="mb_pw_auto">ऑटो</string>
+    <string name="mb_pw_cancel">रद्द करें</string>
+</resources>

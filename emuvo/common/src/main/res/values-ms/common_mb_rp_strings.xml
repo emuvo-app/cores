@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ms: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Pemain dalam permainan ini: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s dihidupkan sendiri</string>
+    <string name="mb_rp_tap_off">%1$s tidak perlu</string>
+    <string name="mb_rp_tap_two">dua × %1$s</string>
+    <string name="mb_rp_auto">Automatik, mengikut senarai permainan</string>
+    <string name="mb_rp_phone_note">Halaman dalam pelayar, melalui kod QR</string>
+    <string name="mb_rp_stream_note">Gambar dan bunyi ke telefon lain</string>
+    <string name="mb_rp_watching">Menonton: %1$d · masing-masing ada pemain sendiri, dengan bunyi</string>
+    <string name="mb_rp_stream_only">Menonton: %1$d · gambar dan bunyi sahaja</string>
+    <string name="mb_rp_net_on">Berjalan · %1$d telefon · terus</string>
+    <string name="mb_rp_net_off">Sehingga %1$d telefon · satu PIN untuk semua</string>
+    <string name="mb_rp_more">%1$s · seorang pemain lagi di sana</string>
+    <string name="mb_rp_link_gba">Kabel Link</string>
+    <string name="mb_rp_link_nds">Wayarles DS</string>
+    <string name="mb_rp_link_on">Berjalan · konsol disambungkan</string>
+    <string name="mb_rp_link_off">Sehingga %1$d telefon dalam satu Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: seorang pemain bagi setiap konsol</string>
+</resources>

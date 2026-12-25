@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Ikkala telefon bitta Wi-Fi tarmogʻi yoki hotspotda boʻlishi kerak.</string>
+    <string name="mb_stream_pick_note">Qoʻshilmoqchi boʻlgan oʻyinni tanlang</string>
+    <string name="mb_stream_looking">«Oʻyinni translyatsiya qilish» yoqilgan oʻyin ishlayotgan telefon qidirilmoqda</string>
+    <string name="mb_stream_manual_note">Agar oʻyin oʻzi topilmasa</string>
+    <string name="mb_stream_addr_note">Oʻyin telefonining manzili, masalan %1$s</string>
+    <string name="mb_stream_next">Keyingi</string>
+    <string name="mb_stream_connect">Ulanish</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema do comando · %1$s</string>
+    <string name="mb_skin_default">Predefinido (Emuvo)</string>
+    <string name="mb_skin_classic">Clássico</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderno</string>
+    <string name="mb_skin_transparent">Transparente</string>
+    <string name="mb_skin_for_portrait">Para o ecrã em retrato</string>
+    <string name="mb_skin_for_landscape">Para o ecrã em paisagem</string>
+    <string name="mb_skin_this_game">Só para este jogo</string>
+    <string name="mb_skin_both">As duas orientações</string>
+    <string name="mb_skin_hide_pad">Ocultar o comando no ecrã quando houver um comando ligado</string>
+    <string name="mb_skin_apply">Aplicar</string>
+    <string name="mb_skin_reset">Padrão</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

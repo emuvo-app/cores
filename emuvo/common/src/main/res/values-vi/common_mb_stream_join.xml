@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Hai điện thoại phải cùng một mạng Wi-Fi hoặc điểm phát sóng.</string>
+    <string name="mb_stream_pick_note">Chọn trò chơi bạn muốn tham gia</string>
+    <string name="mb_stream_looking">Đang tìm điện thoại đang chạy trò chơi có bật «Phát trò chơi»</string>
+    <string name="mb_stream_manual_note">Nếu không tự tìm thấy trò chơi</string>
+    <string name="mb_stream_addr_note">Địa chỉ điện thoại có trò chơi, ví dụ %1$s</string>
+    <string name="mb_stream_next">Tiếp</string>
+    <string name="mb_stream_connect">Kết nối</string>
+</resources>

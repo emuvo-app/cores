@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of the engines (owner, 2026-12-13: the approved mockup emuvo-console-players) -->
+<resources>
+    <string name="mb_pw_who">Кім ойнайды · %1$d</string>
+    <string name="mb_pw_you">1-ойыншы · сіз</string>
+    <string name="mb_pw_touch">Экрандағы батырмалар</string>
+    <string name="mb_pw_src_pad">%1$s · геймпад</string>
+    <string name="mb_pw_src_stream">%1$s · тарату</string>
+    <string name="mb_pw_src_phone">%1$s · телефон-геймпад</string>
+    <string name="mb_pw_src_net">%1$s · желілік ойын</string>
+    <string name="mb_pw_src_via">%1$s арқылы</string>
+    <string name="mb_pw_phone_n">%1$d-телефон</string>
+    <string name="mb_pw_free">Бос орын</string>
+    <string name="mb_pw_free_n">Тағы %1$d · барлығы %2$d</string>
+    <string name="mb_pw_over">Орынсыз көріп отыр: %1$d</string>
+    <string name="mb_pw_over_n">Барлық %1$d орын толды</string>
+    <string name="mb_pw_ways">Бірге қалай ойнауға болады</string>
+    <string name="mb_pw_pads_n">Қосылған: %1$d</string>
+    <string name="mb_pw_watching">Көріп отыр: %1$d · әрқайсысының өз ойыншысы</string>
+    <string name="mb_pw_watching_some">Көріп отыр: %1$d · ойнайды: %2$d</string>
+    <string name="mb_pw_net_on">Жүріп жатыр · телефон: %1$d</string>
+</resources>

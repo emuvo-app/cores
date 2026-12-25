@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_arcade_no_engine">මෙම නිකුතුවේ Arcade ක්‍රීඩා තිරය නැත.</string>
+    <string name="mb_arcade_no_picture">ක්‍රීඩාව රූපයක් නොපෙන්වයි. එහි ROM කට්ටලය අසම්පූර්ණ හෝ මෙම MAME මගින් සහාය නොදක්වන එකක් විය හැක. මෙනුව → ගැටලුවක් වාර්තා කරන්න.</string>
+</resources>

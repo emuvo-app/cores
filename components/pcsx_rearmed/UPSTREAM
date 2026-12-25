@@ -1,0 +1,11 @@
+ID=pcsx_rearmed
+KIND=lock
+NAME=pcsx_rearmed
+REPO=https://github.com/libretro/pcsx_rearmed.git
+COMMIT=7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e
+TAG=
+ARTIFACT=
+LICENCES=GPL-2.0
+SKIP_SUBMODULES=
+NOTE=PS1; jni/Android.mk (ndk-build), no Emuvo patch
+MIRROR_ARCHIVE=

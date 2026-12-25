@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">ช่อง %1$d ถูกล็อก</string>
+    <string name="mb_fp_locked_note">เซฟนี้ได้รับการป้องกันการเขียนทับ เลือกช่องอื่นหรือปลดล็อกหากต้องการแทนที่จริง ๆ</string>
+    <string name="mb_fp_unlock_save">ปลดล็อกและบันทึก</string>
+    <string name="mb_fp_other_slot">ช่องอื่น</string>
+    <string name="mb_fp_locked_short">ช่องนี้ถูกล็อก</string>
+    <string name="mb_fp_no_copy_title">ไม่มีสำเนาของช่องนี้</string>
+    <string name="mb_fp_no_copy_space">พื้นที่ว่างไม่พอสำหรับเก็บเซฟปัจจุบันไว้เพื่อเลิกทำ บันทึกต่อไหม? เซฟปัจจุบันจะถูกแทนที่ถาวร</string>
+    <string name="mb_fp_no_copy_error">คัดลอกเซฟปัจจุบันเพื่อเลิกทำไม่ได้ บันทึกต่อไหม? เซฟปัจจุบันจะถูกแทนที่ถาวร</string>
+    <string name="mb_fp_save_anyway">บันทึกต่อ</string>
+    <string name="mb_fp_undo_save">เลิกทำการบันทึก (ช่อง %1$d)</string>
+    <string name="mb_fp_undo_save_done">ช่อง %1$d: เซฟก่อนหน้ากลับมาแล้ว</string>
+    <string name="mb_fp_undo_load">เลิกทำการโหลด (กลับไปที่เดิม)</string>
+    <string name="mb_fp_undo_load_done">เกมกลับไปยังช่วงก่อนการโหลดแล้ว</string>
+    <string name="mb_fp_undo_failed">เลิกทำไม่ได้</string>
+    <string name="mb_fp_other_engine">ช่องนี้บันทึกโดยอีมูเลเตอร์อื่น (%1$s): โหลดที่นี่ไม่ได้</string>
+    <string name="mb_fp_loaded_no_undo">โหลดแล้ว (ย้อนกลับไม่ได้: เก็บจุดคืนค่าไม่ได้)</string>
+    <string name="mb_fp_no_restore_point">จะเลิกทำการโหลดไม่ได้: เก็บจุดคืนค่าไม่ได้</string>
+    <string name="mb_fp_safe_on">โหมดปลอดภัย: ครั้งนี้ไม่ใช้การตั้งค่าของเกมนี้</string>
+    <string name="mb_fp_slots_title">เซฟในช่อง</string>
+    <string name="mb_fp_slot_resume">จุดเล่นต่อ</string>
+    <string name="mb_fp_slots_none">ยังไม่มีเซฟในช่อง</string>
+    <string name="mb_fp_slots_java">เกม Java เก็บข้อมูลเอง (ไม่มีช่อง)</string>
+    <string name="mb_fp_act_rename">เปลี่ยนชื่อ</string>
+    <string name="mb_fp_act_lock">ล็อก</string>
+    <string name="mb_fp_act_unlock">ปลดล็อก</string>
+    <string name="mb_fp_act_previous">คืนค่าเวอร์ชันก่อนหน้า</string>
+    <string name="mb_fp_act_delete">ลบ (กู้คืนได้)</string>
+    <string name="mb_fp_trash_title">เซฟที่ลบแล้ว</string>
+    <string name="mb_fp_trash_restore">กู้คืน</string>
+    <string name="mb_fp_done">เสร็จ</string>
+    <string name="mb_fp_locked_cannot_delete">ช่องถูกล็อก: ปลดล็อกก่อน</string>
+    <string name="mb_fp_restore_occupied">ช่องถูกใช้อีกแล้ว: ลบเซฟนั้นก่อน</string>
+    <string name="mb_fp_no_space">พื้นที่ว่างไม่พอ: ไม่มีการเปลี่ยนแปลง</string>
+    <string name="mb_fp_failed">ทำไม่ได้: ไม่มีการเปลี่ยนแปลง</string>
+    <string name="mb_fp_label_hint">ชื่อเซฟ</string>
+    <string name="mb_fp_slot_locked_note">ล็อกอยู่: โหลดและส่งออกได้ เขียนทับหรือลบไม่ได้</string>
+    <string name="mb_fp_import_locked">ไม่ได้แทนที่เซฟที่ล็อก: %1$d</string>
+    <string name="mb_fp_delete_locked">เกมนี้มีเซฟที่ล็อกอยู่: เก็บไว้แล้ว ปลดล็อกในเซฟเพื่อลบ</string>
+    <string name="mb_fp_safe_failed_title">ครั้งก่อนเกมไม่เริ่มทำงาน</string>
+    <string name="mb_fp_safe_failed_note">เกมปิดตัวขณะเริ่ม คุณเริ่มได้หนึ่งครั้งด้วยการตั้งค่าปลอดภัย: การตั้งค่า เซฟ BIOS และเกมไม่เปลี่ยน</string>
+    <string name="mb_fp_safe_failed_again">การเริ่มแบบปลอดภัยก็ล้มเหลว: สาเหตุอาจไม่ใช่การตั้งค่า โปรดรายงานปัญหาเพื่อตรวจสอบ</string>
+    <string name="mb_fp_safe_start">เริ่มแบบปลอดภัย</string>
+    <string name="mb_fp_normal_start">เริ่มตามปกติ</string>
+    <string name="mb_fp_safe_row_note">หนึ่งครั้ง ด้วยการตั้งค่าปลอดภัย: การตั้งค่าและเซฟของคุณคงเดิม</string>
+    <string name="mb_fp_safe_keep">ใช้การตั้งค่าปลอดภัยสำหรับเกมนี้ต่อไป</string>
+    <string name="mb_fp_safe_keep_note">การตั้งค่าภาพและอีมูเลเตอร์ของเกมนี้จะถูกรีเซ็ต (เก็บสำเนาไว้)</string>
+    <string name="mb_fp_safe_keep_confirm">รีเซ็ตการตั้งค่าภาพและอีมูเลเตอร์ของเกมนี้ไหม?</string>
+    <string name="mb_fp_safe_keep_done">เกมนี้ใช้การตั้งค่าปลอดภัยแล้ว</string>
+    <string name="mb_fp_reset">รีเซ็ต</string>
+    <string name="mb_fp_import_slots_full">ทั้งสามช่องถูกใช้: ลบหนึ่งช่องในเซฟก่อน (ไม่มีการแทนที่)</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack vi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Cùng chơi: %1$d điện thoại (bạn là người chơi 1). Thêm điện thoại: PIN %2$s</string>
+    <string name="mb_net_on_player">Cùng chơi (bạn là người chơi %1$d)</string>
+</resources>

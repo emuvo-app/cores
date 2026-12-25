@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Слот %1$d заблоковано</string>
+    <string name="mb_fp_locked_note">Це збереження захищене від перезапису. Виберіть інший слот або зніміть блокування, якщо справді хочете його замінити.</string>
+    <string name="mb_fp_unlock_save">Зняти блокування і зберегти</string>
+    <string name="mb_fp_other_slot">Інший слот</string>
+    <string name="mb_fp_locked_short">Слот заблоковано</string>
+    <string name="mb_fp_no_copy_title">Немає резервної копії слота</string>
+    <string name="mb_fp_no_copy_space">Недостатньо вільного місця, щоб залишити поточне збереження для скасування. Усе одно зберегти? Поточне збереження буде замінено назавжди.</string>
+    <string name="mb_fp_no_copy_error">Не вдалося скопіювати поточне збереження для скасування. Усе одно зберегти? Поточне збереження буде замінено назавжди.</string>
+    <string name="mb_fp_save_anyway">Усе одно зберегти</string>
+    <string name="mb_fp_undo_save">Скасувати збереження (слот %1$d)</string>
+    <string name="mb_fp_undo_save_done">Слот %1$d: повернуто попереднє збереження</string>
+    <string name="mb_fp_undo_load">Скасувати завантаження (повернутися, де були)</string>
+    <string name="mb_fp_undo_load_done">Гру повернуто до моменту перед завантаженням</string>
+    <string name="mb_fp_undo_failed">Не вдалося скасувати</string>
+    <string name="mb_fp_other_engine">Цей слот збережено іншим емулятором (%1$s): тут його не завантажити</string>
+    <string name="mb_fp_loaded_no_undo">Завантажено (без можливості скасування: не вдалося зберегти точку повернення)</string>
+    <string name="mb_fp_no_restore_point">Скасувати завантаження буде неможливо: не вдалося зберегти точку повернення</string>
+    <string name="mb_fp_safe_on">Безпечний режим: налаштування гри цього разу не застосовуються</string>
+    <string name="mb_fp_slots_title">Збереження в слотах</string>
+    <string name="mb_fp_slot_resume">Точка продовження</string>
+    <string name="mb_fp_slots_none">У слотах поки немає збережень</string>
+    <string name="mb_fp_slots_java">Java-ігри зберігають свої записи самі (без слотів)</string>
+    <string name="mb_fp_act_rename">Перейменувати</string>
+    <string name="mb_fp_act_lock">Заблокувати</string>
+    <string name="mb_fp_act_unlock">Зняти блокування</string>
+    <string name="mb_fp_act_previous">Повернути попередню версію</string>
+    <string name="mb_fp_act_delete">Видалити (можна відновити)</string>
+    <string name="mb_fp_trash_title">Видалені збереження</string>
+    <string name="mb_fp_trash_restore">Відновити</string>
+    <string name="mb_fp_done">Готово</string>
+    <string name="mb_fp_locked_cannot_delete">Слот заблоковано: спочатку зніміть блокування</string>
+    <string name="mb_fp_restore_occupied">Слот знову зайнятий: спочатку видаліть те збереження</string>
+    <string name="mb_fp_no_space">Недостатньо вільного місця: нічого не змінено</string>
+    <string name="mb_fp_failed">Не вдалося: нічого не змінено</string>
+    <string name="mb_fp_label_hint">Назва збереження</string>
+    <string name="mb_fp_slot_locked_note">Заблоковано: можна завантажити й експортувати, не можна перезаписати чи видалити</string>
+    <string name="mb_fp_import_locked">Заблоковані збереження не замінено: %1$d</string>
+    <string name="mb_fp_delete_locked">Гра має заблоковані збереження: їх залишено. Щоб видалити, зніміть блокування в розділі «Збереження».</string>
+    <string name="mb_fp_safe_failed_title">Гра не запустилася минулого разу</string>
+    <string name="mb_fp_safe_failed_note">Вона закрилася під час запуску. Можна один раз запустити її з безпечними налаштуваннями: ваші налаштування, збереження, BIOS і гра не зміняться.</string>
+    <string name="mb_fp_safe_failed_again">Безпечний запуск теж не вдався: імовірно, причина не в налаштуваннях. Повідомте про проблему, щоб її перевірили.</string>
+    <string name="mb_fp_safe_start">Безпечний запуск</string>
+    <string name="mb_fp_normal_start">Звичайний запуск</string>
+    <string name="mb_fp_safe_row_note">Один раз, з безпечними налаштуваннями: ваші налаштування та збереження не змінюються</string>
+    <string name="mb_fp_safe_keep">Залишити безпечні налаштування для цієї гри</string>
+    <string name="mb_fp_safe_keep_note">Власні налаштування зображення та емулятора цієї гри скидаються (копія зберігається)</string>
+    <string name="mb_fp_safe_keep_confirm">Скинути власні налаштування зображення та емулятора цієї гри?</string>
+    <string name="mb_fp_safe_keep_done">Тепер для цієї гри діють безпечні налаштування</string>
+    <string name="mb_fp_reset">Скинути</string>
+    <string name="mb_fp_import_slots_full">Усі три слоти зайняті: спочатку видаліть одне збереження в «Збереженнях» (нічого не замінено)</string>
+</resources>

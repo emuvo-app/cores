@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_playeng_load_failed">ᱵᱟᱝ ᱞᱟᱫᱮ ᱜᱟᱱ ᱞᱮᱱᱟ: ᱱᱤᱛ ᱫᱷᱟᱹᱵᱤᱡ ᱞᱚᱜᱚᱱ ᱥᱟᱸᱪᱟᱣ ᱵᱟᱹᱱᱩᱜᱼᱟ, ᱟᱨᱵᱟᱝ ᱮᱴᱟᱜ ᱜᱮᱢ ᱨᱤᱱ ᱠᱟᱱᱟ</string>
+    <string name="mb_playeng_loaded">ᱞᱟᱫᱮ ᱮᱱᱟ</string>
+    <string name="mb_playeng_boot_failed">PS2 ᱤᱧᱡᱤᱱ ᱱᱚᱶᱟ ᱜᱮᱢ ᱵᱟᱝ ᱮᱦᱚᱵ ᱜᱟᱱ ᱞᱮᱫᱟ: %1$s</string>
+    <string name="mb_playeng_save_failed">ᱵᱟᱝ ᱥᱟᱸᱪᱟᱣ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <string name="mb_playeng_game_missing">ᱜᱮᱢ ᱨᱮᱫ ᱵᱟᱝ ᱡᱷᱤᱡᱽᱚᱜ ᱠᱟᱱᱟ ᱾</string>
+</resources>

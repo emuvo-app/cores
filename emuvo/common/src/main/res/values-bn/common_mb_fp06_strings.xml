@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">কম্পন</string>
+    <string name="mb_hap_master">কম্পন</string>
+    <string name="mb_hap_master_note">বন্ধ: কিছুই কাঁপবে না — বোতাম, গেম, গেমপ্যাড</string>
+    <string name="mb_hap_buttons">স্ক্রিনের বোতাম</string>
+    <string name="mb_hap_button_strength">বোতামের কম্পনের শক্তি</string>
+    <string name="mb_hap_light">হালকা</string>
+    <string name="mb_hap_medium">মাঝারি</string>
+    <string name="mb_hap_strong">জোরালো</string>
+    <string name="mb_hap_no_strength">এই ফোন শক্তি বদলাতে পারে না</string>
+    <string name="mb_hap_rumble">গেমে কম্পনের শক্তি</string>
+    <string name="mb_hap_rumble_note">ফোন ও গেমপ্যাডের মোটর, কম্পনসহ প্রতিটি কনসোলের জন্য</string>
+    <string name="mb_hap_rumble_note_pad">গেমপ্যাডের মোটর; এই ফোনের মোটরের একটিই শক্তি</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Grafikus hiba</string>
+    <string name="mb_dolphin_gfx_text">Az emulátor elvesztette a processzor és a grafika szinkronját. A játék lefagyhat. Általában segít kikapcsolni a „Dual Core” beállítást ennél a játéknál — kicsit lassabb lesz, de e hiba nélkül.</string>
+    <string name="mb_dolphin_gfx_again">Az emulátor újra elvesztette a grafikus szinkront, pedig a „Dual Core” már ki van kapcsolva. Úgy tűnik, ez a játék még nem fut jól az emulátorban. Jelezd nekünk — megnézzük.</string>
+    <string name="mb_dolphin_gfx_continue">Folytatás így</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core kikapcsolása és újraindítás</string>
+    <string name="mb_dolphin_gfx_off">A „Dual Core” ki van kapcsolva ennél a játéknál</string>
+    <string name="mb_dolphin_gfx_off_note">A játék újraindul. A játékmentések és a helyeid megmaradnak.</string>
+    <string name="mb_dolphin_gfx_done">A „Dual Core” ki van kapcsolva: %1$s · a „Játékbeállításokban” bekapcsolható</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi tanlash</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Hotspotni yoqing va «Orqaga» bosing — oʻyinga qaytasiz</string>
+    <string name="mb_tg_help_title">Ikki kishi qanday oʻynaydi</string>
+    <string name="mb_tg_h1">1. Ikkovi uchun bitta Wi-Fi</string>
+    <string name="mb_tg_h1n">Odatda uydagi Wi-Fi: ikkovi ham unga ulangan. Wi-Fi yoʻq — biri «Hotspot» bosadi, ikkinchisi uni «Wi-Fi tanlash»da tanlaydi.</string>
+    <string name="mb_tg_h2">2. Ikkovi ham oʻyinni ochadi</string>
+    <string name="mb_tg_h2n">Oʻsha oʻyinni. Uning menyusida — koʻp oʻyinchi («Bluetooth», «Ad Hoc», «Wireless» boʻlishi mumkin).</string>
+    <string name="mb_tg_h3">3. Biri — «Yaratish», ikkinchisi — «Qidirish»</string>
+    <string name="mb_tg_h3n">Oʻyinning oʻz menyusida («Server» / «Mijoz», «Host» / «Join» boʻlishi mumkin). Doʻstingiz «Oʻyinchilar»da chap tomonda chiqadi.</string>
+    <string name="mb_tg_ok">Tushunarli</string>
+    <string name="mb_tg_you">siz</string>
+    <string name="mb_tg_friend">doʻst</string>
+    <string name="mb_tg_pic_multi">Koʻp oʻyinchi</string>
+    <string name="mb_tg_pic_create">Yaratish</string>
+    <string name="mb_tg_pic_find">Qidirish</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi orqali Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi orqali Ad Hoc</string>
+    <string name="mb_tg_same_file">Ikkala telefonda bir xil oʻyin fayli.</string>
+    <string name="mb_tg_here">Tarmoqda · shu oʻyin</string>
+    <string name="mb_tg_appear">Bu yerda oʻzlari chiqadi</string>
+    <string name="mb_tg_s2">Ikkinchisi shu oʻyinni ochadi</string>
+    <string name="mb_tg_s2n">U chap tomonda oʻzi chiqadi</string>
+    <string name="mb_tg_s2_done">%1$s shu yerda</string>
+    <string name="mb_tg_s3">Oʻyinning oʻz menyusida — koʻp oʻyinchi</string>
+    <string name="mb_tg_s3n_java">Biri — «Yaratish», ikkinchisi — «Qidirish»</string>
+</resources>

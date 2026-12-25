@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">المس لاعبًا لاختيار ذراع التحكم أو الهاتف الخاص به</string>
+    <string name="mb_pl2_pad_note">Bluetooth أو USB</string>
+    <string name="mb_pl2_qr_s1">وصّل الهاتف الثاني بشبكة Wi-Fi نفسها</string>
+    <string name="mb_pl2_qr_s1n">أو بنقطة اتصال هذا الهاتف — لا حاجة إلى الإنترنت</string>
+    <string name="mb_pl2_qr_s2">امسح رمز QR بكاميرته</string>
+    <string name="mb_pl2_qr_s3">أمسكه أفقيًا — يصبح اللاعب التالي</string>
+    <string name="mb_pl2_qr_browser">أو افتح العنوان في متصفح</string>
+    <string name="mb_pl2_room">أماكن شاغرة: %1$d من %2$d · مفتوح %3$d دقيقة أخرى</string>
+    <string name="mb_pl2_wifi">إعدادات Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">رمز PIN للهاتف الثاني</string>
+    <string name="mb_pl2_h_other">على الهاتف الآخر</string>
+    <string name="mb_pl2_net_o1">افتح اللعبة نفسها</string>
+    <string name="mb_pl2_net_o2">⋮ ← اللاعبون ← اللعب عبر الشبكة ← انضمام</string>
+    <string name="mb_pl2_net_o3">اختر هذا الهاتف أو أدخل رمز PIN</string>
+    <string name="mb_pl2_net_host_n">أنت اللاعب 1</string>
+    <string name="mb_pl2_net_join_n">أنت اللاعب 2</string>
+    <string name="mb_pl2_h_need">ما تحتاج إليه</string>
+    <string name="mb_pl2_need_wifi">الهاتفان على شبكة Wi-Fi نفسها</string>
+    <string name="mb_pl2_need_wifi_n">أو يشارك أحدهما نقطة اتصال</string>
+    <string name="mb_pl2_need_file">ملف اللعبة نفسه على الهاتفين</string>
+    <string name="mb_pl2_need_roles">أحدهما ينشئ اللعبة والآخر ينضم</string>
+    <string name="mb_pl2_need_roles_n">تبدأ اللعبة من جديد على الهاتفين</string>
+    <string name="mb_pl2_stream_o1">افتح Emuvo ← + ← «الانضمام إلى لعبة»</string>
+    <string name="mb_pl2_stream_o2">اختر هذه اللعبة وأدخل رمز PIN</string>
+    <string name="mb_pl2_pad_how">طريقة التوصيل</string>
+    <string name="mb_pl2_pad_s1">اضغط مطولًا على زر الاقتران حتى يومض المؤشر</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — الزر على الحافة العلوية · غيرها — راجع الدليل</string>
+    <string name="mb_pl2_pad_s2">المسها في القائمة</string>
+    <string name="mb_pl2_pad_s3">تم — يصبح ذراع التحكم اللاعب التالي</string>
+    <string name="mb_pl2_pad_usb">تتصل ذراع التحكم عبر USB تلقائيًا</string>
+</resources>

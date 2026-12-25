@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">点按玩家，选择他的手柄或手机</string>
+    <string name="mb_pl2_pad_note">蓝牙或 USB</string>
+    <string name="mb_pl2_qr_s1">将第二部手机连接到同一 Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">或连接本机热点——无需互联网</string>
+    <string name="mb_pl2_qr_s2">用它的相机扫描二维码</string>
+    <string name="mb_pl2_qr_s3">横向握持——它会成为下一位玩家</string>
+    <string name="mb_pl2_qr_browser">或在浏览器中打开地址</string>
+    <string name="mb_pl2_room">空位：%1$d/%2$d · 还开放 %3$d 分钟</string>
+    <string name="mb_pl2_wifi">Wi-Fi 设置</string>
+    <string name="mb_pl2_pin_for_other">第二部手机的 PIN</string>
+    <string name="mb_pl2_h_other">在另一部手机上</string>
+    <string name="mb_pl2_net_o1">打开同一款游戏</string>
+    <string name="mb_pl2_net_o2">⋮ → 玩家 → 联网游戏 → 加入</string>
+    <string name="mb_pl2_net_o3">选择本机或输入 PIN</string>
+    <string name="mb_pl2_net_host_n">你是玩家 1</string>
+    <string name="mb_pl2_net_join_n">你是玩家 2</string>
+    <string name="mb_pl2_h_need">所需条件</string>
+    <string name="mb_pl2_need_wifi">两部手机在同一 Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">或其中一部开启热点</string>
+    <string name="mb_pl2_need_file">两部手机上是同一个游戏文件</string>
+    <string name="mb_pl2_need_roles">一部创建游戏，另一部加入</string>
+    <string name="mb_pl2_need_roles_n">两部手机上的游戏都会重新开始</string>
+    <string name="mb_pl2_stream_o1">打开 Emuvo → + → “加入游戏”</string>
+    <string name="mb_pl2_stream_o2">选择此游戏并输入 PIN</string>
+    <string name="mb_pl2_pad_how">如何连接</string>
+    <string name="mb_pl2_pad_s1">按住配对键，直到指示灯闪烁</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — 顶部边缘的按键 · 其他 — 请参阅说明书</string>
+    <string name="mb_pl2_pad_s2">在列表中点按它</string>
+    <string name="mb_pl2_pad_s3">完成——手柄成为下一位玩家</string>
+    <string name="mb_pl2_pad_usb">USB 手柄会自动连接</string>
+</resources>

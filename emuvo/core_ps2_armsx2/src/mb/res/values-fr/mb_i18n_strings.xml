@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Le moteur PS2 ARMSX2 est absent de cette version.</string>
+    <string name="mb_armsx2_game_missing">Le fichier du jeu est introuvable.</string>
+    <string name="mb_armsx2_boot_failed">Le jeu n\'a pas pu démarrer : %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Impossible de sauvegarder</string>
+    <string name="mb_armsx2_state_loaded">Chargé</string>
+    <string name="mb_armsx2_no_state">Rien n\'est sauvegardé dans cet emplacement</string>
+    <string name="mb_armsx2_no_picture">Le jeu n\'affiche aucune image : le cœur n\'a pas pu démarrer le disque ou le BIOS. Essayez un autre fichier de jeu ou BIOS, ou Menu → Signaler un problème.</string>
+</resources>

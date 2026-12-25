@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="pref_orientation_land">ଭୂସମାନ୍ତର</string>
+    <string name="pref_orientation_port">ଉଲ୍ଲମ୍ବ</string>
+    <string name="pref_orientation_auto">ସ୍ୱୟଂଚାଳିତ</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pause menu «Сохранение» (owner 2026-12-15 «Енгіз», EMUVO_PAUSE_MENU.html) -->
+<resources>
+    <string name="mb_pause_saves">Simpanan</string>
+    <string name="mb_pause_restart">Mulai ulang</string>
+    <string name="mb_slot_save">Simpan</string>
+    <string name="mb_slot_load">Muat</string>
+    <string name="mb_slot_today">Hari ini, %1$s</string>
+    <string name="mb_slot_yesterday">Kemarin, %1$s</string>
+</resources>

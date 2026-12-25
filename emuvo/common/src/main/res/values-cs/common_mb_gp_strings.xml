@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack cs: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Jen tolik míst je otevřeno dalším hráčům</string>
+    <string name="mb_gp_auto_list">Automaticky, ze seznamu her (%1$d)</string>
+    <string name="mb_gp_line">Hráčů v této hře: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d hráč</item>
+        <item quantity="few">%d hráči</item>
+        <item quantity="many">%d hráče</item>
+        <item quantity="other">%d hráčů</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automaticky (%1$d)</string>
+    <string name="mb_gp_players_title">Hráčů v této hře</string>
+</resources>

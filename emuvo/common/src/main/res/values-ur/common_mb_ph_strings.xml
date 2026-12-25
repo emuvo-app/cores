@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">دوسرے فون کا کیمرہ یہاں کریں</string>
+    <string name="mb_ph_nowifi">Wi-Fi نہیں</string>
+    <string name="mb_ph_nowifi_n">Wi-Fi سے جڑیں یا ہاٹ اسپاٹ آن کریں — QR کوڈ خود آئے گا</string>
+    <string name="mb_ph_open_wifi">Wi-Fi کھولیں</string>
+    <string name="mb_ph_wifi">وہی Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi ہے · انٹرنیٹ ضروری نہیں</string>
+    <string name="mb_ph_wifi_no">یا اس فون کا ہاٹ اسپاٹ</string>
+    <string name="mb_ph_scan">QR کوڈ اسکین کریں</string>
+    <string name="mb_ph_scan_n">بٹنوں والا صفحہ کھلے گا — ایپ ضروری نہیں</string>
+    <string name="mb_ph_hold">فون کو افقی پکڑیں</string>
+    <string name="mb_ph_hold_n">ہر فون — اگلی خالی جگہ</string>
+</resources>

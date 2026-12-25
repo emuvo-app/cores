@@ -1,0 +1,66 @@
+// Emuvo module with the N64 libretro core (Mupen64Plus-Next with GLideN64, GPL-2.0 only; see
+// tools/cores/mupen64) and, when CI placed Emuvo's frontend libmbn64.so next to it, the N64 game
+// screen MbN64Activity (src/mb). It runs in ":n64" with android.* only: no AndroidX, Material or
+// Kotlin dependency here (Apache-2.0 code next to GPL-2.0-only code; licence-rules (e)).
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+def engine = file('src/main/jniLibs/arm64-v8a/libmbn64.so').isFile()
+
+android {
+    namespace 'app.emuvo.core.n64'
+    compileSdk COMPILE_SDK
+    // night 3 §17: with the NDK known, AGP strips the placed core libraries' symbol tables
+    // (.symtab/.strtab, not used at run time) as it already did for app and game_retro
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        minSdk MIN_SDK
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+            proguardFiles 'proguard-n64.pro'
+        }
+        debug {
+            // CI's minified debug build (MB_MINIFY_DEBUG=true): the same R8 rules as a release
+            if (System.getenv('MB_MINIFY_DEBUG') == 'true') { proguardFiles 'proguard-n64.pro' }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            if (engine) {
+                manifest.srcFile 'src/n64-manifest/AndroidManifest.xml'
+                java.srcDirs += ['src/mb/java']
+            }
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    // the only Emuvo code the module uses (MIT; app is only its base for Play Feature Delivery)
+    implementation project(':common')
+}

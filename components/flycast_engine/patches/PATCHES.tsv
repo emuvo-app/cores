@@ -1,0 +1,2 @@
+patch file	tools/cores/flycast/flycast-mb.patch	yes
+patch file	tools/cores/flycast/flycast-mb-ui.patch	yes

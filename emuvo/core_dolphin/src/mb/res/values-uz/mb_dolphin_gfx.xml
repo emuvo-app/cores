@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Grafika xatosi</string>
+    <string name="mb_dolphin_gfx_text">Emulyator protsessor va grafika sinxronligini yoʻqotdi. Oʻyin qotib qolishi mumkin. Odatda bu oʻyin uchun «Dual Core»ni oʻchirish yordam beradi — biroz sekinlashadi, lekin bu xato boʻlmaydi.</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» oʻchirilgan boʻlsa ham, emulyator yana grafika sinxronligini yoʻqotdi. Bu oʻyin emulyatorda hali yaxshi ishlamayotganga oʻxshaydi. Bizga xabar bering — koʻrib chiqamiz.</string>
+    <string name="mb_dolphin_gfx_continue">Shunday davom etish</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core’ni oʻchirib, qayta boshlash</string>
+    <string name="mb_dolphin_gfx_off">Bu oʻyin uchun «Dual Core» oʻchirildi</string>
+    <string name="mb_dolphin_gfx_off_note">Oʻyin qayta boshlanmoqda. Oʻyin saqlanmalari va slotlaringiz joyida.</string>
+    <string name="mb_dolphin_gfx_done">%1$s uchun «Dual Core» oʻchiq · «Oʻyin sozlamalari»da yoqish mumkin</string>
+</resources>

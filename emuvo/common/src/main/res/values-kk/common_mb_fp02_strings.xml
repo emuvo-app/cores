@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 02 (2026-12-08) -->
+<resources>
+    <string name="mb_fp2_section">Турбо, макростар, жылдам пернелер</string>
+    <string name="mb_fp2_turbo">Турбо</string>
+    <string name="mb_fp2_macros">Макростар</string>
+    <string name="mb_fp2_combos">Жылдам перне тіркесімдері</string>
+    <string name="mb_fp2_combo_hint">Жылдам перне батырмасымен бірге басылған батырма ойындағы басудың орнына әрекетін орындайды</string>
+    <string name="mb_fp2_screen_actions">Экрандағы әрекет батырмалары</string>
+    <string name="mb_fp2_off">Өшірулі</string>
+    <string name="mb_fp2_on">Қосулы</string>
+    <string name="mb_fp2_turbo_hold">Ұстап тұрғанда · %1$d/с</string>
+    <string name="mb_fp2_turbo_toggle">Басу — қосу / өшіру · %1$d/с</string>
+    <string name="mb_fp2_turbo_hold_m">Ұстап тұрғанда</string>
+    <string name="mb_fp2_turbo_toggle_m">Басу — қосу / басу — өшіру</string>
+    <string name="mb_fp2_rate">Секундына басу саны</string>
+    <string name="mb_fp2_rate_n">Секундына %1$d</string>
+    <string name="mb_fp2_macro_n">Макрос %1$d</string>
+    <string name="mb_fp2_macro_empty">Берілмеген</string>
+    <string name="mb_fp2_macro_buttons">Батырмалар</string>
+    <string name="mb_fp2_macro_add">Батырма қосу</string>
+    <string name="mb_fp2_macro_mode">Режим</string>
+    <string name="mb_fp2_macro_together">Бір мезгілде</string>
+    <string name="mb_fp2_macro_sequence">Кезекпен</string>
+    <string name="mb_fp2_macro_delay">Кідіріс: %1$d мс</string>
+    <string name="mb_fp2_ms">%1$d мс</string>
+    <string name="mb_fp2_on_screen">Экрандағы батырма</string>
+    <string name="mb_fp2_macro_clear">Макросты жою</string>
+    <string name="mb_fp2_combo_mod">Жылдам перне батырмасы</string>
+    <string name="mb_fp2_hk_quick_save">Жылдам сақтау</string>
+    <string name="mb_fp2_hk_quick_load">Жылдам жүктеу</string>
+    <string name="mb_fp2_hk_screenshot">Скриншот</string>
+    <string name="mb_fp2_hk_swap_screens">Экрандарды ауыстыру</string>
+    <string name="mb_fp2_hk_toggle_pad">Басқаруды көрсету / жасыру</string>
+    <string name="mb_fp2_hk_rewind">Кері айналдыру</string>
+    <string name="mb_fp2_short_save">Сақт.</string>
+    <string name="mb_fp2_short_load">Жүкт.</string>
+    <string name="mb_fp2_net_off">Желілік ойында турбо мен макростар өшірулі</string>
+    <string name="mb_fp2_rewind_too_big">Бұл ойында кері айналдыру өшірулі: оның күйі таңдалған жадқа тым үлкен</string>
+    <string name="mb_fp2_rewind_net">Желілік ойында кері айналдыру өшірулі</string>
+    <string name="mb_fp2_rewind_note">Ойынды кері қайтару үшін кері айналдыру батырмасын ұстап тұрыңыз (экранда, геймпадта немесе жылдам пернемен). Тек жадта сақталады: сақтаулар мен ұяшықтарға әсер етпейді</string>
+    <string name="mb_fp2_rewind_len">Кері айналдыру ұзақтығы</string>
+    <string name="mb_fp2_rewind_mem">Кері айналдыруға арналған жад</string>
+    <string name="mb_fp2_rewind_mem_note">Жад көп болса — қадам көп; әлсіз телефонда азырақ таңдаңыз</string>
+    <string name="mb_fp2_seconds">%1$d с</string>
+    <string name="mb_fp2_mb">%1$d МБ</string>
+    <string name="mb_fp2_java_speed_na">Бұл ойынның жылдамдығын өзгерту мүмкін емес: оны дайындау мүмкін болмады</string>
+    <string name="mb_fp2_java_speed_note">Геймпадтың «Жылдамдату» не «Баяулату» батырмасы (Басқару) қосады және өшіреді: ойынның өз уақыты осы жылдамдықпен жүреді</string>
+    <string name="mb_rewind_end">Бұдан әрі артқа қайту мүмкін емес</string>
+</resources>

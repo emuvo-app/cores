@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">これ以上は戻れません</string>
+    <string name="mb_tune_how">使い方</string>
+    <string name="mb_tune_inverse">反転</string>
+    <string name="mb_tune_lr">⇄ 左右</string>
+    <string name="mb_tune_ud">⇅ 上下</string>
+    <string name="mb_tune_left">左スティック</string>
+    <string name="mb_tune_right">右スティック</string>
+    <string name="mb_tune_trigger_label">トリガー</string>
+    <string name="mb_tune_pressed">押されています</string>
+    <string name="mb_tune_not_pressed">押されていません</string>
+    <string name="mb_pad_setup_standard">↺ 標準</string>
+    <string name="mb_gpx_title">ゲームパッド</string>
+    <string name="mb_gp_hint_off">ゲームパッドの電源を入れ、Bluetoothまたはケーブルで接続すると、Emuvoが自動で見つけます</string>
+    <string name="mb_gp_hint_on">接続済み · %1$sのボタンは設定済みです</string>
+    <string name="mb_gp_setup_sub">ゲームパッドのどのボタンが%1$sのどのボタンか</string>
+    <string name="mb_gp_tune_off">ゲームパッドを接続すると使えます</string>
+    <string name="mb_pe_hidden_keys">非表示のボタン</string>
+    <string name="mb_nav_sections">セクション</string>
+    <string name="mb_stream_pin_busy">ゲーム側のスマホでPINの間違いが多すぎます。%1$d秒後にもう一度お試しください。</string>
+    <string name="mb_save_no_space_progress">空き容量が足りず、ゲームの進行を保存できませんでした。端末の空き容量を増やしてください。</string>
+    <string name="mb_stream_pin_locked">ゲーム側のスマホでPINの間違いが多すぎます。再試行まで：%1$s</string>
+    <string name="mb_stream_q_res">解像度</string>
+    <string name="mb_stream_q_done">完了</string>
+    <string name="mb_stream_q_fast_note">遅延が少ない</string>
+    <string name="mb_stream_q_high_note">画質が良い</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · 遅延 ≈ %3$d ms</string>
+    <string name="mb_stream_weak">ネットワークが弱いため、一時的に%1$s</string>
+    <string name="mb_stream_weak30">ネットワークが弱いため、一時的に%1$s · 30 fps</string>
+    <string name="mb_stream_split">ゲームの画面分割の方法</string>
+    <string name="mb_stream_show">表示</string>
+    <string name="mb_stream_fill">画面に合わせて拡大</string>
+    <string name="mb_stream_fit">全体を表示</string>
+    <string name="mb_stream_part_n">パート %1$d</string>
+    <string name="mb_stream_split_found">ゲームはこのように画面を分割しているようです。確認してください</string>
+    <string name="mb_ss_on_tv">テレビでゲーム</string>
+    <string name="mb_ss_title">2つ目の画面（HDMI、Miracast）</string>
+    <string name="mb_ss_full">テレビで全画面表示</string>
+    <string name="mb_ss_full_note">ゲームは黒帯なしでテレビに表示され、スマホがゲームパッドになります。</string>
+    <string name="mb_ss_mirror">スマホ画面をミラーリング</string>
+    <string name="mb_ss_mirror_note">これまでどおり、テレビにスマホと同じ画面を表示します。</string>
+    <string name="mb_ss_ask">接続時に確認</string>
+    <string name="mb_ss_connected">テレビを接続しました</string>
+    <string name="mb_ss_play_full">全画面でプレイ</string>
+    <string name="mb_ss_no">いいえ</string>
+    <string name="mb_eng_missing">%1$s：このバージョンにはゲーム画面がありません。</string>
+    <string name="mb_eng_no_picture">ゲームの映像が表示されません。メニュー → 問題を報告。</string>
+    <string name="mb_eng_no_states">このエミュレーターは状態を保存できません。ゲーム内でセーブしてください。</string>
+</resources>

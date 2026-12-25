@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- MbNotice: the game screens' messages in Emuvo's words (instead of the engines' own) -->
+<resources>
+    <string name="mb_notice_title">Emuvo</string>
+    <string name="mb_notice_yes">Yes</string>
+    <string name="mb_notice_no">No</string>
+    <string name="mb_notice_saved_slot">Saved to slot %1$d</string>
+    <string name="mb_notice_loaded_slot">Slot %1$d loaded</string>
+    <string name="mb_notice_save_failed">Could not save to slot %1$d. Try another slot.</string>
+    <string name="mb_ff_off">off</string>
+    <string name="mb_ff_on">Fast-forward %1$s</string>
+    <string name="mb_state_confirm_save">Overwrite slot %1$d?</string>
+    <string name="mb_state_confirm_save_note">The save in this slot will be replaced.</string>
+    <string name="mb_state_confirm_save_yes">Overwrite</string>
+    <string name="mb_state_confirm_load">Load slot %1$d?</string>
+    <string name="mb_state_confirm_load_note">What you played since that save will be lost.</string>
+    <string name="mb_state_confirm_load_yes">Load</string>
+    <string name="mb_state_confirm_never">Don\'t ask again</string>
+    <string name="mb_state_confirm_never_note">Saving and loading won\'t ask any more. To turn the question back on: Settings → Saves and files → Confirm overwriting and loading saves.</string>
+    <string name="mb_shot_saved">Screenshot saved: %1$s</string>
+    <string name="mb_shot_failed">Could not take a screenshot</string>
+</resources>

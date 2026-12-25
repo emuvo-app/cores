@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 04. ru, kk checked by hand; other languages: English until the final translation stage -->
+<resources>
+    <string name="mb_skin_menu">Тақырып</string>
+    <string name="mb_skin_title">Контроллер тақырыбы · %1$s</string>
+    <string name="mb_skin_default">Стандартты (Emuvo)</string>
+    <string name="mb_skin_classic">Классикалық</string>
+    <string name="mb_skin_retro">Ретро</string>
+    <string name="mb_skin_modern">Заманауи</string>
+    <string name="mb_skin_transparent">Мөлдір</string>
+    <string name="mb_skin_for_portrait">Тік экран үшін</string>
+    <string name="mb_skin_for_landscape">Көлденең экран үшін</string>
+    <string name="mb_skin_this_game">Тек осы ойын үшін</string>
+    <string name="mb_skin_both">Екі бағыт үшін де</string>
+    <string name="mb_skin_hide_pad">Геймпад қосылғанда контроллерді жасыру</string>
+    <string name="mb_skin_apply">Қолдану</string>
+    <string name="mb_skin_reset">Стандартты</string>
+    <string name="mb_skin_applied">Тақырып: %1$s</string>
+</resources>

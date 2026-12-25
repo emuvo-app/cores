@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Δεν γίνεται πιο πίσω</string>
+    <string name="mb_tune_how">Πώς λειτουργεί</string>
+    <string name="mb_tune_inverse">Αντίστροφα</string>
+    <string name="mb_tune_lr">⇄ Αριστερά-δεξιά</string>
+    <string name="mb_tune_ud">⇅ Πάνω-κάτω</string>
+    <string name="mb_tune_left">Αριστερός μοχλός</string>
+    <string name="mb_tune_right">Δεξιός μοχλός</string>
+    <string name="mb_tune_trigger_label">Σκανδάλη</string>
+    <string name="mb_tune_pressed">Πατημένη</string>
+    <string name="mb_tune_not_pressed">Όχι πατημένη</string>
+    <string name="mb_pad_setup_standard">↺ Προεπιλογή</string>
+    <string name="mb_gpx_title">ΧΕΙΡΙΣΤΗΡΙΟ</string>
+    <string name="mb_gp_hint_off">Ανοίξτε το χειριστήριο και συνδέστε το με Bluetooth ή καλώδιο — το Emuvo το βρίσκει μόνο του</string>
+    <string name="mb_gp_hint_on">Συνδέθηκε · τα κουμπιά του %1$s έχουν ήδη οριστεί</string>
+    <string name="mb_gp_setup_sub">Ποιο κουμπί του χειριστηρίου είναι ποιο κουμπί του %1$s</string>
+    <string name="mb_gp_tune_off">Διαθέσιμο όταν είναι συνδεδεμένο χειριστήριο</string>
+    <string name="mb_pe_hidden_keys">Κρυφά κουμπιά</string>
+    <string name="mb_nav_sections">Ενότητες</string>
+    <string name="mb_stream_pin_busy">Πάρα πολλά λάθος PIN στο τηλέφωνο του παιχνιδιού. Δοκιμάστε ξανά σε %1$d δ.</string>
+    <string name="mb_save_no_space_progress">Δεν υπάρχει αρκετός χώρος: η πρόοδος δεν αποθηκεύτηκε. Ελευθερώστε χώρο στη συσκευή.</string>
+    <string name="mb_stream_pin_locked">Πάρα πολλά λάθος PIN στο τηλέφωνο του παιχνιδιού. Δοκιμάστε ξανά σε %1$s</string>
+    <string name="mb_stream_q_res">Ανάλυση</string>
+    <string name="mb_stream_q_done">Τέλος</string>
+    <string name="mb_stream_q_fast_note">λιγότερη καθυστέρηση</string>
+    <string name="mb_stream_q_high_note">καλύτερη εικόνα</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · καθυστέρηση ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Αδύναμο δίκτυο: προς το παρόν %1$s</string>
+    <string name="mb_stream_weak30">Αδύναμο δίκτυο: προς το παρόν %1$s · 30 fps</string>
+    <string name="mb_stream_split">Πώς χωρίζει την οθόνη το παιχνίδι</string>
+    <string name="mb_stream_show">Εμφάνιση</string>
+    <string name="mb_stream_fill">Γέμισμα</string>
+    <string name="mb_stream_fit">Προσαρμογή</string>
+    <string name="mb_stream_part_n">Μέρος %1$d</string>
+    <string name="mb_stream_split_found">Φαίνεται ότι το παιχνίδι χωρίζει έτσι την οθόνη — ελέγξτε</string>
+    <string name="mb_ss_on_tv">Παιχνίδι στην TV</string>
+    <string name="mb_ss_title">Δεύτερη οθόνη (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Παιχνίδι σε πλήρη οθόνη στην TV</string>
+    <string name="mb_ss_full_note">Το παιχνίδι είναι στην TV χωρίς μαύρες λωρίδες και το τηλέφωνο είναι χειριστήριο.</string>
+    <string name="mb_ss_mirror">Αντικατοπτρισμός οθόνης τηλεφώνου</string>
+    <string name="mb_ss_mirror_note">Όπως πριν: η TV δείχνει ό,τι δείχνει το τηλέφωνο.</string>
+    <string name="mb_ss_ask">Ερώτηση κατά τη σύνδεση</string>
+    <string name="mb_ss_connected">Η TV συνδέθηκε</string>
+    <string name="mb_ss_play_full">Παιχνίδι σε πλήρη οθόνη</string>
+    <string name="mb_ss_no">Όχι</string>
+    <string name="mb_eng_missing">%1$s: λείπει η οθόνη παιχνιδιού από αυτή την έκδοση.</string>
+    <string name="mb_eng_no_picture">Το παιχνίδι δεν δείχνει εικόνα. Μενού → Αναφορά προβλήματος.</string>
+    <string name="mb_eng_no_states">Αυτός ο εξομοιωτής δεν μπορεί να αποθηκεύσει την κατάσταση: αποθηκεύστε μέσα στο παιχνίδι.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian (no): copied from the Bokmål (nb) pack, machine-prepared, for native review -->
+<resources>
+    <string name="mb_speed_fast">Raskere</string>
+    <string name="mb_speed_slow">Saktere</string>
+    <string name="mb_speed_fast_value">Hastighet for raskere</string>
+    <string name="mb_speed_slow_value">Hastighet for saktere</string>
+    <string name="mb_speed_mode">Trykkemodus</string>
+    <string name="mb_speed_hold">Hold</string>
+    <string name="mb_speed_toggle">Veksle</string>
+</resources>

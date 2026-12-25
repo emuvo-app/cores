@@ -1,0 +1,94 @@
+// Emuvo on-demand module for Dreamcast (Play Feature Delivery).
+// With Flycast's own Android engine placed by CI in src/flycast (tools/cores/build-cores.sh
+// flycast_engine + place-cores.sh): libflycast.so, Flycast's Java code (its Android app's
+// shell/android-studio/flycast/src/main/java, patched by tools/cores/flycast/flycast-mb.patch),
+// its string resources, and Emuvo's game screen MbFlycastActivity (src/mb, extends Flycast's
+// BaseGLActivity). See docs/flycast-engine.md. Without it the module holds the Flycast libretro
+// core (Emuvo's own game screen RetroGameActivity), as before.
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+def engine = file('src/flycast/java').isDirectory()
+
+android {
+    // Flycast's Java code uses the R class of its own package
+    namespace engine ? 'com.flycast.emulator' : 'app.emuvo.core.dc'
+    compileSdk COMPILE_SDK
+    // night 3 §17: with the NDK known, AGP strips the placed core libraries' symbol tables
+    // (.symtab/.strtab, not used at run time) as it already did for app and game_retro
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        // Flycast's engine needs Android 8 here (FlycastEngine starts it only there; older
+        // devices keep the libretro core if the module has it)
+        minSdk MIN_SDK
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+            // Flycast's native code finds its Java classes and methods by name
+            if (engine) proguardFiles 'proguard-flycast.pro'
+        }
+        debug {
+            // CI's minified debug build (MB_MINIFY_DEBUG=true): the same R8 rules as a release
+            if (System.getenv('MB_MINIFY_DEBUG') == 'true') { if (engine) proguardFiles 'proguard-flycast.pro' }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            if (engine) {
+                manifest.srcFile 'src/flycast-manifest/AndroidManifest.xml'
+                // src/mb (MbFlycastActivity, MbBridge) is compiled only with the engine: Flycast's
+                // patched code refers to MbBridge, MbFlycastActivity extends BaseGLActivity
+                java.srcDirs += ['src/flycast/java', 'src/mb/java']
+                res.srcDirs += ['src/flycast/res']
+            }
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    packaging {
+        // library version markers: a library both here and in the base keeps the base's copy;
+        // httpclient5's dependency list is not needed (Flycast's own build drops it too)
+        // SIZE-001: commons-codec (a dependency of httpclient5, which uses only its Base64 / Hex part) also brings the word
+        // tables of its phonetic encoders (codec.language: 128 text files); nothing calls them, R8 drops their classes
+        resources { excludes += ['META-INF/*.version', 'META-INF/DEPENDENCIES', 'org/apache/commons/codec/language/**'] }
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    // the only Emuvo code the module uses (MIT; app is only its base for Play Feature Delivery)
+    implementation project(':common')
+    if (engine) {
+        // as in Flycast's shell/android-studio/gradle/libs.versions.toml (3a5267a); appcompat is
+        // the app's version (a library in the base and a feature runs from the base)
+        implementation 'androidx.appcompat:appcompat:1.8.0'
+        implementation 'androidx.documentfile:documentfile:1.0.1'
+        // E-016 (REPAIR-04): 3.18.0, not Flycast's 3.12.0 (CVE-2025-48924, ClassUtils.getClass recursion; same 3.x API)
+        implementation 'org.apache.commons:commons-lang3:3.18.0'
+        implementation 'org.apache.httpcomponents.client5:httpclient5:5.0.3'
+        implementation 'org.slf4j:slf4j-android:1.7.35'
+    }
+}

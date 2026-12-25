@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">الخانة %1$d مقفلة</string>
+    <string name="mb_fp_locked_note">هذا الحفظ محمي من الاستبدال. اختر خانة أخرى أو افتح القفل إذا كنت تريد استبداله فعلًا.</string>
+    <string name="mb_fp_unlock_save">فتح القفل والحفظ</string>
+    <string name="mb_fp_other_slot">خانة أخرى</string>
+    <string name="mb_fp_locked_short">هذه الخانة مقفلة</string>
+    <string name="mb_fp_no_copy_title">لا توجد نسخة من هذه الخانة</string>
+    <string name="mb_fp_no_copy_space">لا توجد مساحة كافية للاحتفاظ بالحفظ الحالي للتراجع. هل تريد الحفظ على أي حال؟ سيُستبدل الحفظ الحالي نهائيًا.</string>
+    <string name="mb_fp_no_copy_error">تعذّر نسخ الحفظ الحالي للتراجع. هل تريد الحفظ على أي حال؟ سيُستبدل الحفظ الحالي نهائيًا.</string>
+    <string name="mb_fp_save_anyway">الحفظ على أي حال</string>
+    <string name="mb_fp_undo_save">التراجع عن الحفظ (الخانة %1$d)</string>
+    <string name="mb_fp_undo_save_done">الخانة %1$d: عاد الحفظ السابق</string>
+    <string name="mb_fp_undo_load">التراجع عن التحميل (العودة إلى حيث كنت)</string>
+    <string name="mb_fp_undo_load_done">عادت اللعبة إلى ما قبل التحميل</string>
+    <string name="mb_fp_undo_failed">تعذّر التراجع</string>
+    <string name="mb_fp_other_engine">حُفظت هذه الخانة بمحاكي آخر (%1$s): لا يمكن تحميلها هنا</string>
+    <string name="mb_fp_loaded_no_undo">تم التحميل (دون رجوع: تعذّر الاحتفاظ بنقطة الاستعادة)</string>
+    <string name="mb_fp_no_restore_point">لن يكون التراجع عن التحميل ممكنًا: تعذّر الاحتفاظ بنقطة الاستعادة</string>
+    <string name="mb_fp_safe_on">الوضع الآمن: لا تُستخدم إعدادات هذه اللعبة هذه المرة</string>
+    <string name="mb_fp_slots_title">الحفظ في الخانات</string>
+    <string name="mb_fp_slot_resume">نقطة المتابعة</string>
+    <string name="mb_fp_slots_none">لا يوجد حفظ في الخانات بعد</string>
+    <string name="mb_fp_slots_java">ألعاب Java تحفظ بياناتها بنفسها (بلا خانات)</string>
+    <string name="mb_fp_act_rename">إعادة تسمية</string>
+    <string name="mb_fp_act_lock">قفل</string>
+    <string name="mb_fp_act_unlock">فتح القفل</string>
+    <string name="mb_fp_act_previous">استعادة الإصدار السابق</string>
+    <string name="mb_fp_act_delete">حذف (قابل للاستعادة)</string>
+    <string name="mb_fp_trash_title">الحفظ المحذوف</string>
+    <string name="mb_fp_trash_restore">استعادة</string>
+    <string name="mb_fp_done">تم</string>
+    <string name="mb_fp_locked_cannot_delete">الخانة مقفلة: افتح القفل أولًا</string>
+    <string name="mb_fp_restore_occupied">الخانة مشغولة مجددًا: احذف ذلك الحفظ أولًا</string>
+    <string name="mb_fp_no_space">لا توجد مساحة كافية: لم يتغير شيء</string>
+    <string name="mb_fp_failed">تعذّر ذلك: لم يتغير شيء</string>
+    <string name="mb_fp_label_hint">اسم الحفظ</string>
+    <string name="mb_fp_slot_locked_note">مقفل: يمكن تحميله وتصديره، ولا يمكن استبداله أو حذفه</string>
+    <string name="mb_fp_import_locked">لم يُستبدل الحفظ المقفل: %1$d</string>
+    <string name="mb_fp_delete_locked">لهذه اللعبة حفظ مقفل: تم الإبقاء عليه. افتح القفل من «الحفظ» لحذفه.</string>
+    <string name="mb_fp_safe_failed_title">لم تبدأ اللعبة في المرة السابقة</string>
+    <string name="mb_fp_safe_failed_note">أُغلقت أثناء البدء. يمكنك تشغيلها مرة واحدة بإعدادات آمنة: إعداداتك وحفظك وBIOS واللعبة لا تتغير.</string>
+    <string name="mb_fp_safe_failed_again">فشل البدء الآمن أيضًا: على الأرجح ليس السبب في الإعدادات. أبلغ عن المشكلة لفحصها.</string>
+    <string name="mb_fp_safe_start">بدء آمن</string>
+    <string name="mb_fp_normal_start">بدء عادي</string>
+    <string name="mb_fp_safe_row_note">مرة واحدة بإعدادات آمنة: تبقى إعداداتك وحفظك كما هي</string>
+    <string name="mb_fp_safe_keep">إبقاء الإعدادات الآمنة لهذه اللعبة</string>
+    <string name="mb_fp_safe_keep_note">تُعاد إعدادات الصورة والمحاكي الخاصة بهذه اللعبة إلى الافتراضية (تُحفظ نسخة)</string>
+    <string name="mb_fp_safe_keep_confirm">هل تريد إعادة إعدادات الصورة والمحاكي الخاصة بهذه اللعبة؟</string>
+    <string name="mb_fp_safe_keep_done">أصبحت الإعدادات الآمنة إعدادات هذه اللعبة</string>
+    <string name="mb_fp_reset">إعادة الضبط</string>
+    <string name="mb_fp_import_slots_full">الخانات الثلاث مشغولة: احذف واحدة من «الحفظ» أولًا (لم يُستبدل شيء)</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fa: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">بازیکنان این بازی: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s خودش روشن می‌شود</string>
+    <string name="mb_rp_tap_off">%1$s لازم نیست</string>
+    <string name="mb_rp_tap_two">دو × %1$s</string>
+    <string name="mb_rp_auto">خودکار، بر اساس فهرست بازی‌ها</string>
+    <string name="mb_rp_phone_note">صفحه‌ای در مرورگر، با کد QR</string>
+    <string name="mb_rp_stream_note">تصویر و صدا روی گوشی‌های دیگر</string>
+    <string name="mb_rp_watching">تماشا: %1$d · هر کس بازیکن خودش، با صدا</string>
+    <string name="mb_rp_stream_only">تماشا: %1$d · فقط تصویر و صدا</string>
+    <string name="mb_rp_net_on">در جریان · %1$d گوشی · مستقیم</string>
+    <string name="mb_rp_net_off">تا %1$d گوشی · یک PIN برای همه</string>
+    <string name="mb_rp_more">%1$s · یک بازیکن دیگر آنجا</string>
+    <string name="mb_rp_link_gba">کابل Link</string>
+    <string name="mb_rp_link_nds">بی‌سیم DS</string>
+    <string name="mb_rp_link_on">در جریان · کنسول‌ها وصل‌اند</string>
+    <string name="mb_rp_link_off">تا %1$d گوشی در یک Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: یک بازیکن برای هر کنسول</string>
+</resources>

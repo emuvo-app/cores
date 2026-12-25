@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Hva du gjør</string>
+    <string name="mb_pw_net_how">Slik virker det</string>
+    <string name="mb_pw_net_create_note">Du er spiller 1, den andre blir med</string>
+    <string name="mb_pw_net_join_note">Til telefonen som opprettet spillet</string>
+    <string name="mb_pw_net_s1">Koble til samme Wi-Fi-nettverk</string>
+    <string name="mb_pw_net_s1n">Begge telefonene på samme nett eller Wi-Fi-sone</string>
+    <string name="mb_pw_net_s2">Samme spillfil på begge telefonene</string>
+    <string name="mb_pw_net_s2n">Ellers kan de ikke koble til</string>
+    <string name="mb_pw_net_s3">Én oppretter, den andre blir med</string>
+    <string name="mb_pw_net_s3n_restart">Spillet starter på nytt på begge</string>
+    <string name="mb_pw_net_s3n">Hver spiller på sin skjerm</string>
+    <string name="mb_pw_net_foot">Den som oppretter spillet, er spiller 1. Hver spiller på sin skjerm.</string>
+    <string name="mb_pw_net_now">Pågår</string>
+    <string name="mb_pw_near">Tilgjengelige spillkontrollere</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">På</string>
+    <string name="mb_pw_bt_off">Av</string>
+    <string name="mb_pw_appears_left">Dukker opp til venstre av seg selv</string>
+    <string name="mb_pw_none_yet">Ingen ennå</string>
+    <string name="mb_pw_tap_to_connect">Trykk for å koble til</string>
+    <string name="mb_pw_qr">QR-kode</string>
+    <string name="mb_pw_connected_n">Tilkoblet · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Kunne ikke koble til. Sett spillkontrolleren i sammenkoblingsmodus og prøv igjen.</string>
+</resources>

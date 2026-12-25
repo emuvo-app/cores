@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN game ini</string>
+    <string name="mb_sw_waiting">Menunggu koneksi…</string>
+    <string name="mb_sw_watching">Menonton · %1$d</string>
+    <string name="mb_sw_plays">Pemain %1$d · bermain</string>
+    <string name="mb_sw_watch">Menonton</string>
+    <string name="mb_sw_watch_only">Gambar dan suara · tidak bermain</string>
+    <string name="mb_sw_note_play">Setiap ponsel yang menonton bermain sebagai pemain kosong berikutnya.</string>
+    <string name="mb_sw_note_watch">Di sini satu pemain per konsol: yang menonton tidak bermain. Pemain lain bermain lewat koneksi konsol.</string>
+    <string name="mb_sw_s3n">Gambar dan suara akan dikirim ke ponsel kedua</string>
+</resources>

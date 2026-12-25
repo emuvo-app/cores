@@ -1,0 +1,11 @@
+ID=ffmpeg-atrac
+KIND=pinned
+NAME=ffmpeg
+REPO=https://github.com/FFmpeg/FFmpeg.git
+COMMIT=db69d06eeeab4f46da15030a80d539efb4503ca8
+TAG=
+ARTIFACT=
+LICENCES=LGPL-2.1
+SKIP_SUBMODULES=
+NOTE=FFmpeg (atrac3/atrac3p decoders only, LGPL build) for the PSP previews: libmbffmpeg.so (shared, when tools/atrac/lgpl exists) or linked statically into libmbatrac.so
+MIRROR_ARCHIVE=

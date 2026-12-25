@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">لا يوجد حفظ في هذه الخانة</string>
+    <string name="mb_dolphin_menu">القائمة</string>
+    <string name="mb_dolphin_game_missing">لم يتم العثور على ملف اللعبة</string>
+    <string name="mb_dolphin_alert_title">يتعذّر بدء اللعبة</string>
+    <string name="mb_dolphin_bad_disc">هذا الملف ليس قرص GameCube أو Wii، أو أنه تالف. انسخ اللعبة مجددًا من قرصك الخاص.</string>
+    <string name="mb_dolphin_stereo_vulkan">قد لا يعمل العرض المجسم مع OpenGL على شريحة الرسومات في هذا الهاتف. يُنصح باستخدام Vulkan (واجهة الفيديو).</string>
+</resources>

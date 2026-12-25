@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Выбрать Wi-Fi</string>
+    <string name="mb_tg_hotspot">Точка доступа</string>
+    <string name="mb_tg_hotspot_hint">Включите точку доступа и нажмите «Назад» — вернётесь в игру</string>
+    <string name="mb_tg_help_title">Как играть вдвоём</string>
+    <string name="mb_tg_h1">1. Один Wi-Fi на двоих</string>
+    <string name="mb_tg_h1n">Обычно — домашний Wi-Fi: оба подключены к нему. Wi-Fi нет — один нажимает «Точка доступа», второй выбирает её в «Выбрать Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Оба открывают игру</string>
+    <string name="mb_tg_h2n">Ту же игру. В её меню — мультиплеер (бывает «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Один — «Создать», второй — «Найти»</string>
+    <string name="mb_tg_h3n">В меню самой игры (бывает «Сервер» / «Клиент», «Host» / «Join»). Друг появится слева, в разделе «Игроки».</string>
+    <string name="mb_tg_ok">Понятно</string>
+    <string name="mb_tg_you">вы</string>
+    <string name="mb_tg_friend">друг</string>
+    <string name="mb_tg_pic_multi">Мультиплеер</string>
+    <string name="mb_tg_pic_create">Создать</string>
+    <string name="mb_tg_pic_find">Найти</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth через Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc по Wi-Fi</string>
+    <string name="mb_tg_same_file">Одинаковый файл игры на обоих телефонах.</string>
+    <string name="mb_tg_here">В сети · эта же игра</string>
+    <string name="mb_tg_appear">Появятся здесь сами</string>
+    <string name="mb_tg_s2">Второй открывает эту же игру</string>
+    <string name="mb_tg_s2n">Он появится слева сам</string>
+    <string name="mb_tg_s2_done">%1$s здесь</string>
+    <string name="mb_tg_s3">В меню самой игры — мультиплеер</string>
+    <string name="mb_tg_s3n_java">Один — «Создать», второй — «Найти»</string>
+</resources>

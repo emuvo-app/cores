@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">الشاشة</string>
+    <string name="mb_sq_close">إغلاق</string>
+    <string name="mb_sq_restart">يُطبَّق بعد إعادة تشغيل اللعبة</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">تدوير الصورة</string>
+</resources>

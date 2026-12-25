@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">හිස් · තට්ටු කරන්න</string>
+    <string name="mb_pw_pick_hint">කවුද ක්‍රීඩා කරන්නේ තෝරන්න වම් පස ස්ථානයක් තට්ටු කරන්න</string>
+    <string name="mb_pw_slot_how">ක්‍රීඩක %1$d · සම්බන්ධ කරන්නේ කෙසේද</string>
+    <string name="mb_pw_slot_one">ක්‍රීඩක 1 · කුමකින් ක්‍රීඩා කරන්නද</string>
+    <string name="mb_pw_touch_way">තිර බොත්තම්</string>
+    <string name="mb_pw_touch_note">මෙම දුරකථන තිරයෙන් ක්‍රීඩා කරන්න</string>
+    <string name="mb_pw_pad_way">ගේම්පෑඩ්</string>
+    <string name="mb_pw_pad_note">අවශ්‍ය ගේම්පෑඩයේ බොත්තමක් ඔබන්න</string>
+    <string name="mb_pw_phone_note">මෙම ස්ථානයට QR කේතය</string>
+    <string name="mb_pw_net_note">මෙම ක්‍රීඩාව ඇති වෙනත් දුරකථනයක්</string>
+    <string name="mb_pw_press_any">ගේම්පෑඩයේ ඕනෑම බොත්තමක් ඔබන්න</string>
+    <string name="mb_pw_will_be">එය ක්‍රීඩක %1$d වේ</string>
+    <string name="mb_pw_new_pad">නව Bluetooth ගේම්පෑඩ්</string>
+    <string name="mb_pw_new_pad_note">තවම දුරකථනයට සම්බන්ධ නැත්නම්</string>
+    <string name="mb_pw_give_head">ස්ථානය දෙන්න</string>
+    <string name="mb_pw_give_row">ක්‍රීඩක %1$d වේ, %2$s බලා සිටී</string>
+    <string name="mb_pw_free_place">ස්ථානය හිස් කරන්න</string>
+    <string name="mb_pw_free_note">ක්‍රීඩා කරන අය බලා සිටී</string>
+    <string name="mb_pw_src_chosen">තෝරාගත් ස්ථාන: %1$d · ස්වයං — %2$d</string>
+    <string name="mb_pw_auto">ස්වයං</string>
+    <string name="mb_pw_cancel">අවලංගු කරන්න</string>
+</resources>

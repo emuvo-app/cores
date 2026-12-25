@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN van dié speletjie</string>
+    <string name="mb_sw_waiting">Wag vir ’n verbinding…</string>
+    <string name="mb_sw_watching">Kyk · %1$d</string>
+    <string name="mb_sw_plays">Speler %1$d · speel</string>
+    <string name="mb_sw_watch">Kyk</string>
+    <string name="mb_sw_watch_only">Beeld en klank · speel nie</string>
+    <string name="mb_sw_note_play">Elke foon wat kyk, speel as die volgende vrye speler.</string>
+    <string name="mb_sw_note_watch">Hier een speler per konsole: wie kyk, speel nie. ’n Ander speler speel via die konsoles se koppeling.</string>
+    <string name="mb_sw_s3n">Beeld en klank gaan na die tweede foon</string>
+</resources>

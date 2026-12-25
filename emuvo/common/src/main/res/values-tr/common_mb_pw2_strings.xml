@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Kim oynuyor · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">Yer bekleyenler · %1$d</string>
+    <string name="mb_pw_waits">Bekliyor · oyundaki yer: %1$d</string>
+    <string name="mb_pw_src_list">Oyundaki yer: %1$d — oyun listesine göre</string>
+    <string name="mb_pw_src_most">Oyundaki yer: %1$d — listede yok, konsolun en fazlası</string>
+    <string name="mb_pw_give">Oyuncu %1$d · %2$s — yerini ver</string>
+    <string name="mb_pw_becomes">oyuncu %1$d olacak</string>
+    <string name="mb_pw_take">%1$s — yer al</string>
+    <string name="mb_pw_instead">Oyuncu %1$d yerine</string>
+    <string name="mb_pw_will_wait">%1$s bekleyecek</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Nessun salvataggio in questo slot</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">Il file del gioco non è stato trovato</string>
+    <string name="mb_dolphin_alert_title">Impossibile avviare il gioco</string>
+    <string name="mb_dolphin_bad_disc">Questo file non è un disco GameCube o Wii oppure è danneggiato. Copia di nuovo il gioco dal tuo disco.</string>
+    <string name="mb_dolphin_stereo_vulkan">La stereoscopia potrebbe non funzionare con OpenGL sul chip grafico di questo telefono. Si consiglia Vulkan (Backend video).</string>
+</resources>

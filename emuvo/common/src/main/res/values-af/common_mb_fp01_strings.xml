@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Gleuf %1$d is gesluit</string>
+    <string name="mb_fp_locked_note">Hierdie stoor is teen oorskryf beskerm. Kies ’n ander gleuf of ontsluit dit as jy dit regtig wil vervang.</string>
+    <string name="mb_fp_unlock_save">Ontsluit en stoor</string>
+    <string name="mb_fp_other_slot">Ander gleuf</string>
+    <string name="mb_fp_locked_short">Die gleuf is gesluit</string>
+    <string name="mb_fp_no_copy_title">Geen rugsteun van die gleuf nie</string>
+    <string name="mb_fp_no_copy_space">Nie genoeg vrye spasie om die huidige stoor vir ontdoen te hou nie. Stoor in elk geval? Die huidige stoor sal permanent vervang word.</string>
+    <string name="mb_fp_no_copy_error">Die huidige stoor kon nie vir ontdoen gekopieer word nie. Stoor in elk geval? Die huidige stoor sal permanent vervang word.</string>
+    <string name="mb_fp_save_anyway">Stoor in elk geval</string>
+    <string name="mb_fp_undo_save">Ontdoen stoor (gleuf %1$d)</string>
+    <string name="mb_fp_undo_save_done">Gleuf %1$d: die vorige stoor is terug</string>
+    <string name="mb_fp_undo_load">Ontdoen laai (terug na waar jy was)</string>
+    <string name="mb_fp_undo_load_done">Die speletjie is terug by die oomblik voor die laai</string>
+    <string name="mb_fp_undo_failed">Kon nie ontdoen nie</string>
+    <string name="mb_fp_other_engine">Hierdie gleuf is deur ’n ander emulator (%1$s) gestoor: dit kan nie hier gelaai word nie</string>
+    <string name="mb_fp_loaded_no_undo">Gelaai (geen terugkeer nie: die herstelpunt kon nie gehou word nie)</string>
+    <string name="mb_fp_no_restore_point">Laai sal nie ontdoen kan word nie: die herstelpunt kon nie gehou word nie</string>
+    <string name="mb_fp_safe_on">Veilige modus: die speletjie se instellings word hierdie keer nie gebruik nie</string>
+    <string name="mb_fp_slots_title">Stoore in gleuwe</string>
+    <string name="mb_fp_slot_resume">Hervatpunt</string>
+    <string name="mb_fp_slots_none">Nog geen stoore in gleuwe nie</string>
+    <string name="mb_fp_slots_java">Java-speletjies hou hul eie data (geen gleuwe nie)</string>
+    <string name="mb_fp_act_rename">Hernoem</string>
+    <string name="mb_fp_act_lock">Sluit</string>
+    <string name="mb_fp_act_unlock">Ontsluit</string>
+    <string name="mb_fp_act_previous">Herstel vorige weergawe</string>
+    <string name="mb_fp_act_delete">Vee uit (herstelbaar)</string>
+    <string name="mb_fp_trash_title">Uitgeveegde stoore</string>
+    <string name="mb_fp_trash_restore">Herstel</string>
+    <string name="mb_fp_done">Klaar</string>
+    <string name="mb_fp_locked_cannot_delete">Die gleuf is gesluit: ontsluit dit eers</string>
+    <string name="mb_fp_restore_occupied">Die gleuf is weer beset: vee daardie stoor eers uit</string>
+    <string name="mb_fp_no_space">Nie genoeg vrye spasie nie: niks is verander nie</string>
+    <string name="mb_fp_failed">Dit het nie gewerk nie: niks is verander nie</string>
+    <string name="mb_fp_label_hint">Naam van stoor</string>
+    <string name="mb_fp_slot_locked_note">Gesluit: kan gelaai en uitgevoer word, nie oorskryf of uitgevee nie</string>
+    <string name="mb_fp_import_locked">Gesluite stoore is nie vervang nie: %1$d</string>
+    <string name="mb_fp_delete_locked">Die speletjie het gesluite stoore: hulle is behou. Ontsluit hulle in Stoore om dit uit te vee.</string>
+    <string name="mb_fp_safe_failed_title">Die speletjie het laas nie begin nie</string>
+    <string name="mb_fp_safe_failed_note">Dit het tydens die begin gesluit. Jy kan dit een keer met veilige instellings begin: jou instellings, stoore, BIOS en die speletjie verander nie.</string>
+    <string name="mb_fp_safe_failed_again">Veilige begin het ook misluk: die oorsaak is waarskynlik nie die instellings nie. Rapporteer die probleem sodat dit nagegaan word.</string>
+    <string name="mb_fp_safe_start">Veilige begin</string>
+    <string name="mb_fp_normal_start">Gewone begin</string>
+    <string name="mb_fp_safe_row_note">Een keer, met veilige instellings: jou instellings en stoore bly soos hulle is</string>
+    <string name="mb_fp_safe_keep">Hou veilige instellings vir hierdie speletjie</string>
+    <string name="mb_fp_safe_keep_note">Die speletjie se eie beeld- en emulatorinstellings word teruggestel (’n kopie word gehou)</string>
+    <string name="mb_fp_safe_keep_confirm">Stel die speletjie se eie beeld- en emulatorinstellings terug?</string>
+    <string name="mb_fp_safe_keep_done">Veilige instellings is nou die speletjie se instellings</string>
+    <string name="mb_fp_reset">Stel terug</string>
+    <string name="mb_fp_import_slots_full">Al drie gleuwe is beset: vee eers een in Stoore uit (niks is vervang nie)</string>
+</resources>

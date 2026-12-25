@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · über die Verbindung</string>
+    <string name="mb_rp_link_places">Plätze: %1$d · ein Spieler pro Handy</string>
+    <string name="mb_rp_link_peer_note">Spielt auf dem eigenen Handy</string>
+    <string name="mb_rp_link_one">Diesen Platz kann nur ein anderes Handy über die Verbindung spielen. Die Übertragung ist nur zum Zuschauen.</string>
+    <string name="mb_rp_link_next">Ein anderes Handy mit diesem Spiel wird der nächste Spieler</string>
+    <string name="mb_rp_watch_only">Das Handy schaut nur zu — Bild und Ton, ohne Spieler</string>
+</resources>

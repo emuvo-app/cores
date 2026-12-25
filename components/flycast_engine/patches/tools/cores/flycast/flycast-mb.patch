@@ -1,0 +1,640 @@
+diff --git a/core/audio/audiostream.cpp b/core/audio/audiostream.cpp
+index 3799393..4f63e43 100644
+--- a/core/audio/audiostream.cpp
++++ b/core/audio/audiostream.cpp
+@@ -48,6 +48,39 @@ AudioBackend *AudioBackend::getBackend(const std::string& slug)
+ 	return nullptr;
+ }
+ 
++// Emuvo: the game's sound for the second phone (its stream), copied as the speaker gets it, only
++// while a viewer listens (no Android screen-sound capture, no permission). One writer (the
++// emulation thread), one reader (the stream).
++#include <atomic>
++static constexpr u32 MB_TAP_FRAMES = 16384; // stereo frames, about 0.37 s at 44.1 kHz (a power of 2)
++static s16 mbTap[MB_TAP_FRAMES * 2];
++static std::atomic<u32> mbTapW{0};
++static u32 mbTapR;
++static std::atomic<bool> mbTapOn{false};
++
++void MbAudioTap(bool on)
++{
++	if (on)
++		mbTapR = mbTapW.load(std::memory_order_acquire);
++	mbTapOn.store(on, std::memory_order_release);
++}
++
++u32 MbAudioRead(s16 *out, u32 cap)
++{
++	u32 w = mbTapW.load(std::memory_order_acquire), r = mbTapR;
++	u32 n = w - r;
++	if (n > MB_TAP_FRAMES / 2) { r = w - MB_TAP_FRAMES / 2; n = MB_TAP_FRAMES / 2; }
++	if (n > cap) n = cap;
++	for (u32 k = 0; k < n; k++)
++	{
++		u32 i = (r + k) & (MB_TAP_FRAMES - 1);
++		out[k * 2] = mbTap[i * 2];
++		out[k * 2 + 1] = mbTap[i * 2 + 1];
++	}
++	mbTapR = r + n;
++	return n;
++}
++
+ void WriteSample(s16 r, s16 l)
+ {
+ 	Buffer[writePtr].r = r * config::AudioVolume.dbPower();
+@@ -55,6 +88,17 @@ void WriteSample(s16 r, s16 l)
+ 
+ 	if (++writePtr == SAMPLE_COUNT)
+ 	{
++		if (mbTapOn.load(std::memory_order_relaxed))
++		{
++			u32 w = mbTapW.load(std::memory_order_relaxed);
++			for (u32 k = 0; k < SAMPLE_COUNT; k++)
++			{
++				u32 i = (w + k) & (MB_TAP_FRAMES - 1);
++				mbTap[i * 2] = Buffer[k].l;
++				mbTap[i * 2 + 1] = Buffer[k].r;
++			}
++			mbTapW.store(w + SAMPLE_COUNT, std::memory_order_release);
++		}
+ 		if (currentBackend != nullptr)
+ 			currentBackend->push(Buffer, SAMPLE_COUNT, config::LimitFPS);
+ 		writePtr = 0;
+diff --git a/core/network/ggpo.cpp b/core/network/ggpo.cpp
+index cc99e42..ba8a82c 100644
+--- a/core/network/ggpo.cpp
++++ b/core/network/ggpo.cpp
+@@ -99,6 +99,59 @@ using namespace std::chrono;
+ 
+ constexpr int MAX_PLAYERS = 2;
+ constexpr int SERVER_PORT = 19713;
++// Emuvo (owner, 2026-12-13: as many phones as the game has players): up to four phones in one GGPO session, every
++// phone connected to every other (Emuvo's lobby gives each its player and the others' addresses: emu.cfg [network]
++// MbPlayers, MbLocalPlayer, MbPeers "ip0,ip1,..."; two phones too, for their extra ports). Without them: Flycast's
++// own two-player session.
++constexpr int MB_MAX_PLAYERS = 4;
++static int numPlayers = MAX_PLAYERS;
++static std::string mbPeers[MB_MAX_PLAYERS];
++// Emuvo (netplay and streaming together): the four controller ports over the phones — phone k plays port k, the
++// ports past the phones go round them in turn (two phones: A and C to the host, B and D to the other). Each phone's
++// GGPO input carries every port it plays (its own controller, its gamepads, the phones watching it: its local ports
++// 0, 1, …), mbPorts controllers' worth for every phone.
++static int mbPorts = MAX_PLAYERS;   // the console's ports in the session
++static int mbPerPhone = 1;          // controllers in each phone's input
++
++static int mbOwner(int port, int phones)
++{
++	return port < phones ? port : (port - phones) % phones;
++}
++
++/** phone k's j-th port, or -1 */
++static int mbPortOf(int phone, int j)
++{
++	for (int p = 0, seen = 0; p < mbPorts; p++)
++		if (mbOwner(p, numPlayers) == phone && seen++ == j)
++			return p;
++	return -1;
++}
++
++static int mbOwned(int phone)
++{
++	int n = 0;
++	for (int p = 0; p < mbPorts; p++)
++		if (mbOwner(p, numPlayers) == phone)
++			n++;
++	return n;
++}
++
++/** this start's players from Emuvo's lobby, or 0 (Flycast's own two-player session) */
++static int mbMeshPlayers()
++{
++	const int n = config::loadInt("network", "MbPlayers", 0);
++	if (n < 2 || n > MB_MAX_PLAYERS)
++		return 0;
++	const std::string peers = config::loadStr("network", "MbPeers", "");
++	size_t start = 0;
++	for (int i = 0; i < MB_MAX_PLAYERS; i++)
++	{
++		const size_t comma = peers.find(',', start);
++		mbPeers[i] = peers.substr(start, comma == std::string::npos ? std::string::npos : comma - start);
++		start = comma == std::string::npos ? peers.size() : comma + 1;
++	}
++	return n;
++}
+ 
+ constexpr u32 BTN_TRIGGER_LEFT	= DC_BTN_BITMAPPED_LAST << 1;
+ constexpr u32 BTN_TRIGGER_RIGHT	= DC_BTN_BITMAPPED_LAST << 2;
+@@ -116,6 +169,7 @@ static GGPOSession *ggpoSession;
+ static int localPlayerNum;
+ static GGPOPlayerHandle localPlayer;
+ static GGPOPlayerHandle remotePlayer;
++static GGPOPlayerHandle mbRemotePlayers[MB_MAX_PLAYERS];
+ static bool synchronized;
+ static std::recursive_mutex ggpoMutex;
+ static std::array<int, 5> msPerFrame;
+@@ -553,8 +607,13 @@ void startSession(int localPort, int localPlayerNum)
+ 				.getDigest(verif.stateMD5);
+ 	}
+ 
+-	GGPOErrorCode result = ggpo_start_session(&ggpoSession, &cb, settings.content.gameId.c_str(), MAX_PLAYERS, inputSize, localPort,
+-			&verif, sizeof(verif));
++	const int mesh = mbMeshPlayers();
++	numPlayers = mesh > 0 ? mesh : MAX_PLAYERS;
++	mbPorts = mesh > 0 ? MB_MAX_PLAYERS : numPlayers;
++	mbPerPhone = mbOwned(0); // (the host plays the most ports)
++	NOTICE_LOG(NETWORK, "GGPO: %d phones, %d ports, %d controllers in each phone's input", numPlayers, mbPorts, mbPerPhone);
++	GGPOErrorCode result = ggpo_start_session(&ggpoSession, &cb, settings.content.gameId.c_str(), numPlayers, inputSize * mbPerPhone,
++			localPort, &verif, sizeof(verif));
+ 	if (result != GGPO_OK)
+ 	{
+ 		WARN_LOG(NETWORK, "GGPO start session failed: %d", result);
+@@ -579,6 +638,39 @@ void startSession(int localPort, int localPlayerNum)
+ 	}
+ 	ggpo_set_frame_delay(ggpoSession, localPlayer, config::GGPODelay.get());
+ 
++	if (mesh > 0)
++	{
++		// Emuvo: every other phone of the game, at its address, on the same port
++		player.type = GGPO_PLAYERTYPE_REMOTE;
++		bool first = true;
++		for (int i = 0; i < mesh; i++)
++		{
++			if (i == localPlayerNum)
++				continue;
++			if (mbPeers[i].empty() || mbPeers[i].size() >= sizeof(player.u.remote.ip_address))
++			{
++				stopSession();
++				throw FlycastException(strprintf(i18n::T("GGPO: unknown peer address %s"), mbPeers[i].c_str()));
++			}
++			strcpy(player.u.remote.ip_address, mbPeers[i].c_str());
++			player.u.remote.port = SERVER_PORT;
++			player.player_num = i + 1;
++			result = ggpo_add_player(ggpoSession, &player, &mbRemotePlayers[i]);
++			if (result != GGPO_OK)
++			{
++				WARN_LOG(NETWORK, "GGPO cannot add remote player %d: %d", i + 1, result);
++				stopSession();
++				throw FlycastException("GGPO cannot add remote player");
++			}
++			if (first)
++				remotePlayer = mbRemotePlayers[i]; // (the network stats show this one)
++			first = false;
++			NOTICE_LOG(NETWORK, "GGPO: player %d at %s", i + 1, mbPeers[i].c_str());
++		}
++		NOTICE_LOG(NETWORK, "GGPO session of %d players started, this phone player %d", mesh, localPlayerNum + 1);
++		return;
++	}
++
+ 	size_t colon = config::NetworkServer.get().find(':');
+ 	std::string peerIp = config::NetworkServer.get().substr(0, colon);
+ 	if (peerIp.empty())
+@@ -653,7 +745,7 @@ void getInput(MapleInputState inputState[4])
+ 	for (int player = 0; player < 4; player++)
+ 		inputState[player] = {};
+ 
+-	std::vector<u8> inputData(inputSize * MAX_PLAYERS);
++	std::vector<u8> inputData(inputSize * mbPerPhone * numPlayers);
+ 	// should not call any callback
+ 	GGPOErrorCode error = ggpo_synchronize_input(ggpoSession, (void *)&inputData[0], inputData.size(), nullptr);
+ 	if (error != GGPO_OK)
+@@ -662,10 +754,14 @@ void getInput(MapleInputState inputState[4])
+ 		throw FlycastException("GGPO error");
+ 	}
+ 
+-	for (int player = 0; player < MAX_PLAYERS; player++)
++	for (int slot = 0; slot < numPlayers * mbPerPhone; slot++)
+ 	{
++		// phone slot / mbPerPhone's (slot % mbPerPhone)-th controller: the port it plays
++		const int player = mbPortOf(slot / mbPerPhone, slot % mbPerPhone);
++		if (player < 0 || player >= 4)
++			continue;
+ 		MapleInputState& state = inputState[player];
+-		const Inputs *inputs = (Inputs *)&inputData[player * inputSize];
++		const Inputs *inputs = (Inputs *)&inputData[slot * inputSize];
+ 		state.kcode = ~inputs->kcode;
+ 		if (analogAxes > 0)
+ 		{
+@@ -773,7 +869,34 @@ bool nextFrame()
+ 			mo_y_delta[0] -= inputs.u.relPos.y;
+ 			mo_wheel_delta[0] -= inputs.u.relPos.wheel;
+ 		}
+-		error = ggpo_add_local_input(ggpoSession, localPlayer, &inputs, inputSize);
++		// Emuvo: this phone's other ports — its local controllers 1, 2 … (its gamepads, the phones watching it) — after
++		// its own, each in the same layout (buttons, triggers, the analog stick)
++		std::vector<u8> all(inputSize * mbPerPhone, 0);
++		memcpy(all.data(), &inputs, inputSize);
++		const int owned = std::min(mbOwned(localPlayerNum), mbPerPhone);
++		for (int j = 1; j < owned && j < 4; j++)
++		{
++			Inputs more {};
++			more.kcode = ~kcode[j];
++			if (rt[j] >= 0x4000)
++				more.kcode |= BTN_TRIGGER_RIGHT;
++			else
++				more.kcode &= ~BTN_TRIGGER_RIGHT;
++			if (lt[j] >= 0x4000)
++				more.kcode |= BTN_TRIGGER_LEFT;
++			else
++				more.kcode &= ~BTN_TRIGGER_LEFT;
++			more.mouseButtons = 0;
++			more.kbModifiers = 0;
++			if (analogAxes > 0)
++			{
++				more.u.analog.x = joyx[j] >> 8;
++				if (analogAxes >= 2)
++					more.u.analog.y = joyy[j] >> 8;
++			}
++			memcpy(all.data() + j * inputSize, &more, inputSize);
++		}
++		error = ggpo_add_local_input(ggpoSession, localPlayer, all.data(), inputSize * mbPerPhone);
+ 		if (error == GGPO_OK)
+ 			break;
+ 		if (error != GGPO_ERRORCODE_PREDICTION_THRESHOLD)
+@@ -826,7 +949,10 @@ std::future<bool> startNetwork()
+ 			}
+ 
+ 			try {
+-				if (config::ActAsServer)
++				const int mbLocal = config::loadInt("network", "MbLocalPlayer", -1);
++				if (mbMeshPlayers() > 0 && mbLocal >= 0 && mbLocal < MB_MAX_PLAYERS)
++					startSession(SERVER_PORT, mbLocal); // Emuvo: every phone on the same port, its own player
++				else if (config::ActAsServer)
+ 					startSession(SERVER_PORT, 0);
+ 				else
+ 					// Use SERVER_PORT-1 as local port if connecting to ourselves
+@@ -872,7 +998,7 @@ std::future<bool> startNetwork()
+ 			{
+ 				GameEvent event;
+ 				event.type = GameEvent::VF4Card;
+-				event.u.card.playerNum = config::ActAsServer ? 0 : 1;
++				event.u.card.playerNum = localPlayerNum;
+ 				memcpy(event.u.card.data, cardData, sizeof(event.u.card.data));
+ 				ggpo_send_message(ggpoSession, &event, sizeof(event.type) + sizeof(event.u.card), true);
+ 			}
+diff --git a/shell/android-studio/flycast/src/main/java/com/flycast/emulator/BaseGLActivity.java b/shell/android-studio/flycast/src/main/java/com/flycast/emulator/BaseGLActivity.java
+index 42c6719..746eb8c 100644
+--- a/shell/android-studio/flycast/src/main/java/com/flycast/emulator/BaseGLActivity.java
++++ b/shell/android-studio/flycast/src/main/java/com/flycast/emulator/BaseGLActivity.java
+@@ -64,7 +64,8 @@ public abstract class BaseGLActivity extends Activity implements ActivityCompat.
+     protected void onCreate(@Nullable Bundle savedInstanceState) {
+         super.onCreate(savedInstanceState);
+ 
+-        if (!(getApplicationContext() instanceof Emulator)) {
++        // Emuvo: inside Emuvo the Application is Emuvo's own (MbBridge.attach)
++        if (!MbBridge.isEmbedded() && !(getApplicationContext() instanceof Emulator)) {
+             // app is in restricted mode, kill it
+             // See https://medium.com/@pablobaxter/what-happened-to-my-subclass-android-application-924c91bafcac
+             handler.post(() -> System.exit(0));
+@@ -84,12 +85,13 @@ public abstract class BaseGLActivity extends Activity implements ActivityCompat.
+         if (!getFilesDir().exists()) {
+             getFilesDir().mkdir();
+         }
+-        prefs = PreferenceManager.getDefaultSharedPreferences(this);
++        // Emuvo: Flycast's own preference file (Emuvo's main process writes the default one)
++        prefs = MbBridge.isEmbedded() ? MbBridge.prefs(this) : PreferenceManager.getDefaultSharedPreferences(this);
+ 
+         Emulator.setCurrentActivity(this);
+         new HttpClient().nativeInit();
+ 
+-        String homeDir = prefs.getString(Config.pref_home, "");
++        String homeDir = MbBridge.homeDirectory != null ? MbBridge.homeDirectory : prefs.getString(Config.pref_home, "");
+         // Check that home dir is valid
+         if (homeDir.isEmpty()) {
+             // home dir not set: use default
+@@ -97,14 +99,14 @@ public abstract class BaseGLActivity extends Activity implements ActivityCompat.
+             prefs.edit().putString(Config.pref_home, homeDir).apply();
+         }
+ 
+-        String result = JNIdc.initEnvironment((Emulator)getApplicationContext(), getFilesDir().getAbsolutePath(), homeDir,
++        String result = JNIdc.initEnvironment(Emulator.get(this), getFilesDir().getAbsolutePath(), homeDir,
+                 Locale.getDefault().toString());
+         if (result != null) {
+             showAlertDialog(result);
+             return;
+         }
+         Log.i("flycast", "Environment initialized");
+-        Emulator app = (Emulator)getApplicationContext();
++        Emulator app = Emulator.get(this);
+         app.getConfigurationPrefs();
+         storage = new AndroidStorage(this);
+         setStorageDirectories();
+@@ -115,7 +117,8 @@ public abstract class BaseGLActivity extends Activity implements ActivityCompat.
+             //Log.i("flycast", "External storage legacy: " + (externalStorageLegacy ? "preserved" : "lost"));
+         }
+         if (!storagePermissionGranted) {
+-            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || !externalStorageLegacy)
++            // Emuvo: games come from the app's own folders or SAF documents, no storage permission
++            if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M || !externalStorageLegacy || MbBridge.isEmbedded())
+                 // No permission needed before Android 6
+                 // Permissions only needed in legacy external storage mode
+                 storagePermissionGranted = true;
+@@ -208,6 +211,10 @@ public abstract class BaseGLActivity extends Activity implements ActivityCompat.
+     protected void onDestroy() {
+         super.onDestroy();
+         paused = true;
++        // Emuvo: a newer game screen of this process has taken the engine over (its input,
++        // audio and game): leave them alone
++        if (Emulator.getCurrentActivity() != null && Emulator.getCurrentActivity() != this)
++            return;
+         InputDeviceManager.getInstance().stopListening();
+         register(null);
+         if (audioBackend != null)
+@@ -349,7 +356,7 @@ public abstract class BaseGLActivity extends Activity implements ActivityCompat.
+         return super.onKeyUp(keyCode, event);
+     }
+ 
+-    private void onBackKey() {
++    protected void onBackKey() {
+         if (JNIdc.guiIsContentBrowser()) {
+             finish();
+         }
+diff --git a/shell/android-studio/flycast/src/main/java/com/flycast/emulator/Emulator.java b/shell/android-studio/flycast/src/main/java/com/flycast/emulator/Emulator.java
+index 5a089d2..5e8611d 100644
+--- a/shell/android-studio/flycast/src/main/java/com/flycast/emulator/Emulator.java
++++ b/shell/android-studio/flycast/src/main/java/com/flycast/emulator/Emulator.java
+@@ -1,7 +1,7 @@
+ package com.flycast.emulator;
+ 
+-import android.app.Application;
+ import android.content.Context;
++import android.content.ContextWrapper;
+ import android.content.SharedPreferences;
+ import android.net.wifi.WifiManager;
+ import android.preference.PreferenceManager;
+@@ -13,7 +13,9 @@ import com.flycast.emulator.config.Config;
+ import com.flycast.emulator.emu.VGamepad;
+ import com.flycast.emulator.periph.InputDeviceManager;
+ 
+-public class Emulator extends Application {
++// Emuvo: a ContextWrapper instead of the app's Application (Emuvo has its own); the native
++// code keeps this object for SaveAndroidSettings / enableNetworkBroadcast
++public class Emulator extends ContextWrapper {
+     private static Context context;
+     private static BaseGLActivity currentActivity;
+     private WifiManager wifiManager = null;
+@@ -36,7 +38,7 @@ public class Emulator extends Application {
+     public void SaveAndroidSettings(String homeDirectory)
+     {
+         Log.i("flycast", "SaveAndroidSettings: saving preferences");
+-        SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(this);
++        SharedPreferences prefs = MbBridge.prefs(this);
+         Emulator.vibrationPower = VGamepad.getVibrationPower();
+ 
+         prefs.edit()
+@@ -48,10 +50,18 @@ public class Emulator extends Application {
+         }
+     }
+ 
+-    @Override
+-    public void onCreate() {
+-        super.onCreate();
+-        Emulator.context = getApplicationContext();
++    private static Emulator instance;
++
++    public Emulator(Context base) {
++        super(base);
++        Emulator.context = base;
++    }
++
++    /** The one Emulator object of this process (Emuvo: created on first use). */
++    public static synchronized Emulator get(Context c) {
++        if (instance == null)
++            instance = new Emulator(c.getApplicationContext());
++        return instance;
+     }
+ 
+     public static Context getAppContext() {
+diff --git a/shell/android-studio/flycast/src/main/jni/src/Android.cpp b/shell/android-studio/flycast/src/main/jni/src/Android.cpp
+index 974870d..1bc9c0c 100644
+--- a/shell/android-studio/flycast/src/main/jni/src/Android.cpp
++++ b/shell/android-studio/flycast/src/main/jni/src/Android.cpp
+@@ -564,3 +564,229 @@ Java_com_flycast_emulator_RetroAchievementsHostOverrideReceiver_nativeSetHostOve
+ 	if (host)
+ 		env->ReleaseStringUTFChars(jhost, host);
+ }
++
++//
++// Emuvo (tools/cores/flycast/flycast-mb.patch): save states for Emuvo's pause menu and its
++// automatic resume point, and a few numbers for its test logs. Called from
++// com.flycast.emulator.MbBridge (core_dc/src/mb) on Emuvo's state thread, never at the same
++// time as JNIdc.pause/resume/stop (MbFlycastActivity waits for its state thread first).
++//
++#include "hw/pvr/Renderer_if.h"
++#include "hw/sh4/sh4_sched.h"
++#include <mutex>
++
++static std::mutex mbStateMutex;
++// Emuvo's name for the running game's state files ("" = Flycast's own: the game file's name,
++// which many games share, e.g. disc.gdi)
++static std::string mbStateName;
++
++namespace {
++// Flycast names state files after settings.content.fileName: Emuvo's own name meanwhile
++struct MbStateName
++{
++	std::string saved;
++	bool swapped = false;
++	MbStateName() {
++		if (!mbStateName.empty()) {
++			saved = settings.content.fileName;
++			settings.content.fileName = mbStateName;
++			swapped = true;
++		}
++	}
++	~MbStateName() {
++		if (swapped)
++			settings.content.fileName = saved;
++	}
++};
++}
++
++extern "C" JNIEXPORT void JNICALL Java_com_flycast_emulator_MbBridge_setStateName(JNIEnv *env, jclass, jstring jname)
++{
++	std::lock_guard<std::mutex> _(mbStateMutex);
++	{ const char *c = jname != nullptr ? env->GetStringUTFChars(jname, nullptr) : nullptr; mbStateName = c != nullptr ? c : ""; if (c != nullptr) env->ReleaseStringUTFChars(jname, c); } // (jni::String needs Flycast's JVM, not set yet before the game)
++	// Flycast drops the extension (get_file_basename)
++	if (!mbStateName.empty())
++		mbStateName += ".gdi";
++}
++
++// The 2× button of Emuvo's game screen (held): Flycast's fast-forward (as fast as it goes,
++// sound off; its own fast-forward key does the same), off again when let go
++extern "C" JNIEXPORT void JNICALL Java_com_flycast_emulator_MbBridge_setFastForward(JNIEnv *, jclass, jboolean on)
++{
++	settings.input.fastForwardMode = on == JNI_TRUE && !settings.network.online;
++}
++
++// FEATURE-08 (FEATURE PACK 02, 2026-12-08): a chosen speed — 25…500 % of the console's — instead of only «as
++// fast as it goes». Flycast keeps 1× by its sound output; at any other speed the fast-forward mode (no sound
++// pacing, sound off) runs and this paces the emulated time against real time at each VBlank (the SH-4
++// thread): real time = emulated time / speed. 0 = no pacing (the engine's maximum), 100 = normal.
++#include <atomic>
++#include <chrono>
++#include <thread>
++static std::atomic<int> mbSpeedPercent{100};
++static std::chrono::steady_clock::time_point mbPaceReal;
++static u64 mbPaceEmu = 0;
++static bool mbPaceListening = false;
++static void mbPaceVblank(Event, void *)
++{
++	const int pct = mbSpeedPercent.load();
++	if (pct <= 0 || pct == 100 || !settings.input.fastForwardMode)
++	{
++		mbPaceEmu = 0;
++		return;
++	}
++	const auto now = std::chrono::steady_clock::now();
++	const u64 emu = sh4_sched_now64();
++	if (mbPaceEmu == 0 || emu < mbPaceEmu)
++	{
++		mbPaceEmu = emu;
++		mbPaceReal = now;
++		return;
++	}
++	// emulated nanoseconds since the start of this speed, at the chosen speed
++	const double emuNs = (double)(emu - mbPaceEmu) * 1e9 / SH4_MAIN_CLOCK * 100.0 / pct;
++	const auto due = mbPaceReal + std::chrono::nanoseconds((long long)emuNs);
++	if (due > now)
++		std::this_thread::sleep_until(due);
++	else if (now - due > std::chrono::milliseconds(250))
++	{
++		// the phone cannot keep this speed: no catching up in a burst later
++		mbPaceEmu = emu;
++		mbPaceReal = now;
++	}
++}
++
++extern "C" JNIEXPORT void JNICALL Java_com_flycast_emulator_MbBridge_setSpeed(JNIEnv *, jclass, jint percent)
++{
++	if (!mbPaceListening)
++	{
++		EventManager::listen(Event::VBlank, mbPaceVblank);
++		mbPaceListening = true;
++	}
++	mbSpeedPercent = percent;
++	mbPaceEmu = 0;
++	settings.input.fastForwardMode = percent != 100 && !settings.network.online;
++}
++
++extern "C" JNIEXPORT jlong JNICALL Java_com_flycast_emulator_MbBridge_emulatedMillis(JNIEnv *, jclass)
++{
++	return (jlong)(sh4_sched_now64() / (SH4_MAIN_CLOCK / 1000));
++}
++
++extern "C" JNIEXPORT jboolean JNICALL Java_com_flycast_emulator_MbBridge_saveState(JNIEnv *env, jclass, jint slot)
++{
++	std::lock_guard<std::mutex> _(mbStateMutex);
++	if (!dc_savestateAllowed())
++		return false;
++	savestateThread.WaitToEnd();
++	const bool wasRunning = emu.running();
++	try {
++		if (wasRunning && !stopEmu())
++			return false;
++		{
++			MbStateName name;
++			dc_savestate(slot);
++		}
++		if (wasRunning)
++			emu.start();
++	} catch (const FlycastException& e) {
++		ERROR_LOG(SAVESTATE, "Emuvo save state %d: %s", slot, e.what());
++		return false;
++	}
++	MbStateName name;
++	return dc_getStateCreationDate(slot) != 0;
++}
++
++extern "C" JNIEXPORT jboolean JNICALL Java_com_flycast_emulator_MbBridge_loadState(JNIEnv *env, jclass, jint slot)
++{
++	std::lock_guard<std::mutex> _(mbStateMutex);
++	if (!dc_savestateAllowed() || settings.raHardcoreMode)
++		return false;
++	{
++		MbStateName name;
++		if (dc_getStateCreationDate(slot) == 0)
++			return false;
++	}
++	savestateThread.WaitToEnd();
++	const bool wasRunning = emu.running();
++	try {
++		if (wasRunning && !stopEmu())
++			return false;
++		{
++			MbStateName name;
++			dc_loadstate(slot);
++		}
++		if (wasRunning)
++			emu.start();
++	} catch (const FlycastException& e) {
++		ERROR_LOG(SAVESTATE, "Emuvo load state %d: %s", slot, e.what());
++		return false;
++	}
++	return true;
++}
++
++// seconds since 1970 of the slot's state of the running game, 0 = none
++extern "C" JNIEXPORT jlong JNICALL Java_com_flycast_emulator_MbBridge_stateDate(JNIEnv *env, jclass, jint slot)
++{
++	std::lock_guard<std::mutex> _(mbStateMutex);
++	if (settings.content.path.empty())
++		return 0;
++	MbStateName name;
++	return (jlong)dc_getStateCreationDate(slot);
++}
++
++extern "C" JNIEXPORT void JNICALL Java_com_flycast_emulator_MbBridge_deleteState(JNIEnv *env, jclass, jint slot)
++{
++	std::lock_guard<std::mutex> _(mbStateMutex);
++	if (settings.content.path.empty())
++		return;
++	MbStateName name;
++	std::string path = hostfs::getSavestatePath(slot, true);
++	if (!path.empty() && path.substr(0, 10) != "content://")
++		std::remove(path.c_str());
++	dc_getStateCreationDate(-3);	// forget the cached date of that file
++}
++
++// the game's id (e.g. "MK-51035"), "" before a game runs
++extern "C" JNIEXPORT jstring JNICALL Java_com_flycast_emulator_MbBridge_gameId(JNIEnv *env, jclass)
++{
++	return env->NewStringUTF(settings.content.gameId.c_str());
++}
++
++// {frames the game drew, frames shown, emulated SH4 cycles, SH4 clock}
++extern "C" JNIEXPORT jlongArray JNICALL Java_com_flycast_emulator_MbBridge_stats(JNIEnv *env, jclass)
++{
++	jlong v[4] = { (jlong)FrameCount, (jlong)MainFrameCount, (jlong)sh4_sched_now64(), (jlong)SH4_MAIN_CLOCK };
++	jlongArray a = env->NewLongArray(4);
++	if (a != nullptr)
++		env->SetLongArrayRegion(a, 0, 4, v);
++	return a;
++}
++
++// Emuvo: the game's sound for the second phone (StreamHost): audiostream.cpp keeps a copy while on.
++// Dreamcast's sound is 44.1 kHz stereo.
++void MbAudioTap(bool on);
++u32 MbAudioRead(s16 *out, u32 cap);
++
++extern "C" JNIEXPORT void JNICALL Java_com_flycast_emulator_MbBridge_audioTap(JNIEnv *, jclass, jboolean on)
++{
++	MbAudioTap(on);
++}
++
++extern "C" JNIEXPORT jint JNICALL Java_com_flycast_emulator_MbBridge_audioRate(JNIEnv *, jclass)
++{
++	return 44100;
++}
++
++extern "C" JNIEXPORT jint JNICALL Java_com_flycast_emulator_MbBridge_audioRead(JNIEnv *env, jclass, jshortArray out)
++{
++	if (!out)
++		return 0;
++	u32 cap = (u32)(env->GetArrayLength(out) / 2);
++	jshort *dst = env->GetShortArrayElements(out, nullptr);
++	if (!dst)
++		return 0;
++	u32 n = MbAudioRead((s16 *)dst, cap);
++	env->ReleaseShortArrayElements(out, dst, 0);
++	return (jint)n;
++}

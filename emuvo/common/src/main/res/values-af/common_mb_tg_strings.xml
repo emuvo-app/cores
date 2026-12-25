@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Kies Wi-Fi</string>
+    <string name="mb_tg_hotspot">Warmkol</string>
+    <string name="mb_tg_hotspot_hint">Skakel die warmkol aan en druk «Terug» — jy is terug in die speletjie</string>
+    <string name="mb_tg_help_title">Hoe om saam te speel</string>
+    <string name="mb_tg_h1">1. Een Wi-Fi vir albei</string>
+    <string name="mb_tg_h1n">Gewoonlik die Wi-Fi by die huis: albei is daaraan gekoppel. Geen Wi-Fi nie — een tik «Warmkol», die ander kies dit by «Kies Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Albei maak die speletjie oop</string>
+    <string name="mb_tg_h2n">Dieselfde speletjie. In sy kieslys — multispeler (kan «Bluetooth», «Ad Hoc», «Wireless» wees).</string>
+    <string name="mb_tg_h3">3. Een — «Skep», die ander — «Soek»</string>
+    <string name="mb_tg_h3n">In die speletjie se eie kieslys (kan «Bediener» / «Kliënt», «Host» / «Join» wees). Jou vriend verskyn links in «Spelers».</string>
+    <string name="mb_tg_ok">Verstaan</string>
+    <string name="mb_tg_you">jy</string>
+    <string name="mb_tg_friend">vriend</string>
+    <string name="mb_tg_pic_multi">Multispeler</string>
+    <string name="mb_tg_pic_create">Skep</string>
+    <string name="mb_tg_pic_find">Soek</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth oor Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc oor Wi-Fi</string>
+    <string name="mb_tg_same_file">Dieselfde speletjielêer op albei fone.</string>
+    <string name="mb_tg_here">Op die netwerk · dieselfde speletjie</string>
+    <string name="mb_tg_appear">Verskyn vanself hier</string>
+    <string name="mb_tg_s2">Die ander maak dieselfde speletjie oop</string>
+    <string name="mb_tg_s2n">Hy verskyn vanself links</string>
+    <string name="mb_tg_s2_done">%1$s is hier</string>
+    <string name="mb_tg_s3">In die speletjie se eie kieslys — multispeler</string>
+    <string name="mb_tg_s3n_java">Een — «Skep», die ander — «Soek»</string>
+</resources>

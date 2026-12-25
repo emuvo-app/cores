@@ -1,0 +1,11 @@
+ID=flycast_engine
+KIND=lock
+NAME=flycast_engine
+REPO=https://github.com/flyinghead/flycast.git
+COMMIT=3a5267a5e32438026e1c5b97d5de6cd77236f72c
+TAG=
+ARTIFACT=
+LICENCES=GPL-2.0
+SKIP_SUBMODULES=core/deps/SDL core/deps/Syphon core/deps/Spout core/deps/discord-rpc core/deps/DreamPicoPort-API core/deps/googletest core/deps/breakpad
+NOTE=Dreamcast engine libflycast.so + Java/res; flycast-mb.patch, flycast-mb-ui.patch
+MIRROR_ARCHIVE=

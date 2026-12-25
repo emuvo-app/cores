@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">PS2 emulator ARMSX2 nedostaje u ovoj verziji.</string>
+    <string name="mb_armsx2_game_missing">Datoteka igre nije pronađena.</string>
+    <string name="mb_armsx2_boot_failed">Igra se nije mogla pokrenuti: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Nije moguće spremiti</string>
+    <string name="mb_armsx2_state_loaded">Učitano</string>
+    <string name="mb_armsx2_no_state">U ovom utoru ništa nije spremljeno</string>
+    <string name="mb_armsx2_no_picture">Igra ne prikazuje sliku: jezgra nije mogla pokrenuti disk ili BIOS. Pokušajte s drugom datotekom igre ili BIOS-om ili Izbornik → Prijavi problem.</string>
+</resources>

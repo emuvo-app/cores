@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Slotul %1$d este blocat</string>
+    <string name="mb_fp_locked_note">Această salvare este protejată împotriva suprascrierii. Alegeți alt slot sau deblocați-l dacă vreți chiar să o înlocuiți.</string>
+    <string name="mb_fp_unlock_save">Deblochează și salvează</string>
+    <string name="mb_fp_other_slot">Alt slot</string>
+    <string name="mb_fp_locked_short">Slotul este blocat</string>
+    <string name="mb_fp_no_copy_title">Nicio copie a slotului</string>
+    <string name="mb_fp_no_copy_space">Nu este destul spațiu liber pentru a păstra salvarea curentă pentru anulare. Salvați totuși? Salvarea curentă va fi înlocuită definitiv.</string>
+    <string name="mb_fp_no_copy_error">Salvarea curentă nu a putut fi copiată pentru anulare. Salvați totuși? Salvarea curentă va fi înlocuită definitiv.</string>
+    <string name="mb_fp_save_anyway">Salvează totuși</string>
+    <string name="mb_fp_undo_save">Anulați salvarea (slotul %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slotul %1$d: salvarea anterioară a revenit</string>
+    <string name="mb_fp_undo_load">Anulați încărcarea (înapoi unde erați)</string>
+    <string name="mb_fp_undo_load_done">Jocul a revenit la momentul dinaintea încărcării</string>
+    <string name="mb_fp_undo_failed">Anularea nu a reușit</string>
+    <string name="mb_fp_other_engine">Acest slot a fost salvat de alt emulator (%1$s): nu poate fi încărcat aici</string>
+    <string name="mb_fp_loaded_no_undo">Încărcat (fără cale de întoarcere: punctul de restaurare nu a putut fi păstrat)</string>
+    <string name="mb_fp_no_restore_point">Anularea încărcării nu va fi posibilă: punctul de restaurare nu a putut fi păstrat</string>
+    <string name="mb_fp_safe_on">Mod sigur: setările acestui joc nu sunt folosite de data aceasta</string>
+    <string name="mb_fp_slots_title">Salvări în sloturi</string>
+    <string name="mb_fp_slot_resume">Punct de continuare</string>
+    <string name="mb_fp_slots_none">Încă nu există salvări în sloturi</string>
+    <string name="mb_fp_slots_java">Jocurile Java își păstrează singure datele (fără sloturi)</string>
+    <string name="mb_fp_act_rename">Redenumește</string>
+    <string name="mb_fp_act_lock">Blochează</string>
+    <string name="mb_fp_act_unlock">Deblochează</string>
+    <string name="mb_fp_act_previous">Restabilește versiunea anterioară</string>
+    <string name="mb_fp_act_delete">Șterge (se poate recupera)</string>
+    <string name="mb_fp_trash_title">Salvări șterse</string>
+    <string name="mb_fp_trash_restore">Restabilește</string>
+    <string name="mb_fp_done">Gata</string>
+    <string name="mb_fp_locked_cannot_delete">Slotul este blocat: deblocați-l mai întâi</string>
+    <string name="mb_fp_restore_occupied">Slotul este din nou ocupat: ștergeți mai întâi acea salvare</string>
+    <string name="mb_fp_no_space">Spațiu liber insuficient: nimic nu s-a schimbat</string>
+    <string name="mb_fp_failed">Nu a reușit: nimic nu s-a schimbat</string>
+    <string name="mb_fp_label_hint">Numele salvării</string>
+    <string name="mb_fp_slot_locked_note">Blocat: poate fi încărcat și exportat, nu suprascris sau șters</string>
+    <string name="mb_fp_import_locked">Salvările blocate nu au fost înlocuite: %1$d</string>
+    <string name="mb_fp_delete_locked">Acest joc are salvări blocate: sunt păstrate. Deblocați-le în Salvări pentru a le șterge.</string>
+    <string name="mb_fp_safe_failed_title">Jocul nu a pornit data trecută</string>
+    <string name="mb_fp_safe_failed_note">S-a închis la pornire. Îl puteți porni o dată cu setări sigure: setările, salvările, BIOS-ul și jocul nu se schimbă.</string>
+    <string name="mb_fp_safe_failed_again">Nici pornirea sigură nu a reușit: probabil cauza nu e în setări. Raportați problema pentru a fi verificată.</string>
+    <string name="mb_fp_safe_start">Pornire sigură</string>
+    <string name="mb_fp_normal_start">Pornire normală</string>
+    <string name="mb_fp_safe_row_note">O dată, cu setări sigure: setările și salvările rămân așa cum sunt</string>
+    <string name="mb_fp_safe_keep">Păstrează setările sigure pentru acest joc</string>
+    <string name="mb_fp_safe_keep_note">Setările proprii de imagine și emulator ale jocului sunt resetate (se păstrează o copie)</string>
+    <string name="mb_fp_safe_keep_confirm">Resetați setările proprii de imagine și emulator ale acestui joc?</string>
+    <string name="mb_fp_safe_keep_done">Setările sigure sunt acum setările acestui joc</string>
+    <string name="mb_fp_reset">Resetează</string>
+    <string name="mb_fp_import_slots_full">Toate cele trei sloturi sunt ocupate: ștergeți mai întâi unul în Salvări (nimic nu a fost înlocuit)</string>
+</resources>

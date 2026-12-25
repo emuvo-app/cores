@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uz: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Birga: %1$d telefon (siz 1-oʻyinchisiz). Yana telefonlar: PIN %2$s</string>
+    <string name="mb_net_on_player">Birga (siz %1$d-oʻyinchisiz)</string>
+</resources>

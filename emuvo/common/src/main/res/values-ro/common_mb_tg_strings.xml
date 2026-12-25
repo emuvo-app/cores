@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Alege Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Porniți hotspotul și apăsați «Înapoi» — reveniți în joc</string>
+    <string name="mb_tg_help_title">Cum se joacă în doi</string>
+    <string name="mb_tg_h1">1. Un singur Wi-Fi pentru amândoi</string>
+    <string name="mb_tg_h1n">De obicei Wi-Fi-ul de acasă: amândoi conectați la el. Fără Wi-Fi — unul apasă «Hotspot», celălalt îl alege în «Alege Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Amândoi deschid jocul</string>
+    <string name="mb_tg_h2n">Același joc. În meniul lui — multiplayer (poate fi «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Unul — «Creează», celălalt — «Caută»</string>
+    <string name="mb_tg_h3n">În meniul jocului (poate fi «Server» / «Client», «Host» / «Join»). Prietenul apare în stânga în «Jucători».</string>
+    <string name="mb_tg_ok">Am înțeles</string>
+    <string name="mb_tg_you">tu</string>
+    <string name="mb_tg_friend">prieten</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Creează</string>
+    <string name="mb_tg_pic_find">Caută</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth prin Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc prin Wi-Fi</string>
+    <string name="mb_tg_same_file">Același fișier al jocului pe ambele telefoane.</string>
+    <string name="mb_tg_here">În rețea · același joc</string>
+    <string name="mb_tg_appear">Apar aici singuri</string>
+    <string name="mb_tg_s2">Celălalt deschide același joc</string>
+    <string name="mb_tg_s2n">Apare în stânga singur</string>
+    <string name="mb_tg_s2_done">%1$s e aici</string>
+    <string name="mb_tg_s3">În meniul jocului — multiplayer</string>
+    <string name="mb_tg_s3n_java">Unul — «Creează», celălalt — «Caută»</string>
+</resources>

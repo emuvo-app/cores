@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian (no): copied from the Bokmål (nb) pack, machine-prepared, for native review -->
+<resources>
+    <string name="mb_armsx2_no_engine">PS2-motoren ARMSX2 mangler i denne versjonen.</string>
+    <string name="mb_armsx2_game_missing">Spillfilen finnes ikke.</string>
+    <string name="mb_armsx2_boot_failed">Spillet kunne ikke starte: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Kunne ikke lagre</string>
+    <string name="mb_armsx2_state_loaded">Lastet inn</string>
+    <string name="mb_armsx2_no_state">Ingenting er lagret i denne plassen</string>
+    <string name="mb_armsx2_no_picture">Spillet viser ikke noe bilde: kjernen kunne ikke starte platen eller BIOS. Prøv en annen spillfil eller BIOS, eller Meny → Rapporter et problem.</string>
+</resources>

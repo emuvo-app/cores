@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Écran</string>
+    <string name="mb_sq_close">Fermer</string>
+    <string name="mb_sq_restart">S’applique après le redémarrage du jeu</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">Faire pivoter l\'image</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_psp_no_state">Zatím žádné rychlé uložení</string>
+    <string name="mb_psp_state_loaded">Načteno</string>
+    <string name="mb_psp_state_save_failed">Nelze uložit</string>
+    <string name="mb_psp_game_missing">Soubor hry nebyl nalezen</string>
+</resources>

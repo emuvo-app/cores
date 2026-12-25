@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Arahkan kamera ponsel lain ke sini</string>
+    <string name="mb_ph_nowifi">Tidak ada Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Sambungkan ke Wi-Fi atau nyalakan hotspot — kode QR muncul sendiri</string>
+    <string name="mb_ph_open_wifi">Buka Wi-Fi</string>
+    <string name="mb_ph_wifi">Wi-Fi yang sama</string>
+    <string name="mb_ph_wifi_n">Ada Wi-Fi · tidak perlu internet</string>
+    <string name="mb_ph_wifi_no">atau hotspot ponsel ini</string>
+    <string name="mb_ph_scan">Pindai kode QR</string>
+    <string name="mb_ph_scan_n">Halaman dengan tombol terbuka — tanpa aplikasi</string>
+    <string name="mb_ph_hold">Pegang ponsel mendatar</string>
+    <string name="mb_ph_hold_n">Tiap ponsel — tempat kosong berikutnya</string>
+</resources>

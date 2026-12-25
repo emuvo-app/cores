@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Lỗi đồ họa</string>
+    <string name="mb_dolphin_gfx_text">Trình giả lập mất đồng bộ giữa bộ xử lý và đồ họa. Trò chơi có thể bị treo. Thường tắt «Dual Core» cho trò chơi này sẽ giúp — chạy chậm hơn một chút nhưng không còn lỗi này.</string>
+    <string name="mb_dolphin_gfx_again">Trình giả lập lại mất đồng bộ đồ họa dù «Dual Core» đã tắt. Có vẻ trò chơi này chưa chạy tốt trên trình giả lập. Hãy báo cho chúng tôi — chúng tôi sẽ xem xét.</string>
+    <string name="mb_dolphin_gfx_continue">Vẫn tiếp tục</string>
+    <string name="mb_dolphin_gfx_fix">Tắt Dual Core và khởi động lại</string>
+    <string name="mb_dolphin_gfx_off">Đã tắt «Dual Core» cho trò chơi này</string>
+    <string name="mb_dolphin_gfx_off_note">Trò chơi đang khởi động lại. Dữ liệu lưu của trò chơi và các ô của bạn vẫn còn.</string>
+    <string name="mb_dolphin_gfx_done">Đã tắt «Dual Core» cho %1$s · bật lại trong «Cài đặt trò chơi»</string>
+</resources>

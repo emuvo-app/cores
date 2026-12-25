@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Натисніть на гравця, щоб вибрати його геймпад або телефон</string>
+    <string name="mb_pl2_pad_note">Bluetooth або USB</string>
+    <string name="mb_pl2_qr_s1">Підключіть другий телефон до того самого Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">або до точки доступу цього телефона — інтернет не потрібен</string>
+    <string name="mb_pl2_qr_s2">Відскануйте QR-код його камерою</string>
+    <string name="mb_pl2_qr_s3">Тримайте його горизонтально — він стане наступним гравцем</string>
+    <string name="mb_pl2_qr_browser">або відкрийте адресу в браузері</string>
+    <string name="mb_pl2_room">Вільно місць: %1$d з %2$d · вхід відкрито ще %3$d хв</string>
+    <string name="mb_pl2_wifi">Налаштування Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">PIN для другого телефона</string>
+    <string name="mb_pl2_h_other">На іншому телефоні</string>
+    <string name="mb_pl2_net_o1">Відкрийте цю саму гру</string>
+    <string name="mb_pl2_net_o2">⋮ → Гравці → Мережева гра → Приєднатися</string>
+    <string name="mb_pl2_net_o3">Виберіть цей телефон або введіть PIN</string>
+    <string name="mb_pl2_net_host_n">Ви — гравець 1</string>
+    <string name="mb_pl2_net_join_n">Ви — гравець 2</string>
+    <string name="mb_pl2_h_need">Що потрібно</string>
+    <string name="mb_pl2_need_wifi">Обидва телефони в одній мережі Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">або один із них роздає точку доступу</string>
+    <string name="mb_pl2_need_file">Однаковий файл гри на обох телефонах</string>
+    <string name="mb_pl2_need_roles">Один створює гру, другий приєднується</string>
+    <string name="mb_pl2_need_roles_n">Гра почнеться заново на обох телефонах</string>
+    <string name="mb_pl2_stream_o1">Відкрийте Emuvo → + → «Приєднатися до гри»</string>
+    <string name="mb_pl2_stream_o2">Виберіть цю гру й введіть PIN</string>
+    <string name="mb_pl2_pad_how">Як підключити</string>
+    <string name="mb_pl2_pad_s1">Утримуйте кнопку сполучення, доки не заблимає індикатор</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — кнопка на верхньому торці · інші — за інструкцією</string>
+    <string name="mb_pl2_pad_s2">Натисніть на нього в списку</string>
+    <string name="mb_pl2_pad_s3">Готово — геймпад стане наступним гравцем</string>
+    <string name="mb_pl2_pad_usb">USB-геймпад підключається автоматично</string>
+</resources>

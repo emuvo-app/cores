@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN tejto hry</string>
+    <string name="mb_sw_waiting">Čaká sa na pripojenie…</string>
+    <string name="mb_sw_watching">Sledujú · %1$d</string>
+    <string name="mb_sw_plays">Hráč %1$d · hrá</string>
+    <string name="mb_sw_watch">Sleduje</string>
+    <string name="mb_sw_watch_only">Obraz a zvuk · nehrá</string>
+    <string name="mb_sw_note_play">Každý sledujúci telefón hrá za ďalšieho voľného hráča.</string>
+    <string name="mb_sw_note_watch">Tu jeden hráč na konzolu: kto sleduje, nehrá. Ďalší hráč hrá cez prepojenie konzol.</string>
+    <string name="mb_sw_s3n">Obraz a zvuk sa budú prenášať do druhého telefónu</string>
+</resources>

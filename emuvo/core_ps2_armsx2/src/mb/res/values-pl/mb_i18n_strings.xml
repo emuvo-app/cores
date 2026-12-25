@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">W tej wersji brakuje silnika PS2 ARMSX2.</string>
+    <string name="mb_armsx2_game_missing">Nie można znaleźć pliku gry.</string>
+    <string name="mb_armsx2_boot_failed">Nie udało się uruchomić gry: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Nie udało się zapisać</string>
+    <string name="mb_armsx2_state_loaded">Wczytano</string>
+    <string name="mb_armsx2_no_state">W tym slocie nic nie zapisano</string>
+    <string name="mb_armsx2_no_picture">Gra nie wyświetla obrazu: rdzeń nie mógł uruchomić płyty lub BIOS. Spróbuj innego pliku gry lub BIOS albo Menu → Zgłoś problem.</string>
+</resources>

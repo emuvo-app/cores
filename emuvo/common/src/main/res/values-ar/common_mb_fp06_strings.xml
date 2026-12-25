@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">الاهتزاز</string>
+    <string name="mb_hap_master">الاهتزاز</string>
+    <string name="mb_hap_master_note">إيقاف: لا شيء يهتز — الأزرار والألعاب وأذرع التحكم</string>
+    <string name="mb_hap_buttons">الأزرار على الشاشة</string>
+    <string name="mb_hap_button_strength">قوة اهتزاز الأزرار</string>
+    <string name="mb_hap_light">خفيف</string>
+    <string name="mb_hap_medium">متوسط</string>
+    <string name="mb_hap_strong">قوي</string>
+    <string name="mb_hap_no_strength">لا يمكن لهذا الهاتف تغيير القوة</string>
+    <string name="mb_hap_rumble">قوة الاهتزاز في الألعاب</string>
+    <string name="mb_hap_rumble_note">محركات الهاتف وذراع التحكم، لكل جهاز يدعم الاهتزاز</string>
+    <string name="mb_hap_rumble_note_pad">محركات ذراع التحكم؛ محرك هذا الهاتف بقوة واحدة</string>
+</resources>

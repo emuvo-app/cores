@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Len toľko miest je otvorených pre ďalších hráčov</string>
+    <string name="mb_gp_auto_list">Automaticky, zo zoznamu hier (%1$d)</string>
+    <string name="mb_gp_line">Hráčov v tejto hre: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d hráč</item>
+        <item quantity="few">%d hráči</item>
+        <item quantity="many">%d hráča</item>
+        <item quantity="other">%d hráčov</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automaticky (%1$d)</string>
+    <string name="mb_gp_players_title">Hráčov v tejto hre</string>
+</resources>

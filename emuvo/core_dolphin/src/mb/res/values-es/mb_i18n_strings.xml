@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">No hay partida en esta ranura</string>
+    <string name="mb_dolphin_menu">Menú</string>
+    <string name="mb_dolphin_game_missing">No se encontró el archivo del juego</string>
+    <string name="mb_dolphin_alert_title">No se puede iniciar el juego</string>
+    <string name="mb_dolphin_bad_disc">Este archivo no es un disco de GameCube o Wii, o está dañado. Vuelve a copiar el juego desde tu propio disco.</string>
+    <string name="mb_dolphin_stereo_vulkan">Es posible que la estereoscopía no funcione con OpenGL en el chip gráfico de este teléfono. Se recomienda Vulkan (Motor de vídeo).</string>
+</resources>

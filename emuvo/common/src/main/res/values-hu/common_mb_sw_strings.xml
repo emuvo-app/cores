@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">A játék PIN-kódja</string>
+    <string name="mb_sw_waiting">Várakozás a kapcsolatra…</string>
+    <string name="mb_sw_watching">Nézik · %1$d</string>
+    <string name="mb_sw_plays">%1$d. játékos · játszik</string>
+    <string name="mb_sw_watch">Néz</string>
+    <string name="mb_sw_watch_only">Kép és hang · nem játszik</string>
+    <string name="mb_sw_note_play">Minden néző telefon a következő szabad játékos.</string>
+    <string name="mb_sw_note_watch">Itt konzolonként egy játékos: aki néz, nem játszik. Másik játékos a konzolok kapcsolatán át játszik.</string>
+    <string name="mb_sw_s3n">A kép és a hang a második telefonra kerül</string>
+</resources>

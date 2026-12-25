@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Pumili ng Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">I-on ang hotspot at pindutin ang «Bumalik» — babalik ka sa laro</string>
+    <string name="mb_tg_help_title">Paano maglaro nang dalawa</string>
+    <string name="mb_tg_h1">1. Iisang Wi-Fi para sa dalawa</string>
+    <string name="mb_tg_h1n">Karaniwan ang Wi-Fi sa bahay: parehong nakakonekta. Walang Wi-Fi — pipindutin ng isa ang «Hotspot», pipiliin ito ng isa sa «Pumili ng Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Parehong bubuksan ang laro</string>
+    <string name="mb_tg_h2n">Ang parehong laro. Sa menu nito — multiplayer (puwedeng «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Ang isa — «Gumawa», ang isa — «Hanapin»</string>
+    <string name="mb_tg_h3n">Sa sariling menu ng laro (puwedeng «Server» / «Client», «Host» / «Join»). Lalabas ang kaibigan sa kaliwa sa «Mga Manlalaro».</string>
+    <string name="mb_tg_ok">Sige</string>
+    <string name="mb_tg_you">ikaw</string>
+    <string name="mb_tg_friend">kaibigan</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Gumawa</string>
+    <string name="mb_tg_pic_find">Hanapin</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth sa Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc sa Wi-Fi</string>
+    <string name="mb_tg_same_file">Parehong file ng laro sa dalawang phone.</string>
+    <string name="mb_tg_here">Nasa network · parehong laro</string>
+    <string name="mb_tg_appear">Kusang lalabas dito</string>
+    <string name="mb_tg_s2">Bubuksan ng isa ang parehong laro</string>
+    <string name="mb_tg_s2n">Kusa siyang lalabas sa kaliwa</string>
+    <string name="mb_tg_s2_done">Nandito si %1$s</string>
+    <string name="mb_tg_s3">Sa sariling menu ng laro — multiplayer</string>
+    <string name="mb_tg_s3n_java">Ang isa — «Gumawa», ang isa — «Hanapin»</string>
+</resources>

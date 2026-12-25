@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian (no): copied from the Bokmål (nb) pack, machine-prepared, for native review -->
+<resources>
+    <string name="mb_sf_title">Skjermformat</string>
+    <string name="mb_sf_original">Original</string>
+    <string name="mb_sf_full">Fullskjerm</string>
+    <string name="mb_sf_original_note">Konsollens eller spillets egne proporsjoner, uten strekking eller beskjæring; svarte felt kan vises i kantene.</string>
+    <string name="mb_sf_16_9_note">Bildet i 16:9, sentrert; svarte felt på skjermer med annen form.</string>
+    <string name="mb_sf_full_note">Bildet fyller hele spillområdet; uten bred visning strekkes det.</string>
+    <string name="mb_wide">Bred visning</string>
+    <string name="mb_wide_note">Utvider synsfeltet uten å strekke bildet</string>
+    <string name="mb_wide_unsupported">Støttes ikke</string>
+    <string name="mb_wide_original">Ikke tilgjengelig med «Original»</string>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">L’emplacement %1$d est verrouillé</string>
+    <string name="mb_fp_locked_note">Cette sauvegarde est protégée contre l’écrasement. Choisissez un autre emplacement ou déverrouillez-le si vous voulez vraiment la remplacer.</string>
+    <string name="mb_fp_unlock_save">Déverrouiller et sauvegarder</string>
+    <string name="mb_fp_other_slot">Autre emplacement</string>
+    <string name="mb_fp_locked_short">Cet emplacement est verrouillé</string>
+    <string name="mb_fp_no_copy_title">Pas de copie de cet emplacement</string>
+    <string name="mb_fp_no_copy_space">Pas assez d’espace libre pour garder la sauvegarde actuelle pour l’annulation. Sauvegarder quand même ? La sauvegarde actuelle sera remplacée définitivement.</string>
+    <string name="mb_fp_no_copy_error">La sauvegarde actuelle n’a pas pu être copiée pour l’annulation. Sauvegarder quand même ? La sauvegarde actuelle sera remplacée définitivement.</string>
+    <string name="mb_fp_save_anyway">Sauvegarder quand même</string>
+    <string name="mb_fp_undo_save">Annuler la sauvegarde (emplacement %1$d)</string>
+    <string name="mb_fp_undo_save_done">Emplacement %1$d : la sauvegarde précédente est revenue</string>
+    <string name="mb_fp_undo_load">Annuler le chargement (revenir où vous étiez)</string>
+    <string name="mb_fp_undo_load_done">Le jeu est revenu au moment d’avant le chargement</string>
+    <string name="mb_fp_undo_failed">Impossible d’annuler</string>
+    <string name="mb_fp_other_engine">Cet emplacement a été sauvegardé par un autre émulateur (%1$s) : il ne peut pas être chargé ici</string>
+    <string name="mb_fp_loaded_no_undo">Chargé (sans retour possible : le point de restauration n’a pas pu être gardé)</string>
+    <string name="mb_fp_no_restore_point">L’annulation du chargement ne sera pas possible : le point de restauration n’a pas pu être gardé</string>
+    <string name="mb_fp_safe_on">Mode sans échec : les réglages de ce jeu ne sont pas utilisés cette fois</string>
+    <string name="mb_fp_slots_title">Sauvegardes dans les emplacements</string>
+    <string name="mb_fp_slot_resume">Point de reprise</string>
+    <string name="mb_fp_slots_none">Aucune sauvegarde dans les emplacements</string>
+    <string name="mb_fp_slots_java">Les jeux Java gardent leurs propres données (pas d’emplacements)</string>
+    <string name="mb_fp_act_rename">Renommer</string>
+    <string name="mb_fp_act_lock">Verrouiller</string>
+    <string name="mb_fp_act_unlock">Déverrouiller</string>
+    <string name="mb_fp_act_previous">Restaurer la version précédente</string>
+    <string name="mb_fp_act_delete">Supprimer (récupérable)</string>
+    <string name="mb_fp_trash_title">Sauvegardes supprimées</string>
+    <string name="mb_fp_trash_restore">Restaurer</string>
+    <string name="mb_fp_done">Terminé</string>
+    <string name="mb_fp_locked_cannot_delete">L’emplacement est verrouillé : déverrouillez-le d’abord</string>
+    <string name="mb_fp_restore_occupied">L’emplacement est de nouveau occupé : supprimez d’abord cette sauvegarde</string>
+    <string name="mb_fp_no_space">Pas assez d’espace libre : rien n’a été modifié</string>
+    <string name="mb_fp_failed">Impossible : rien n’a été modifié</string>
+    <string name="mb_fp_label_hint">Nom de la sauvegarde</string>
+    <string name="mb_fp_slot_locked_note">Verrouillée : peut être chargée et exportée, pas écrasée ni supprimée</string>
+    <string name="mb_fp_import_locked">Sauvegardes verrouillées non remplacées : %1$d</string>
+    <string name="mb_fp_delete_locked">Ce jeu a des sauvegardes verrouillées : elles sont conservées. Déverrouillez-les dans Sauvegardes pour les supprimer.</string>
+    <string name="mb_fp_safe_failed_title">Le jeu n’a pas démarré la dernière fois</string>
+    <string name="mb_fp_safe_failed_note">Il s’est fermé au démarrage. Vous pouvez le lancer une fois avec des réglages sûrs : vos réglages, sauvegardes, BIOS et le jeu ne changent pas.</string>
+    <string name="mb_fp_safe_failed_again">Le démarrage sûr a aussi échoué : la cause n’est sans doute pas dans les réglages. Signalez le problème pour qu’il soit vérifié.</string>
+    <string name="mb_fp_safe_start">Démarrage sûr</string>
+    <string name="mb_fp_normal_start">Démarrage normal</string>
+    <string name="mb_fp_safe_row_note">Une fois, avec des réglages sûrs : vos réglages et sauvegardes restent tels quels</string>
+    <string name="mb_fp_safe_keep">Garder les réglages sûrs pour ce jeu</string>
+    <string name="mb_fp_safe_keep_note">Les réglages d’image et d’émulateur propres à ce jeu sont réinitialisés (une copie est gardée)</string>
+    <string name="mb_fp_safe_keep_confirm">Réinitialiser les réglages d’image et d’émulateur propres à ce jeu ?</string>
+    <string name="mb_fp_safe_keep_done">Les réglages sûrs sont maintenant ceux de ce jeu</string>
+    <string name="mb_fp_reset">Réinitialiser</string>
+    <string name="mb_fp_import_slots_full">Les trois emplacements sont occupés : supprimez-en un dans Sauvegardes (rien n’a été remplacé)</string>
+</resources>

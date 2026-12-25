@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">اختيار</string>
+    <string name="mb_nav_back">رجوع</string>
+    <string name="mb_nav_tabs">علامات التبويب</string>
+</resources>

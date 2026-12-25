@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ja: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">一緒に: 端末%1$d台 (あなたはプレイヤー1)。追加の端末: PIN %2$s</string>
+    <string name="mb_net_on_player">一緒に (あなたはプレイヤー%1$d)</string>
+</resources>

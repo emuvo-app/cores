@@ -1,0 +1,9 @@
+component: ffmpegkit
+kind: maven
+upstream: https://github.com/nikita36078/ffmpeg-kit.git
+artifact: io.github.nikita36078:ffmpeg-kit:6.0.LTS
+tag/version: 6.0.LTS
+commit: 526cfb8df404a81ace3839bb0b346fd1ec707ec9
+licences (archive): LGPL-3.0 GPL-3.0
+note: prebuilt AAR (app/build.gradle), 9 shared libraries, dynamically linked, used by the closed app
+upstream tree: MISSING (prebuilt Maven artifact; source of exactly this version not in this repository)

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- package C+D completion (2026-12-07): Apple II firmware, ScummVM folders, Arcade screen. MASTER-04: machine-prepared, needs review by a native speaker -->
+<resources>
+    <string name="mb_arcade_no_engine">Bu yigʻmada Arcade oʻyin ekrani yoʻq.</string>
+    <string name="mb_arcade_no_picture">Oʻyin tasvir koʻrsatmayapti. Uning ROM toʻplami toʻliq emas yoki bu MAME uni qoʻllamasligi mumkin. Menyu → Muammo haqida xabar berish.</string>
+</resources>

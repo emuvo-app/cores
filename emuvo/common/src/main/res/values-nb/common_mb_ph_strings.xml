@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Rett kameraet på den andre telefonen hit</string>
+    <string name="mb_ph_nowifi">Ingen Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Koble til Wi-Fi eller slå på Wi-Fi-sonen — QR-koden vises av seg selv</string>
+    <string name="mb_ph_open_wifi">Åpne Wi-Fi</string>
+    <string name="mb_ph_wifi">Samme Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi er der · ikke behov for internett</string>
+    <string name="mb_ph_wifi_no">eller denne telefonens Wi-Fi-sone</string>
+    <string name="mb_ph_scan">Skann QR-koden</string>
+    <string name="mb_ph_scan_n">En side med knapper åpnes — ingen app trengs</string>
+    <string name="mb_ph_hold">Hold telefonen liggende</string>
+    <string name="mb_ph_hold_n">Hver telefon — neste ledige plass</string>
+</resources>

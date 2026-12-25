@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack it: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Chi gioca · %1$d</string>
+    <string name="mb_pw_you">Giocatore 1 · tu</string>
+    <string name="mb_pw_touch">Pulsanti a schermo</string>
+    <string name="mb_pw_src_stream">%1$s · trasmissione</string>
+    <string name="mb_pw_src_phone">%1$s · telefono come gamepad</string>
+    <string name="mb_pw_src_net">%1$s · gioco in rete</string>
+    <string name="mb_pw_src_via">Tramite %1$s</string>
+    <string name="mb_pw_phone_n">Telefono %1$d</string>
+    <string name="mb_pw_free">Posto libero</string>
+    <string name="mb_pw_free_n">Altri %1$d di %2$d</string>
+    <string name="mb_pw_over">Spettatori senza posto: %1$d</string>
+    <string name="mb_pw_over_n">Tutti i %1$d posti occupati</string>
+    <string name="mb_pw_ways">Giocare insieme</string>
+    <string name="mb_pw_pads_n">Connessi: %1$d</string>
+    <string name="mb_pw_watching">Spettatori: %1$d · ognuno il suo giocatore</string>
+    <string name="mb_pw_watching_some">Spettatori: %1$d · giocano: %2$d</string>
+    <string name="mb_pw_net_on">In corso · %1$d telefoni</string>
+    <!-- MASTER-04 pack it: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_src_pad">%1$s · gamepad</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">شاغر · انقر</string>
+    <string name="mb_pw_pick_hint">انقر مكانًا على اليسار لتختار من يلعبه</string>
+    <string name="mb_pw_slot_how">اللاعب %1$d · طريقة الاتصال</string>
+    <string name="mb_pw_slot_one">اللاعب ١ · بماذا يلعب</string>
+    <string name="mb_pw_touch_way">أزرار الشاشة</string>
+    <string name="mb_pw_touch_note">اللعب بشاشة هذا الهاتف</string>
+    <string name="mb_pw_pad_way">ذراع التحكم</string>
+    <string name="mb_pw_pad_note">اضغط زرًا في ذراع التحكم المطلوب</string>
+    <string name="mb_pw_phone_note">رمز QR لهذا المكان</string>
+    <string name="mb_pw_net_note">هاتف آخر عليه هذه اللعبة</string>
+    <string name="mb_pw_press_any">اضغط أي زر في ذراع التحكم</string>
+    <string name="mb_pw_will_be">ستصبح اللاعب %1$d</string>
+    <string name="mb_pw_new_pad">ذراع تحكم Bluetooth جديد</string>
+    <string name="mb_pw_new_pad_note">إن لم تكن متصلة بالهاتف بعد</string>
+    <string name="mb_pw_give_head">التنازل عن المكان</string>
+    <string name="mb_pw_give_row">يصبح اللاعب %1$d، و%2$s سينتظر</string>
+    <string name="mb_pw_free_place">إخلاء المكان</string>
+    <string name="mb_pw_free_note">من يلعب سينتظر</string>
+    <string name="mb_pw_src_chosen">الأماكن المختارة: %1$d · تلقائي — %2$d</string>
+    <string name="mb_pw_auto">تلقائي</string>
+    <string name="mb_pw_cancel">إلغاء</string>
+</resources>

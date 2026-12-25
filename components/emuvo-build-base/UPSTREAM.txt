@@ -1,0 +1,5 @@
+component: _build-base
+kind: base
+commit: UNDETERMINED
+licences (archive): MIT GPL-3.0
+note: the Gradle build, the open host (MIT, builds the modules without Emuvo's closed app), common (MIT) and the native build scripts

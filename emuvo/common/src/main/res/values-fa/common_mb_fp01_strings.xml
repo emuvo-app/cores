@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">جایگاه %1$d قفل است</string>
+    <string name="mb_fp_locked_note">این ذخیره در برابر بازنویسی محافظت می‌شود. جایگاه دیگری انتخاب کنید یا اگر واقعاً می‌خواهید آن را جایگزین کنید، قفل را باز کنید.</string>
+    <string name="mb_fp_unlock_save">باز کردن قفل و ذخیره</string>
+    <string name="mb_fp_other_slot">جایگاه دیگر</string>
+    <string name="mb_fp_locked_short">این جایگاه قفل است</string>
+    <string name="mb_fp_no_copy_title">از این جایگاه نسخه‌ای نیست</string>
+    <string name="mb_fp_no_copy_space">فضای کافی برای نگه داشتن ذخیرهٔ فعلی برای بازگردانی نیست. باز هم ذخیره شود؟ ذخیرهٔ فعلی برای همیشه جایگزین می‌شود.</string>
+    <string name="mb_fp_no_copy_error">ذخیرهٔ فعلی برای بازگردانی کپی نشد. باز هم ذخیره شود؟ ذخیرهٔ فعلی برای همیشه جایگزین می‌شود.</string>
+    <string name="mb_fp_save_anyway">باز هم ذخیره کن</string>
+    <string name="mb_fp_undo_save">لغو ذخیره (جایگاه %1$d)</string>
+    <string name="mb_fp_undo_save_done">جایگاه %1$d: ذخیرهٔ قبلی برگشت</string>
+    <string name="mb_fp_undo_load">لغو بارگذاری (بازگشت به جای قبلی)</string>
+    <string name="mb_fp_undo_load_done">بازی به لحظهٔ پیش از بارگذاری برگشت</string>
+    <string name="mb_fp_undo_failed">لغو ممکن نشد</string>
+    <string name="mb_fp_other_engine">این جایگاه با شبیه‌ساز دیگری (%1$s) ذخیره شده و اینجا بارگذاری نمی‌شود</string>
+    <string name="mb_fp_loaded_no_undo">بارگذاری شد (بدون بازگشت: نقطهٔ بازیابی نگه داشته نشد)</string>
+    <string name="mb_fp_no_restore_point">لغو بارگذاری ممکن نخواهد بود: نقطهٔ بازیابی نگه داشته نشد</string>
+    <string name="mb_fp_safe_on">حالت امن: این بار تنظیمات این بازی به کار نمی‌رود</string>
+    <string name="mb_fp_slots_title">ذخیره‌ها در جایگاه‌ها</string>
+    <string name="mb_fp_slot_resume">نقطهٔ ادامه</string>
+    <string name="mb_fp_slots_none">هنوز ذخیره‌ای در جایگاه‌ها نیست</string>
+    <string name="mb_fp_slots_java">بازی‌های Java داده‌های خود را نگه می‌دارند (بدون جایگاه)</string>
+    <string name="mb_fp_act_rename">تغییر نام</string>
+    <string name="mb_fp_act_lock">قفل کردن</string>
+    <string name="mb_fp_act_unlock">باز کردن قفل</string>
+    <string name="mb_fp_act_previous">بازگرداندن نسخهٔ قبلی</string>
+    <string name="mb_fp_act_delete">حذف (قابل بازیابی)</string>
+    <string name="mb_fp_trash_title">ذخیره‌های حذف‌شده</string>
+    <string name="mb_fp_trash_restore">بازیابی</string>
+    <string name="mb_fp_done">انجام شد</string>
+    <string name="mb_fp_locked_cannot_delete">جایگاه قفل است: اول قفل را باز کنید</string>
+    <string name="mb_fp_restore_occupied">جایگاه دوباره پر است: اول آن ذخیره را حذف کنید</string>
+    <string name="mb_fp_no_space">فضای کافی نیست: چیزی تغییر نکرد</string>
+    <string name="mb_fp_failed">ممکن نشد: چیزی تغییر نکرد</string>
+    <string name="mb_fp_label_hint">نام ذخیره</string>
+    <string name="mb_fp_slot_locked_note">قفل‌شده: بارگذاری و صدور ممکن است، بازنویسی یا حذف نه</string>
+    <string name="mb_fp_import_locked">ذخیره‌های قفل‌شده جایگزین نشدند: %1$d</string>
+    <string name="mb_fp_delete_locked">این بازی ذخیره‌های قفل‌شده دارد: نگه داشته شدند. برای حذف، در «ذخیره‌ها» قفلشان را باز کنید.</string>
+    <string name="mb_fp_safe_failed_title">بازی دفعهٔ قبل اجرا نشد</string>
+    <string name="mb_fp_safe_failed_note">هنگام شروع بسته شد. می‌توانید یک بار با تنظیمات امن اجرا کنید: تنظیمات، ذخیره‌ها، BIOS و بازی تغییر نمی‌کنند.</string>
+    <string name="mb_fp_safe_failed_again">اجرای امن هم ناموفق بود: احتمالاً علت در تنظیمات نیست. مشکل را گزارش دهید تا بررسی شود.</string>
+    <string name="mb_fp_safe_start">اجرای امن</string>
+    <string name="mb_fp_normal_start">اجرای عادی</string>
+    <string name="mb_fp_safe_row_note">یک بار، با تنظیمات امن: تنظیمات و ذخیره‌ها همان‌طور می‌مانند</string>
+    <string name="mb_fp_safe_keep">نگه داشتن تنظیمات امن برای این بازی</string>
+    <string name="mb_fp_safe_keep_note">تنظیمات تصویر و شبیه‌ساز خود این بازی بازنشانی می‌شود (یک نسخه نگه داشته می‌شود)</string>
+    <string name="mb_fp_safe_keep_confirm">تنظیمات تصویر و شبیه‌ساز خود این بازی بازنشانی شود؟</string>
+    <string name="mb_fp_safe_keep_done">اکنون تنظیمات امن برای این بازی به کار می‌رود</string>
+    <string name="mb_fp_reset">بازنشانی</string>
+    <string name="mb_fp_import_slots_full">هر سه جایگاه پر است: اول یکی را در «ذخیره‌ها» حذف کنید (چیزی جایگزین نشد)</string>
+</resources>

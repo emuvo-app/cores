@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Net soveel plekke is oop vir ander spelers</string>
+    <string name="mb_gp_auto_list">Outomaties, uit die speletjielys (%1$d)</string>
+    <string name="mb_gp_line">Spelers in hierdie speletjie: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d speler</item>
+        <item quantity="other">%d spelers</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Outomaties (%1$d)</string>
+    <string name="mb_gp_players_title">Spelers in hierdie speletjie</string>
+</resources>

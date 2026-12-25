@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">تسريع</string>
+    <string name="mb_speed_slow">إبطاء</string>
+    <string name="mb_speed_fast_value">سرعة التسريع</string>
+    <string name="mb_speed_slow_value">سرعة الإبطاء</string>
+    <string name="mb_speed_mode">وضع الضغط</string>
+    <string name="mb_speed_hold">ضغط مستمر</string>
+    <string name="mb_speed_toggle">تبديل</string>
+</resources>

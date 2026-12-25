@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">화면</string>
+    <string name="mb_sq_close">닫기</string>
+    <string name="mb_sq_restart">게임을 다시 시작하면 적용됩니다</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">화면 회전</string>
+</resources>

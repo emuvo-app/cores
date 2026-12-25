@@ -1,0 +1,8 @@
+component: clownmdemu
+kind: lock
+upstream: https://github.com/clownacy/clownmdemu-libretro.git
+commit: 004044c2cee2b3e3c7452145a40f7b5ea648d8c4
+cores.lock: https://github.com/clownacy/clownmdemu-libretro.git  004044c2cee2b3e3c7452145a40f7b5ea648d8c4  AGPL-3.0 (patched: colours after a state load, two Team Players, tools/cores/clownmdemu) [API 23: runs on Android 6]
+licences (archive): AGPL-3.0 GPL-3.0
+note: Mega Drive; Emuvo patches tools/cores/clownmdemu/*.py (lp64-state.py is not applied)
+upstream tree: MISSING (not in this repository; not downloaded)

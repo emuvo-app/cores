@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Ô này chưa có bản lưu</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">Không tìm thấy tệp game</string>
+    <string name="mb_dolphin_alert_title">Không thể khởi động game</string>
+    <string name="mb_dolphin_bad_disc">Tệp này không phải đĩa GameCube hoặc Wii, hoặc đã bị hỏng. Hãy sao chép lại game từ đĩa của chính bạn.</string>
+    <string name="mb_dolphin_stereo_vulkan">Lập thể có thể không hoạt động với OpenGL trên chip đồ họa của điện thoại này. Nên dùng Vulkan (Trình xử lý video).</string>
+</resources>

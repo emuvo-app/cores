@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Tko igra · %1$d</string>
+    <string name="mb_pw_you">Igrač 1 · vi</string>
+    <string name="mb_pw_touch">Tipke na zaslonu</string>
+    <string name="mb_pw_src_pad">%1$s · kontroler</string>
+    <string name="mb_pw_src_stream">%1$s · prijenos</string>
+    <string name="mb_pw_src_phone">%1$s · telefon kao kontroler</string>
+    <string name="mb_pw_src_net">%1$s · mrežna igra</string>
+    <string name="mb_pw_src_via">Preko %1$s</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Slobodno mjesto</string>
+    <string name="mb_pw_free_n">Još %1$d od %2$d</string>
+    <string name="mb_pw_over">Gledaju bez mjesta: %1$d</string>
+    <string name="mb_pw_over_n">Sva mjesta zauzeta: %1$d</string>
+    <string name="mb_pw_ways">Igrajte zajedno</string>
+    <string name="mb_pw_pads_n">Povezano: %1$d</string>
+    <string name="mb_pw_watching">Gledaju: %1$d · svatko ima svog igrača</string>
+    <string name="mb_pw_watching_some">Gledaju: %1$d · igraju: %2$d</string>
+    <string name="mb_pw_net_on">U tijeku · telefona: %1$d</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_psp_no_state">এখনও কোনো কুইক সেভ নেই</string>
+    <string name="mb_psp_state_loaded">লোড হয়েছে</string>
+    <string name="mb_psp_state_save_failed">সংরক্ষণ করা যায়নি</string>
+    <string name="mb_psp_game_missing">গেম ফাইল পাওয়া যায়নি</string>
+</resources>

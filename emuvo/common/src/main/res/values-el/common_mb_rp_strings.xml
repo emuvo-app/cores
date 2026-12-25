@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack el: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Παίκτες σε αυτό το παιχνίδι: %1$d</string>
+    <string name="mb_rp_tap_on">Το %1$s ενεργοποιείται μόνο του</string>
+    <string name="mb_rp_tap_off">%1$s δεν χρειάζεται</string>
+    <string name="mb_rp_tap_two">δύο × %1$s</string>
+    <string name="mb_rp_auto">Αυτόματα, βάσει της λίστας παιχνιδιών</string>
+    <string name="mb_rp_phone_note">Σελίδα στον περιηγητή, με κωδικό QR</string>
+    <string name="mb_rp_stream_note">Εικόνα και ήχος σε άλλα τηλέφωνα</string>
+    <string name="mb_rp_watching">Παρακολουθούν: %1$d · ο καθένας με δικό του παίκτη, με ήχο</string>
+    <string name="mb_rp_stream_only">Παρακολουθούν: %1$d · μόνο εικόνα και ήχος</string>
+    <string name="mb_rp_net_on">Σε εξέλιξη · %1$d τηλέφωνα · απευθείας</string>
+    <string name="mb_rp_net_off">Έως %1$d τηλέφωνα · ένα PIN για όλους</string>
+    <string name="mb_rp_more">%1$s · ακόμη ένας παίκτης εκεί</string>
+    <string name="mb_rp_link_gba">Καλώδιο Link</string>
+    <string name="mb_rp_link_nds">Ασύρματο DS</string>
+    <string name="mb_rp_link_on">Σε εξέλιξη · κονσόλες συνδεδεμένες</string>
+    <string name="mb_rp_link_off">Έως %1$d τηλέφωνα σε ένα Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: ένας παίκτης ανά κονσόλα</string>
+</resources>

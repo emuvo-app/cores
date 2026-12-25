@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">このビルドにはPS2エンジン「ARMSX2」が含まれていません。</string>
+    <string name="mb_armsx2_game_missing">ゲームファイルが見つかりません。</string>
+    <string name="mb_armsx2_boot_failed">ゲームを起動できませんでした: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">セーブできませんでした</string>
+    <string name="mb_armsx2_state_loaded">ロードしました</string>
+    <string name="mb_armsx2_no_state">このスロットには何もセーブされていません</string>
+    <string name="mb_armsx2_no_picture">ゲームの映像が表示されません: コアがディスクまたはBIOSを起動できませんでした。別のゲームファイルやBIOSを試すか、メニュー → 問題を報告 を使ってください。</string>
+</resources>

@@ -1,0 +1,52 @@
+pluginManagement {
+    repositories {
+        mavenLocal()
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+    }
+}
+
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '0.10.0'
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        mavenLocal()
+        google()
+        mavenCentral()
+        maven { url "https://jitpack.io" }
+    }
+}
+rootProject.name = "Emuvo"
+// Two builds of the same game modules (docs/licences.md): Emuvo (base :app) or the open host
+// (base :open-host, MIT; -PmbHost=open, and the default when there is no app/: the open export)
+def openHost = startParameter.projectProperties.mbHost == 'open' || !file('app').exists()
+if (openHost) {
+    include ':open-host'
+} else {
+    include ':app', ':dexlib'
+}
+// Release 1.0 (owner, 2026-12-07/08): one source tree, two editions (editions.json). The edition's
+// feature modules only: a module of another edition is not in the build at all (not just hidden)
+def mbEdition = startParameter.projectProperties.mbEdition ?: System.getenv('ORG_GRADLE_PROJECT_mbEdition') ?:
+        (settings.hasProperty('mbEdition') ? settings.getProperty('mbEdition') : 'dev')
+def mbEditions = new groovy.json.JsonSlurper().parse(file('editions.json'))
+if (!mbEditions[mbEdition]) throw new GradleException("unknown edition '$mbEdition' (editions.json)")
+gradle.ext.mbEdition = mbEdition
+include ':common'
+mbEditions[mbEdition].modules.each { m ->
+    if (openHost && !file(m).exists()) return // the published source has no core_ps2 (Emuvo's closed screens around Play!)
+    // PACKAGE C+D: the compact MAME (Arcade) in its own process ":arcade" (MAME as a whole is GPL-2.0);
+    // -PmbArcade=false leaves it out of the development edition too
+    if (m == 'core_arcade' && (startParameter.projectProperties.mbArcade == 'false' || System.getenv('ORG_GRADLE_PROJECT_mbArcade') == 'false')) return
+    include ":$m"
+}
+// PC (Windows) games prototype (docs/pc-emulator-research.md): only with -PmbPcPrototype=true
+// (or ORG_GRADLE_PROJECT_mbPcPrototype=true); normal and release builds do not contain it
+if (startParameter.projectProperties.mbPcPrototype == 'true' || System.getenv('ORG_GRADLE_PROJECT_mbPcPrototype') == 'true') {
+    include ':core_pc'
+    include ':pc_data'
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">%1$d-уяча кулпуланган</string>
+    <string name="mb_fp_locked_note">Бул сактоо үстүнөн жазуудан корголгон. Башка уячаны тандаңыз же чын эле алмаштыргыңыз келсе, кулпусун ачыңыз.</string>
+    <string name="mb_fp_unlock_save">Кулпусун ачып сактоо</string>
+    <string name="mb_fp_other_slot">Башка уяча</string>
+    <string name="mb_fp_locked_short">Уяча кулпуланган</string>
+    <string name="mb_fp_no_copy_title">Уячанын камдык көчүрмөсү жок</string>
+    <string name="mb_fp_no_copy_space">Жокко чыгаруу үчүн учурдагы сактоону калтырууга бош орун жетишсиз. Баары бир сакталсынбы? Учурдагы сактоо биротоло алмашат.</string>
+    <string name="mb_fp_no_copy_error">Жокко чыгаруу үчүн учурдагы сактоону көчүрүү мүмкүн болгон жок. Баары бир сакталсынбы? Учурдагы сактоо биротоло алмашат.</string>
+    <string name="mb_fp_save_anyway">Баары бир сактоо</string>
+    <string name="mb_fp_undo_save">Сактоону жокко чыгаруу (%1$d-уяча)</string>
+    <string name="mb_fp_undo_save_done">%1$d-уяча: мурунку сактоо кайтты</string>
+    <string name="mb_fp_undo_load">Жүктөөнү жокко чыгаруу (мурунку жерге кайтуу)</string>
+    <string name="mb_fp_undo_load_done">Оюн жүктөөгө чейинки учурга кайтты</string>
+    <string name="mb_fp_undo_failed">Жокко чыгаруу мүмкүн болгон жок</string>
+    <string name="mb_fp_other_engine">Бул уяча башка эмулятор (%1$s) менен сакталган: аны бул жерде жүктөөгө болбойт</string>
+    <string name="mb_fp_loaded_no_undo">Жүктөлдү (кайтуу жок: калыбына келтирүү чекитин сактоо мүмкүн болгон жок)</string>
+    <string name="mb_fp_no_restore_point">Жүктөөнү жокко чыгаруу мүмкүн болбойт: калыбына келтирүү чекитин сактоо мүмкүн болгон жок</string>
+    <string name="mb_fp_safe_on">Коопсуз режим: бул жолу оюндун жөндөөлөрү колдонулбайт</string>
+    <string name="mb_fp_slots_title">Уячалардагы сактоолор</string>
+    <string name="mb_fp_slot_resume">Улантуу чекити</string>
+    <string name="mb_fp_slots_none">Уячаларда азырынча сактоо жок</string>
+    <string name="mb_fp_slots_java">Java оюндары маалыматтарын өздөрү сактайт (уячасыз)</string>
+    <string name="mb_fp_act_rename">Атын өзгөртүү</string>
+    <string name="mb_fp_act_lock">Кулпулоо</string>
+    <string name="mb_fp_act_unlock">Кулпусун ачуу</string>
+    <string name="mb_fp_act_previous">Мурунку версияны калыбына келтирүү</string>
+    <string name="mb_fp_act_delete">Өчүрүү (калыбына келтирсе болот)</string>
+    <string name="mb_fp_trash_title">Өчүрүлгөн сактоолор</string>
+    <string name="mb_fp_trash_restore">Калыбына келтирүү</string>
+    <string name="mb_fp_done">Даяр</string>
+    <string name="mb_fp_locked_cannot_delete">Уяча кулпуланган: адегенде кулпусун ачыңыз</string>
+    <string name="mb_fp_restore_occupied">Уяча кайра бош эмес: адегенде ал сактоону өчүрүңүз</string>
+    <string name="mb_fp_no_space">Бош орун жетишсиз: эч нерсе өзгөргөн жок</string>
+    <string name="mb_fp_failed">Болгон жок: эч нерсе өзгөргөн жок</string>
+    <string name="mb_fp_label_hint">Сактоонун аты</string>
+    <string name="mb_fp_slot_locked_note">Кулпуланган: жүктөөгө жана экспорттоого болот, үстүнөн жазууга жана өчүрүүгө болбойт</string>
+    <string name="mb_fp_import_locked">Кулпуланган сактоолор алмаштырылган жок: %1$d</string>
+    <string name="mb_fp_delete_locked">Оюндун кулпуланган сактоолору бар: алар калтырылды. Өчүрүү үчүн Сактоолор бөлүмүндө кулпусун ачыңыз.</string>
+    <string name="mb_fp_safe_failed_title">Оюн өткөн жолу башталган жок</string>
+    <string name="mb_fp_safe_failed_note">Ал башталып жатканда жабылды. Аны бир жолу коопсуз жөндөөлөр менен баштасаңыз болот: жөндөөлөрүңүз, сактоолор, BIOS жана оюн өзгөрбөйт.</string>
+    <string name="mb_fp_safe_failed_again">Коопсуз баштоо да ишке ашкан жок: себеби жөндөөлөрдө эмес окшойт. Текшерилиши үчүн көйгөй тууралуу кабарлаңыз.</string>
+    <string name="mb_fp_safe_start">Коопсуз баштоо</string>
+    <string name="mb_fp_normal_start">Кадимки баштоо</string>
+    <string name="mb_fp_safe_row_note">Бир жолу, коопсуз жөндөөлөр менен: жөндөөлөрүңүз жана сактоолор ошол бойдон калат</string>
+    <string name="mb_fp_safe_keep">Бул оюн үчүн коопсуз жөндөөлөрдү калтыруу</string>
+    <string name="mb_fp_safe_keep_note">Оюндун өз сүрөт жана эмулятор жөндөөлөрү баштапкы абалга келет (көчүрмөсү сакталат)</string>
+    <string name="mb_fp_safe_keep_confirm">Оюндун өз сүрөт жана эмулятор жөндөөлөрү баштапкы абалга келсинби?</string>
+    <string name="mb_fp_safe_keep_done">Эми бул оюн коопсуз жөндөөлөрдү колдонот</string>
+    <string name="mb_fp_reset">Баштапкы абалга келтирүү</string>
+    <string name="mb_fp_import_slots_full">Үч уячанын баары бош эмес: адегенде Сактоолор бөлүмүндө бирөөнү өчүрүңүз (эч нерсе алмаштырылган жок)</string>
+</resources>

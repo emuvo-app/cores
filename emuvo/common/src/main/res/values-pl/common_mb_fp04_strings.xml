@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Motyw</string>
+    <string name="mb_skin_title">Motyw kontrolera · %1$s</string>
+    <string name="mb_skin_default">Domyślny (Emuvo)</string>
+    <string name="mb_skin_classic">Klasyczny</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Nowoczesny</string>
+    <string name="mb_skin_transparent">Przezroczysty</string>
+    <string name="mb_skin_for_portrait">Dla ekranu pionowego</string>
+    <string name="mb_skin_for_landscape">Dla ekranu poziomego</string>
+    <string name="mb_skin_this_game">Tylko dla tej gry</string>
+    <string name="mb_skin_both">Obie orientacje</string>
+    <string name="mb_skin_hide_pad">Ukryj kontroler ekranowy, gdy podłączony jest gamepad</string>
+    <string name="mb_skin_apply">Zastosuj</string>
+    <string name="mb_skin_reset">Standardowy</string>
+    <string name="mb_skin_applied">Motyw: %1$s</string>
+</resources>

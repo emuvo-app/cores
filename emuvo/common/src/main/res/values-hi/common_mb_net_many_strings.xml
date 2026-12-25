@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">साथ में: %1$d फ़ोन (आप खिलाड़ी 1 हैं)। और फ़ोन: PIN %2$s</string>
+    <string name="mb_net_on_player">साथ में (आप खिलाड़ी %1$d हैं)</string>
+</resources>

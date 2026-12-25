@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · pela conexão</string>
+    <string name="mb_rp_link_places">Vagas: %1$d · um jogador por celular</string>
+    <string name="mb_rp_link_peer_note">Joga no próprio celular</string>
+    <string name="mb_rp_link_one">Só outro celular pode jogar nesta vaga, pela conexão. A transmissão é só para assistir.</string>
+    <string name="mb_rp_link_next">Outro celular com este jogo será o próximo jogador</string>
+    <string name="mb_rp_watch_only">O celular só assiste — imagem e som, sem jogador</string>
+</resources>

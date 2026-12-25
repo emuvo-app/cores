@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Daha geriye gidilemez</string>
+    <string name="mb_tune_how">Nasıl çalışır</string>
+    <string name="mb_tune_inverse">Ters</string>
+    <string name="mb_tune_lr">⇄ Sol-sağ</string>
+    <string name="mb_tune_ud">⇅ Yukarı-aşağı</string>
+    <string name="mb_tune_left">Sol çubuk</string>
+    <string name="mb_tune_right">Sağ çubuk</string>
+    <string name="mb_tune_trigger_label">Tetik</string>
+    <string name="mb_tune_pressed">Basılı</string>
+    <string name="mb_tune_not_pressed">Basılı değil</string>
+    <string name="mb_pad_setup_standard">↺ Varsayılan</string>
+    <string name="mb_gpx_title">OYUN KOLU</string>
+    <string name="mb_gp_hint_off">Oyun kolunu açın, Bluetooth veya kabloyla bağlayın — Emuvo onu kendisi bulur</string>
+    <string name="mb_gp_hint_on">Bağlandı · %1$s tuşları zaten ayarlı</string>
+    <string name="mb_gp_setup_sub">Oyun kolundaki hangi tuş, hangi %1$s tuşu</string>
+    <string name="mb_gp_tune_off">Oyun kolu bağlıyken kullanılabilir</string>
+    <string name="mb_pe_hidden_keys">Gizli tuşlar</string>
+    <string name="mb_nav_sections">Bölümler</string>
+    <string name="mb_stream_pin_busy">Oyunun olduğu telefonda çok fazla yanlış PIN. %1$d sn sonra yeniden deneyin.</string>
+    <string name="mb_save_no_space_progress">Yeterli alan yok: oyundaki ilerleme kaydedilmedi. Cihazda yer açın.</string>
+    <string name="mb_stream_pin_locked">Oyunun olduğu telefonda çok fazla yanlış PIN. Yeniden deneme: %1$s sonra</string>
+    <string name="mb_stream_q_res">Çözünürlük</string>
+    <string name="mb_stream_q_done">Bitti</string>
+    <string name="mb_stream_q_fast_note">daha az gecikme</string>
+    <string name="mb_stream_q_high_note">daha iyi görüntü</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/sn · gecikme ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Zayıf ağ: şimdilik %1$s</string>
+    <string name="mb_stream_weak30">Zayıf ağ: şimdilik %1$s · 30 fps</string>
+    <string name="mb_stream_split">Oyun ekranı nasıl bölüyor</string>
+    <string name="mb_stream_show">Göster</string>
+    <string name="mb_stream_fill">Doldur</string>
+    <string name="mb_stream_fit">Sığdır</string>
+    <string name="mb_stream_part_n">Bölüm %1$d</string>
+    <string name="mb_stream_split_found">Oyun ekranı böyle bölüyor gibi — kontrol edin</string>
+    <string name="mb_ss_on_tv">TV’de oyun</string>
+    <string name="mb_ss_title">İkinci ekran (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Oyun TV’de tam ekran</string>
+    <string name="mb_ss_full_note">Oyun siyah şeritler olmadan TV’de, telefon ise oyun kolu.</string>
+    <string name="mb_ss_mirror">Telefon ekranını yansıt</string>
+    <string name="mb_ss_mirror_note">Eskisi gibi: TV, telefonda ne varsa onu gösterir.</string>
+    <string name="mb_ss_ask">Bağlanınca sor</string>
+    <string name="mb_ss_connected">TV bağlandı</string>
+    <string name="mb_ss_play_full">Tam ekran oyna</string>
+    <string name="mb_ss_no">Hayır</string>
+    <string name="mb_eng_missing">%1$s: bu sürümde oyun ekranı yok.</string>
+    <string name="mb_eng_no_picture">Oyun görüntü göstermiyor. Menü → Sorun bildir.</string>
+    <string name="mb_eng_no_states">Bu emülatör oyunun durumunu kaydedemez: oyunun içinde kaydedin.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_dolphin_no_state">В этом слоте нет сохранения</string>
+    <string name="mb_dolphin_menu">Меню</string>
+    <string name="mb_dolphin_game_missing">Файл игры не найден</string>
+    <string name="mb_dolphin_alert_title">Не удалось запустить игру</string>
+    <string name="mb_dolphin_bad_disc">Файл не является поддерживаемым образом диска GameCube или Wii либо повреждён. Создайте новую копию своего игрового диска.</string>
+    <string name="mb_dolphin_stereo_vulkan">Стереоскопия может не работать с OpenGL на графическом чипе этого телефона. Рекомендуется Vulkan (Видеобэкенд).</string>
+</resources>

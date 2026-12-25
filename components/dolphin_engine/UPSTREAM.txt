@@ -1,0 +1,8 @@
+component: dolphin_engine
+kind: lock
+upstream: https://github.com/dolphin-emu/dolphin.git
+commit: f84df02055ab9610feec48e65648cac5a3c098fa
+cores.lock: https://github.com/dolphin-emu/dolphin.git             f84df02055ab9610feec48e65648cac5a3c098fa  GPL-2.0-or-later (release 2609: Android engine + dolphin-mb.patch, build 9: player 2, netplay game file, surface change kept during boot)
+licences (archive): GPL-2.0
+note: GameCube/Wii engine libdolphinmain.so (+ hook libs) + Kotlin/res/Data/Sys; dolphin-mb.patch, trim-ui.py, replaced ui/ files
+upstream tree: MISSING (not in this repository; not downloaded)

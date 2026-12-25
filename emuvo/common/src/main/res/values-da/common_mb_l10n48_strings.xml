@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Du kan ikke gå længere tilbage</string>
+    <string name="mb_tune_how">Sådan virker det</string>
+    <string name="mb_tune_inverse">Omvendt</string>
+    <string name="mb_tune_lr">⇄ Venstre-højre</string>
+    <string name="mb_tune_ud">⇅ Op-ned</string>
+    <string name="mb_tune_left">Venstre stick</string>
+    <string name="mb_tune_right">Højre stick</string>
+    <string name="mb_tune_trigger_label">Aftrækker</string>
+    <string name="mb_tune_pressed">Trykket ned</string>
+    <string name="mb_tune_not_pressed">Ikke trykket ned</string>
+    <string name="mb_pad_setup_standard">↺ Standard</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Tænd gamepaden, og forbind den via Bluetooth eller kabel — Emuvo finder den selv</string>
+    <string name="mb_gp_hint_on">Forbundet · knapperne til %1$s er allerede sat</string>
+    <string name="mb_gp_setup_sub">Hvilken knap på gamepaden er hvilken %1$s-knap</string>
+    <string name="mb_gp_tune_off">Tilgængeligt, når en gamepad er forbundet</string>
+    <string name="mb_pe_hidden_keys">Skjulte knapper</string>
+    <string name="mb_nav_sections">Afsnit</string>
+    <string name="mb_stream_pin_busy">For mange forkerte PIN-koder på spiltelefonen. Prøv igen om %1$d s.</string>
+    <string name="mb_save_no_space_progress">Ikke nok plads: spillets fremskridt blev ikke gemt. Frigør plads på enheden.</string>
+    <string name="mb_stream_pin_locked">For mange forkerte PIN-koder på spiltelefonen. Prøv igen om %1$s</string>
+    <string name="mb_stream_q_res">Opløsning</string>
+    <string name="mb_stream_q_done">Færdig</string>
+    <string name="mb_stream_q_fast_note">mindre forsinkelse</string>
+    <string name="mb_stream_q_high_note">bedre billede</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · forsinkelse ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Svagt netværk: %1$s indtil videre</string>
+    <string name="mb_stream_weak30">Svagt netværk: %1$s · 30 fps indtil videre</string>
+    <string name="mb_stream_split">Sådan deler spillet skærmen</string>
+    <string name="mb_stream_show">Vis</string>
+    <string name="mb_stream_fill">Udfyld</string>
+    <string name="mb_stream_fit">Tilpas</string>
+    <string name="mb_stream_part_n">Del %1$d</string>
+    <string name="mb_stream_split_found">Det ser ud til, at spillet deler skærmen sådan — kontrollér det</string>
+    <string name="mb_ss_on_tv">Spil på tv’et</string>
+    <string name="mb_ss_title">Anden skærm (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Spil i fuld skærm på tv’et</string>
+    <string name="mb_ss_full_note">Spillet er på tv’et uden sorte bjælker, og telefonen er gamepad.</string>
+    <string name="mb_ss_mirror">Spejl telefonens skærm</string>
+    <string name="mb_ss_mirror_note">Som før: tv’et viser det samme som telefonen.</string>
+    <string name="mb_ss_ask">Spørg ved forbindelse</string>
+    <string name="mb_ss_connected">Tv forbundet</string>
+    <string name="mb_ss_play_full">Spil i fuld skærm</string>
+    <string name="mb_ss_no">Nej</string>
+    <string name="mb_eng_missing">%1$s: spilskærmen mangler i denne version.</string>
+    <string name="mb_eng_no_picture">Spillet viser intet billede. Menu → Rapportér et problem.</string>
+    <string name="mb_eng_no_states">Denne emulator kan ikke gemme spillets tilstand: gem i selve spillet.</string>
+</resources>

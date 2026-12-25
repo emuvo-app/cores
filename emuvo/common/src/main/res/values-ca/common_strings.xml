@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="pref_orientation_land">Horitzontal</string>
+    <string name="pref_orientation_port">Vertical</string>
+    <string name="pref_orientation_auto">Automàtica</string>
+</resources>

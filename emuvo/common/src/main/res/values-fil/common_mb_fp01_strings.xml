@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Naka-lock ang slot %1$d</string>
+    <string name="mb_fp_locked_note">Protektado ang save na ito laban sa pag-overwrite. Pumili ng ibang slot o i-unlock ito kung talagang gusto mo itong palitan.</string>
+    <string name="mb_fp_unlock_save">I-unlock at i-save</string>
+    <string name="mb_fp_other_slot">Ibang slot</string>
+    <string name="mb_fp_locked_short">Naka-lock ang slot na ito</string>
+    <string name="mb_fp_no_copy_title">Walang kopya ng slot na ito</string>
+    <string name="mb_fp_no_copy_space">Kulang ang libreng espasyo para itago ang kasalukuyang save para sa pag-undo. I-save pa rin? Papalitan nang tuluyan ang kasalukuyang save.</string>
+    <string name="mb_fp_no_copy_error">Hindi makopya ang kasalukuyang save para sa pag-undo. I-save pa rin? Papalitan nang tuluyan ang kasalukuyang save.</string>
+    <string name="mb_fp_save_anyway">I-save pa rin</string>
+    <string name="mb_fp_undo_save">I-undo ang pag-save (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: bumalik ang dating save</string>
+    <string name="mb_fp_undo_load">I-undo ang pag-load (bumalik kung nasaan ka)</string>
+    <string name="mb_fp_undo_load_done">Bumalik ang laro sa sandali bago ang pag-load</string>
+    <string name="mb_fp_undo_failed">Hindi ma-undo</string>
+    <string name="mb_fp_other_engine">Na-save ang slot na ito ng ibang emulator (%1$s): hindi ito mai-load dito</string>
+    <string name="mb_fp_loaded_no_undo">Na-load (walang balikan: hindi naitago ang restore point)</string>
+    <string name="mb_fp_no_restore_point">Hindi mai-undo ang pag-load: hindi naitago ang restore point</string>
+    <string name="mb_fp_safe_on">Safe mode: hindi ginagamit ngayon ang mga setting ng larong ito</string>
+    <string name="mb_fp_slots_title">Mga save sa slot</string>
+    <string name="mb_fp_slot_resume">Puntong ituloy</string>
+    <string name="mb_fp_slots_none">Wala pang save sa mga slot</string>
+    <string name="mb_fp_slots_java">Ang mga larong Java ay nagtatago ng sariling data (walang slot)</string>
+    <string name="mb_fp_act_rename">Palitan ang pangalan</string>
+    <string name="mb_fp_act_lock">I-lock</string>
+    <string name="mb_fp_act_unlock">I-unlock</string>
+    <string name="mb_fp_act_previous">Ibalik ang naunang bersyon</string>
+    <string name="mb_fp_act_delete">Burahin (maibabalik)</string>
+    <string name="mb_fp_trash_title">Mga binurang save</string>
+    <string name="mb_fp_trash_restore">Ibalik</string>
+    <string name="mb_fp_done">Tapos</string>
+    <string name="mb_fp_locked_cannot_delete">Naka-lock ang slot: i-unlock muna</string>
+    <string name="mb_fp_restore_occupied">May laman ulit ang slot: burahin muna ang save na iyon</string>
+    <string name="mb_fp_no_space">Kulang ang libreng espasyo: walang binago</string>
+    <string name="mb_fp_failed">Hindi nagawa: walang binago</string>
+    <string name="mb_fp_label_hint">Pangalan ng save</string>
+    <string name="mb_fp_slot_locked_note">Naka-lock: puwedeng i-load at i-export, hindi ma-overwrite o mabura</string>
+    <string name="mb_fp_import_locked">Hindi pinalitan ang mga naka-lock na save: %1$d</string>
+    <string name="mb_fp_delete_locked">May naka-lock na save ang larong ito: itinago ang mga ito. I-unlock sa Mga save para mabura.</string>
+    <string name="mb_fp_safe_failed_title">Hindi nagsimula ang laro noong nakaraan</string>
+    <string name="mb_fp_safe_failed_note">Nagsara ito habang nagsisimula. Masisimulan mo ito nang isang beses gamit ang ligtas na setting: hindi magbabago ang iyong setting, save, BIOS at laro.</string>
+    <string name="mb_fp_safe_failed_again">Pumalya rin ang ligtas na pagsisimula: malamang wala sa setting ang dahilan. I-report ang problema para masuri.</string>
+    <string name="mb_fp_safe_start">Ligtas na pagsisimula</string>
+    <string name="mb_fp_normal_start">Karaniwang pagsisimula</string>
+    <string name="mb_fp_safe_row_note">Isang beses, gamit ang ligtas na setting: mananatili ang iyong setting at mga save</string>
+    <string name="mb_fp_safe_keep">Panatilihin ang ligtas na setting para sa larong ito</string>
+    <string name="mb_fp_safe_keep_note">Ire-reset ang sariling setting ng larawan at emulator ng larong ito (may itatagong kopya)</string>
+    <string name="mb_fp_safe_keep_confirm">I-reset ang sariling setting ng larawan at emulator ng larong ito?</string>
+    <string name="mb_fp_safe_keep_done">Ligtas na setting na ang gamit ng larong ito</string>
+    <string name="mb_fp_reset">I-reset</string>
+    <string name="mb_fp_import_slots_full">May laman ang tatlong slot: burahin muna ang isa sa Mga save (walang pinalitan)</string>
+</resources>

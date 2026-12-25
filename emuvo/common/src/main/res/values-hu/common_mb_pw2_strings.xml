@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Ki játszik · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">Helyre várnak · %1$d</string>
+    <string name="mb_pw_waits">Vár · helyek a játékban: %1$d</string>
+    <string name="mb_pw_src_list">Helyek a játékban: %1$d — a játéklista szerint</string>
+    <string name="mb_pw_src_most">Helyek a játékban: %1$d — nincs a listán, a konzol maximuma</string>
+    <string name="mb_pw_give">%1$d. játékos · %2$s — hely átadása</string>
+    <string name="mb_pw_becomes">%1$d. játékos lesz</string>
+    <string name="mb_pw_take">%1$s — hely elfoglalása</string>
+    <string name="mb_pw_instead">A(z) %1$d. játékos helyett</string>
+    <string name="mb_pw_will_wait">%1$s várni fog</string>
+</resources>

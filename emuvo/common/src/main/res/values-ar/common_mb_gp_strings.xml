@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ar: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">هذا هو عدد الأماكن المفتوحة للاعبين الآخرين فقط</string>
+    <string name="mb_gp_auto_list">تلقائي، من قائمة الألعاب (%1$d)</string>
+    <string name="mb_gp_line">اللاعبون في هذه اللعبة: %1$d</string>
+    <!-- MASTER-04 pack ar: machine-prepared, needs review by a native speaker -->
+    <plurals name="mb_gp_n">
+        <item quantity="zero">%d لاعب</item>
+        <item quantity="one">%d لاعب</item>
+        <item quantity="two">لاعبان</item>
+        <item quantity="few">%d لاعبين</item>
+        <item quantity="many">%d لاعبًا</item>
+        <item quantity="other">%d لاعب</item>
+    </plurals>
+    <string name="mb_gp_players_auto">تلقائي (%1$d)</string>
+    <string name="mb_gp_players_title">اللاعبون في هذه اللعبة</string>
+</resources>

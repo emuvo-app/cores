@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Выбрать</string>
+    <string name="mb_nav_back">Назад</string>
+    <string name="mb_nav_tabs">Вкладки</string>
+    <string name="mb_nav_sections">Разделы</string>
+</resources>

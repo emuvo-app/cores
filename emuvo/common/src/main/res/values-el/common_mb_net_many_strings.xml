@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack el: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Μαζί: %1$d τηλέφωνα (είστε ο παίκτης 1). Κι άλλα τηλέφωνα: PIN %2$s</string>
+    <string name="mb_net_on_player">Μαζί (είστε ο παίκτης %1$d)</string>
+</resources>

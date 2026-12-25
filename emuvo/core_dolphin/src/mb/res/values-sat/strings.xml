@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_dolphin_no_state">ᱱᱚᱶᱟ ᱥᱞᱚᱴ ᱨᱮ ᱥᱟᱸᱪᱟᱣ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+    <string name="mb_dolphin_menu">ᱢᱮᱱᱩ</string>
+    <string name="mb_dolphin_game_missing">ᱜᱮᱢ ᱨᱮᱫ ᱵᱟᱝ ᱧᱟᱢ ᱞᱮᱱᱟ</string>
+    <string name="mb_dolphin_alert_title">ᱜᱮᱢ ᱵᱟᱝ ᱮᱦᱚᱵ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ</string>
+    <string name="mb_dolphin_bad_disc">ᱱᱚᱶᱟ ᱨᱮᱫ GameCube ᱟᱨᱵᱟᱝ Wii ᱰᱤᱥᱠ ᱫᱚ ᱵᱟᱝ, ᱟᱨᱵᱟᱝ ᱠᱷᱟᱨᱟᱯ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱟᱢᱟᱜ ᱰᱤᱥᱠ ᱠᱷᱚᱱ ᱜᱮᱢ ᱫᱚᱦᱲᱟ ᱱᱚᱠᱚᱞ ᱢᱮ ᱾</string>
+    <string name="mb_dolphin_stereo_vulkan">ᱱᱚᱶᱟ ᱯᱷᱚᱱ ᱨᱤᱱ ᱜᱽᱨᱟᱯᱷᱤᱠᱥ ᱪᱤᱯ ᱨᱮ OpenGL ᱥᱟᱶ ᱥᱴᱮᱨᱤᱭᱚᱥᱠᱚᱯᱤ ᱵᱟᱝ ᱠᱟᱹᱢᱤ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ Vulkan ᱵᱮᱵᱷᱟᱨ ᱞᱟᱹᱜᱤᱫ ᱩᱫᱩᱜ ᱠᱟᱱᱟ (Video Backend) ᱾</string>
+</resources>

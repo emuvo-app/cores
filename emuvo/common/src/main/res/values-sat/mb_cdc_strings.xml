@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_arcade_no_engine">ᱱᱚᱶᱟ ᱵᱤᱞᱰ ᱨᱮ Arcade ᱜᱮᱢ ᱥᱠᱨᱤᱱ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾</string>
+    <string name="mb_arcade_no_picture">ᱜᱮᱢ ᱨᱮ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ ᱾ ᱚᱱᱟᱨᱤᱱ ROM ᱥᱮᱴ ᱟᱫᱷᱟ ᱟᱨᱵᱟᱝ ᱱᱚᱶᱟ MAME ᱵᱟᱝ ᱥᱚᱦᱚᱫᱚᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱢᱮᱱᱩ → ᱵᱷᱩᱞ ᱠᱟᱛᱷᱟ ᱞᱟᱹᱭ ᱢᱮ ᱾</string>
+</resources>

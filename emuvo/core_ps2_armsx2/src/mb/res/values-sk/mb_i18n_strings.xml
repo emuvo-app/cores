@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">V tejto verzii chýba jadro PS2 ARMSX2.</string>
+    <string name="mb_armsx2_game_missing">Súbor hry sa nedá nájsť.</string>
+    <string name="mb_armsx2_boot_failed">Hru sa nepodarilo spustiť: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Nedá sa uložiť</string>
+    <string name="mb_armsx2_state_loaded">Načítané</string>
+    <string name="mb_armsx2_no_state">V tomto slote nie je nič uložené</string>
+    <string name="mb_armsx2_no_picture">Hra nezobrazuje žiadny obraz: jadro nedokázalo spustiť disk alebo BIOS. Skúste iný súbor hry alebo BIOS, prípadne Ponuka → Nahlásiť problém.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Que faire</string>
+    <string name="mb_pw_net_how">Comment ça marche</string>
+    <string name="mb_pw_net_create_note">Vous êtes joueur 1, l’autre rejoint</string>
+    <string name="mb_pw_net_join_note">Au téléphone qui a créé la partie</string>
+    <string name="mb_pw_net_s1">Connectez-vous au même réseau Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Les deux téléphones sur un réseau ou un point d’accès</string>
+    <string name="mb_pw_net_s2">Le même fichier de jeu sur les deux téléphones</string>
+    <string name="mb_pw_net_s2n">Sinon la connexion échoue</string>
+    <string name="mb_pw_net_s3">L’un crée, l’autre rejoint</string>
+    <string name="mb_pw_net_s3n_restart">Le jeu redémarre sur les deux</string>
+    <string name="mb_pw_net_s3n">Chacun joue sur son écran</string>
+    <string name="mb_pw_net_foot">Qui crée la partie est joueur 1. Chacun joue sur son écran.</string>
+    <string name="mb_pw_net_now">En cours</string>
+    <string name="mb_pw_near">Manettes disponibles</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Activé</string>
+    <string name="mb_pw_bt_off">Désactivé</string>
+    <string name="mb_pw_appears_left">Apparaît à gauche tout seul</string>
+    <string name="mb_pw_none_yet">Personne pour l’instant</string>
+    <string name="mb_pw_tap_to_connect">Touchez pour connecter</string>
+    <string name="mb_pw_qr">QR code</string>
+    <string name="mb_pw_connected_n">Connectés · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Échec de la connexion. Mettez la manette en mode appairage et réessayez.</string>
+</resources>

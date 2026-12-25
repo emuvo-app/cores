@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Kauemmas ei voi palata</string>
+    <string name="mb_tune_how">Näin se toimii</string>
+    <string name="mb_tune_inverse">Käänteinen</string>
+    <string name="mb_tune_lr">⇄ Vasen-oikea</string>
+    <string name="mb_tune_ud">⇅ Ylös-alas</string>
+    <string name="mb_tune_left">Vasen sauva</string>
+    <string name="mb_tune_right">Oikea sauva</string>
+    <string name="mb_tune_trigger_label">Liipaisin</string>
+    <string name="mb_tune_pressed">Painettu</string>
+    <string name="mb_tune_not_pressed">Ei painettu</string>
+    <string name="mb_pad_setup_standard">↺ Oletus</string>
+    <string name="mb_gpx_title">PELIOHJAIN</string>
+    <string name="mb_gp_hint_off">Käynnistä peliohjain ja yhdistä se Bluetoothilla tai kaapelilla — Emuvo löytää sen itse</string>
+    <string name="mb_gp_hint_on">Yhdistetty · näppäimet (%1$s) on jo asetettu</string>
+    <string name="mb_gp_setup_sub">Mikä ohjaimen painike vastaa mitäkin painiketta (%1$s)</string>
+    <string name="mb_gp_tune_off">Käytettävissä, kun peliohjain on yhdistetty</string>
+    <string name="mb_pe_hidden_keys">Piilotetut painikkeet</string>
+    <string name="mb_nav_sections">Osiot</string>
+    <string name="mb_stream_pin_busy">Liian monta väärää PIN-koodia pelipuhelimessa. Yritä uudelleen %1$d s kuluttua.</string>
+    <string name="mb_save_no_space_progress">Tila ei riitä: pelin edistymistä ei tallennettu. Vapauta tilaa laitteesta.</string>
+    <string name="mb_stream_pin_locked">Liian monta väärää PIN-koodia pelipuhelimessa. Yritä uudelleen: %1$s</string>
+    <string name="mb_stream_q_res">Tarkkuus</string>
+    <string name="mb_stream_q_done">Valmis</string>
+    <string name="mb_stream_q_fast_note">vähemmän viivettä</string>
+    <string name="mb_stream_q_high_note">parempi kuva</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · viive ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Heikko verkko: toistaiseksi %1$s</string>
+    <string name="mb_stream_weak30">Heikko verkko: toistaiseksi %1$s · 30 fps</string>
+    <string name="mb_stream_split">Miten peli jakaa näytön</string>
+    <string name="mb_stream_show">Näytä</string>
+    <string name="mb_stream_fill">Täytä</string>
+    <string name="mb_stream_fit">Sovita</string>
+    <string name="mb_stream_part_n">Osa %1$d</string>
+    <string name="mb_stream_split_found">Peli näyttää jakavan näytön näin — tarkista</string>
+    <string name="mb_ss_on_tv">Peli televisiossa</string>
+    <string name="mb_ss_title">Toinen näyttö (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Peli koko näytöllä televisiossa</string>
+    <string name="mb_ss_full_note">Peli on televisiossa ilman mustia palkkeja, puhelin on ohjain.</string>
+    <string name="mb_ss_mirror">Peilaa puhelimen näyttö</string>
+    <string name="mb_ss_mirror_note">Kuten ennen: televisio näyttää saman kuin puhelin.</string>
+    <string name="mb_ss_ask">Kysy yhdistettäessä</string>
+    <string name="mb_ss_connected">Televisio yhdistetty</string>
+    <string name="mb_ss_play_full">Pelaa koko näytöllä</string>
+    <string name="mb_ss_no">Ei</string>
+    <string name="mb_eng_missing">%1$s: pelinäyttö puuttuu tästä versiosta.</string>
+    <string name="mb_eng_no_picture">Peli ei näytä kuvaa. Valikko → Ilmoita ongelmasta.</string>
+    <string name="mb_eng_no_states">Tämä emulaattori ei voi tallentaa pelin tilaa: tallenna pelin sisällä.</string>
+</resources>

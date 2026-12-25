@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Wat te doen</string>
+    <string name="mb_pw_net_how">Hoe het werkt</string>
+    <string name="mb_pw_net_create_note">Jij bent speler 1, de ander doet mee</string>
+    <string name="mb_pw_net_join_note">Met de telefoon die het spel maakte</string>
+    <string name="mb_pw_net_s1">Maak verbinding met hetzelfde wifinetwerk</string>
+    <string name="mb_pw_net_s1n">Beide telefoons op één netwerk of een hotspot</string>
+    <string name="mb_pw_net_s2">Hetzelfde gamebestand op beide telefoons</string>
+    <string name="mb_pw_net_s2n">Anders lukt verbinden niet</string>
+    <string name="mb_pw_net_s3">Eén maakt, de ander doet mee</string>
+    <string name="mb_pw_net_s3n_restart">Het spel begint op beide opnieuw</string>
+    <string name="mb_pw_net_s3n">Ieder speelt op zijn eigen scherm</string>
+    <string name="mb_pw_net_foot">Wie het spel maakt, is speler 1. Ieder speelt op zijn eigen scherm.</string>
+    <string name="mb_pw_net_now">Bezig</string>
+    <string name="mb_pw_near">Beschikbare gamepads</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Aan</string>
+    <string name="mb_pw_bt_off">Uit</string>
+    <string name="mb_pw_appears_left">Verschijnt vanzelf links</string>
+    <string name="mb_pw_none_yet">Nog niemand</string>
+    <string name="mb_pw_tap_to_connect">Tik om te verbinden</string>
+    <string name="mb_pw_qr">QR-code</string>
+    <string name="mb_pw_connected_n">Verbonden · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Verbinden mislukt. Zet de gamepad in koppelmodus en probeer het opnieuw.</string>
+</resources>

@@ -1,0 +1,2 @@
+    pcsx_rearmed)
+      so=$(ndk_core "$src/jni" "libretro.so") ;;

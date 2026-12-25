@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">%1$d-slot qulflangan</string>
+    <string name="mb_fp_locked_note">Bu saqlash ustidan yozilishdan himoyalangan. Boshqa slotni tanlang yoki haqiqatan almashtirmoqchi boʻlsangiz, qulfni oching.</string>
+    <string name="mb_fp_unlock_save">Qulfni ochish va saqlash</string>
+    <string name="mb_fp_other_slot">Boshqa slot</string>
+    <string name="mb_fp_locked_short">Slot qulflangan</string>
+    <string name="mb_fp_no_copy_title">Slotning zaxira nusxasi yoʻq</string>
+    <string name="mb_fp_no_copy_space">Bekor qilish uchun joriy saqlashni qoldirishga boʻsh joy yetarli emas. Baribir saqlansinmi? Joriy saqlash butunlay almashtiriladi.</string>
+    <string name="mb_fp_no_copy_error">Bekor qilish uchun joriy saqlashdan nusxa olib boʻlmadi. Baribir saqlansinmi? Joriy saqlash butunlay almashtiriladi.</string>
+    <string name="mb_fp_save_anyway">Baribir saqlash</string>
+    <string name="mb_fp_undo_save">Saqlashni bekor qilish (%1$d-slot)</string>
+    <string name="mb_fp_undo_save_done">%1$d-slot: oldingi saqlash qaytdi</string>
+    <string name="mb_fp_undo_load">Yuklashni bekor qilish (avvalgi joyga qaytish)</string>
+    <string name="mb_fp_undo_load_done">Oʻyin yuklashdan oldingi paytga qaytdi</string>
+    <string name="mb_fp_undo_failed">Bekor qilib boʻlmadi</string>
+    <string name="mb_fp_other_engine">Bu slot boshqa emulyatorda (%1$s) saqlangan: uni bu yerda yuklab boʻlmaydi</string>
+    <string name="mb_fp_loaded_no_undo">Yuklandi (ortga yoʻl yoʻq: tiklash nuqtasini saqlab boʻlmadi)</string>
+    <string name="mb_fp_no_restore_point">Yuklashni bekor qilib boʻlmaydi: tiklash nuqtasini saqlab boʻlmadi</string>
+    <string name="mb_fp_safe_on">Xavfsiz rejim: bu safar oʻyin sozlamalari ishlatilmaydi</string>
+    <string name="mb_fp_slots_title">Slotlardagi saqlashlar</string>
+    <string name="mb_fp_slot_resume">Davom nuqtasi</string>
+    <string name="mb_fp_slots_none">Slotlarda hali saqlash yoʻq</string>
+    <string name="mb_fp_slots_java">Java oʻyinlari ma’lumotlarini oʻzlari saqlaydi (slotlarsiz)</string>
+    <string name="mb_fp_act_rename">Nomini oʻzgartirish</string>
+    <string name="mb_fp_act_lock">Qulflash</string>
+    <string name="mb_fp_act_unlock">Qulfni ochish</string>
+    <string name="mb_fp_act_previous">Oldingi versiyani tiklash</string>
+    <string name="mb_fp_act_delete">Oʻchirish (tiklasa boʻladi)</string>
+    <string name="mb_fp_trash_title">Oʻchirilgan saqlashlar</string>
+    <string name="mb_fp_trash_restore">Tiklash</string>
+    <string name="mb_fp_done">Tayyor</string>
+    <string name="mb_fp_locked_cannot_delete">Slot qulflangan: avval qulfni oching</string>
+    <string name="mb_fp_restore_occupied">Slot yana band: avval oʻsha saqlashni oʻchiring</string>
+    <string name="mb_fp_no_space">Boʻsh joy yetarli emas: hech narsa oʻzgarmadi</string>
+    <string name="mb_fp_failed">Boʻlmadi: hech narsa oʻzgarmadi</string>
+    <string name="mb_fp_label_hint">Saqlash nomi</string>
+    <string name="mb_fp_slot_locked_note">Qulflangan: yuklash va eksport qilish mumkin, ustidan yozish va oʻchirish mumkin emas</string>
+    <string name="mb_fp_import_locked">Qulflangan saqlashlar almashtirilmadi: %1$d</string>
+    <string name="mb_fp_delete_locked">Oʻyinda qulflangan saqlashlar bor: ular qoldirildi. Oʻchirish uchun Saqlashlar boʻlimida qulfni oching.</string>
+    <string name="mb_fp_safe_failed_title">Oʻyin oʻtgan safar ishga tushmadi</string>
+    <string name="mb_fp_safe_failed_note">U ishga tushayotganda yopildi. Uni bir marta xavfsiz sozlamalar bilan ishga tushirishingiz mumkin: sozlamalar, saqlashlar, BIOS va oʻyin oʻzgarmaydi.</string>
+    <string name="mb_fp_safe_failed_again">Xavfsiz ishga tushirish ham muvaffaqiyatsiz: sabab, ehtimol, sozlamalarda emas. Tekshirilishi uchun muammo haqida xabar bering.</string>
+    <string name="mb_fp_safe_start">Xavfsiz ishga tushirish</string>
+    <string name="mb_fp_normal_start">Oddiy ishga tushirish</string>
+    <string name="mb_fp_safe_row_note">Bir marta, xavfsiz sozlamalar bilan: sozlamalar va saqlashlar oʻzgarmaydi</string>
+    <string name="mb_fp_safe_keep">Bu oʻyin uchun xavfsiz sozlamalarni qoldirish</string>
+    <string name="mb_fp_safe_keep_note">Oʻyinning oʻz tasvir va emulyator sozlamalari asliga qaytariladi (nusxa saqlanadi)</string>
+    <string name="mb_fp_safe_keep_confirm">Oʻyinning oʻz tasvir va emulyator sozlamalari asliga qaytarilsinmi?</string>
+    <string name="mb_fp_safe_keep_done">Endi bu oʻyin xavfsiz sozlamalardan foydalanadi</string>
+    <string name="mb_fp_reset">Asliga qaytarish</string>
+    <string name="mb_fp_import_slots_full">Uchala slot ham band: avval Saqlanmalar boʻlimida bittasini oʻchiring (hech narsa almashtirilmadi)</string>
+</resources>

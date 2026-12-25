@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Begge telefoner skal være på det samme wi-fi-netværk eller hotspot.</string>
+    <string name="mb_stream_pick_note">Vælg det spil, du vil deltage i</string>
+    <string name="mb_stream_looking">Søger efter en telefon med et spil med «Spiludsendelse» slået til</string>
+    <string name="mb_stream_manual_note">Hvis spillet ikke blev fundet automatisk</string>
+    <string name="mb_stream_addr_note">Spiltelefonens adresse, f.eks. %1$s</string>
+    <string name="mb_stream_next">Næste</string>
+    <string name="mb_stream_connect">Forbind</string>
+</resources>

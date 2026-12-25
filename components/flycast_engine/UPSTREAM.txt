@@ -1,0 +1,8 @@
+component: flycast_engine
+kind: lock
+upstream: https://github.com/flyinghead/flycast.git
+commit: 3a5267a5e32438026e1c5b97d5de6cd77236f72c
+cores.lock: https://github.com/flyinghead/flycast.git              3a5267a5e32438026e1c5b97d5de6cd77236f72c  GPL-2.0-or-later (v2.7-102: Android engine libflycast + flycast-mb.patch + flycast-mb-ui.patch, build 7: FEATURE-08 paced speeds)
+licences (archive): GPL-2.0
+note: Dreamcast engine libflycast.so + Java/res; flycast-mb.patch, flycast-mb-ui.patch
+upstream tree: MISSING (not in this repository; not downloaded)

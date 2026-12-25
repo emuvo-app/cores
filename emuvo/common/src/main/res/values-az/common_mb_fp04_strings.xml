@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Mövzu</string>
+    <string name="mb_skin_title">Pult mövzusu · %1$s</string>
+    <string name="mb_skin_default">Defolt (Emuvo)</string>
+    <string name="mb_skin_classic">Klassik</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Müasir</string>
+    <string name="mb_skin_transparent">Şəffaf</string>
+    <string name="mb_skin_for_portrait">Şaquli ekran üçün</string>
+    <string name="mb_skin_for_landscape">Üfüqi ekran üçün</string>
+    <string name="mb_skin_this_game">Yalnız bu oyun üçün</string>
+    <string name="mb_skin_both">Hər iki istiqamət</string>
+    <string name="mb_skin_hide_pad">Geympad qoşulduqda ekran pultunu gizlət</string>
+    <string name="mb_skin_apply">Tətbiq et</string>
+    <string name="mb_skin_reset">Standart</string>
+    <string name="mb_skin_applied">Mövzu: %1$s</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Vad du gör</string>
+    <string name="mb_pw_net_how">Så fungerar det</string>
+    <string name="mb_pw_net_create_note">Du är spelare 1, den andra går med</string>
+    <string name="mb_pw_net_join_note">Till telefonen som skapade spelet</string>
+    <string name="mb_pw_net_s1">Anslut till samma wifi-nätverk</string>
+    <string name="mb_pw_net_s1n">Båda telefonerna i samma nät eller en surfzon</string>
+    <string name="mb_pw_net_s2">Samma spelfil på båda telefonerna</string>
+    <string name="mb_pw_net_s2n">Annars går det inte att ansluta</string>
+    <string name="mb_pw_net_s3">En skapar, den andra går med</string>
+    <string name="mb_pw_net_s3n_restart">Spelet börjar om på båda</string>
+    <string name="mb_pw_net_s3n">Var och en spelar på sin skärm</string>
+    <string name="mb_pw_net_foot">Den som skapar spelet är spelare 1. Var och en spelar på sin skärm.</string>
+    <string name="mb_pw_net_now">Pågår</string>
+    <string name="mb_pw_near">Tillgängliga handkontroller</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">På</string>
+    <string name="mb_pw_bt_off">Av</string>
+    <string name="mb_pw_appears_left">Dyker upp till vänster av sig själv</string>
+    <string name="mb_pw_none_yet">Ingen än</string>
+    <string name="mb_pw_tap_to_connect">Tryck för att ansluta</string>
+    <string name="mb_pw_qr">QR-kod</string>
+    <string name="mb_pw_connected_n">Anslutna · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Det gick inte att ansluta. Sätt handkontrollen i parkopplingsläge och försök igen.</string>
+</resources>

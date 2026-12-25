@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values/mb_strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="title_core_nds" translatable="false">Nintendo DS</string>
+    <string name="mb_state_saved">Saved</string>
+    <string name="mb_state_save_failed">Could not save. Check the free space and try again.</string>
+    <string name="mb_pad_java_key">Key %1$s</string>
+    <string name="mb_slot">Slot %1$d</string>
+    <string name="title_core_dolphin" translatable="false">GameCube / Wii</string>
+    <string name="mb_flycast_game_missing">The Dreamcast game file was not found. Add the game again with «+».</string>
+    <string name="mb_wii_mode">Controller</string>
+    <string name="mb_flycast_no_state">Nothing is saved in this slot</string>
+    <string name="mb_state_failed">Could not load this slot. Choose another slot.</string>
+    <string name="mb_core_options">Emulator settings</string>
+    <string name="mb_wii_nunchuk">Wii Remote + Nunchuk</string>
+    <string name="mb_pad_dpad_right">D-pad →</string>
+    <string name="mb_pad_dpad_left">D-pad ←</string>
+    <string name="mb_pause_continue">Continue</string>
+    <string name="mb_pad_java_fire">Fire (centre key)</string>
+    <string name="mb_wii_sideways">Wii Remote (sideways)</string>
+    <string name="title_core_n64" translatable="false">Nintendo 64</string>
+    <string name="mb_pause_controls">Controls</string>
+    <string name="mb_start_over">Restart game</string>
+    <string name="mb_wii_classic">Classic Controller</string>
+    <string name="mb_flycast_stopped">The Dreamcast game has stopped</string>
+    <string name="title_core_ps2_armsx2" translatable="false">PlayStation 2 (BIOS)</string>
+    <string name="mb_flycast_state_save_failed">Could not save. Check the free space and try again.</string>
+    <string name="mb_pause_library">To library</string>
+    <string name="mb_slot_empty">empty</string>
+    <string name="mb_n64_no_engine">The Nintendo 64 emulator (Vulkan) is missing from this build.</string>
+    <string name="title_core_psp" translatable="false">PSP</string>
+    <string name="mb_pad_java_soft_left">Left soft key</string>
+    <string name="mb_pad_java_soft_right">Right soft key</string>
+    <string name="mb_save_state">Quick save</string>
+    <string name="mb_menu">Menu</string>
+    <string name="mb_vita_save">Save</string>
+    <string name="mb_vita_load">Load</string>
+    <string name="mb_vita_exit">Exit game</string>
+    <string name="mb_ps3_installing_firmware">Installing the PS3 firmware…</string>
+    <string name="mb_symbian_installing">Installing…</string>
+    <string name="title_core_dc" translatable="false">Dreamcast</string>
+    <string name="title_core_retro_b" translatable="false">Retro consoles B</string>
+    <string name="title_core_retro_c" translatable="false">Retro consoles C</string>
+    <string name="title_core_retro_d" translatable="false">Retro computers D</string>
+    <string name="title_core_scummvm" translatable="false">ScummVM</string>
+    <string name="title_core_x360" translatable="false">Xbox 360</string>
+    <string name="title_core_3ds" translatable="false">Nintendo 3DS</string>
+    <string name="title_core_vita" translatable="false">PlayStation Vita</string>
+    <string name="title_core_wiiu" translatable="false">Wii U</string>
+    <string name="title_core_ps3" translatable="false">PS3</string>
+    <string name="title_core_symbian" translatable="false">N-Gage / Symbian</string>
+    <string name="title_core_pcsdl" translatable="false">PC games (SDL)</string>
+    <string name="title_core_arcade" translatable="false">Arcade</string>
+    <string name="title_core_pc" translatable="false">PC (prototype)</string>
+    <string name="title_core_ps2" translatable="false">PlayStation 2</string>
+    <string name="mb_reset_layout">Reset layout</string>
+    <string name="mb_load_state">Quick load</string>
+    <string name="mb_pad_button">Button %1$s</string>
+    <string name="mb_pause_settings">Game settings</string>
+    <string name="mb_n64_no_picture">The game shows no picture. The N64 emulator may not run this game yet. Menu → Report a problem.</string>
+    <string name="mb_orientation">Screen orientation</string>
+    <string name="mb_pad_dpad_down">D-pad ↓</string>
+    <string name="mb_n64_game_missing">The game file cannot be found. Add the game again with «+».</string>
+    <string name="mb_state_loaded">Loaded</string>
+    <string name="mb_n64_boot_failed">The game could not start: %1$s</string>
+    <string name="mb_resumed">Continuing where you left off</string>
+    <string name="mb_pad_dpad_up">D-pad ↑</string>
+    <string name="mb_state_none">Nothing is saved in this slot</string>
+    <string name="mb_pad_key_dpad">D-pad %1$s</string>
+    <string name="mb_phone_how">1. Connect the other phone to the same Wi-Fi as this one, or to this phone\'s hotspot (no internet needed).\n2. Scan the QR code with its camera, or open this address in its browser:\n%1$s\n3. Hold it sideways. Each phone takes the next free player place.</string>
+    <string name="mb_coreopts_off">Off</string>
+    <string name="mb_coreopts_restart_now">Some changed settings work only after the game is started again. Restart now? Your place is saved.</string>
+    <string name="mb_err_maybe_bios">Some games for this system need a BIOS: add your own in Settings → Game systems → this system → System → BIOS.</string>
+    <string name="mb_players_count">Number of players</string>
+    <string name="mb_players_title">Players</string>
+    <string name="mb_err_load_game">The emulator could not open %1$s. The file may be damaged or not a %2$s game. Try adding another copy.</string>
+    <string name="mb_players_pressed">Button test: %1$s</string>
+    <string name="mb_players_joined">Player %1$d: %2$s</string>
+    <string name="mb_players_free">Free place</string>
+    <string name="mb_players_unsupported">Not available on this system</string>
+    <string name="mb_gfx_later">Later</string>
+    <string name="mb_players_menu">Players</string>
+    <string name="mb_players_closed">Closed (raise the number of players)</string>
+    <string name="mb_err_gl">This device\'s graphics (OpenGL ES 3) are not supported by this emulator.</string>
+    <string name="mb_phone_no_network">This phone is not on a Wi-Fi network. Connect to Wi-Fi or turn on the hotspot, then open this again.</string>
+    <string name="mb_players_note">Tap a player to give the place to another gamepad (players on both places swap). Press a button on a gamepad to see which player it is. A gamepad that comes back gets its old place if it is free.</string>
+    <string name="mb_phone_connect">Connect a phone as a gamepad</string>
+    <string name="mb_cannot_start">Cannot start the game</string>
+    <string name="mb_err_generic">The emulator stopped with an error (code %1$d).</string>
+    <string name="mb_players_connected">Connected: %1$s</string>
+    <string name="mb_phone_connect_note">Scan the QR code with another phone: no app needed</string>
+    <string name="mb_gfx_restart">Restart</string>
+    <string name="mb_players_disconnected">Gamepad disconnected</string>
+    <string name="mb_coreopts_on">On</string>
+    <string name="mb_players_count_value">%1$d (up to %2$d on this system)</string>
+    <string name="mb_phone_count">Phones connected: %1$d</string>
+    <string name="mb_players_player">Player %1$d</string>
+    <string name="mb_gfx_restart_now">The new resolution or aspect ratio needs the game to start again. Restart now? Your place is saved.</string>
+    <string name="mb_err_load_library">The emulator %1$s could not be loaded on this device.</string>
+    <string name="mb_players_left">Player %1$d: gamepad disconnected</string>
+    <string name="mb_phone_failed">Could not start the phone gamepad server. Check the Wi-Fi connection and try again.</string>
+    <string name="mb_players_touch">Touch buttons of this phone</string>
+    <string name="mb_players_empty">Free: connect a gamepad</string>
+    <string name="mb_phone_name">%1$s (phone)</string>
+    <string name="mb_flycast_error_title">Can\'t start the game</string>
+    <string name="mb_flycast_error_disc">This file is not a Dreamcast disc, or it is damaged. Copy the game again from your own disc.</string>
+    <string name="mb_flycast_error_bios">The Dreamcast BIOS file is missing or damaged. Add your own console\'s BIOS in Settings → Game systems → Dreamcast → System → BIOS.</string>
+    <string name="mb_flycast_error_other">The Dreamcast game stopped because of an error. Try starting it again; if it happens again, send a problem report.</string>
+    <string name="mb_loading_opening">Opening the game…</string>
+    <string name="mb_loading_step_file">File checked</string>
+    <string name="mb_loading_step_engine">Emulator starting</string>
+    <string name="mb_loading_step_game">Game</string>
+    <string name="mb_pe_scheme">Scheme %d</string>
+    <string name="mb_pe_rename">Scheme name</string>
+    <string name="mb_pe_save">Save</string>
+    <string name="mb_pe_hint">Tap a button to choose it, drag to move it</string>
+    <string name="mb_pe_selected">Selected: %s</string>
+    <string name="mb_pe_opacity">Opacity</string>
+	<string name="mb_pe_opacity_all">Opacity of all buttons</string>
+	<string name="mb_pe_sensitivity">Sensitivity</string>
+	<string name="mb_pe_invert_y">Invert up / down</string>
+	<string name="mb_pe_invert_x">Invert left / right</string>
+    <string name="mb_pe_size">Size</string>
+    <string name="mb_pe_control">Control type</string>
+    <string name="mb_pe_group">Button group</string>
+    <string name="mb_pe_dpad">D-pad</string>
+    <string name="mb_pe_stick">Stick</string>
+    <string name="mb_pe_free">Free area</string>
+    <string name="mb_pe_together">Together</string>
+    <string name="mb_pe_detach">Detach</string>
+    <string name="mb_pe_separate">separate</string>
+    <string name="mb_pe_separate_choice">Separate</string>
+    <string name="mb_pe_regroup">Back to group</string>
+    <string name="mb_pe_camera">Camera area</string>
+    <string name="mb_pe_right_stick">Right stick</string>
+    <string name="mb_pe_c_buttons">C buttons</string>
+    <string name="mb_pe_group_face">main buttons</string>
+    <string name="mb_pe_group_shoulder">shoulder buttons</string>
+    <string name="mb_pe_group_center">middle buttons</string>
+    <string name="mb_pe_free_hint">Free area: touch anywhere here, the stick appears there</string>
+    <string name="mb_pe_cam_hint">Camera area: slide here to turn the camera</string>
+    <string name="mb_ld_file">Game file</string>
+    <string name="mb_ld_engine">Emulator</string>
+    <string name="mb_ld_save">Save</string>
+    <string name="mb_ld_s_file">Checking the file…</string>
+    <string name="mb_ld_s_engine">Starting the emulator…</string>
+    <string name="mb_ld_s_save">Loading the save…</string>
+    <string name="mb_ld_s_done">Ready</string>
+    <string name="mb_ld_new">New game</string>
+    <string name="mb_ld_hm">%1$d h %2$d min</string>
+    <string name="mb_ld_m">%1$d min</string>
+    <string name="mb_ld_last">Last played: %1$s · %2$s</string>
+    <string name="mb_ld_last_day">Last played: %1$s</string>
+    <string name="mb_ld_s_game">Starting the game…</string>
+    <string name="mb_ss_on_tv">Game on the TV</string>
+    <string name="mb_ss_title">Second screen (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Game full screen on the TV</string>
+    <string name="mb_ss_full_note">The game is on the TV with no black bars, the phone is the gamepad.</string>
+    <string name="mb_ss_mirror">Mirror the phone screen</string>
+    <string name="mb_ss_mirror_note">As before: the TV shows what the phone shows.</string>
+    <string name="mb_ss_ask">Ask when connected</string>
+    <string name="mb_ss_connected">TV connected</string>
+    <string name="mb_ss_play_full">Play full screen</string>
+    <string name="mb_ss_no">No</string>
+</resources>

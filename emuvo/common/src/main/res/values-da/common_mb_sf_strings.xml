@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Skærmformat</string>
+    <string name="mb_sf_original">Original</string>
+    <string name="mb_sf_full">Fuld skærm</string>
+    <string name="mb_sf_original_note">Konsollens eller spillets egne proportioner, uden strækning eller beskæring; sorte bjælker kan vises i kanterne.</string>
+    <string name="mb_sf_16_9_note">Billedet i 16:9, centreret; sorte bjælker på skærme med en anden form.</string>
+    <string name="mb_sf_full_note">Billedet fylder hele spilområdet; uden bred visning strækkes det.</string>
+    <string name="mb_wide">Bred visning</string>
+    <string name="mb_wide_note">Udvider synsfeltet uden at strække billedet</string>
+    <string name="mb_wide_unsupported">Understøttes ikke</string>
+    <string name="mb_wide_original">Ikke tilgængelig med «Original»</string>
+</resources>

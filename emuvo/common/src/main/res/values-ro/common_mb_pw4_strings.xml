@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Ce faceți</string>
+    <string name="mb_pw_net_how">Cum funcționează</string>
+    <string name="mb_pw_net_create_note">Sunteți jucătorul 1, celălalt se alătură</string>
+    <string name="mb_pw_net_join_note">La telefonul care a creat jocul</string>
+    <string name="mb_pw_net_s1">Conectați-vă la aceeași rețea Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Ambele telefoane în aceeași rețea sau hotspot</string>
+    <string name="mb_pw_net_s2">Același fișier de joc pe ambele telefoane</string>
+    <string name="mb_pw_net_s2n">Altfel nu se conectează</string>
+    <string name="mb_pw_net_s3">Unul creează, celălalt se alătură</string>
+    <string name="mb_pw_net_s3n_restart">Jocul reîncepe pe ambele</string>
+    <string name="mb_pw_net_s3n">Fiecare joacă pe ecranul său</string>
+    <string name="mb_pw_net_foot">Cine creează jocul e jucătorul 1. Fiecare joacă pe ecranul său.</string>
+    <string name="mb_pw_net_now">În desfășurare</string>
+    <string name="mb_pw_near">Gamepaduri disponibile</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Activat</string>
+    <string name="mb_pw_bt_off">Dezactivat</string>
+    <string name="mb_pw_appears_left">Apare singur în stânga</string>
+    <string name="mb_pw_none_yet">Încă nimeni</string>
+    <string name="mb_pw_tap_to_connect">Atingeți pentru conectare</string>
+    <string name="mb_pw_qr">Cod QR</string>
+    <string name="mb_pw_connected_n">Conectate · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Conectarea a eșuat. Puneți gamepadul în modul de asociere și încercați din nou.</string>
+</resources>

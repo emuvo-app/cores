@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Kamera des anderen Handys hierauf richten</string>
+    <string name="mb_ph_nowifi">Kein WLAN</string>
+    <string name="mb_ph_nowifi_n">Mit WLAN verbinden oder Hotspot einschalten — der QR-Code erscheint von selbst</string>
+    <string name="mb_ph_open_wifi">WLAN öffnen</string>
+    <string name="mb_ph_wifi">Dasselbe WLAN</string>
+    <string name="mb_ph_wifi_n">WLAN da · kein Internet nötig</string>
+    <string name="mb_ph_wifi_no">oder der Hotspot dieses Handys</string>
+    <string name="mb_ph_scan">QR-Code scannen</string>
+    <string name="mb_ph_scan_n">Eine Seite mit Tasten öffnet sich — keine App nötig</string>
+    <string name="mb_ph_hold">Handy quer halten</string>
+    <string name="mb_ph_hold_n">Jedes Handy — der nächste freie Platz</string>
+</resources>

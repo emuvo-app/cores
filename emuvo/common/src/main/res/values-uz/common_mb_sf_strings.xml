@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Ekran formati</string>
+    <string name="mb_sf_original">Asl</string>
+    <string name="mb_sf_full">Butun ekran</string>
+    <string name="mb_sf_original_note">Konsol yoki oʻyinning oʻz nisbatlari, choʻzilmaydi va kesilmaydi; chetlarda qora chiziqlar boʻlishi mumkin.</string>
+    <string name="mb_sf_16_9_note">Tasvir 16:9 formatida, markazda; boshqa shakldagi ekranlarda qora chiziqlar.</string>
+    <string name="mb_sf_full_note">Tasvir butun oʻyin maydonini toʻldiradi; keng koʻrinishsiz choʻziladi.</string>
+    <string name="mb_wide">Keng koʻrinish</string>
+    <string name="mb_wide_note">Tasvirni choʻzmasdan koʻrish maydonini kengaytiradi</string>
+    <string name="mb_wide_unsupported">Qoʻllab-quvvatlanmaydi</string>
+    <string name="mb_wide_original">«Asl» formatida mavjud emas</string>
+</resources>

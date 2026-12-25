@@ -1,0 +1,11 @@
+ID=armsx2
+KIND=lock
+NAME=armsx2
+REPO=https://github.com/ARMSX2/ARMSX2.git
+COMMIT=378e6bce00345886eb3f42851f8d8c8e7c29a99f
+TAG=
+ARTIFACT=
+LICENCES=GPL-3.0 LGPL-2.1
+SKIP_SUBMODULES=
+NOTE=PS2 libretro core + PGO profile from upstream; frontend libmbps2.so (MIT) with SoundTouch (LGPL-2.1, vendored in tools/ps2front/soundtouch); dependencies built by upstream's build-dependencies.sh (downloads)
+MIRROR_ARCHIVE=

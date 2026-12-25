@@ -1,0 +1,11 @@
+ID=gpsp
+KIND=lock
+NAME=gpsp
+REPO=https://github.com/libretro/gpsp.git
+COMMIT=5819380c2ffb0900219d700a382ee68c464ebb99
+TAG=
+ARTIFACT=
+LICENCES=GPL-2.0
+SKIP_SUBMODULES=
+NOTE=GBA; jni/Android.mk (ndk-build), no Emuvo patch
+MIRROR_ARCHIVE=

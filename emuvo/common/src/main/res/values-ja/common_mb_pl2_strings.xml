@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">プレイヤーをタップしてコントローラーやスマホを選びます</string>
+    <string name="mb_pl2_pad_note">Bluetooth または USB</string>
+    <string name="mb_pl2_qr_s1">2台目のスマホを同じWi-Fiに接続</string>
+    <string name="mb_pl2_qr_s1n">またはこのスマホのテザリングに接続（インターネット不要）</string>
+    <string name="mb_pl2_qr_s2">そのカメラでQRコードを読み取る</string>
+    <string name="mb_pl2_qr_s3">横向きに持つと次のプレイヤーになります</string>
+    <string name="mb_pl2_qr_browser">またはブラウザでアドレスを開く</string>
+    <string name="mb_pl2_room">空き：%2$d中%1$d · 受付はあと%3$d分</string>
+    <string name="mb_pl2_wifi">Wi-Fi設定</string>
+    <string name="mb_pl2_pin_for_other">2台目のスマホ用PIN</string>
+    <string name="mb_pl2_h_other">もう一方のスマホで</string>
+    <string name="mb_pl2_net_o1">同じゲームを開く</string>
+    <string name="mb_pl2_net_o2">⋮ → プレイヤー → ネット対戦 → 参加</string>
+    <string name="mb_pl2_net_o3">このスマホを選ぶかPINを入力</string>
+    <string name="mb_pl2_net_host_n">あなたはプレイヤー1</string>
+    <string name="mb_pl2_net_join_n">あなたはプレイヤー2</string>
+    <string name="mb_pl2_h_need">必要なもの</string>
+    <string name="mb_pl2_need_wifi">両方のスマホが同じWi-Fiにある</string>
+    <string name="mb_pl2_need_wifi_n">または一方がテザリングを共有</string>
+    <string name="mb_pl2_need_file">両方のスマホに同じゲームファイル</string>
+    <string name="mb_pl2_need_roles">一方がゲームを作り、もう一方が参加</string>
+    <string name="mb_pl2_need_roles_n">両方のスマホでゲームが最初から始まります</string>
+    <string name="mb_pl2_stream_o1">Emuvo → + → 「ゲームに参加」を開く</string>
+    <string name="mb_pl2_stream_o2">このゲームを選んでPINを入力</string>
+    <string name="mb_pl2_pad_how">接続方法</string>
+    <string name="mb_pl2_pad_s1">ランプが点滅するまでペアリングボタンを長押しします</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — 上端のボタン · その他 — 説明書を参照</string>
+    <string name="mb_pl2_pad_s2">リストでタップ</string>
+    <string name="mb_pl2_pad_s3">完了 — コントローラーが次のプレイヤーに</string>
+    <string name="mb_pl2_pad_usb">USBゲームパッドは自動で接続されます</string>
+</resources>

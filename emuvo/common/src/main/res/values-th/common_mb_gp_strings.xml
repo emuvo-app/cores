@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack th: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">เปิดที่ให้ผู้เล่นอื่นเท่านี้เท่านั้น</string>
+    <string name="mb_gp_auto_list">อัตโนมัติ จากรายการเกม (%1$d)</string>
+    <string name="mb_gp_line">ผู้เล่นในเกมนี้: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="other">ผู้เล่น %d คน</item>
+    </plurals>
+    <string name="mb_gp_players_auto">อัตโนมัติ (%1$d)</string>
+    <string name="mb_gp_players_title">ผู้เล่นในเกมนี้</string>
+</resources>

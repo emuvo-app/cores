@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- (2026-12-21) the premium gamepad pages: «Стики и курки» as a page, «Настроить геймпад», the gamepad tab -->
+<resources>
+    <string name="mb_tune_how">How it works</string>
+    <string name="mb_tune_inverse">Reversed</string>
+    <string name="mb_tune_lr">⇄ Left-right</string>
+    <string name="mb_tune_ud">⇅ Up-down</string>
+    <string name="mb_tune_left">Left stick</string>
+    <string name="mb_tune_right">Right stick</string>
+    <string name="mb_tune_trigger_label">Trigger</string>
+    <string name="mb_tune_pressed">Pressed</string>
+    <string name="mb_tune_not_pressed">Not pressed</string>
+    <string name="mb_pad_setup_standard">↺ Default</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Turn the gamepad on and connect it by Bluetooth or cable — Emuvo finds it by itself</string>
+    <string name="mb_gp_hint_on">Connected · %1$s buttons are already set</string>
+    <string name="mb_gp_setup_sub">Which gamepad button is which %1$s button</string>
+    <string name="mb_gp_tune_off">Available when a gamepad is connected</string>
+    <string name="mb_pe_hidden_keys">Hidden buttons</string>
+</resources>

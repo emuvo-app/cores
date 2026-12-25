@@ -1,0 +1,6 @@
+tools/atrac/build-atrac.sh
+tools/atrac/lgpl/README-LGPL.md
+tools/atrac/lgpl/build-mbffmpeg.sh
+tools/atrac/lgpl/make-source-bundle.sh
+tools/atrac/lgpl/mbffmpeg.map
+tools/atrac/test/pcm-equiv.sh

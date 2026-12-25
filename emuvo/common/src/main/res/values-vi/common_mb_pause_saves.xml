@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pause menu «Сохранение» (owner 2026-12-15 «Енгіз», EMUVO_PAUSE_MENU.html) -->
+<resources>
+    <string name="mb_pause_saves">Lưu game</string>
+    <string name="mb_pause_restart">Chơi lại</string>
+    <string name="mb_slot_save">Lưu</string>
+    <string name="mb_slot_load">Tải</string>
+    <string name="mb_slot_today">Hôm nay, %1$s</string>
+    <string name="mb_slot_yesterday">Hôm qua, %1$s</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Mi a teendő</string>
+    <string name="mb_pw_net_how">Hogyan működik</string>
+    <string name="mb_pw_net_create_note">Te vagy az 1. játékos, a másik csatlakozik</string>
+    <string name="mb_pw_net_join_note">Ahhoz a telefonhoz, amely létrehozta a játékot</string>
+    <string name="mb_pw_net_s1">Csatlakozz ugyanahhoz a Wi-Fi-hálózathoz</string>
+    <string name="mb_pw_net_s1n">Mindkét telefon egy hálózaton vagy hotspoton</string>
+    <string name="mb_pw_net_s2">Ugyanaz a játékfájl mindkét telefonon</string>
+    <string name="mb_pw_net_s2n">Különben nem csatlakoznak</string>
+    <string name="mb_pw_net_s3">Az egyik létrehozza, a másik csatlakozik</string>
+    <string name="mb_pw_net_s3n_restart">A játék mindkettőn újraindul</string>
+    <string name="mb_pw_net_s3n">Mindenki a saját képernyőjén játszik</string>
+    <string name="mb_pw_net_foot">Aki létrehozza a játékot, az 1. játékos. Mindenki a saját képernyőjén játszik.</string>
+    <string name="mb_pw_net_now">Folyamatban</string>
+    <string name="mb_pw_near">Elérhető kontrollerek</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Be</string>
+    <string name="mb_pw_bt_off">Ki</string>
+    <string name="mb_pw_appears_left">Magától megjelenik bal oldalt</string>
+    <string name="mb_pw_none_yet">Még senki</string>
+    <string name="mb_pw_tap_to_connect">Koppints a csatlakozáshoz</string>
+    <string name="mb_pw_qr">QR-kód</string>
+    <string name="mb_pw_connected_n">Csatlakozva · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Nem sikerült csatlakozni. Kapcsold párosítási módba a kontrollert, és próbáld újra.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">PS2-moottori ARMSX2 puuttuu tästä versiosta.</string>
+    <string name="mb_armsx2_game_missing">Pelitiedostoa ei löydy.</string>
+    <string name="mb_armsx2_boot_failed">Peliä ei voitu käynnistää: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Tallennus epäonnistui</string>
+    <string name="mb_armsx2_state_loaded">Ladattu</string>
+    <string name="mb_armsx2_no_state">Tähän paikkaan ei ole tallennettu mitään</string>
+    <string name="mb_armsx2_no_picture">Peli ei näytä kuvaa: ydin ei voinut käynnistää levyä tai BIOSia. Kokeile toista pelitiedostoa tai BIOSia tai Valikko → Ilmoita ongelmasta.</string>
+</resources>

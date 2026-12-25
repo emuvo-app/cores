@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">%1$d. yuva kilitli</string>
+    <string name="mb_fp_locked_note">Bu kayıt üzerine yazılmaya karşı korunuyor. Başka bir yuva seçin ya da gerçekten değiştirmek istiyorsanız kilidi açın.</string>
+    <string name="mb_fp_unlock_save">Kilidi aç ve kaydet</string>
+    <string name="mb_fp_other_slot">Başka yuva</string>
+    <string name="mb_fp_locked_short">Bu yuva kilitli</string>
+    <string name="mb_fp_no_copy_title">Bu yuvanın yedeği yok</string>
+    <string name="mb_fp_no_copy_space">Geri alma için mevcut kaydı tutacak kadar boş alan yok. Yine de kaydedilsin mi? Mevcut kayıt kalıcı olarak değiştirilecek.</string>
+    <string name="mb_fp_no_copy_error">Mevcut kayıt geri alma için kopyalanamadı. Yine de kaydedilsin mi? Mevcut kayıt kalıcı olarak değiştirilecek.</string>
+    <string name="mb_fp_save_anyway">Yine de kaydet</string>
+    <string name="mb_fp_undo_save">Kaydı geri al (%1$d. yuva)</string>
+    <string name="mb_fp_undo_save_done">%1$d. yuva: önceki kayıt geri geldi</string>
+    <string name="mb_fp_undo_load">Yüklemeyi geri al (önceki ana dön)</string>
+    <string name="mb_fp_undo_load_done">Oyun yüklemeden önceki ana döndü</string>
+    <string name="mb_fp_undo_failed">Geri alınamadı</string>
+    <string name="mb_fp_other_engine">Bu yuvayı başka bir emülatör kaydetti (%1$s): burada yüklenemez</string>
+    <string name="mb_fp_loaded_no_undo">Yüklendi (geri dönüş yok: geri yükleme noktası tutulamadı)</string>
+    <string name="mb_fp_no_restore_point">Yüklemeyi geri almak mümkün olmayacak: geri yükleme noktası tutulamadı</string>
+    <string name="mb_fp_safe_on">Güvenli mod: bu oyunun ayarları bu kez kullanılmıyor</string>
+    <string name="mb_fp_slots_title">Yuvalardaki kayıtlar</string>
+    <string name="mb_fp_slot_resume">Devam noktası</string>
+    <string name="mb_fp_slots_none">Yuvalarda henüz kayıt yok</string>
+    <string name="mb_fp_slots_java">Java oyunları kendi verilerini tutar (yuva yok)</string>
+    <string name="mb_fp_act_rename">Yeniden adlandır</string>
+    <string name="mb_fp_act_lock">Kilitle</string>
+    <string name="mb_fp_act_unlock">Kilidi aç</string>
+    <string name="mb_fp_act_previous">Önceki sürümü geri yükle</string>
+    <string name="mb_fp_act_delete">Sil (geri yüklenebilir)</string>
+    <string name="mb_fp_trash_title">Silinen kayıtlar</string>
+    <string name="mb_fp_trash_restore">Geri yükle</string>
+    <string name="mb_fp_done">Tamam</string>
+    <string name="mb_fp_locked_cannot_delete">Yuva kilitli: önce kilidi açın</string>
+    <string name="mb_fp_restore_occupied">Yuva yeniden dolu: önce o kaydı silin</string>
+    <string name="mb_fp_no_space">Yeterli boş alan yok: hiçbir şey değişmedi</string>
+    <string name="mb_fp_failed">Yapılamadı: hiçbir şey değişmedi</string>
+    <string name="mb_fp_label_hint">Kaydın adı</string>
+    <string name="mb_fp_slot_locked_note">Kilitli: yüklenebilir ve dışa aktarılabilir, üzerine yazılamaz veya silinemez</string>
+    <string name="mb_fp_import_locked">Kilitli kayıtlar değiştirilmedi: %1$d</string>
+    <string name="mb_fp_delete_locked">Bu oyunun kilitli kayıtları var: korunuyorlar. Silmek için Kayıtlar bölümünde kilitlerini açın.</string>
+    <string name="mb_fp_safe_failed_title">Oyun geçen sefer başlamadı</string>
+    <string name="mb_fp_safe_failed_note">Başlarken kapandı. Bir kez güvenli ayarlarla başlatabilirsiniz: ayarlarınız, kayıtlarınız, BIOS ve oyun değişmez.</string>
+    <string name="mb_fp_safe_failed_again">Güvenli başlatma da başarısız oldu: neden büyük olasılıkla ayarlarda değil. İncelenmesi için sorunu bildirin.</string>
+    <string name="mb_fp_safe_start">Güvenli başlat</string>
+    <string name="mb_fp_normal_start">Normal başlat</string>
+    <string name="mb_fp_safe_row_note">Bir kez, güvenli ayarlarla: ayarlarınız ve kayıtlarınız olduğu gibi kalır</string>
+    <string name="mb_fp_safe_keep">Bu oyun için güvenli ayarları koru</string>
+    <string name="mb_fp_safe_keep_note">Bu oyunun kendi görüntü ve emülatör ayarları sıfırlanır (bir kopyası tutulur)</string>
+    <string name="mb_fp_safe_keep_confirm">Bu oyunun kendi görüntü ve emülatör ayarları sıfırlansın mı?</string>
+    <string name="mb_fp_safe_keep_done">Güvenli ayarlar artık bu oyunun ayarları</string>
+    <string name="mb_fp_reset">Sıfırla</string>
+    <string name="mb_fp_import_slots_full">Üç yuva da dolu: önce Kayıtlar bölümünde birini silin (hiçbir şey değiştirilmedi)</string>
+</resources>

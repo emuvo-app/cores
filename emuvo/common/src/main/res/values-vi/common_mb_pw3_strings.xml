@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Trống · chạm</string>
+    <string name="mb_pw_pick_hint">Chạm vào một chỗ bên trái để chọn ai chơi</string>
+    <string name="mb_pw_slot_how">Người chơi %1$d · cách kết nối</string>
+    <string name="mb_pw_slot_one">Người chơi 1 · chơi bằng gì</string>
+    <string name="mb_pw_touch_way">Nút trên màn hình</string>
+    <string name="mb_pw_touch_note">Chơi trên màn hình điện thoại này</string>
+    <string name="mb_pw_pad_way">Tay cầm</string>
+    <string name="mb_pw_pad_note">Nhấn một nút trên tay cầm bạn muốn</string>
+    <string name="mb_pw_phone_note">Mã QR cho chỗ này</string>
+    <string name="mb_pw_net_note">Điện thoại khác có game này</string>
+    <string name="mb_pw_press_any">Nhấn nút bất kỳ trên tay cầm</string>
+    <string name="mb_pw_will_be">Nó sẽ là người chơi %1$d</string>
+    <string name="mb_pw_new_pad">Tay cầm Bluetooth mới</string>
+    <string name="mb_pw_new_pad_note">Nếu chưa kết nối với điện thoại</string>
+    <string name="mb_pw_give_head">Nhường chỗ</string>
+    <string name="mb_pw_give_row">Thành người chơi %1$d, %2$s sẽ chờ</string>
+    <string name="mb_pw_free_place">Bỏ trống chỗ</string>
+    <string name="mb_pw_free_note">Người đang chơi sẽ chờ</string>
+    <string name="mb_pw_src_chosen">Đã chọn chỗ: %1$d · Tự động — %2$d</string>
+    <string name="mb_pw_auto">Tự động</string>
+    <string name="mb_pw_cancel">Hủy</string>
+</resources>

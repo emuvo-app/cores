@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">چه کسی بازی می‌کند · %1$d از %2$d</string>
+    <string name="mb_pw_waiting">در انتظار جا · %1$d</string>
+    <string name="mb_pw_waits">در انتظار · جای بازی: %1$d</string>
+    <string name="mb_pw_src_list">جای بازی: %1$d — طبق فهرست بازی‌ها</string>
+    <string name="mb_pw_src_most">جای بازی: %1$d — در فهرست نیست، حداکثر کنسول</string>
+    <string name="mb_pw_give">بازیکن %1$d · %2$s — واگذاری جا</string>
+    <string name="mb_pw_becomes">بازیکن %1$d می‌شود</string>
+    <string name="mb_pw_take">%1$s — گرفتن جا</string>
+    <string name="mb_pw_instead">به‌جای بازیکن %1$d</string>
+    <string name="mb_pw_will_wait">%1$s منتظر می‌ماند</string>
+</resources>

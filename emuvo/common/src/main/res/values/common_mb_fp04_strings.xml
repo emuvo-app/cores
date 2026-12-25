@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 04. ru, kk checked by hand; other languages: English until the final translation stage -->
+<resources>
+    <string name="mb_skin_menu">Theme</string>
+    <string name="mb_skin_title">Controller theme · %1$s</string>
+    <string name="mb_skin_default">Default (Emuvo)</string>
+    <string name="mb_skin_classic">Classic</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Modern</string>
+    <string name="mb_skin_transparent">Transparent</string>
+    <string name="mb_skin_for_portrait">For the portrait screen</string>
+    <string name="mb_skin_for_landscape">For the landscape screen</string>
+    <string name="mb_skin_this_game">Only for this game</string>
+    <string name="mb_skin_both">Both orientations</string>
+    <string name="mb_skin_hide_pad">Hide the controller when a gamepad is connected</string>
+    <string name="mb_skin_apply">Apply</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Theme: %1$s</string>
+</resources>

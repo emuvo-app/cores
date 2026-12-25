@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">บิลด์นี้ไม่มีเอนจิน PS2 ARMSX2</string>
+    <string name="mb_armsx2_game_missing">ไม่พบไฟล์เกม</string>
+    <string name="mb_armsx2_boot_failed">เริ่มเกมไม่ได้: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">บันทึกไม่ได้</string>
+    <string name="mb_armsx2_state_loaded">โหลดแล้ว</string>
+    <string name="mb_armsx2_no_state">ไม่มีอะไรบันทึกในช่องนี้</string>
+    <string name="mb_armsx2_no_picture">เกมไม่แสดงภาพ: คอร์เริ่มแผ่นหรือ BIOS ไม่ได้ ลองใช้ไฟล์เกมหรือ BIOS อื่น หรือ เมนู → รายงานปัญหา</string>
+</resources>

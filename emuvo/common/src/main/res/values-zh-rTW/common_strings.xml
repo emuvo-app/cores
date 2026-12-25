@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-zh-rTW/strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="pref_orientation_land">橫向顯示</string>
+    <string name="pref_orientation_port">縱向顯示</string>
+    <string name="pref_orientation_auto">自動</string>
+</resources>

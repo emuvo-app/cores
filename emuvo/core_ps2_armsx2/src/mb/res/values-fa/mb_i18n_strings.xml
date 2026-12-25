@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">موتور PS2 یعنی ARMSX2 در این نسخه وجود ندارد.</string>
+    <string name="mb_armsx2_game_missing">فایل بازی پیدا نمی‌شود.</string>
+    <string name="mb_armsx2_boot_failed">بازی اجرا نشد: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">ذخیره ممکن نشد</string>
+    <string name="mb_armsx2_state_loaded">بارگیری شد</string>
+    <string name="mb_armsx2_no_state">در این جایگاه چیزی ذخیره نشده</string>
+    <string name="mb_armsx2_no_picture">بازی تصویری نشان نمی‌دهد: هسته نتوانست دیسک یا BIOS را اجرا کند. فایل بازی یا BIOS دیگری را امتحان کنید، یا منو ← گزارش مشکل.</string>
+</resources>

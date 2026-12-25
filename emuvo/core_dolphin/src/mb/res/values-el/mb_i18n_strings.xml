@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Δεν υπάρχει αποθήκευση σε αυτή τη θέση</string>
+    <string name="mb_dolphin_menu">Μενού</string>
+    <string name="mb_dolphin_game_missing">Το αρχείο του παιχνιδιού δεν βρέθηκε</string>
+    <string name="mb_dolphin_alert_title">Το παιχνίδι δεν μπορεί να ξεκινήσει</string>
+    <string name="mb_dolphin_bad_disc">Αυτό το αρχείο δεν είναι δίσκος GameCube ή Wii ή είναι κατεστραμμένο. Αντιγράψτε ξανά το παιχνίδι από τον δικό σας δίσκο.</string>
+    <string name="mb_dolphin_stereo_vulkan">Η στερεοσκοπία ίσως να μη λειτουργεί με OpenGL στο γραφικό τσιπ αυτού του τηλεφώνου. Συνιστάται το Vulkan (Σύστημα βίντεο).</string>
+</resources>

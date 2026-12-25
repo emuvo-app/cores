@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack tl: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Awtomatikong pag-ikot</string>
+    <!-- MASTER-04 pack tl: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_landscape">Pahiga</string>
+    <string name="mb_orient_portrait">Patayo</string>
+</resources>

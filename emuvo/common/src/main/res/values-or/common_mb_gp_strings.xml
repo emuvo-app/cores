@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">ଅନ୍ୟ ଖେଳାଳିଙ୍କ ପାଇଁ କେବଳ ଏତିକି ସ୍ଥାନ ଖୋଲା</string>
+    <string name="mb_gp_auto_list">ସ୍ୱୟଂଚାଳିତ, ଖେଳ ତାଲିକାରୁ (%1$d)</string>
+    <string name="mb_gp_line">ଏହି ଖେଳରେ ଖେଳାଳି: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d ଖେଳାଳି</item>
+        <item quantity="other">%d ଖେଳାଳି</item>
+    </plurals>
+    <string name="mb_gp_players_auto">ସ୍ୱୟଂଚାଳିତ (%1$d)</string>
+    <string name="mb_gp_players_title">ଏହି ଖେଳରେ ଖେଳାଳି</string>
+</resources>

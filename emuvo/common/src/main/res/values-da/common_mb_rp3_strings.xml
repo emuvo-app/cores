@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · via forbindelsen</string>
+    <string name="mb_rp_link_places">Pladser: %1$d · én spiller pr. telefon</string>
+    <string name="mb_rp_link_peer_note">Spiller på sin egen telefon</string>
+    <string name="mb_rp_link_one">Kun en anden telefon kan spille denne plads via forbindelsen. Udsendelsen er kun til at se på.</string>
+    <string name="mb_rp_link_next">En anden telefon med spillet bliver næste spiller</string>
+    <string name="mb_rp_watch_only">Telefonen ser kun — billede og lyd, ingen spiller</string>
+</resources>

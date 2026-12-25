@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_psp_no_state">Быстрого сохранения пока нет</string>
+    <string name="mb_psp_state_loaded">Загружено</string>
+    <string name="mb_psp_state_save_failed">Не удалось сохранить</string>
+    <string name="mb_psp_game_missing">Файл игры не найден</string>
+</resources>

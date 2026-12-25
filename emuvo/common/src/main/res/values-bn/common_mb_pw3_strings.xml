@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">খালি · ট্যাপ করুন</string>
+    <string name="mb_pw_pick_hint">বাঁদিকের জায়গায় ট্যাপ করে বেছে নিন কে খেলবে</string>
+    <string name="mb_pw_slot_how">খেলোয়াড় %1$d · কীভাবে যুক্ত করবেন</string>
+    <string name="mb_pw_slot_one">খেলোয়াড় 1 · কী দিয়ে খেলবে</string>
+    <string name="mb_pw_touch_way">স্ক্রিনের বোতাম</string>
+    <string name="mb_pw_touch_note">এই ফোনের স্ক্রিনে খেলুন</string>
+    <string name="mb_pw_pad_way">গেমপ্যাড</string>
+    <string name="mb_pw_pad_note">পছন্দের গেমপ্যাডের বোতাম চাপুন</string>
+    <string name="mb_pw_phone_note">এই জায়গার QR কোড</string>
+    <string name="mb_pw_net_note">এই গেম চালু থাকা অন্য ফোন</string>
+    <string name="mb_pw_press_any">গেমপ্যাডের যেকোনো বোতাম চাপুন</string>
+    <string name="mb_pw_will_be">এটি খেলোয়াড় %1$d হবে</string>
+    <string name="mb_pw_new_pad">নতুন Bluetooth গেমপ্যাড</string>
+    <string name="mb_pw_new_pad_note">ফোনে এখনও যুক্ত না থাকলে</string>
+    <string name="mb_pw_give_head">জায়গা ছেড়ে দিন</string>
+    <string name="mb_pw_give_row">খেলোয়াড় %1$d হবে, %2$s অপেক্ষা করবে</string>
+    <string name="mb_pw_free_place">জায়গা খালি করুন</string>
+    <string name="mb_pw_free_note">যে খেলছে সে অপেক্ষা করবে</string>
+    <string name="mb_pw_src_chosen">বাছাই করা জায়গা: %1$d · অটো — %2$d</string>
+    <string name="mb_pw_auto">অটো</string>
+    <string name="mb_pw_cancel">বাতিল</string>
+</resources>

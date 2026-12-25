@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Изабери Wi-Fi</string>
+    <string name="mb_tg_hotspot">Хотспот</string>
+    <string name="mb_tg_hotspot_hint">Укључите хотспот и притисните «Назад» — вратићете се у игру</string>
+    <string name="mb_tg_help_title">Како играти у двоје</string>
+    <string name="mb_tg_h1">1. Један Wi-Fi за оба телефона</string>
+    <string name="mb_tg_h1n">Обично кућни Wi-Fi: оба су повезана на њега. Нема Wi-Fi — један додирне «Хотспот», други га изабере у «Изабери Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Оба отварају игру</string>
+    <string name="mb_tg_h2n">Исту игру. У њеном менију — више играча (може се звати «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Један — «Направи», други — «Пронађи»</string>
+    <string name="mb_tg_h3n">У менију саме игре (може се звати «Сервер» / «Клијент», «Host» / «Join»). Пријатељ ће се појавити лево у «Играчи».</string>
+    <string name="mb_tg_ok">Разумем</string>
+    <string name="mb_tg_you">ви</string>
+    <string name="mb_tg_friend">пријатељ</string>
+    <string name="mb_tg_pic_multi">Више играча</string>
+    <string name="mb_tg_pic_create">Направи</string>
+    <string name="mb_tg_pic_find">Пронађи</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth преко Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc преко Wi-Fi</string>
+    <string name="mb_tg_same_file">Иста датотека игре на оба телефона.</string>
+    <string name="mb_tg_here">На мрежи · иста игра</string>
+    <string name="mb_tg_appear">Појавиће се овде сами</string>
+    <string name="mb_tg_s2">Други отвара исту игру</string>
+    <string name="mb_tg_s2n">Појавиће се лево сам</string>
+    <string name="mb_tg_s2_done">%1$s је ту</string>
+    <string name="mb_tg_s3">У менију саме игре — више играча</string>
+    <string name="mb_tg_s3n_java">Један — «Направи», други — «Пронађи»</string>
+</resources>

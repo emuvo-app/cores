@@ -1,0 +1,8 @@
+component: pcsx_rearmed
+kind: lock
+upstream: https://github.com/libretro/pcsx_rearmed.git
+commit: 7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e
+cores.lock: 7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e  GPL-2.0-or-later [API 23: runs on Android 6]
+licences (archive): GPL-2.0
+note: PS1; jni/Android.mk (ndk-build), no Emuvo patch
+upstream tree: MISSING (not in this repository; not downloaded)

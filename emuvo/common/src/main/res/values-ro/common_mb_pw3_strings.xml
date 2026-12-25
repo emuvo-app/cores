@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Liber · atingeți</string>
+    <string name="mb_pw_pick_hint">Atingeți un loc din stânga pentru a alege cine îl joacă</string>
+    <string name="mb_pw_slot_how">Jucătorul %1$d · cum se conectează</string>
+    <string name="mb_pw_slot_one">Jucătorul 1 · cu ce se joacă</string>
+    <string name="mb_pw_touch_way">Butoane pe ecran</string>
+    <string name="mb_pw_touch_note">Jucați pe ecranul acestui telefon</string>
+    <string name="mb_pw_pad_way">Gamepad</string>
+    <string name="mb_pw_pad_note">Apăsați un buton pe gamepadul dorit</string>
+    <string name="mb_pw_phone_note">Cod QR pentru acest loc</string>
+    <string name="mb_pw_net_note">Alt telefon cu acest joc</string>
+    <string name="mb_pw_press_any">Apăsați orice buton al gamepadului</string>
+    <string name="mb_pw_will_be">Va fi jucătorul %1$d</string>
+    <string name="mb_pw_new_pad">Gamepad Bluetooth nou</string>
+    <string name="mb_pw_new_pad_note">Dacă nu e încă conectat la telefon</string>
+    <string name="mb_pw_give_head">Cedează locul</string>
+    <string name="mb_pw_give_row">Devine jucătorul %1$d, %2$s va aștepta</string>
+    <string name="mb_pw_free_place">Eliberează locul</string>
+    <string name="mb_pw_free_note">Cine îl joacă va aștepta</string>
+    <string name="mb_pw_src_chosen">Locuri alese: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Anulează</string>
+</resources>

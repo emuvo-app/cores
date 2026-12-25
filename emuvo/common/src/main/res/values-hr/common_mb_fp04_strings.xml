@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema kontrolera · %1$s</string>
+    <string name="mb_skin_default">Zadano (Emuvo)</string>
+    <string name="mb_skin_classic">Klasična</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderna</string>
+    <string name="mb_skin_transparent">Prozirna</string>
+    <string name="mb_skin_for_portrait">Za okomiti zaslon</string>
+    <string name="mb_skin_for_landscape">Za vodoravni zaslon</string>
+    <string name="mb_skin_this_game">Samo za ovu igru</string>
+    <string name="mb_skin_both">Obje orijentacije</string>
+    <string name="mb_skin_hide_pad">Sakrij kontroler na zaslonu kad je povezan kontroler</string>
+    <string name="mb_skin_apply">Primijeni</string>
+    <string name="mb_skin_reset">Standardno</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

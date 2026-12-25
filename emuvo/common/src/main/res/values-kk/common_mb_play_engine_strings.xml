@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-kk/mb_play_engine_strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="mb_playeng_load_failed">Жүктеу мүмкін болмады: жылдам сақтау әлі жоқ немесе ол басқа ойындікі</string>
+    <string name="mb_playeng_loaded">Жүктелді</string>
+    <string name="mb_playeng_not_started">Ойын әлі іске қосылуда</string>
+    <string name="mb_playeng_boot_failed">PS2 эмуляторы бұл ойынды іске қоса алмады: %1$s</string>
+    <string name="mb_playeng_save_failed">Сақтау мүмкін болмады. Бос орынды тексеріп, қайталап көріңіз.</string>
+    <string name="mb_playeng_game_missing">Ойын файлын ашу мүмкін емес.</string>
+</resources>

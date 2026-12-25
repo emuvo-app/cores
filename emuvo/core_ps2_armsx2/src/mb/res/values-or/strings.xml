@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_armsx2_no_engine">ଏହି ସଂସ୍କରଣରେ PS2 ଇଞ୍ଜିନ୍ ARMSX2 ନାହିଁ।</string>
+    <string name="mb_armsx2_game_missing">ଗେମ୍ ଫାଇଲ୍ ମିଳୁନାହିଁ।</string>
+    <string name="mb_armsx2_boot_failed">ଗେମ୍ ଆରମ୍ଭ ହୋଇପାରିଲା ନାହିଁ: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="mb_armsx2_state_loaded">ଲୋଡ୍ ହେଲା</string>
+    <string name="mb_armsx2_no_state">ଏହି ସ୍ଲଟରେ କିଛି ସେଭ୍ ହୋଇନାହିଁ</string>
+    <string name="mb_armsx2_no_picture">ଗେମ୍ କୌଣସି ଛବି ଦେଖାଉନାହିଁ: କୋର୍ ଡିସ୍କ କିମ୍ବା BIOS ଆରମ୍ଭ କରିପାରିଲା ନାହିଁ। ଅନ୍ୟ ଗେମ୍ ଫାଇଲ୍ କିମ୍ବା BIOS ଚେଷ୍ଟା କରନ୍ତୁ, କିମ୍ବା ମେନୁ → ସମସ୍ୟା ଜଣାନ୍ତୁ।</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema del controller · %1$s</string>
+    <string name="mb_skin_default">Predefinito (Emuvo)</string>
+    <string name="mb_skin_classic">Classico</string>
+    <string name="mb_skin_retro">Retrò</string>
+    <string name="mb_skin_modern">Moderno</string>
+    <string name="mb_skin_transparent">Trasparente</string>
+    <string name="mb_skin_for_portrait">Per lo schermo verticale</string>
+    <string name="mb_skin_for_landscape">Per lo schermo orizzontale</string>
+    <string name="mb_skin_this_game">Solo per questo gioco</string>
+    <string name="mb_skin_both">Entrambi gli orientamenti</string>
+    <string name="mb_skin_hide_pad">Nascondi il controller su schermo quando è collegato un gamepad</string>
+    <string name="mb_skin_apply">Applica</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

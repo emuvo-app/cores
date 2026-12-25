@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Vapaa · napauta</string>
+    <string name="mb_pw_pick_hint">Napauta vasemmalta paikkaa ja valitse, kuka sen pelaa</string>
+    <string name="mb_pw_slot_how">Pelaaja %1$d · miten yhdistää</string>
+    <string name="mb_pw_slot_one">Pelaaja 1 · millä pelata</string>
+    <string name="mb_pw_touch_way">Näytön painikkeet</string>
+    <string name="mb_pw_touch_note">Pelaa tämän puhelimen näytöllä</string>
+    <string name="mb_pw_pad_way">Peliohjain</string>
+    <string name="mb_pw_pad_note">Paina haluamasi ohjaimen painiketta</string>
+    <string name="mb_pw_phone_note">QR-koodi tälle paikalle</string>
+    <string name="mb_pw_net_note">Toinen puhelin, jossa on tämä peli</string>
+    <string name="mb_pw_press_any">Paina mitä tahansa ohjaimen painiketta</string>
+    <string name="mb_pw_will_be">Siitä tulee pelaaja %1$d</string>
+    <string name="mb_pw_new_pad">Uusi Bluetooth-ohjain</string>
+    <string name="mb_pw_new_pad_note">Jos sitä ei ole vielä yhdistetty puhelimeen</string>
+    <string name="mb_pw_give_head">Luovuta paikka</string>
+    <string name="mb_pw_give_row">Tulee pelaajaksi %1$d, %2$s odottaa</string>
+    <string name="mb_pw_free_place">Vapauta paikka</string>
+    <string name="mb_pw_free_note">Pelaaja jää odottamaan</string>
+    <string name="mb_pw_src_chosen">Valitut paikat: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Peruuta</string>
+</resources>

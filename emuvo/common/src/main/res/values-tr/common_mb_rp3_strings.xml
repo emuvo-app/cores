@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · bağlantı üzerinden</string>
+    <string name="mb_rp_link_places">Yer: %1$d · her telefonda bir oyuncu</string>
+    <string name="mb_rp_link_peer_note">Kendi telefonunda oynuyor</string>
+    <string name="mb_rp_link_one">Bu yerde yalnızca başka bir telefon bağlantı üzerinden oynayabilir. Yayın yalnızca izlemek içindir.</string>
+    <string name="mb_rp_link_next">Bu oyunu açan başka bir telefon sonraki oyuncu olur</string>
+    <string name="mb_rp_watch_only">Telefon yalnızca izler — görüntü ve ses, oyuncu yok</string>
+</resources>

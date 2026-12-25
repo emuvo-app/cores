@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Error de gráficos</string>
+    <string name="mb_dolphin_gfx_text">El emulador perdió la sincronización entre el procesador y los gráficos. El juego puede congelarse. Suele ayudar desactivar «Dual Core» para este juego: irá un poco más lento, pero sin este error.</string>
+    <string name="mb_dolphin_gfx_again">El emulador volvió a perder la sincronización de gráficos, aunque «Dual Core» ya está desactivado. Parece que este juego aún no funciona bien en el emulador. Avísanos y lo revisaremos.</string>
+    <string name="mb_dolphin_gfx_continue">Continuar así</string>
+    <string name="mb_dolphin_gfx_fix">Desactivar Dual Core y reiniciar</string>
+    <string name="mb_dolphin_gfx_off">«Dual Core» está desactivado para este juego</string>
+    <string name="mb_dolphin_gfx_off_note">El juego se reinicia. Tus partidas guardadas y ranuras se conservan.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» desactivado para %1$s · puedes activarlo en «Ajustes del juego»</string>
+</resources>

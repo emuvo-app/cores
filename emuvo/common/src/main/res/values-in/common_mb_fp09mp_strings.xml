@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Ini akan menjadi pemain kosong berikutnya</string>
+    <string name="mb_net_search_title">Mencari game jaringan…</string>
+    <string name="mb_net_searching">Mencari…</string>
+    <string name="mb_net_manual_note">Jika ponsel tidak ada di daftar</string>
+    <string name="mb_net_none_h">Jika tidak ada siapa pun</string>
+    <string name="mb_net_none_s1">Di ponsel lain, ketuk “%1$s”</string>
+    <string name="mb_net_none_s2n">Atau ke hotspot salah satu ponsel</string>
+    <string name="mb_net_cancel_game">Batalkan game</string>
+    <string name="mb_net_back_to_game">Kembali ke game</string>
+</resources>

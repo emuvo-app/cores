@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · байланыс арқылы</string>
+    <string name="mb_rp_link_places">Орын: %1$d · әр телефонда бір ойыншы</string>
+    <string name="mb_rp_link_peer_note">Өз телефонында ойнайды</string>
+    <string name="mb_rp_link_one">Бұл орында тек басқа телефон байланыс арқылы ойнай алады. Тарату — тек көру үшін.</string>
+    <string name="mb_rp_link_next">Осы ойыны бар басқа телефон келесі ойыншы болады</string>
+    <string name="mb_rp_watch_only">Телефон тек көреді — сурет пен дыбыс, ойыншысыз</string>
+</resources>

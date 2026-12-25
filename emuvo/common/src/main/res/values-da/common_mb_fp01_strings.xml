@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Plads %1$d er låst</string>
+    <string name="mb_fp_locked_note">Denne gemning er beskyttet mod overskrivning. Vælg en anden plads, eller lås den op, hvis du virkelig vil erstatte den.</string>
+    <string name="mb_fp_unlock_save">Lås op og gem</string>
+    <string name="mb_fp_other_slot">Anden plads</string>
+    <string name="mb_fp_locked_short">Pladsen er låst</string>
+    <string name="mb_fp_no_copy_title">Ingen kopi af pladsen</string>
+    <string name="mb_fp_no_copy_space">Ikke nok ledig plads til at beholde den nuværende gemning til fortryd. Gem alligevel? Den nuværende gemning erstattes for altid.</string>
+    <string name="mb_fp_no_copy_error">Den nuværende gemning kunne ikke kopieres til fortryd. Gem alligevel? Den nuværende gemning erstattes for altid.</string>
+    <string name="mb_fp_save_anyway">Gem alligevel</string>
+    <string name="mb_fp_undo_save">Fortryd gemning (plads %1$d)</string>
+    <string name="mb_fp_undo_save_done">Plads %1$d: den forrige gemning er tilbage</string>
+    <string name="mb_fp_undo_load">Fortryd indlæsning (tilbage, hvor du var)</string>
+    <string name="mb_fp_undo_load_done">Spillet er tilbage til øjeblikket før indlæsningen</string>
+    <string name="mb_fp_undo_failed">Kunne ikke fortryde</string>
+    <string name="mb_fp_other_engine">Pladsen blev gemt af en anden emulator (%1$s): den kan ikke indlæses her</string>
+    <string name="mb_fp_loaded_no_undo">Indlæst (ingen vej tilbage: gendannelsespunktet kunne ikke beholdes)</string>
+    <string name="mb_fp_no_restore_point">Fortryd indlæsning vil ikke være muligt: gendannelsespunktet kunne ikke beholdes</string>
+    <string name="mb_fp_safe_on">Sikker tilstand: spillets indstillinger bruges ikke denne gang</string>
+    <string name="mb_fp_slots_title">Gemninger på pladser</string>
+    <string name="mb_fp_slot_resume">Fortsættelsespunkt</string>
+    <string name="mb_fp_slots_none">Ingen gemninger på pladser endnu</string>
+    <string name="mb_fp_slots_java">Java-spil gemmer deres egne data (ingen pladser)</string>
+    <string name="mb_fp_act_rename">Omdøb</string>
+    <string name="mb_fp_act_lock">Lås</string>
+    <string name="mb_fp_act_unlock">Lås op</string>
+    <string name="mb_fp_act_previous">Gendan forrige version</string>
+    <string name="mb_fp_act_delete">Slet (kan gendannes)</string>
+    <string name="mb_fp_trash_title">Slettede gemninger</string>
+    <string name="mb_fp_trash_restore">Gendan</string>
+    <string name="mb_fp_done">Færdig</string>
+    <string name="mb_fp_locked_cannot_delete">Pladsen er låst: lås den op først</string>
+    <string name="mb_fp_restore_occupied">Pladsen er optaget igen: slet den gemning først</string>
+    <string name="mb_fp_no_space">Ikke nok ledig plads: intet blev ændret</string>
+    <string name="mb_fp_failed">Det lykkedes ikke: intet blev ændret</string>
+    <string name="mb_fp_label_hint">Gemningens navn</string>
+    <string name="mb_fp_slot_locked_note">Låst: kan indlæses og eksporteres, ikke overskrives eller slettes</string>
+    <string name="mb_fp_import_locked">Låste gemninger blev ikke erstattet: %1$d</string>
+    <string name="mb_fp_delete_locked">Spillet har låste gemninger: de bevares. Lås dem op under Gemninger for at slette dem.</string>
+    <string name="mb_fp_safe_failed_title">Spillet startede ikke sidste gang</string>
+    <string name="mb_fp_safe_failed_note">Det lukkede under start. Du kan starte det én gang med sikre indstillinger: dine indstillinger, gemninger, BIOS og spillet ændres ikke.</string>
+    <string name="mb_fp_safe_failed_again">Også den sikre start mislykkedes: årsagen er nok ikke indstillingerne. Rapportér problemet, så det kan undersøges.</string>
+    <string name="mb_fp_safe_start">Sikker start</string>
+    <string name="mb_fp_normal_start">Normal start</string>
+    <string name="mb_fp_safe_row_note">Én gang, med sikre indstillinger: dine indstillinger og gemninger forbliver som de er</string>
+    <string name="mb_fp_safe_keep">Behold sikre indstillinger for spillet</string>
+    <string name="mb_fp_safe_keep_note">Spillets egne billed- og emulatorindstillinger nulstilles (en kopi beholdes)</string>
+    <string name="mb_fp_safe_keep_confirm">Nulstil spillets egne billed- og emulatorindstillinger?</string>
+    <string name="mb_fp_safe_keep_done">De sikre indstillinger gælder nu for spillet</string>
+    <string name="mb_fp_reset">Nulstil</string>
+    <string name="mb_fp_import_slots_full">Alle tre pladser er optaget: slet én under Gemninger først (intet blev erstattet)</string>
+</resources>

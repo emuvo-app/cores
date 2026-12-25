@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ja: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">自動回転</string>
+    <string name="mb_orient_landscape">横向き</string>
+    <string name="mb_orient_portrait">縦向き</string>
+</resources>

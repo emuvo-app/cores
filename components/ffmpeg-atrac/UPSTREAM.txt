@@ -1,0 +1,7 @@
+component: ffmpeg-atrac
+kind: pinned
+upstream: https://github.com/FFmpeg/FFmpeg.git
+commit: db69d06eeeab4f46da15030a80d539efb4503ca8
+licences (archive): LGPL-2.1
+note: FFmpeg (atrac3/atrac3p decoders only, LGPL build) for the PSP previews: libmbffmpeg.so (shared, when tools/atrac/lgpl exists) or linked statically into libmbatrac.so
+upstream tree: MISSING (not in this repository; not downloaded)

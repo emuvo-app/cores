@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">用另一部手机的相机对准这里</string>
+    <string name="mb_ph_nowifi">没有 Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">连接 Wi-Fi 或打开热点，二维码会自动出现</string>
+    <string name="mb_ph_open_wifi">打开 Wi-Fi</string>
+    <string name="mb_ph_wifi">同一个 Wi-Fi</string>
+    <string name="mb_ph_wifi_n">已连 Wi-Fi · 不需要互联网</string>
+    <string name="mb_ph_wifi_no">或这部手机的热点</string>
+    <string name="mb_ph_scan">扫描二维码</string>
+    <string name="mb_ph_scan_n">会打开一个按键页面，无需应用</string>
+    <string name="mb_ph_hold">横着拿手机</string>
+    <string name="mb_ph_hold_n">每部手机占下一个空位</string>
+</resources>

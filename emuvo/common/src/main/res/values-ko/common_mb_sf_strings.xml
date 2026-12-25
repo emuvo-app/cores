@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">화면 형식</string>
+    <string name="mb_sf_original">원본</string>
+    <string name="mb_sf_full">전체 화면</string>
+    <string name="mb_sf_original_note">콘솔이나 게임 고유의 비율로, 늘리거나 자르지 않습니다. 가장자리에 검은 띠가 생길 수 있습니다.</string>
+    <string name="mb_sf_16_9_note">16:9 화면을 가운데에 표시합니다. 다른 모양의 화면에서는 검은 띠가 생깁니다.</string>
+    <string name="mb_sf_full_note">게임 영역 전체를 채웁니다. 와이드 뷰가 꺼져 있으면 늘어납니다.</string>
+    <string name="mb_wide">와이드 뷰</string>
+    <string name="mb_wide_note">화면을 늘리지 않고 시야를 넓힙니다</string>
+    <string name="mb_wide_unsupported">지원되지 않음</string>
+    <string name="mb_wide_original">«원본»에서는 사용할 수 없음</string>
+</resources>

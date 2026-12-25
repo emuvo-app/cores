@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack iw: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">שחקנים במשחק הזה: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s יופעל מעצמו</string>
+    <string name="mb_rp_tap_off">%1$s לא נדרש</string>
+    <string name="mb_rp_tap_two">שניים × %1$s</string>
+    <string name="mb_rp_auto">אוטומטי, לפי רשימת המשחקים</string>
+    <string name="mb_rp_phone_note">דף בדפדפן, דרך קוד QR</string>
+    <string name="mb_rp_stream_note">תמונה וקול לטלפונים אחרים</string>
+    <string name="mb_rp_watching">צופים: %1$d · לכל אחד שחקן משלו, עם קול</string>
+    <string name="mb_rp_stream_only">צופים: %1$d · רק תמונה וקול</string>
+    <string name="mb_rp_net_on">פעיל · %1$d טלפונים · ישירות</string>
+    <string name="mb_rp_net_off">עד %1$d טלפונים · PIN אחד לכולם</string>
+    <string name="mb_rp_more">%1$s · עוד שחקן שם</string>
+    <string name="mb_rp_link_gba">כבל Link</string>
+    <string name="mb_rp_link_nds">אלחוטי DS</string>
+    <string name="mb_rp_link_on">פעיל · הקונסולות מחוברות</string>
+    <string name="mb_rp_link_off">עד %1$d טלפונים ב-Wi-Fi אחד</string>
+    <string name="mb_rp_one_each">%1$s: שחקן אחד לכל קונסולה</string>
+</resources>

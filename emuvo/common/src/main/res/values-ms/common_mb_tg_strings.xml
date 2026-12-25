@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Pilih Wi-Fi</string>
+    <string name="mb_tg_hotspot">Tempat liputan</string>
+    <string name="mb_tg_hotspot_hint">Hidupkan tempat liputan dan tekan «Kembali» — anda kembali ke permainan</string>
+    <string name="mb_tg_help_title">Cara bermain berdua</string>
+    <string name="mb_tg_h1">1. Satu Wi-Fi untuk berdua</string>
+    <string name="mb_tg_h1n">Biasanya Wi-Fi rumah: kedua-duanya bersambung. Tiada Wi-Fi — seorang tekan «Tempat liputan», seorang lagi memilihnya dalam «Pilih Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Kedua-duanya buka permainan</string>
+    <string name="mb_tg_h2n">Permainan yang sama. Dalam menunya — berbilang pemain (mungkin «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Seorang — «Cipta», seorang lagi — «Cari»</string>
+    <string name="mb_tg_h3n">Dalam menu permainan itu sendiri (mungkin «Pelayan» / «Klien», «Host» / «Join»). Rakan akan muncul di kiri dalam «Pemain».</string>
+    <string name="mb_tg_ok">Faham</string>
+    <string name="mb_tg_you">anda</string>
+    <string name="mb_tg_friend">rakan</string>
+    <string name="mb_tg_pic_multi">Berbilang pemain</string>
+    <string name="mb_tg_pic_create">Cipta</string>
+    <string name="mb_tg_pic_find">Cari</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth melalui Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc melalui Wi-Fi</string>
+    <string name="mb_tg_same_file">Fail permainan yang sama pada kedua-dua telefon.</string>
+    <string name="mb_tg_here">Dalam rangkaian · permainan sama</string>
+    <string name="mb_tg_appear">Akan muncul di sini sendiri</string>
+    <string name="mb_tg_s2">Seorang lagi buka permainan yang sama</string>
+    <string name="mb_tg_s2n">Dia akan muncul di kiri sendiri</string>
+    <string name="mb_tg_s2_done">%1$s ada di sini</string>
+    <string name="mb_tg_s3">Dalam menu permainan — berbilang pemain</string>
+    <string name="mb_tg_s3n_java">Seorang — «Cipta», seorang lagi — «Cari»</string>
+</resources>

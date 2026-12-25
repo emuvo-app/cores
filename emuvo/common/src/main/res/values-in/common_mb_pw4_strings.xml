@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Yang dilakukan</string>
+    <string name="mb_pw_net_how">Cara kerjanya</string>
+    <string name="mb_pw_net_create_note">Anda pemain 1, yang lain bergabung</string>
+    <string name="mb_pw_net_join_note">Ke ponsel yang membuat game</string>
+    <string name="mb_pw_net_s1">Hubungkan ke jaringan Wi-Fi yang sama</string>
+    <string name="mb_pw_net_s1n">Kedua ponsel di satu jaringan atau hotspot</string>
+    <string name="mb_pw_net_s2">File game yang sama di kedua ponsel</string>
+    <string name="mb_pw_net_s2n">Kalau tidak, tak bisa terhubung</string>
+    <string name="mb_pw_net_s3">Satu membuat, yang lain bergabung</string>
+    <string name="mb_pw_net_s3n_restart">Game dimulai ulang di keduanya</string>
+    <string name="mb_pw_net_s3n">Masing-masing bermain di layarnya</string>
+    <string name="mb_pw_net_foot">Pembuat game adalah pemain 1. Masing-masing bermain di layarnya.</string>
+    <string name="mb_pw_net_now">Berlangsung</string>
+    <string name="mb_pw_near">Gamepad yang tersedia</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Aktif</string>
+    <string name="mb_pw_bt_off">Nonaktif</string>
+    <string name="mb_pw_appears_left">Akan muncul di kiri sendiri</string>
+    <string name="mb_pw_none_yet">Belum ada</string>
+    <string name="mb_pw_tap_to_connect">Ketuk untuk menghubungkan</string>
+    <string name="mb_pw_qr">Kode QR</string>
+    <string name="mb_pw_connected_n">Terhubung · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Gagal menghubungkan. Masukkan gamepad ke mode penyandingan dan coba lagi.</string>
+</resources>

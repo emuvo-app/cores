@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Cine joacă · %1$d din %2$d</string>
+    <string name="mb_pw_waiting">Așteaptă un loc · %1$d</string>
+    <string name="mb_pw_waits">Așteaptă · locuri în joc: %1$d</string>
+    <string name="mb_pw_src_list">Locuri în joc: %1$d — din lista de jocuri</string>
+    <string name="mb_pw_src_most">Locuri în joc: %1$d — nu e în listă, maximul consolei</string>
+    <string name="mb_pw_give">Jucătorul %1$d · %2$s — cedează locul</string>
+    <string name="mb_pw_becomes">va fi jucătorul %1$d</string>
+    <string name="mb_pw_take">%1$s — ia un loc</string>
+    <string name="mb_pw_instead">În locul jucătorului %1$d</string>
+    <string name="mb_pw_will_wait">%1$s va aștepta</string>
+</resources>

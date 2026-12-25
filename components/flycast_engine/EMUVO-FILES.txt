@@ -1,0 +1,9 @@
+core_dc/build.gradle
+core_dc/proguard-flycast.pro
+core_dc/src/flycast-manifest/AndroidManifest.xml
+core_dc/src/main/AndroidManifest.xml
+core_dc/src/mb/java/com/flycast/emulator/MbBridge.java
+core_dc/src/mb/java/com/flycast/emulator/MbFlycastActivity.java
+core_dc/src/mb/java/com/flycast/emulator/MbFlycastStream.java
+tools/cores/flycast/flycast-mb-ui.patch
+tools/cores/flycast/flycast-mb.patch

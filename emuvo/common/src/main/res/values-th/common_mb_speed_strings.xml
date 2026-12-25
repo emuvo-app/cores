@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">เร่งความเร็ว</string>
+    <string name="mb_speed_slow">ลดความเร็ว</string>
+    <string name="mb_speed_fast_value">อัตราเร่ง</string>
+    <string name="mb_speed_slow_value">อัตราลดความเร็ว</string>
+    <string name="mb_speed_mode">โหมดการกด</string>
+    <string name="mb_speed_hold">กดค้าง</string>
+    <string name="mb_speed_toggle">สลับ</string>
+</resources>

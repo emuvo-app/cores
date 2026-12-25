@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Ano ang gagawin</string>
+    <string name="mb_pw_net_how">Paano ito gumagana</string>
+    <string name="mb_pw_net_create_note">Ikaw ang player 1, sasali ang isa pa</string>
+    <string name="mb_pw_net_join_note">Sa phone na gumawa ng laro</string>
+    <string name="mb_pw_net_s1">Kumonekta sa iisang Wi-Fi network</string>
+    <string name="mb_pw_net_s1n">Parehong phone sa iisang network o hotspot</string>
+    <string name="mb_pw_net_s2">Parehong file ng laro sa dalawang phone</string>
+    <string name="mb_pw_net_s2n">Kung hindi, hindi sila makakakonekta</string>
+    <string name="mb_pw_net_s3">Gagawa ang isa, sasali ang isa</string>
+    <string name="mb_pw_net_s3n_restart">Magsisimula ulit ang laro sa dalawa</string>
+    <string name="mb_pw_net_s3n">Sa sariling screen naglalaro ang bawat isa</string>
+    <string name="mb_pw_net_foot">Ang gumawa ng laro ang player 1. Sa sariling screen naglalaro ang bawat isa.</string>
+    <string name="mb_pw_net_now">Naglalaro</string>
+    <string name="mb_pw_near">Mga available na gamepad</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Naka-on</string>
+    <string name="mb_pw_bt_off">Naka-off</string>
+    <string name="mb_pw_appears_left">Kusang lalabas sa kaliwa</string>
+    <string name="mb_pw_none_yet">Wala pa</string>
+    <string name="mb_pw_tap_to_connect">I-tap para ikonekta</string>
+    <string name="mb_pw_qr">QR code</string>
+    <string name="mb_pw_connected_n">Nakakonekta · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Hindi naikonekta. Ilagay ang gamepad sa pairing mode at subukang muli.</string>
+</resources>

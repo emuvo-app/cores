@@ -1,0 +1,8 @@
+component: bsnes
+kind: lock
+upstream: https://github.com/libretro/bsnes.git
+commit: 63ee22f7af8f5d1ada295c2c98fd7bf261fa62a7
+cores.lock: https://github.com/libretro/bsnes.git                63ee22f7af8f5d1ada295c2c98fd7bf261fa62a7  GPL-3.0-only (patched: RGB565 output, see build-cores.sh) [API 23: runs on Android 6]
+licences (archive): GPL-3.0
+note: SNES; Emuvo patch inline in build-cores.sh (Python: RGB565, frameskip, SuperFX option)
+upstream tree: MISSING (not in this repository; not downloaded)

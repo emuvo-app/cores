@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode): ru/kk checked by hand; other languages: English until translated -->
+<resources>
+    <string name="mb_fp_locked_title">%1$d-ұяшық құлыпталған</string>
+    <string name="mb_fp_locked_note">Бұл сақтау қайта жазылудан қорғалған. Басқа ұяшықты таңдаңыз немесе оны шынымен ауыстырғыңыз келсе, құлыпты алыңыз.</string>
+    <string name="mb_fp_unlock_save">Құлыпты алып, сақтау</string>
+    <string name="mb_fp_other_slot">Басқа ұяшық</string>
+    <string name="mb_fp_locked_short">Ұяшық құлыпталған</string>
+    <string name="mb_fp_no_copy_title">Ұяшықтың сақтық көшірмесі жоқ</string>
+    <string name="mb_fp_no_copy_space">«Болдырмау» мүмкіндігі үшін ұяшықтағы қазіргі сақтауды сақтап қалуға бос орын жеткіліксіз. Бәрібір сақтау керек пе? Қазіргі сақтау біржола ауыстырылады.</string>
+    <string name="mb_fp_no_copy_error">«Болдырмау» мүмкіндігі үшін ұяшықтағы қазіргі сақтауды көшіру мүмкін болмады. Бәрібір сақтау керек пе? Қазіргі сақтау біржола ауыстырылады.</string>
+    <string name="mb_fp_save_anyway">Бәрібір сақтау</string>
+    <string name="mb_fp_undo_save">Сақтауды болдырмау (%1$d-ұяшық)</string>
+    <string name="mb_fp_undo_save_done">%1$d-ұяшық: алдыңғы сақтау қайтарылды</string>
+    <string name="mb_fp_undo_load">Жүктеуді болдырмау (бұрынғы жерге оралу)</string>
+    <string name="mb_fp_undo_load_done">Ойын жүктеуге дейінгі сәтке қайтарылды</string>
+    <string name="mb_fp_undo_failed">Болдырмау мүмкін болмады</string>
+    <string name="mb_fp_other_engine">Бұл ұяшықты басқа эмулятор (%1$s) сақтаған: оны мұнда жүктеу мүмкін емес</string>
+    <string name="mb_fp_loaded_no_undo">Жүктелді (болдырмау мүмкін емес: қайту нүктесі сақталмады)</string>
+    <string name="mb_fp_no_restore_point">Жүктеуді болдырмау мүмкін болмайды: қайту нүктесі сақталмады</string>
+    <string name="mb_fp_safe_on">Қауіпсіз режим: ойын баптаулары бұл жолы қолданылмайды</string>
+    <string name="mb_fp_slots_title">Ұяшықтардағы сақтаулар</string>
+    <string name="mb_fp_slot_resume">Жалғастыру нүктесі</string>
+    <string name="mb_fp_slots_none">Ұяшықтарда әзірге сақтау жоқ</string>
+    <string name="mb_fp_slots_java">Java ойындары жазбаларын өздері сақтайды (сақтау ұяшықтарынсыз)</string>
+    <string name="mb_fp_act_rename">Атауын өзгерту</string>
+    <string name="mb_fp_act_lock">Құлыптау</string>
+    <string name="mb_fp_act_unlock">Құлыпты алу</string>
+    <string name="mb_fp_act_previous">Алдыңғы нұсқаны қайтару</string>
+    <string name="mb_fp_act_delete">Жою (қалпына келтіруге болады)</string>
+    <string name="mb_fp_trash_title">Жойылған сақтаулар</string>
+    <string name="mb_fp_trash_restore">Қалпына келтіру</string>
+    <string name="mb_fp_done">Дайын</string>
+    <string name="mb_fp_locked_cannot_delete">Ұяшық құлыпталған: алдымен құлыпты алыңыз</string>
+    <string name="mb_fp_restore_occupied">Ұяшық қайта толды: алдымен ол сақтауды жойыңыз</string>
+    <string name="mb_fp_no_space">Бос орын жеткіліксіз: ештеңе өзгертілмеді</string>
+    <string name="mb_fp_failed">Орындалмады: ештеңе өзгертілмеді</string>
+    <string name="mb_fp_label_hint">Сақтау атауы</string>
+    <string name="mb_fp_slot_locked_note">Құлыпталған: жүктеуге және экспорттауға болады, қайта жазуға не жоюға болмайды</string>
+    <string name="mb_fp_import_locked">Құлыпталған сақтаулар ауыстырылмады: %1$d</string>
+    <string name="mb_fp_delete_locked">Ойынның құлыпталған сақтаулары бар: олар қалдырылды. Оларды жою үшін «Сақтаулар» бөлімінде құлыпты алыңыз.</string>
+    <string name="mb_fp_safe_failed_title">Ойын өткен жолы іске қосылмады</string>
+    <string name="mb_fp_safe_failed_note">Ол іске қосылу кезінде жабылды. Оны бір рет қауіпсіз баптаулармен іске қосуға болады: баптауларыңыз, сақтаулар, BIOS және ойынның өзі өзгермейді.</string>
+    <string name="mb_fp_safe_failed_again">Қауіпсіз іске қосу да сәтсіз болды: себебі баптауларда емес болуы мүмкін. Тексеру үшін мәселе туралы хабарлаңыз.</string>
+    <string name="mb_fp_safe_start">Қауіпсіз іске қосу</string>
+    <string name="mb_fp_normal_start">Қалыпты іске қосу</string>
+    <string name="mb_fp_safe_row_note">Бір рет, қауіпсіз баптаулармен: баптауларыңыз бен сақтауларыңыз өзгермейді</string>
+    <string name="mb_fp_safe_keep">Осы ойын үшін қауіпсіз баптауларды қалдыру</string>
+    <string name="mb_fp_safe_keep_note">Осы ойынның өз сурет және эмулятор баптаулары әдепкіге қайтарылады (көшірмесі сақталады)</string>
+    <string name="mb_fp_safe_keep_confirm">Осы ойынның өз сурет және эмулятор баптауларын әдепкіге қайтару керек пе?</string>
+    <string name="mb_fp_safe_keep_done">Енді осы ойын үшін қауіпсіз баптаулар қолданылады</string>
+    <string name="mb_fp_reset">Әдепкіге қайтару</string>
+    <string name="mb_fp_import_slots_full">Үш ұяшық та толы: алдымен «Сақтаулар» бөлімінде бір сақтауды жойыңыз (ештеңе ауыстырылмады)</string>
+</resources>

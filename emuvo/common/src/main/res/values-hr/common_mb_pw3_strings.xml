@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Slobodno · dodirnite</string>
+    <string name="mb_pw_pick_hint">Dodirnite mjesto lijevo da odaberete tko ga igra</string>
+    <string name="mb_pw_slot_how">Igrač %1$d · kako povezati</string>
+    <string name="mb_pw_slot_one">Igrač 1 · čime igrati</string>
+    <string name="mb_pw_touch_way">Tipke na zaslonu</string>
+    <string name="mb_pw_touch_note">Igrajte na zaslonu ovog telefona</string>
+    <string name="mb_pw_pad_way">Kontroler</string>
+    <string name="mb_pw_pad_note">Pritisnite tipku na željenom kontroleru</string>
+    <string name="mb_pw_phone_note">QR kod za ovo mjesto</string>
+    <string name="mb_pw_net_note">Drugi telefon s ovom igrom</string>
+    <string name="mb_pw_press_any">Pritisnite bilo koju tipku na kontroleru</string>
+    <string name="mb_pw_will_be">Postat će igrač %1$d</string>
+    <string name="mb_pw_new_pad">Novi Bluetooth kontroler</string>
+    <string name="mb_pw_new_pad_note">Ako još nije povezan s telefonom</string>
+    <string name="mb_pw_give_head">Prepusti mjesto</string>
+    <string name="mb_pw_give_row">Postaje igrač %1$d, %2$s će čekati</string>
+    <string name="mb_pw_free_place">Oslobodi mjesto</string>
+    <string name="mb_pw_free_note">Tko ga igra, čekat će</string>
+    <string name="mb_pw_src_chosen">Odabrana mjesta: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Odustani</string>
+</resources>

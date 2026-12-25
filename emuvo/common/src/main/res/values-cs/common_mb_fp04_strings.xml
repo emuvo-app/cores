@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Motiv</string>
+    <string name="mb_skin_title">Motiv ovladače · %1$s</string>
+    <string name="mb_skin_default">Výchozí (Emuvo)</string>
+    <string name="mb_skin_classic">Klasický</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderní</string>
+    <string name="mb_skin_transparent">Průhledný</string>
+    <string name="mb_skin_for_portrait">Pro obrazovku na výšku</string>
+    <string name="mb_skin_for_landscape">Pro obrazovku na šířku</string>
+    <string name="mb_skin_this_game">Jen pro tuto hru</string>
+    <string name="mb_skin_both">Obě orientace</string>
+    <string name="mb_skin_hide_pad">Skrýt ovladač na obrazovce, když je připojen gamepad</string>
+    <string name="mb_skin_apply">Použít</string>
+    <string name="mb_skin_reset">Standardní</string>
+    <string name="mb_skin_applied">Motiv: %1$s</string>
+</resources>

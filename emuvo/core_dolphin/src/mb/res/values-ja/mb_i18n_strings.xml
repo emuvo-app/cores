@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">このスロットにセーブはありません</string>
+    <string name="mb_dolphin_menu">メニュー</string>
+    <string name="mb_dolphin_game_missing">ゲームファイルが見つかりませんでした</string>
+    <string name="mb_dolphin_alert_title">ゲームを起動できません</string>
+    <string name="mb_dolphin_bad_disc">このファイルはGameCubeやWiiのディスクではないか、破損しています。ご自身のディスクからゲームをもう一度コピーしてください。</string>
+    <string name="mb_dolphin_stereo_vulkan">このスマートフォンのグラフィックチップでは、OpenGL で立体視が正しく動作しない場合があります。Vulkan をおすすめします（ビデオバックエンド）。</string>
+</resources>

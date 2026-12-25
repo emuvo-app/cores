@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">すること</string>
+    <string name="mb_pw_net_how">しくみ</string>
+    <string name="mb_pw_net_create_note">あなたがプレイヤー1、相手が参加</string>
+    <string name="mb_pw_net_join_note">ゲームを作成したスマホへ</string>
+    <string name="mb_pw_net_s1">同じWi-Fiネットワークに接続してください</string>
+    <string name="mb_pw_net_s1n">2台とも同じネットワークまたはテザリング</string>
+    <string name="mb_pw_net_s2">両方のスマホに同じゲームファイル</string>
+    <string name="mb_pw_net_s2n">違うと接続できません</string>
+    <string name="mb_pw_net_s3">1台が作成し、もう1台が参加</string>
+    <string name="mb_pw_net_s3n_restart">両方でゲームが最初から始まります</string>
+    <string name="mb_pw_net_s3n">それぞれ自分の画面で遊びます</string>
+    <string name="mb_pw_net_foot">作成した人がプレイヤー1。それぞれ自分の画面で遊びます。</string>
+    <string name="mb_pw_net_now">進行中</string>
+    <string name="mb_pw_near">利用できるゲームパッド</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">オン</string>
+    <string name="mb_pw_bt_off">オフ</string>
+    <string name="mb_pw_appears_left">左に自動で表示されます</string>
+    <string name="mb_pw_none_yet">まだ誰もいません</string>
+    <string name="mb_pw_tap_to_connect">タップして接続</string>
+    <string name="mb_pw_qr">QRコード</string>
+    <string name="mb_pw_connected_n">接続済み · %1$d</string>
+    <string name="mb_pad_pair_failed_short">接続できませんでした。ゲームパッドをペアリングモードにして、もう一度お試しください。</string>
+</resources>

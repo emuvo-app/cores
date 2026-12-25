@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Vybrať Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Zapnite hotspot a stlačte «Späť» — vrátite sa do hry</string>
+    <string name="mb_tg_help_title">Ako hrať vo dvojici</string>
+    <string name="mb_tg_h1">1. Jedna Wi-Fi pre oboch</string>
+    <string name="mb_tg_h1n">Zvyčajne domáca Wi-Fi: oba telefóny sú k nej pripojené. Nie je Wi-Fi — jeden ťukne na «Hotspot», druhý ho vyberie vo «Vybrať Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Na oboch telefónoch otvorte hru</string>
+    <string name="mb_tg_h2n">Tú istú hru. V jej menu — hra viacerých hráčov (býva «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Jeden — «Vytvoriť», druhý — «Nájsť»</string>
+    <string name="mb_tg_h3n">V menu samotnej hry (býva «Server» / «Klient», «Host» / «Join»). Kamarát sa objaví vľavo v «Hráči».</string>
+    <string name="mb_tg_ok">Rozumiem</string>
+    <string name="mb_tg_you">vy</string>
+    <string name="mb_tg_friend">kamarát</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Vytvoriť</string>
+    <string name="mb_tg_pic_find">Nájsť</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth cez Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc cez Wi-Fi</string>
+    <string name="mb_tg_same_file">Rovnaký súbor hry na oboch telefónoch.</string>
+    <string name="mb_tg_here">V sieti · tá istá hra</string>
+    <string name="mb_tg_appear">Objavia sa tu samy</string>
+    <string name="mb_tg_s2">Druhý otvorí tú istú hru</string>
+    <string name="mb_tg_s2n">Objaví sa vľavo sám</string>
+    <string name="mb_tg_s2_done">%1$s je tu</string>
+    <string name="mb_tg_s3">V menu samotnej hry — hra viacerých hráčov</string>
+    <string name="mb_tg_s3n_java">Jeden — «Vytvoriť», druhý — «Nájsť»</string>
+</resources>

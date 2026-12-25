@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">האצה</string>
+    <string name="mb_speed_slow">האטה</string>
+    <string name="mb_speed_fast_value">קצב האצה</string>
+    <string name="mb_speed_slow_value">קצב האטה</string>
+    <string name="mb_speed_mode">מצב לחיצה</string>
+    <string name="mb_speed_hold">החזקה</string>
+    <string name="mb_speed_toggle">החלפה</string>
+</resources>

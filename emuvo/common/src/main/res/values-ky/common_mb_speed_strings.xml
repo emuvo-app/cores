@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">Ылдамдатуу</string>
+    <string name="mb_speed_slow">Жайлатуу</string>
+    <string name="mb_speed_fast_value">Ылдамдатуу деңгээли</string>
+    <string name="mb_speed_slow_value">Жайлатуу деңгээли</string>
+    <string name="mb_speed_mode">Басуу режими</string>
+    <string name="mb_speed_hold">Кармап туруу</string>
+    <string name="mb_speed_toggle">Которуу</string>
+</resources>

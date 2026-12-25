@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Ledig · trykk</string>
+    <string name="mb_pw_pick_hint">Trykk på en plass til venstre for å velge hvem som spiller den</string>
+    <string name="mb_pw_slot_how">Spiller %1$d · hvordan koble til</string>
+    <string name="mb_pw_slot_one">Spiller 1 · hva spille med</string>
+    <string name="mb_pw_touch_way">Skjermknapper</string>
+    <string name="mb_pw_touch_note">Spill på skjermen til denne telefonen</string>
+    <string name="mb_pw_pad_way">Spillkontroll</string>
+    <string name="mb_pw_pad_note">Trykk på en knapp på ønsket spillkontroll</string>
+    <string name="mb_pw_phone_note">QR-kode for denne plassen</string>
+    <string name="mb_pw_net_note">En annen telefon med spillet</string>
+    <string name="mb_pw_press_any">Trykk på en hvilken som helst knapp på spillkontrollen</string>
+    <string name="mb_pw_will_be">Den blir spiller %1$d</string>
+    <string name="mb_pw_new_pad">Ny Bluetooth-spillkontroll</string>
+    <string name="mb_pw_new_pad_note">Hvis den ikke er koblet til telefonen ennå</string>
+    <string name="mb_pw_give_head">Gi fra deg plassen</string>
+    <string name="mb_pw_give_row">Blir spiller %1$d, %2$s venter</string>
+    <string name="mb_pw_free_place">Frigjør plassen</string>
+    <string name="mb_pw_free_note">Den som spiller, venter</string>
+    <string name="mb_pw_src_chosen">Valgte plasser: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Avbryt</string>
+</resources>

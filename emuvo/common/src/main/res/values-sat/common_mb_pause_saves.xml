@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pause menu «Сохранение» (2026-12-15); machine-prepared, needs review by a native speaker -->
+    <string name="mb_pause_saves">ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_pause_restart">ᱫᱚᱦᱲᱟ ᱮᱦᱚᱵ</string>
+    <string name="mb_slot_save">ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_slot_load">ᱞᱟᱫᱮ</string>
+    <string name="mb_slot_today">ᱛᱮᱦᱮᱧ, %1$s</string>
+    <string name="mb_slot_yesterday">ᱦᱚᱞᱟ, %1$s</string>
+</resources>

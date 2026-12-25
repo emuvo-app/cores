@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_dolphin_no_state">මෙම ස්ලොට් එකේ සුරැකීමක් නැත</string>
+    <string name="mb_dolphin_menu">මෙනුව</string>
+    <string name="mb_dolphin_game_missing">ක්‍රීඩා ගොනුව හමු නොවීය</string>
+    <string name="mb_dolphin_alert_title">ක්‍රීඩාව ආරම්භ කළ නොහැක</string>
+    <string name="mb_dolphin_bad_disc">මෙම ගොනුව GameCube හෝ Wii තැටියක් නොවේ, නැතහොත් හානි වී ඇත. ඔබේම තැටියෙන් ක්‍රීඩාව නැවත පිටපත් කරන්න.</string>
+    <string name="mb_dolphin_stereo_vulkan">මෙම දුරකථනයේ ග්‍රැෆික් චිපයේ OpenGL සමඟ ත්‍රිමාණ දර්ශනය ක්‍රියා නොකළ හැක. Vulkan නිර්දේශිතයි (Video Backend).</string>
+</resources>

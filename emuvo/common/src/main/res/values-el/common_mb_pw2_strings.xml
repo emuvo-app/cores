@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Ποιος παίζει · %1$d/%2$d</string>
+    <string name="mb_pw_waiting">Περιμένουν θέση · %1$d</string>
+    <string name="mb_pw_waits">Περιμένει · θέσεις στο παιχνίδι: %1$d</string>
+    <string name="mb_pw_src_list">Θέσεις στο παιχνίδι: %1$d — από τη λίστα παιχνιδιών</string>
+    <string name="mb_pw_src_most">Θέσεις στο παιχνίδι: %1$d — δεν είναι στη λίστα, μέγιστο κονσόλας</string>
+    <string name="mb_pw_give">Παίκτης %1$d · %2$s — παραχώρηση θέσης</string>
+    <string name="mb_pw_becomes">θα γίνει παίκτης %1$d</string>
+    <string name="mb_pw_take">%1$s — κατάληψη θέσης</string>
+    <string name="mb_pw_instead">Αντί για τον παίκτη %1$d</string>
+    <string name="mb_pw_will_wait">Ο %1$s θα περιμένει</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">କିଏ ଖେଳୁଛି · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">ସ୍ଥାନ ଅପେକ୍ଷାରେ · %1$d</string>
+    <string name="mb_pw_waits">ଅପେକ୍ଷାରେ · ଗେମରେ ସ୍ଥାନ: %1$d</string>
+    <string name="mb_pw_src_list">ଗେମରେ ସ୍ଥାନ: %1$d — ଗେମ ତାଲିକା ଅନୁସାରେ</string>
+    <string name="mb_pw_src_most">ଗେମରେ ସ୍ଥାନ: %1$d — ତାଲିକାରେ ନାହିଁ, କନସୋଲର ସର୍ବାଧିକ</string>
+    <string name="mb_pw_give">ଖେଳାଳି %1$d · %2$s — ସ୍ଥାନ ଦିଅନ୍ତୁ</string>
+    <string name="mb_pw_becomes">ଖେଳାଳି %1$d ହେବ</string>
+    <string name="mb_pw_take">%1$s — ସ୍ଥାନ ନିଅନ୍ତୁ</string>
+    <string name="mb_pw_instead">ଖେଳାଳି %1$d ବଦଳରେ</string>
+    <string name="mb_pw_will_wait">%1$s ଅପେକ୍ଷା କରିବ</string>
+</resources>

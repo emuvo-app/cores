@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_nav_select">ᱵᱟᱪᱷᱟᱣ</string>
+    <string name="mb_nav_back">ᱛᱟᱭᱚᱢ</string>
+    <string name="mb_nav_tabs">ᱴᱮᱵᱽ ᱠᱚ</string>
+</resources>

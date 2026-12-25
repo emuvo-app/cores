@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_pkgcd_disk">Сменить диск</string>
+    <string name="mb_pkgcd_disk_n">Диск %1$d из %2$d</string>
+</resources>

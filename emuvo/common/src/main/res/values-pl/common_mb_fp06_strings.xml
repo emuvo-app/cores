@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Wibracje</string>
+    <string name="mb_hap_master">Wibracje</string>
+    <string name="mb_hap_master_note">Wyłączone: nic nie wibruje — przyciski, gry, gamepady</string>
+    <string name="mb_hap_buttons">Przyciski na ekranie</string>
+    <string name="mb_hap_button_strength">Siła wibracji przycisków</string>
+    <string name="mb_hap_light">Słaba</string>
+    <string name="mb_hap_medium">Średnia</string>
+    <string name="mb_hap_strong">Silna</string>
+    <string name="mb_hap_no_strength">Ten telefon nie może zmieniać siły</string>
+    <string name="mb_hap_rumble">Siła wibracji w grach</string>
+    <string name="mb_hap_rumble_note">Silniki telefonu i gamepada, dla każdej konsoli z wibracjami</string>
+    <string name="mb_hap_rumble_note_pad">Silniki gamepada; silnik tego telefonu ma jedną siłę</string>
+</resources>

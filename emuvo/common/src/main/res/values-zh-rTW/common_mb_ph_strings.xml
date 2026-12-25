@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">用另一支手機的相機對準這裡</string>
+    <string name="mb_ph_nowifi">沒有 Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">連上 Wi-Fi 或開啟熱點，QR 碼會自動出現</string>
+    <string name="mb_ph_open_wifi">開啟 Wi-Fi</string>
+    <string name="mb_ph_wifi">同一個 Wi-Fi</string>
+    <string name="mb_ph_wifi_n">已連 Wi-Fi · 不需要網際網路</string>
+    <string name="mb_ph_wifi_no">或這支手機的熱點</string>
+    <string name="mb_ph_scan">掃描 QR 碼</string>
+    <string name="mb_ph_scan_n">會開啟一個按鍵頁面，無需應用程式</string>
+    <string name="mb_ph_hold">橫著拿手機</string>
+    <string name="mb_ph_hold_n">每支手機佔下一個空位</string>
+</resources>

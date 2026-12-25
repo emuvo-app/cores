@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">PS2-motoren ARMSX2 mangler i denne version.</string>
+    <string name="mb_armsx2_game_missing">Spilfilen kan ikke findes.</string>
+    <string name="mb_armsx2_boot_failed">Spillet kunne ikke starte: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Kunne ikke gemme</string>
+    <string name="mb_armsx2_state_loaded">Indlæst</string>
+    <string name="mb_armsx2_no_state">Der er intet gemt i denne plads</string>
+    <string name="mb_armsx2_no_picture">Spillet viser intet billede: kernen kunne ikke starte disken eller BIOS. Prøv en anden spilfil eller BIOS, eller Menu → Rapportér et problem.</string>
+</resources>

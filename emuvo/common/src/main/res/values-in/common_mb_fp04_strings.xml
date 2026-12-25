@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema kontroler · %1$s</string>
+    <string name="mb_skin_default">Default (Emuvo)</string>
+    <string name="mb_skin_classic">Klasik</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Modern</string>
+    <string name="mb_skin_transparent">Transparan</string>
+    <string name="mb_skin_for_portrait">Untuk layar potret</string>
+    <string name="mb_skin_for_landscape">Untuk layar lanskap</string>
+    <string name="mb_skin_this_game">Hanya untuk game ini</string>
+    <string name="mb_skin_both">Kedua orientasi</string>
+    <string name="mb_skin_hide_pad">Sembunyikan kontroler layar saat gamepad terhubung</string>
+    <string name="mb_skin_apply">Terapkan</string>
+    <string name="mb_skin_reset">Standar</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

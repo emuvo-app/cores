@@ -1,0 +1,39 @@
+// Emuvo on-demand module with the NDS libretro core (Play Feature Delivery)
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+android {
+    namespace 'app.emuvo.core.nds'
+    compileSdk COMPILE_SDK
+    // night 3 §17: with the NDK known, AGP strips the placed core libraries' symbol tables
+    // (.symtab/.strtab, not used at run time) as it already did for app and game_retro
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        minSdk MIN_SDK
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+        }
+        debug {}
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    // the only Emuvo code the module uses (MIT; app is only its base for Play Feature Delivery)
+    implementation project(':common')
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Ambele telefoane trebuie să fie în aceeași rețea Wi-Fi sau hotspot.</string>
+    <string name="mb_stream_pick_note">Alegeți jocul la care vreți să vă alăturați</string>
+    <string name="mb_stream_looking">Căutăm un telefon pe care rulează un joc cu «Transmiterea jocului»</string>
+    <string name="mb_stream_manual_note">Dacă jocul nu a fost găsit automat</string>
+    <string name="mb_stream_addr_note">Adresa telefonului cu jocul, de exemplu %1$s</string>
+    <string name="mb_stream_next">Înainte</string>
+    <string name="mb_stream_connect">Conectează</string>
+</resources>

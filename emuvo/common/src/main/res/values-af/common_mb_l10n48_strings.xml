@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Verder terug kan nie</string>
+    <string name="mb_tune_how">Hoe dit werk</string>
+    <string name="mb_tune_inverse">Omgekeer</string>
+    <string name="mb_tune_lr">⇄ Links-regs</string>
+    <string name="mb_tune_ud">⇅ Op-af</string>
+    <string name="mb_tune_left">Linkerstok</string>
+    <string name="mb_tune_right">Regterstok</string>
+    <string name="mb_tune_trigger_label">Sneller</string>
+    <string name="mb_tune_pressed">Ingedruk</string>
+    <string name="mb_tune_not_pressed">Nie ingedruk nie</string>
+    <string name="mb_pad_setup_standard">↺ Verstek</string>
+    <string name="mb_gpx_title">SPELBEHEERDER</string>
+    <string name="mb_gp_hint_off">Skakel die spelbeheerder aan en koppel dit met Bluetooth of ’n kabel — Emuvo vind dit self</string>
+    <string name="mb_gp_hint_on">Gekoppel · %1$s se knoppies is reeds gestel</string>
+    <string name="mb_gp_setup_sub">Watter knoppie van die spelbeheerder is watter %1$s-knoppie</string>
+    <string name="mb_gp_tune_off">Beskikbaar wanneer ’n spelbeheerder gekoppel is</string>
+    <string name="mb_pe_hidden_keys">Versteekte knoppies</string>
+    <string name="mb_nav_sections">Afdelings</string>
+    <string name="mb_stream_pin_busy">Te veel verkeerde PIN’s op die speletjiefoon. Probeer weer oor %1$d s.</string>
+    <string name="mb_save_no_space_progress">Nie genoeg spasie nie: die speletjie se vordering is nie gestoor nie. Maak spasie op die toestel vry.</string>
+    <string name="mb_stream_pin_locked">Te veel verkeerde PIN’s op die speletjiefoon. Probeer weer oor %1$s</string>
+    <string name="mb_stream_q_res">Resolusie</string>
+    <string name="mb_stream_q_done">Klaar</string>
+    <string name="mb_stream_q_fast_note">minder vertraging</string>
+    <string name="mb_stream_q_high_note">beter beeld</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · vertraging ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Swak netwerk: %1$s vir nou</string>
+    <string name="mb_stream_weak30">Swak netwerk: %1$s · 30 fps vir nou</string>
+    <string name="mb_stream_split">Hoe die speletjie die skerm verdeel</string>
+    <string name="mb_stream_show">Wys</string>
+    <string name="mb_stream_fill">Vul</string>
+    <string name="mb_stream_fit">Pas</string>
+    <string name="mb_stream_part_n">Deel %1$d</string>
+    <string name="mb_stream_split_found">Dit lyk of die speletjie die skerm so verdeel — kyk of dit klop</string>
+    <string name="mb_ss_on_tv">Speletjie op die TV</string>
+    <string name="mb_ss_title">Tweede skerm (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Speletjie volskerm op die TV</string>
+    <string name="mb_ss_full_note">Die speletjie is op die TV sonder swart stroke, die foon is die spelbeheerder.</string>
+    <string name="mb_ss_mirror">Weerspieël die foonskerm</string>
+    <string name="mb_ss_mirror_note">Soos voorheen: die TV wys wat die foon wys.</string>
+    <string name="mb_ss_ask">Vra wanneer gekoppel</string>
+    <string name="mb_ss_connected">TV gekoppel</string>
+    <string name="mb_ss_play_full">Speel volskerm</string>
+    <string name="mb_ss_no">Nee</string>
+    <string name="mb_eng_missing">%1$s: die speletjieskerm ontbreek in hierdie weergawe.</string>
+    <string name="mb_eng_no_picture">Die speletjie wys geen beeld nie. Kieslys → Rapporteer ’n probleem.</string>
+    <string name="mb_eng_no_states">Hierdie emulator kan nie die speletjie se toestand stoor nie: stoor in die speletjie self.</string>
+</resources>

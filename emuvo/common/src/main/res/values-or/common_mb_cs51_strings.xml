@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_cs_landscape">ଭୂସମାନ୍ତର</string>
+    <string name="mb_cs_portrait">ଲମ୍ବ</string>
+</resources>

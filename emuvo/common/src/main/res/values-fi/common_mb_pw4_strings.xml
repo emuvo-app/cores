@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Mitä tehdä</string>
+    <string name="mb_pw_net_how">Näin se toimii</string>
+    <string name="mb_pw_net_create_note">Olet pelaaja 1, toinen liittyy</string>
+    <string name="mb_pw_net_join_note">Puhelimeen, joka loi pelin</string>
+    <string name="mb_pw_net_s1">Yhdistä samaan Wi-Fi-verkkoon</string>
+    <string name="mb_pw_net_s1n">Molemmat puhelimet samassa verkossa tai yhteyspisteessä</string>
+    <string name="mb_pw_net_s2">Sama pelitiedosto molemmissa puhelimissa</string>
+    <string name="mb_pw_net_s2n">Muuten yhteys ei onnistu</string>
+    <string name="mb_pw_net_s3">Toinen luo, toinen liittyy</string>
+    <string name="mb_pw_net_s3n_restart">Peli alkaa alusta molemmissa</string>
+    <string name="mb_pw_net_s3n">Kukin pelaa omalla näytöllään</string>
+    <string name="mb_pw_net_foot">Pelin luoja on pelaaja 1. Kukin pelaa omalla näytöllään.</string>
+    <string name="mb_pw_net_now">Käynnissä</string>
+    <string name="mb_pw_near">Käytettävissä olevat peliohjaimet</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Päällä</string>
+    <string name="mb_pw_bt_off">Pois</string>
+    <string name="mb_pw_appears_left">Ilmestyy itsestään vasemmalle</string>
+    <string name="mb_pw_none_yet">Ei vielä ketään</string>
+    <string name="mb_pw_tap_to_connect">Yhdistä napauttamalla</string>
+    <string name="mb_pw_qr">QR-koodi</string>
+    <string name="mb_pw_connected_n">Yhdistetty · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Yhdistäminen epäonnistui. Laita peliohjain paritustilaan ja yritä uudelleen.</string>
+</resources>

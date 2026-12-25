@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sf_title">ସ୍କ୍ରିନ୍ ଫର୍ମାଟ୍</string>
+    <string name="mb_sf_original">ମୂଳ</string>
+    <string name="mb_sf_full">ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ୍</string>
+    <string name="mb_sf_original_note">କନସୋଲ୍ କିମ୍ବା ଗେମର ନିଜ ଅନୁପାତ, ଟଣା କିମ୍ବା କଟା ନୁହେଁ; ଧାରରେ କଳା ପଟି ଦେଖାଯାଇପାରେ।</string>
+    <string name="mb_sf_16_9_note">16:9 ରେ ଛବି, ମଝିରେ; ଅନ୍ୟ ଆକୃତିର ସ୍କ୍ରିନରେ କଳା ପଟି।</string>
+    <string name="mb_sf_full_note">ଛବି ପୂରା ଗେମ୍ ଅଞ୍ଚଳ ପୂରଣ କରେ; ଚଉଡ଼ା ଦୃଶ୍ୟ ବିନା ଏହା ଟଣା ହୁଏ।</string>
+    <string name="mb_wide">ଚଉଡ଼ା ଦୃଶ୍ୟ</string>
+    <string name="mb_wide_note">ଛବି ନଟାଣି ଦୃଶ୍ୟ କ୍ଷେତ୍ର ବଢ଼ାଏ</string>
+    <string name="mb_wide_unsupported">ସମର୍ଥିତ ନୁହେଁ</string>
+    <string name="mb_wide_original">«ମୂଳ» ସହ ଉପଲବ୍ଧ ନୁହେଁ</string>
+</resources>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Ennél visszább nem lehet menni</string>
+    <string name="mb_tune_how">Így működik</string>
+    <string name="mb_tune_inverse">Fordítva</string>
+    <string name="mb_tune_lr">⇄ Bal-jobb</string>
+    <string name="mb_tune_ud">⇅ Fel-le</string>
+    <string name="mb_tune_left">Bal kar</string>
+    <string name="mb_tune_right">Jobb kar</string>
+    <string name="mb_tune_trigger_label">Ravasz</string>
+    <string name="mb_tune_pressed">Lenyomva</string>
+    <string name="mb_tune_not_pressed">Nincs lenyomva</string>
+    <string name="mb_pad_setup_standard">↺ Alapértelmezett</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Kapcsold be a gamepadet, és csatlakoztasd Bluetoothon vagy kábellel — az Emuvo magától megtalálja</string>
+    <string name="mb_gp_hint_on">Csatlakozva · a(z) %1$s gombjai már be vannak állítva</string>
+    <string name="mb_gp_setup_sub">A gamepad melyik gombja a(z) %1$s melyik gombja</string>
+    <string name="mb_gp_tune_off">Csatlakoztatott gamepaddel érhető el</string>
+    <string name="mb_pe_hidden_keys">Rejtett gombok</string>
+    <string name="mb_nav_sections">Szakaszok</string>
+    <string name="mb_stream_pin_busy">Túl sok hibás PIN a játékot futtató telefonon. Próbáld újra %1$d mp múlva.</string>
+    <string name="mb_save_no_space_progress">Kevés a hely: a játék előrehaladása nem lett mentve. Szabadíts fel helyet az eszközön.</string>
+    <string name="mb_stream_pin_locked">Túl sok hibás PIN a játékot futtató telefonon. Próbáld újra: %1$s múlva</string>
+    <string name="mb_stream_q_res">Felbontás</string>
+    <string name="mb_stream_q_done">Kész</string>
+    <string name="mb_stream_q_fast_note">kisebb késés</string>
+    <string name="mb_stream_q_high_note">jobb kép</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · késés ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Gyenge hálózat: egyelőre %1$s</string>
+    <string name="mb_stream_weak30">Gyenge hálózat: egyelőre %1$s · 30 fps</string>
+    <string name="mb_stream_split">Hogyan osztja meg a játék a képernyőt</string>
+    <string name="mb_stream_show">Mutatás</string>
+    <string name="mb_stream_fill">Kitöltés</string>
+    <string name="mb_stream_fit">Igazítás</string>
+    <string name="mb_stream_part_n">%1$d. rész</string>
+    <string name="mb_stream_split_found">Úgy tűnik, a játék így osztja meg a képernyőt — ellenőrizd</string>
+    <string name="mb_ss_on_tv">Játék a tévén</string>
+    <string name="mb_ss_title">Második képernyő (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Teljes képernyős játék a tévén</string>
+    <string name="mb_ss_full_note">A játék fekete sávok nélkül megy a tévén, a telefon a gamepad.</string>
+    <string name="mb_ss_mirror">A telefon képernyőjének tükrözése</string>
+    <string name="mb_ss_mirror_note">Mint eddig: a tévé azt mutatja, amit a telefon.</string>
+    <string name="mb_ss_ask">Kérdezzen csatlakozáskor</string>
+    <string name="mb_ss_connected">Tévé csatlakoztatva</string>
+    <string name="mb_ss_play_full">Játék teljes képernyőn</string>
+    <string name="mb_ss_no">Nem</string>
+    <string name="mb_eng_missing">%1$s: ebből a verzióból hiányzik a játékképernyő.</string>
+    <string name="mb_eng_no_picture">A játék nem mutat képet. Menü → Hiba jelentése.</string>
+    <string name="mb_eng_no_states">Ez az emulátor nem tudja menteni a játék állását: ments magában a játékban.</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack zh-rCN: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">谁在玩 · %1$d</string>
+    <string name="mb_pw_you">玩家 1 · 你</string>
+    <string name="mb_pw_touch">屏幕按键</string>
+    <string name="mb_pw_src_pad">%1$s · 手柄</string>
+    <string name="mb_pw_src_stream">%1$s · 投送</string>
+    <string name="mb_pw_src_phone">%1$s · 手机手柄</string>
+    <string name="mb_pw_src_net">%1$s · 联网游戏</string>
+    <string name="mb_pw_src_via">通过 %1$s</string>
+    <string name="mb_pw_phone_n">手机 %1$d</string>
+    <string name="mb_pw_free">空位</string>
+    <string name="mb_pw_free_n">还剩 %1$d / %2$d</string>
+    <string name="mb_pw_over">无位置观看：%1$d</string>
+    <string name="mb_pw_over_n">%1$d 个位置已满</string>
+    <string name="mb_pw_ways">一起玩</string>
+    <string name="mb_pw_pads_n">已连接：%1$d</string>
+    <string name="mb_pw_watching">观看：%1$d · 每人有自己的玩家</string>
+    <string name="mb_pw_watching_some">观看：%1$d · 在玩：%2$d</string>
+    <string name="mb_pw_net_on">进行中 · %1$d 部手机</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The libretro game screen and the option-list probe, each in its own process: no class of the
+     app runs there (docs/licences.md). Resources named here are in the base (common). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution">
+
+    <dist:module dist:instant="false" dist:title="@string/title_game_retro">
+        <dist:delivery>
+            <dist:install-time />
+        </dist:delivery>
+        <dist:fusing dist:include="true" />
+    </dist:module>
+
+    <application>
+        <activity
+            android:name="app.emuvo.retro.RetroGameActivity"
+            android:screenOrientation="behind"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode"
+            android:exported="false"
+            android:process=":retro"
+            android:theme="@style/MbGameTheme" />
+        <!-- the screen to a second phone (StreamService: no foreground type: see StreamHost.foreground) and
+             the second phone's screen (StreamGuestActivity), in the game's process -->
+        <service
+            android:name="app.emuvo.retro.StreamService"
+            android:exported="false"
+            android:process=":retro" />
+        <activity
+            android:name="app.emuvo.retro.StreamGuestActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode"
+            android:exported="false"
+            android:screenOrientation="sensorLandscape"
+            android:process=":retro"
+            android:theme="@style/MbGameTheme" />
+        <service
+            android:name="app.emuvo.retro.CoreProbeService"
+            android:exported="false"
+            android:process=":probe" />
+    </application>
+</manifest>

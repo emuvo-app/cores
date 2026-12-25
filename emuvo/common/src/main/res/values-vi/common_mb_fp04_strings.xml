@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Giao diện</string>
+    <string name="mb_skin_title">Giao diện tay cầm · %1$s</string>
+    <string name="mb_skin_default">Mặc định (Emuvo)</string>
+    <string name="mb_skin_classic">Cổ điển</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Hiện đại</string>
+    <string name="mb_skin_transparent">Trong suốt</string>
+    <string name="mb_skin_for_portrait">Cho màn hình dọc</string>
+    <string name="mb_skin_for_landscape">Cho màn hình ngang</string>
+    <string name="mb_skin_this_game">Chỉ cho game này</string>
+    <string name="mb_skin_both">Cả hai hướng</string>
+    <string name="mb_skin_hide_pad">Ẩn tay cầm trên màn hình khi kết nối tay cầm</string>
+    <string name="mb_skin_apply">Áp dụng</string>
+    <string name="mb_skin_reset">Chuẩn</string>
+    <string name="mb_skin_applied">Giao diện: %1$s</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">グラフィックエラー</string>
+    <string name="mb_dolphin_gfx_text">エミュレーターでプロセッサーとグラフィックの同期がずれました。ゲームが止まる可能性があります。このゲームで「Dual Core」をオフにすると、少し遅くなりますが、通常このエラーは出なくなります。</string>
+    <string name="mb_dolphin_gfx_again">「Dual Core」がオフなのに、再びグラフィックの同期がずれました。このゲームはまだエミュレーターでうまく動かないようです。お知らせください。確認します。</string>
+    <string name="mb_dolphin_gfx_continue">このまま続ける</string>
+    <string name="mb_dolphin_gfx_fix">Dual Coreをオフにして再起動</string>
+    <string name="mb_dolphin_gfx_off">このゲームの「Dual Core」をオフにしました</string>
+    <string name="mb_dolphin_gfx_off_note">ゲームを再起動しています。ゲームのセーブとスロットはそのままです。</string>
+    <string name="mb_dolphin_gfx_done">%1$sの「Dual Core」はオフです · 「ゲーム設定」でオンにできます</string>
+</resources>

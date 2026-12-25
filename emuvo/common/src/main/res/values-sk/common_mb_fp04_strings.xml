@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Téma</string>
+    <string name="mb_skin_title">Téma ovládača · %1$s</string>
+    <string name="mb_skin_default">Predvolená (Emuvo)</string>
+    <string name="mb_skin_classic">Klasická</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderná</string>
+    <string name="mb_skin_transparent">Priehľadná</string>
+    <string name="mb_skin_for_portrait">Pre obrazovku na výšku</string>
+    <string name="mb_skin_for_landscape">Pre obrazovku na šírku</string>
+    <string name="mb_skin_this_game">Len pre túto hru</string>
+    <string name="mb_skin_both">Obe orientácie</string>
+    <string name="mb_skin_hide_pad">Skryť ovládač na obrazovke, keď je pripojený gamepad</string>
+    <string name="mb_skin_apply">Použiť</string>
+    <string name="mb_skin_reset">Štandardná</string>
+    <string name="mb_skin_applied">Téma: %1$s</string>
+</resources>

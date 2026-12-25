@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Ralat grafik</string>
+    <string name="mb_dolphin_gfx_text">Emulator kehilangan penyegerakan antara pemproses dan grafik. Permainan mungkin tergantung. Biasanya mematikan «Dual Core» untuk permainan ini membantu — ia lebih perlahan sedikit, tetapi tanpa ralat ini.</string>
+    <string name="mb_dolphin_gfx_again">Emulator sekali lagi kehilangan penyegerakan grafik walaupun «Dual Core» sudah dimatikan. Permainan ini nampaknya belum berjalan baik dalam emulator. Beritahu kami — kami akan semak.</string>
+    <string name="mb_dolphin_gfx_continue">Teruskan juga</string>
+    <string name="mb_dolphin_gfx_fix">Matikan Dual Core dan mula semula</string>
+    <string name="mb_dolphin_gfx_off">«Dual Core» dimatikan untuk permainan ini</string>
+    <string name="mb_dolphin_gfx_off_note">Permainan bermula semula. Simpanan permainan dan slot anda kekal.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» dimatikan untuk %1$s · boleh dihidupkan dalam «Tetapan permainan»</string>
+</resources>

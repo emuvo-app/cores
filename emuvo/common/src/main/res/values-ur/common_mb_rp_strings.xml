@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ur: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">اس گیم میں کھلاڑی: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s خود بخود آن ہو جائے گا</string>
+    <string name="mb_rp_tap_off">%1$s کی ضرورت نہیں</string>
+    <string name="mb_rp_tap_two">دو × %1$s</string>
+    <string name="mb_rp_auto">خودکار، گیم فہرست کے مطابق</string>
+    <string name="mb_rp_phone_note">براؤزر میں ایک صفحہ، QR کوڈ سے</string>
+    <string name="mb_rp_stream_note">تصویر اور آواز دوسرے فونز پر</string>
+    <string name="mb_rp_watching">دیکھ رہے: %1$d · ہر ایک کا اپنا کھلاڑی، آواز کے ساتھ</string>
+    <string name="mb_rp_stream_only">دیکھ رہے: %1$d · صرف تصویر اور آواز</string>
+    <string name="mb_rp_net_on">جاری · %1$d فون · براہ راست</string>
+    <string name="mb_rp_net_off">%1$d فون تک · سب کے لیے ایک PIN</string>
+    <string name="mb_rp_more">%1$s · وہاں ایک اور کھلاڑی</string>
+    <string name="mb_rp_link_gba">لنک کیبل</string>
+    <string name="mb_rp_link_nds">DS وائرلیس</string>
+    <string name="mb_rp_link_on">جاری · کنسول منسلک</string>
+    <string name="mb_rp_link_off">ایک Wi-Fi پر %1$d فون تک</string>
+    <string name="mb_rp_one_each">%1$s: ہر کنسول پر ایک کھلاڑی</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ro: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Jucători în acest joc: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s pornește singur</string>
+    <string name="mb_rp_tap_off">%1$s nu e necesar</string>
+    <string name="mb_rp_tap_two">două × %1$s</string>
+    <string name="mb_rp_auto">Automat, după lista de jocuri</string>
+    <string name="mb_rp_phone_note">O pagină în browser, prin cod QR</string>
+    <string name="mb_rp_stream_note">Imagine și sunet pe alte telefoane</string>
+    <string name="mb_rp_watching">Privesc: %1$d · fiecare cu jucătorul lui, cu sunet</string>
+    <string name="mb_rp_stream_only">Privesc: %1$d · doar imagine și sunet</string>
+    <string name="mb_rp_net_on">În curs · %1$d telefoane · direct</string>
+    <string name="mb_rp_net_off">Până la %1$d telefoane · un PIN pentru toți</string>
+    <string name="mb_rp_more">%1$s · încă un jucător acolo</string>
+    <string name="mb_rp_link_gba">Cablu Link</string>
+    <string name="mb_rp_link_nds">Wireless DS</string>
+    <string name="mb_rp_link_on">În curs · console conectate</string>
+    <string name="mb_rp_link_off">Până la %1$d telefoane într-o rețea Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: un jucător pe consolă</string>
+</resources>

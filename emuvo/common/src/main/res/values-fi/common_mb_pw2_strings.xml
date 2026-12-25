@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Kuka pelaa · %1$d/%2$d</string>
+    <string name="mb_pw_waiting">Odottavat paikkaa · %1$d</string>
+    <string name="mb_pw_waits">Odottaa · paikkoja pelissä: %1$d</string>
+    <string name="mb_pw_src_list">Paikkoja pelissä: %1$d — peliluettelon mukaan</string>
+    <string name="mb_pw_src_most">Paikkoja pelissä: %1$d — ei luettelossa, konsolin enimmäismäärä</string>
+    <string name="mb_pw_give">Pelaaja %1$d · %2$s — luovuta paikka</string>
+    <string name="mb_pw_becomes">on pelaaja %1$d</string>
+    <string name="mb_pw_take">%1$s — ota paikka</string>
+    <string name="mb_pw_instead">Pelaajan %1$d tilalle</string>
+    <string name="mb_pw_will_wait">%1$s jää odottamaan</string>
+</resources>

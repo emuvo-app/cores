@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack nl: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Spelers in dit spel: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s gaat vanzelf aan</string>
+    <string name="mb_rp_tap_off">%1$s niet nodig</string>
+    <string name="mb_rp_tap_two">twee × %1$s</string>
+    <string name="mb_rp_auto">Automatisch, volgens de spellenlijst</string>
+    <string name="mb_rp_phone_note">Een pagina in de browser, via QR-code</string>
+    <string name="mb_rp_stream_note">Beeld en geluid op andere telefoons</string>
+    <string name="mb_rp_watching">Kijkers: %1$d · elk een eigen speler, met geluid</string>
+    <string name="mb_rp_stream_only">Kijkers: %1$d · alleen beeld en geluid</string>
+    <string name="mb_rp_net_on">Bezig · %1$d telefoons · direct</string>
+    <string name="mb_rp_net_off">Tot %1$d telefoons · één pincode voor iedereen</string>
+    <string name="mb_rp_more">%1$s · nog een speler daar</string>
+    <string name="mb_rp_link_gba">Link-kabel</string>
+    <string name="mb_rp_link_nds">DS draadloos</string>
+    <string name="mb_rp_link_on">Bezig · consoles verbonden</string>
+    <string name="mb_rp_link_off">Tot %1$d telefoons op één wifi</string>
+    <string name="mb_rp_one_each">%1$s: één speler per console</string>
+</resources>

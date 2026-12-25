@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi választása</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Kapcsold be a hotspotot, és nyomd meg a «Vissza» gombot — visszatérsz a játékba</string>
+    <string name="mb_tg_help_title">Hogyan játszhattok ketten</string>
+    <string name="mb_tg_h1">1. Egy Wi-Fi mindkettőtöknek</string>
+    <string name="mb_tg_h1n">Általában az otthoni Wi-Fi: mindketten arra csatlakoztok. Nincs Wi-Fi — az egyik a «Hotspot»-ra koppint, a másik kiválasztja a «Wi-Fi választása» alatt.</string>
+    <string name="mb_tg_h2">2. Mindketten megnyitjátok a játékot</string>
+    <string name="mb_tg_h2n">Ugyanazt a játékot. A menüjében — többjátékos mód («Bluetooth», «Ad Hoc», «Wireless» lehet).</string>
+    <string name="mb_tg_h3">3. Az egyik — «Létrehozás», a másik — «Keresés»</string>
+    <string name="mb_tg_h3n">A játék saját menüjében («Szerver» / «Kliens», «Host» / «Join» lehet). A barátod bal oldalt megjelenik a «Játékosok» ablakban.</string>
+    <string name="mb_tg_ok">Értem</string>
+    <string name="mb_tg_you">te</string>
+    <string name="mb_tg_friend">barát</string>
+    <string name="mb_tg_pic_multi">Többjátékos</string>
+    <string name="mb_tg_pic_create">Létrehozás</string>
+    <string name="mb_tg_pic_find">Keresés</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth Wi-Fi-n</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc Wi-Fi-n</string>
+    <string name="mb_tg_same_file">Ugyanaz a játékfájl mindkét telefonon.</string>
+    <string name="mb_tg_here">Hálózaton · ugyanaz a játék</string>
+    <string name="mb_tg_appear">Maguktól megjelennek itt</string>
+    <string name="mb_tg_s2">A másik megnyitja ugyanezt a játékot</string>
+    <string name="mb_tg_s2n">Bal oldalt magától megjelenik</string>
+    <string name="mb_tg_s2_done">%1$s itt van</string>
+    <string name="mb_tg_s3">A játék saját menüjében — többjátékos mód</string>
+    <string name="mb_tg_s3n_java">Az egyik — «Létrehozás», a másik — «Keresés»</string>
+</resources>

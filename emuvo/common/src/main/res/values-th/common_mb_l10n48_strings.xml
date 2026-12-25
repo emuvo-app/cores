@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">ย้อนกลับไปมากกว่านี้ไม่ได้</string>
+    <string name="mb_tune_how">วิธีการทำงาน</string>
+    <string name="mb_tune_inverse">กลับด้าน</string>
+    <string name="mb_tune_lr">⇄ ซ้าย-ขวา</string>
+    <string name="mb_tune_ud">⇅ ขึ้น-ลง</string>
+    <string name="mb_tune_left">ก้านซ้าย</string>
+    <string name="mb_tune_right">ก้านขวา</string>
+    <string name="mb_tune_trigger_label">ไกปืน</string>
+    <string name="mb_tune_pressed">กดอยู่</string>
+    <string name="mb_tune_not_pressed">ยังไม่ได้กด</string>
+    <string name="mb_pad_setup_standard">↺ ค่าเริ่มต้น</string>
+    <string name="mb_gpx_title">จอยเกม</string>
+    <string name="mb_gp_hint_off">เปิดจอยเกมแล้วเชื่อมต่อผ่านบลูทูธหรือสาย Emuvo จะค้นพบเอง</string>
+    <string name="mb_gp_hint_on">เชื่อมต่อแล้ว · ตั้งปุ่มของ %1$s ไว้แล้ว</string>
+    <string name="mb_gp_setup_sub">ปุ่มใดของจอยเกมคือปุ่มใดของ %1$s</string>
+    <string name="mb_gp_tune_off">ใช้ได้เมื่อเชื่อมต่อจอยเกม</string>
+    <string name="mb_pe_hidden_keys">ปุ่มที่ซ่อนไว้</string>
+    <string name="mb_nav_sections">ส่วนต่างๆ</string>
+    <string name="mb_stream_pin_busy">ใส่ PIN ผิดหลายครั้งเกินไปบนโทรศัพท์ที่มีเกม ลองใหม่ใน %1$d วินาที</string>
+    <string name="mb_save_no_space_progress">พื้นที่ไม่พอ: ความคืบหน้าของเกมไม่ถูกบันทึก เพิ่มพื้นที่ว่างในอุปกรณ์</string>
+    <string name="mb_stream_pin_locked">ใส่ PIN ผิดหลายครั้งเกินไปบนโทรศัพท์ที่มีเกม ลองใหม่ใน %1$s</string>
+    <string name="mb_stream_q_res">ความละเอียด</string>
+    <string name="mb_stream_q_done">เสร็จสิ้น</string>
+    <string name="mb_stream_q_fast_note">หน่วงน้อยลง</string>
+    <string name="mb_stream_q_high_note">ภาพดีขึ้น</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · หน่วง ≈ %3$d ms</string>
+    <string name="mb_stream_weak">เครือข่ายอ่อน: ใช้ %1$s ไปก่อน</string>
+    <string name="mb_stream_weak30">เครือข่ายอ่อน: ใช้ %1$s · 30 fps ไปก่อน</string>
+    <string name="mb_stream_split">เกมแบ่งหน้าจออย่างไร</string>
+    <string name="mb_stream_show">แสดง</string>
+    <string name="mb_stream_fill">เต็มพื้นที่</string>
+    <string name="mb_stream_fit">พอดี</string>
+    <string name="mb_stream_part_n">ส่วนที่ %1$d</string>
+    <string name="mb_stream_split_found">ดูเหมือนเกมแบ่งหน้าจอแบบนี้ โปรดตรวจสอบ</string>
+    <string name="mb_ss_on_tv">เกมบนทีวี</string>
+    <string name="mb_ss_title">หน้าจอที่สอง (HDMI, Miracast)</string>
+    <string name="mb_ss_full">เกมเต็มจอบนทีวี</string>
+    <string name="mb_ss_full_note">เกมอยู่บนทีวีโดยไม่มีแถบดำ โทรศัพท์เป็นจอยเกม</string>
+    <string name="mb_ss_mirror">สะท้อนหน้าจอโทรศัพท์</string>
+    <string name="mb_ss_mirror_note">เหมือนเดิม: ทีวีแสดงสิ่งที่โทรศัพท์แสดง</string>
+    <string name="mb_ss_ask">ถามเมื่อเชื่อมต่อ</string>
+    <string name="mb_ss_connected">เชื่อมต่อทีวีแล้ว</string>
+    <string name="mb_ss_play_full">เล่นเต็มจอ</string>
+    <string name="mb_ss_no">ไม่</string>
+    <string name="mb_eng_missing">%1$s: เวอร์ชันนี้ไม่มีหน้าจอเกม</string>
+    <string name="mb_eng_no_picture">เกมไม่แสดงภาพ เมนู → รายงานปัญหา</string>
+    <string name="mb_eng_no_states">อีมูเลเตอร์นี้บันทึกสถานะไม่ได้ ให้บันทึกในเกมแทน</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">테마</string>
+    <string name="mb_skin_title">컨트롤러 테마 · %1$s</string>
+    <string name="mb_skin_default">기본(Emuvo)</string>
+    <string name="mb_skin_classic">클래식</string>
+    <string name="mb_skin_retro">레트로</string>
+    <string name="mb_skin_modern">모던</string>
+    <string name="mb_skin_transparent">투명</string>
+    <string name="mb_skin_for_portrait">세로 화면용</string>
+    <string name="mb_skin_for_landscape">가로 화면용</string>
+    <string name="mb_skin_this_game">이 게임에만</string>
+    <string name="mb_skin_both">양쪽 방향</string>
+    <string name="mb_skin_hide_pad">게임패드가 연결되면 화면 컨트롤러 숨기기</string>
+    <string name="mb_skin_apply">적용</string>
+    <string name="mb_skin_reset">기본</string>
+    <string name="mb_skin_applied">테마: %1$s</string>
+</resources>

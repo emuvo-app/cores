@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi منتخب کریں</string>
+    <string name="mb_tg_hotspot">ہاٹ اسپاٹ</string>
+    <string name="mb_tg_hotspot_hint">ہاٹ اسپاٹ آن کریں اور «واپس» دبائیں — آپ گیم میں لوٹ آئیں گے</string>
+    <string name="mb_tg_help_title">دو لوگ ساتھ کیسے کھیلیں</string>
+    <string name="mb_tg_h1">1. دونوں کے لیے ایک Wi-Fi</string>
+    <string name="mb_tg_h1n">عام طور پر گھر کا Wi-Fi: دونوں اس سے جڑے ہوں۔ Wi-Fi نہیں — ایک «ہاٹ اسپاٹ» دبائے، دوسرا اسے «Wi-Fi منتخب کریں» میں چنے۔</string>
+    <string name="mb_tg_h2">2. دونوں گیم کھولیں</string>
+    <string name="mb_tg_h2n">وہی گیم۔ اس کے مینو میں — ملٹی پلیئر («Bluetooth»، «Ad Hoc»، «Wireless» ہو سکتا ہے)۔</string>
+    <string name="mb_tg_h3">3. ایک — «بنائیں»، دوسرا — «تلاش»</string>
+    <string name="mb_tg_h3n">گیم کے اپنے مینو میں («سرور» / «کلائنٹ»، «Host» / «Join» ہو سکتا ہے)۔ دوست «کھلاڑی» میں بائیں طرف نظر آئے گا۔</string>
+    <string name="mb_tg_ok">سمجھ گیا</string>
+    <string name="mb_tg_you">آپ</string>
+    <string name="mb_tg_friend">دوست</string>
+    <string name="mb_tg_pic_multi">ملٹی پلیئر</string>
+    <string name="mb_tg_pic_create">بنائیں</string>
+    <string name="mb_tg_pic_find">تلاش</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi کے ذریعے Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi کے ذریعے Ad Hoc</string>
+    <string name="mb_tg_same_file">دونوں فونوں میں ایک ہی گیم فائل۔</string>
+    <string name="mb_tg_here">نیٹ ورک پر · یہی گیم</string>
+    <string name="mb_tg_appear">یہاں خود ہی نظر آئیں گے</string>
+    <string name="mb_tg_s2">دوسرا یہی گیم کھولے</string>
+    <string name="mb_tg_s2n">وہ بائیں طرف خود نظر آئے گا</string>
+    <string name="mb_tg_s2_done">%1$s یہاں ہے</string>
+    <string name="mb_tg_s3">گیم کے اپنے مینو میں — ملٹی پلیئر</string>
+    <string name="mb_tg_s3n_java">ایک — «بنائیں»، دوسرا — «تلاش»</string>
+</resources>

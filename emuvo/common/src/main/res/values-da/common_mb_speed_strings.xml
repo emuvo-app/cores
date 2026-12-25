@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">Hurtigere</string>
+    <string name="mb_speed_slow">Langsommere</string>
+    <string name="mb_speed_fast_value">Hastighed for hurtigere</string>
+    <string name="mb_speed_slow_value">Hastighed for langsommere</string>
+    <string name="mb_speed_mode">Trykketilstand</string>
+    <string name="mb_speed_hold">Hold</string>
+    <string name="mb_speed_toggle">Skift</string>
+</resources>

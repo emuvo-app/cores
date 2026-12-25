@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">Bu oʻyinning PIN kodi</string>
+    <string name="mb_sw_waiting">Ulanish kutilmoqda…</string>
+    <string name="mb_sw_watching">Koʻryapti · %1$d</string>
+    <string name="mb_sw_plays">%1$d-oʻyinchi · oʻynayapti</string>
+    <string name="mb_sw_watch">Koʻryapti</string>
+    <string name="mb_sw_watch_only">Tasvir va ovoz · oʻynamaydi</string>
+    <string name="mb_sw_note_play">Koʻrayotgan har bir telefon keyingi boʻsh oʻyinchi boʻlib oʻynaydi.</string>
+    <string name="mb_sw_note_watch">Bu yerda har konsolda bitta oʻyinchi: koʻrayotgan oʻynamaydi. Boshqa oʻyinchi konsollar aloqasi orqali oʻynaydi.</string>
+    <string name="mb_sw_s3n">Tasvir va ovoz ikkinchi telefonga uzatiladi</string>
+</resources>

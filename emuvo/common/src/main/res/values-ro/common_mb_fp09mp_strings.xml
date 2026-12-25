@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Va deveni următorul jucător liber</string>
+    <string name="mb_net_search_title">Se caută un joc în rețea…</string>
+    <string name="mb_net_searching">Se caută…</string>
+    <string name="mb_net_manual_note">Dacă telefonul nu este în listă</string>
+    <string name="mb_net_none_h">Dacă nu e nimeni</string>
+    <string name="mb_net_none_s1">Pe celălalt telefon, atingeți „%1$s”</string>
+    <string name="mb_net_none_s2n">Sau la hotspotul unuia dintre telefoane</string>
+    <string name="mb_net_cancel_game">Anulați jocul</string>
+    <string name="mb_net_back_to_game">Înapoi la joc</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Não há gravação neste espaço</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">O ficheiro do jogo não foi encontrado</string>
+    <string name="mb_dolphin_alert_title">Não é possível iniciar o jogo</string>
+    <string name="mb_dolphin_bad_disc">Este ficheiro não é um disco de GameCube ou Wii, ou está danificado. Copie o jogo de novo a partir do seu próprio disco.</string>
+    <string name="mb_dolphin_stereo_vulkan">A estereoscopia pode não funcionar com OpenGL no chip gráfico deste telemóvel. Recomenda-se o Vulkan (Motor de vídeo).</string>
+</resources>

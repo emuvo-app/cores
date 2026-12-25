@@ -1,0 +1,17 @@
+    clownmdemu)
+      # Emuvo patch: the colour table rebuilt after a state is loaded (a resume point loaded
+      # into a freshly started core drew in the colours of the game's start: black screen)
+      git -C "$src" checkout -q -- .   # the cached checkout may hold earlier edits: upstream first
+      python3 "$ROOT/tools/cores/clownmdemu/resume-palette.py" "$src" >&2 || { echo "!! clownmdemu: patch did not apply" >&2; return 1; }
+      # Emuvo patch (2026-12-13): a Team Player in each port, up to 8 players
+      python3 "$ROOT/tools/cores/clownmdemu/team-player-8.py" "$src" >&2 || { echo "!! clownmdemu: team player patch did not apply" >&2; return 1; }
+      # 32-bit ARM (CORES_ABI=armeabi-v7a): bionic has no ftello / fseeko below API 24 with 64-bit file offsets;
+      # libchdr's CHD reading uses the plain ones there (a Sega CD image over 2 GB does not exist)
+      if [ "$ABI" = armeabi-v7a ]; then
+        # (2026-12-16 evening, owner's MiTV: the lp64 patch — 64-bit `long` types in the 32-bit build, so the
+        #  phone's states load — crashed on real 32-bit ARM in FM_Operator_Process at the game's start; qemu-user
+        #  did not show it. Not applied: the 32-bit build keeps its own state layout, a phone's state is skipped)
+        so=$(cmake_core "$src" "*clownmdemu_libretro*.so" "-DCMAKE_C_FLAGS=-Dftello=ftell -Dfseeko=fseek")
+      else
+        so=$(cmake_core "$src" "*clownmdemu_libretro*.so")
+      fi ;;

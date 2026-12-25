@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi चुनें</string>
+    <string name="mb_tg_hotspot">हॉटस्पॉट</string>
+    <string name="mb_tg_hotspot_hint">हॉटस्पॉट चालू करें और «वापस» दबाएँ — आप गेम में लौट आएँगे</string>
+    <string name="mb_tg_help_title">दो लोग साथ कैसे खेलें</string>
+    <string name="mb_tg_h1">1. दोनों के लिए एक Wi-Fi</string>
+    <string name="mb_tg_h1n">आम तौर पर घर का Wi-Fi: दोनों उससे जुड़े हों। Wi-Fi नहीं — एक «हॉटस्पॉट» दबाए, दूसरा उसे «Wi-Fi चुनें» में चुने।</string>
+    <string name="mb_tg_h2">2. दोनों गेम खोलें</string>
+    <string name="mb_tg_h2n">वही गेम। उसके मेन्यू में — मल्टीप्लेयर («Bluetooth», «Ad Hoc», «Wireless» हो सकता है)।</string>
+    <string name="mb_tg_h3">3. एक — «बनाएँ», दूसरा — «खोजें»</string>
+    <string name="mb_tg_h3n">गेम के अपने मेन्यू में («सर्वर» / «क्लाइंट», «Host» / «Join» हो सकता है)। दोस्त «खिलाड़ी» में बाईं ओर दिखेगा।</string>
+    <string name="mb_tg_ok">समझ गया</string>
+    <string name="mb_tg_you">आप</string>
+    <string name="mb_tg_friend">दोस्त</string>
+    <string name="mb_tg_pic_multi">मल्टीप्लेयर</string>
+    <string name="mb_tg_pic_create">बनाएँ</string>
+    <string name="mb_tg_pic_find">खोजें</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi से Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi से Ad Hoc</string>
+    <string name="mb_tg_same_file">दोनों फ़ोनों में एक ही गेम फ़ाइल।</string>
+    <string name="mb_tg_here">नेटवर्क पर · यही गेम</string>
+    <string name="mb_tg_appear">यहाँ अपने आप दिखेंगे</string>
+    <string name="mb_tg_s2">दूसरा यही गेम खोले</string>
+    <string name="mb_tg_s2n">वह बाईं ओर अपने आप दिखेगा</string>
+    <string name="mb_tg_s2_done">%1$s यहाँ है</string>
+    <string name="mb_tg_s3">गेम के अपने मेन्यू में — मल्टीप्लेयर</string>
+    <string name="mb_tg_s3n_java">एक — «बनाएँ», दूसरा — «खोजें»</string>
+</resources>

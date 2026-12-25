@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">더 이상 뒤로 갈 수 없습니다</string>
+    <string name="mb_tune_how">작동 방식</string>
+    <string name="mb_tune_inverse">반전</string>
+    <string name="mb_tune_lr">⇄ 좌우</string>
+    <string name="mb_tune_ud">⇅ 상하</string>
+    <string name="mb_tune_left">왼쪽 스틱</string>
+    <string name="mb_tune_right">오른쪽 스틱</string>
+    <string name="mb_tune_trigger_label">트리거</string>
+    <string name="mb_tune_pressed">눌림</string>
+    <string name="mb_tune_not_pressed">눌리지 않음</string>
+    <string name="mb_pad_setup_standard">↺ 기본값</string>
+    <string name="mb_gpx_title">게임패드</string>
+    <string name="mb_gp_hint_off">게임패드를 켜고 블루투스나 케이블로 연결하면 Emuvo가 자동으로 찾습니다</string>
+    <string name="mb_gp_hint_on">연결됨 · %1$s 버튼이 이미 설정되어 있습니다</string>
+    <string name="mb_gp_setup_sub">게임패드의 어떤 버튼이 %1$s의 어떤 버튼인지</string>
+    <string name="mb_gp_tune_off">게임패드가 연결되면 사용할 수 있습니다</string>
+    <string name="mb_pe_hidden_keys">숨긴 버튼</string>
+    <string name="mb_nav_sections">섹션</string>
+    <string name="mb_stream_pin_busy">게임 휴대폰에서 PIN을 너무 많이 틀렸습니다. %1$d초 후 다시 시도하세요.</string>
+    <string name="mb_save_no_space_progress">공간이 부족하여 게임 진행 상황이 저장되지 않았습니다. 기기의 공간을 확보하세요.</string>
+    <string name="mb_stream_pin_locked">게임 휴대폰에서 PIN을 너무 많이 틀렸습니다. 다시 시도까지: %1$s</string>
+    <string name="mb_stream_q_res">해상도</string>
+    <string name="mb_stream_q_done">완료</string>
+    <string name="mb_stream_q_fast_note">지연 감소</string>
+    <string name="mb_stream_q_high_note">더 좋은 화질</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · 지연 ≈ %3$d ms</string>
+    <string name="mb_stream_weak">네트워크 약함: 당분간 %1$s</string>
+    <string name="mb_stream_weak30">네트워크 약함: 당분간 %1$s · 30 fps</string>
+    <string name="mb_stream_split">게임이 화면을 나누는 방식</string>
+    <string name="mb_stream_show">표시</string>
+    <string name="mb_stream_fill">채우기</string>
+    <string name="mb_stream_fit">맞추기</string>
+    <string name="mb_stream_part_n">부분 %1$d</string>
+    <string name="mb_stream_split_found">게임이 화면을 이렇게 나누는 것 같습니다. 확인하세요</string>
+    <string name="mb_ss_on_tv">TV에서 게임</string>
+    <string name="mb_ss_title">두 번째 화면(HDMI, Miracast)</string>
+    <string name="mb_ss_full">TV에서 전체 화면 게임</string>
+    <string name="mb_ss_full_note">게임은 검은 띠 없이 TV에 표시되고 휴대폰은 게임패드가 됩니다.</string>
+    <string name="mb_ss_mirror">휴대폰 화면 미러링</string>
+    <string name="mb_ss_mirror_note">이전처럼 TV에 휴대폰 화면이 그대로 표시됩니다.</string>
+    <string name="mb_ss_ask">연결할 때 묻기</string>
+    <string name="mb_ss_connected">TV 연결됨</string>
+    <string name="mb_ss_play_full">전체 화면으로 플레이</string>
+    <string name="mb_ss_no">아니요</string>
+    <string name="mb_eng_missing">%1$s: 이 버전에는 게임 화면이 없습니다.</string>
+    <string name="mb_eng_no_picture">게임 화면이 나오지 않습니다. 메뉴 → 문제 신고.</string>
+    <string name="mb_eng_no_states">이 에뮬레이터는 상태를 저장할 수 없습니다. 게임 안에서 저장하세요.</string>
+</resources>

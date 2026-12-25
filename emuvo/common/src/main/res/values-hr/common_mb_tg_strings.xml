@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Odaberi Wi-Fi</string>
+    <string name="mb_tg_hotspot">Žarišna točka</string>
+    <string name="mb_tg_hotspot_hint">Uključite žarišnu točku i pritisnite «Natrag» — vratit ćete se u igru</string>
+    <string name="mb_tg_help_title">Kako igrati udvoje</string>
+    <string name="mb_tg_h1">1. Jedna Wi-Fi za oboje</string>
+    <string name="mb_tg_h1n">Obično kućna Wi-Fi: oba su spojena na nju. Nema Wi-Fi — jedan dodirne «Žarišna točka», drugi je odabere u «Odaberi Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Oba otvaraju igru</string>
+    <string name="mb_tg_h2n">Istu igru. U njezinom izborniku — više igrača (može se zvati «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Jedan — «Stvori», drugi — «Pronađi»</string>
+    <string name="mb_tg_h3n">U izborniku same igre (može se zvati «Server» / «Klijent», «Host» / «Join»). Prijatelj će se pojaviti lijevo u «Igrači».</string>
+    <string name="mb_tg_ok">Razumijem</string>
+    <string name="mb_tg_you">vi</string>
+    <string name="mb_tg_friend">prijatelj</string>
+    <string name="mb_tg_pic_multi">Više igrača</string>
+    <string name="mb_tg_pic_create">Stvori</string>
+    <string name="mb_tg_pic_find">Pronađi</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth preko Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc preko Wi-Fi</string>
+    <string name="mb_tg_same_file">Ista datoteka igre na oba telefona.</string>
+    <string name="mb_tg_here">Na mreži · ista igra</string>
+    <string name="mb_tg_appear">Pojavit će se ovdje sami</string>
+    <string name="mb_tg_s2">Drugi otvara istu igru</string>
+    <string name="mb_tg_s2n">Pojavit će se lijevo sam</string>
+    <string name="mb_tg_s2_done">%1$s je ovdje</string>
+    <string name="mb_tg_s3">U izborniku same igre — više igrača</string>
+    <string name="mb_tg_s3n_java">Jedan — «Stvori», drugi — «Pronađi»</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Nə etməli</string>
+    <string name="mb_pw_net_how">Necə işləyir</string>
+    <string name="mb_pw_net_create_note">Siz oyunçu 1-siniz, digəri qoşulur</string>
+    <string name="mb_pw_net_join_note">Oyunu yaradan telefona</string>
+    <string name="mb_pw_net_s1">Eyni Wi-Fi şəbəkəsinə qoşulun</string>
+    <string name="mb_pw_net_s1n">Hər iki telefon bir şəbəkədə və ya hotspotda</string>
+    <string name="mb_pw_net_s2">Hər iki telefonda eyni oyun faylı</string>
+    <string name="mb_pw_net_s2n">Əks halda qoşulmayacaq</string>
+    <string name="mb_pw_net_s3">Biri yaradır, digəri qoşulur</string>
+    <string name="mb_pw_net_s3n_restart">Oyun hər ikisində yenidən başlayır</string>
+    <string name="mb_pw_net_s3n">Hər kəs öz ekranında oynayır</string>
+    <string name="mb_pw_net_foot">Oyunu yaradan oyunçu 1-dir. Hər kəs öz ekranında oynayır.</string>
+    <string name="mb_pw_net_now">Gedir</string>
+    <string name="mb_pw_near">Mövcud geympadlar</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Açıq</string>
+    <string name="mb_pw_bt_off">Bağlı</string>
+    <string name="mb_pw_appears_left">Solda özü görünəcək</string>
+    <string name="mb_pw_none_yet">Hələ heç kim</string>
+    <string name="mb_pw_tap_to_connect">Qoşmaq üçün toxunun</string>
+    <string name="mb_pw_qr">QR kod</string>
+    <string name="mb_pw_connected_n">Qoşulub · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Qoşulmadı. Geympadı cütləşmə rejiminə keçirin və yenidən cəhd edin.</string>
+</resources>

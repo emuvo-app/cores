@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Što učiniti</string>
+    <string name="mb_pw_net_how">Kako radi</string>
+    <string name="mb_pw_net_create_note">Vi ste igrač 1, drugi se pridružuje</string>
+    <string name="mb_pw_net_join_note">Telefonu koji je stvorio igru</string>
+    <string name="mb_pw_net_s1">Povežite se na istu Wi-Fi mrežu</string>
+    <string name="mb_pw_net_s1n">Oba telefona na jednoj mreži ili žarišnoj točki</string>
+    <string name="mb_pw_net_s2">Ista datoteka igre na oba telefona</string>
+    <string name="mb_pw_net_s2n">Inače se neće povezati</string>
+    <string name="mb_pw_net_s3">Jedan stvara, drugi se pridružuje</string>
+    <string name="mb_pw_net_s3n_restart">Igra kreće ispočetka na oba</string>
+    <string name="mb_pw_net_s3n">Svatko igra na svom zaslonu</string>
+    <string name="mb_pw_net_foot">Tko stvori igru, on je igrač 1. Svatko igra na svom zaslonu.</string>
+    <string name="mb_pw_net_now">U tijeku</string>
+    <string name="mb_pw_near">Dostupni kontroleri</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Uključen</string>
+    <string name="mb_pw_bt_off">Isključen</string>
+    <string name="mb_pw_appears_left">Pojavit će se lijevo sam</string>
+    <string name="mb_pw_none_yet">Još nikoga</string>
+    <string name="mb_pw_tap_to_connect">Dodirnite za povezivanje</string>
+    <string name="mb_pw_qr">QR kod</string>
+    <string name="mb_pw_connected_n">Povezano · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Povezivanje nije uspjelo. Stavite kontroler u način uparivanja i pokušajte ponovno.</string>
+</resources>

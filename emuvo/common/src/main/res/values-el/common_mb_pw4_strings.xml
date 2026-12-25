@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Τι να κάνετε</string>
+    <string name="mb_pw_net_how">Πώς λειτουργεί</string>
+    <string name="mb_pw_net_create_note">Είστε ο παίκτης 1, ο άλλος συνδέεται</string>
+    <string name="mb_pw_net_join_note">Στο τηλέφωνο που δημιούργησε το παιχνίδι</string>
+    <string name="mb_pw_net_s1">Συνδεθείτε στο ίδιο δίκτυο Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Και τα δύο τηλέφωνα σε ένα δίκτυο ή hotspot</string>
+    <string name="mb_pw_net_s2">Το ίδιο αρχείο παιχνιδιού και στα δύο τηλέφωνα</string>
+    <string name="mb_pw_net_s2n">Αλλιώς δεν θα συνδεθούν</string>
+    <string name="mb_pw_net_s3">Ο ένας δημιουργεί, ο άλλος συνδέεται</string>
+    <string name="mb_pw_net_s3n_restart">Το παιχνίδι ξεκινά από την αρχή και στα δύο</string>
+    <string name="mb_pw_net_s3n">Ο καθένας παίζει στη δική του οθόνη</string>
+    <string name="mb_pw_net_foot">Όποιος δημιουργεί το παιχνίδι είναι ο παίκτης 1. Ο καθένας παίζει στη δική του οθόνη.</string>
+    <string name="mb_pw_net_now">Σε εξέλιξη</string>
+    <string name="mb_pw_near">Διαθέσιμα χειριστήρια</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Ενεργό</string>
+    <string name="mb_pw_bt_off">Ανενεργό</string>
+    <string name="mb_pw_appears_left">Θα εμφανιστεί αριστερά μόνο του</string>
+    <string name="mb_pw_none_yet">Κανείς ακόμα</string>
+    <string name="mb_pw_tap_to_connect">Πατήστε για σύνδεση</string>
+    <string name="mb_pw_qr">Κωδικός QR</string>
+    <string name="mb_pw_connected_n">Συνδέθηκαν · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Η σύνδεση απέτυχε. Βάλτε το χειριστήριο σε λειτουργία σύζευξης και δοκιμάστε ξανά.</string>
+</resources>

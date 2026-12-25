@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Bermain · %1$d/%2$d</string>
+    <string name="mb_pw_waiting">Menunggu tempat · %1$d</string>
+    <string name="mb_pw_waits">Menunggu · tempat dalam permainan: %1$d</string>
+    <string name="mb_pw_src_list">Tempat dalam permainan: %1$d — daripada senarai permainan</string>
+    <string name="mb_pw_src_most">Tempat dalam permainan: %1$d — tiada dalam senarai, maksimum konsol</string>
+    <string name="mb_pw_give">Pemain %1$d · %2$s — beri tempat</string>
+    <string name="mb_pw_becomes">akan menjadi pemain %1$d</string>
+    <string name="mb_pw_take">%1$s — ambil tempat</string>
+    <string name="mb_pw_instead">Menggantikan pemain %1$d</string>
+    <string name="mb_pw_will_wait">%1$s akan menunggu</string>
+</resources>

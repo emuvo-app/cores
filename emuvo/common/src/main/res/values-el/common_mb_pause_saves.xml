@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pause menu «Сохранение» (owner 2026-12-15 «Енгіз», EMUVO_PAUSE_MENU.html) -->
+<resources>
+    <string name="mb_pause_saves">Αποθηκεύσεις</string>
+    <string name="mb_pause_restart">Επανεκκίνηση</string>
+    <string name="mb_slot_save">Αποθήκευση</string>
+    <string name="mb_slot_load">Φόρτωση</string>
+    <string name="mb_slot_today">Σήμερα, %1$s</string>
+    <string name="mb_slot_yesterday">Χθες, %1$s</string>
+</resources>

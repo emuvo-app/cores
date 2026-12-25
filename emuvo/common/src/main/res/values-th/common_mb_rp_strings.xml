@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack th: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">ผู้เล่นในเกมนี้: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s จะเปิดเอง</string>
+    <string name="mb_rp_tap_off">ไม่ต้องใช้ %1$s</string>
+    <string name="mb_rp_tap_two">สอง × %1$s</string>
+    <string name="mb_rp_auto">อัตโนมัติ ตามรายการเกม</string>
+    <string name="mb_rp_phone_note">หน้าเว็บในเบราว์เซอร์ ผ่านคิวอาร์โค้ด</string>
+    <string name="mb_rp_stream_note">ภาพและเสียงไปยังโทรศัพท์เครื่องอื่น</string>
+    <string name="mb_rp_watching">กำลังดู: %1$d · แต่ละคนมีผู้เล่นของตัวเอง มีเสียง</string>
+    <string name="mb_rp_stream_only">กำลังดู: %1$d · ภาพและเสียงเท่านั้น</string>
+    <string name="mb_rp_net_on">กำลังเล่น · โทรศัพท์ %1$d เครื่อง · โดยตรง</string>
+    <string name="mb_rp_net_off">สูงสุด %1$d เครื่อง · PIN เดียวสำหรับทุกคน</string>
+    <string name="mb_rp_more">%1$s · ผู้เล่นอีกคนที่นั่น</string>
+    <string name="mb_rp_link_gba">สายลิงก์</string>
+    <string name="mb_rp_link_nds">ไร้สาย DS</string>
+    <string name="mb_rp_link_on">กำลังเล่น · เชื่อมเครื่องแล้ว</string>
+    <string name="mb_rp_link_off">สูงสุด %1$d เครื่องใน Wi-Fi เดียว</string>
+    <string name="mb_rp_one_each">%1$s: ผู้เล่นหนึ่งคนต่อเครื่อง</string>
+</resources>

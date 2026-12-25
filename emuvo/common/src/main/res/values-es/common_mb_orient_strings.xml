@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack es: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Giro automático</string>
+    <string name="mb_orient_landscape">Horizontal</string>
+    <string name="mb_orient_portrait">Vertical</string>
+</resources>

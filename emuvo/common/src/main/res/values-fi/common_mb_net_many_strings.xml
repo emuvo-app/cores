@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Yhdessä: %1$d puhelinta (olet pelaaja 1). Lisää puhelimia: PIN %2$s</string>
+    <string name="mb_net_on_player">Yhdessä (olet pelaaja %1$d)</string>
+</resources>

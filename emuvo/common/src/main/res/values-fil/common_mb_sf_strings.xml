@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Format ng screen</string>
+    <string name="mb_sf_original">Orihinal</string>
+    <string name="mb_sf_full">Buong screen</string>
+    <string name="mb_sf_original_note">Ang sariling proporsyon ng console o laro, walang pag-unat o pagputol; maaaring may itim na bar sa gilid.</string>
+    <string name="mb_sf_16_9_note">Ang larawan sa 16:9, nasa gitna; itim na bar sa mga screen na iba ang hugis.</string>
+    <string name="mb_sf_full_note">Pinupuno ng larawan ang buong lugar ng laro; kapag walang wide view, naiinat ito.</string>
+    <string name="mb_wide">Malapad na tanaw</string>
+    <string name="mb_wide_note">Pinalalawak ang tanaw nang hindi inuunat ang larawan</string>
+    <string name="mb_wide_unsupported">Hindi suportado</string>
+    <string name="mb_wide_original">Hindi available sa «Orihinal»</string>
+</resources>

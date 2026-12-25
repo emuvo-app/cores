@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">画面</string>
+    <string name="mb_sq_close">閉じる</string>
+    <string name="mb_sq_restart">ゲームの再起動後に反映されます</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">画面を回転</string>
+</resources>

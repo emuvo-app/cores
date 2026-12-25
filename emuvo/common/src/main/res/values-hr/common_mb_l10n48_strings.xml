@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Ne može se dalje unatrag</string>
+    <string name="mb_tune_how">Kako to radi</string>
+    <string name="mb_tune_inverse">Obrnuto</string>
+    <string name="mb_tune_lr">⇄ Lijevo-desno</string>
+    <string name="mb_tune_ud">⇅ Gore-dolje</string>
+    <string name="mb_tune_left">Lijeva palica</string>
+    <string name="mb_tune_right">Desna palica</string>
+    <string name="mb_tune_trigger_label">Okidač</string>
+    <string name="mb_tune_pressed">Pritisnut</string>
+    <string name="mb_tune_not_pressed">Nije pritisnut</string>
+    <string name="mb_pad_setup_standard">↺ Zadano</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Uključite gamepad i povežite ga Bluetoothom ili kabelom — Emuvo će ga sam pronaći</string>
+    <string name="mb_gp_hint_on">Povezano · tipke za %1$s već su postavljene</string>
+    <string name="mb_gp_setup_sub">Koja je tipka gamepada koja tipka za %1$s</string>
+    <string name="mb_gp_tune_off">Dostupno kad je gamepad povezan</string>
+    <string name="mb_pe_hidden_keys">Skrivene tipke</string>
+    <string name="mb_nav_sections">Odjeljci</string>
+    <string name="mb_stream_pin_busy">Previše pogrešnih PIN-ova na telefonu s igrom. Pokušajte ponovno za %1$d s.</string>
+    <string name="mb_save_no_space_progress">Nema dovoljno prostora: napredak igre nije spremljen. Oslobodite prostor na uređaju.</string>
+    <string name="mb_stream_pin_locked">Previše pogrešnih PIN-ova na telefonu s igrom. Pokušajte ponovno za %1$s</string>
+    <string name="mb_stream_q_res">Razlučivost</string>
+    <string name="mb_stream_q_done">Gotovo</string>
+    <string name="mb_stream_q_fast_note">manje kašnjenje</string>
+    <string name="mb_stream_q_high_note">bolja slika</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · kašnjenje ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Slaba mreža: zasad %1$s</string>
+    <string name="mb_stream_weak30">Slaba mreža: zasad %1$s · 30 fps</string>
+    <string name="mb_stream_split">Kako igra dijeli zaslon</string>
+    <string name="mb_stream_show">Prikaži</string>
+    <string name="mb_stream_fill">Ispuni</string>
+    <string name="mb_stream_fit">Prilagodi</string>
+    <string name="mb_stream_part_n">Dio %1$d</string>
+    <string name="mb_stream_split_found">Čini se da igra ovako dijeli zaslon — provjerite</string>
+    <string name="mb_ss_on_tv">Igra na TV-u</string>
+    <string name="mb_ss_title">Drugi zaslon (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Igra preko cijelog zaslona na TV-u</string>
+    <string name="mb_ss_full_note">Igra je na TV-u bez crnih traka, a telefon je gamepad.</string>
+    <string name="mb_ss_mirror">Zrcali zaslon telefona</string>
+    <string name="mb_ss_mirror_note">Kao i prije: TV prikazuje ono što i telefon.</string>
+    <string name="mb_ss_ask">Pitaj pri povezivanju</string>
+    <string name="mb_ss_connected">TV povezan</string>
+    <string name="mb_ss_play_full">Igraj preko cijelog zaslona</string>
+    <string name="mb_ss_no">Ne</string>
+    <string name="mb_eng_missing">%1$s: u ovoj verziji nedostaje zaslon igre.</string>
+    <string name="mb_eng_no_picture">Igra ne prikazuje sliku. Izbornik → Prijavi problem.</string>
+    <string name="mb_eng_no_states">Ovaj emulator ne može spremiti stanje igre: spremite u samoj igri.</string>
+</resources>

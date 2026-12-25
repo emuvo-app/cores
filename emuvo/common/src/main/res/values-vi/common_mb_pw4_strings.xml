@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Cần làm gì</string>
+    <string name="mb_pw_net_how">Cách hoạt động</string>
+    <string name="mb_pw_net_create_note">Bạn là người chơi 1, máy kia tham gia</string>
+    <string name="mb_pw_net_join_note">Vào điện thoại đã tạo trận</string>
+    <string name="mb_pw_net_s1">Kết nối cùng một mạng Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Hai điện thoại cùng mạng hoặc điểm truy cập</string>
+    <string name="mb_pw_net_s2">Cùng một tệp trò chơi trên cả hai điện thoại</string>
+    <string name="mb_pw_net_s2n">Nếu không sẽ không kết nối được</string>
+    <string name="mb_pw_net_s3">Một máy tạo, máy kia tham gia</string>
+    <string name="mb_pw_net_s3n_restart">Game bắt đầu lại trên cả hai</string>
+    <string name="mb_pw_net_s3n">Mỗi người chơi trên màn hình của mình</string>
+    <string name="mb_pw_net_foot">Người tạo trận là người chơi 1. Mỗi người chơi trên màn hình của mình.</string>
+    <string name="mb_pw_net_now">Đang chơi</string>
+    <string name="mb_pw_near">Tay cầm khả dụng</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Bật</string>
+    <string name="mb_pw_bt_off">Tắt</string>
+    <string name="mb_pw_appears_left">Sẽ tự hiện bên trái</string>
+    <string name="mb_pw_none_yet">Chưa có ai</string>
+    <string name="mb_pw_tap_to_connect">Chạm để kết nối</string>
+    <string name="mb_pw_qr">Mã QR</string>
+    <string name="mb_pw_connected_n">Đã kết nối · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Không kết nối được. Hãy đưa tay cầm vào chế độ ghép nối rồi thử lại.</string>
+</resources>

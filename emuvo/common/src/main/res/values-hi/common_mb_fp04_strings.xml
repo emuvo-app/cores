@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">थीम</string>
+    <string name="mb_skin_title">कंट्रोलर थीम · %1$s</string>
+    <string name="mb_skin_default">डिफ़ॉल्ट (Emuvo)</string>
+    <string name="mb_skin_classic">क्लासिक</string>
+    <string name="mb_skin_retro">रेट्रो</string>
+    <string name="mb_skin_modern">मॉडर्न</string>
+    <string name="mb_skin_transparent">पारदर्शी</string>
+    <string name="mb_skin_for_portrait">पोर्ट्रेट स्क्रीन के लिए</string>
+    <string name="mb_skin_for_landscape">लैंडस्केप स्क्रीन के लिए</string>
+    <string name="mb_skin_this_game">सिर्फ़ इस गेम के लिए</string>
+    <string name="mb_skin_both">दोनों ओरिएंटेशन</string>
+    <string name="mb_skin_hide_pad">गेमपैड कनेक्ट होने पर स्क्रीन कंट्रोलर छिपाएँ</string>
+    <string name="mb_skin_apply">लागू करें</string>
+    <string name="mb_skin_reset">मानक</string>
+    <string name="mb_skin_applied">थीम: %1$s</string>
+</resources>

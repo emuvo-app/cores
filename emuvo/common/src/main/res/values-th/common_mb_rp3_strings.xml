@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · ผ่านการเชื่อมต่อ</string>
+    <string name="mb_rp_link_places">ที่: %1$d · โทรศัพท์ละหนึ่งคน</string>
+    <string name="mb_rp_link_peer_note">เล่นบนโทรศัพท์ของตัวเอง</string>
+    <string name="mb_rp_link_one">ตำแหน่งนี้เล่นได้เฉพาะโทรศัพท์อีกเครื่องผ่านการเชื่อมต่อ การถ่ายทอดใช้ดูอย่างเดียว</string>
+    <string name="mb_rp_link_next">โทรศัพท์อีกเครื่องที่เปิดเกมนี้จะเป็นผู้เล่นคนถัดไป</string>
+    <string name="mb_rp_watch_only">โทรศัพท์ดูอย่างเดียว — ภาพและเสียง ไม่ได้เล่น</string>
+</resources>

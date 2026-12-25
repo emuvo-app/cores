@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-ru/mb_store_strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="mb_game_preparing">Подготовка игры…</string>
+    <string name="mb_store_game_failed">Не удалось прочитать «%1$s» из папки Emuvo: %2$s</string>
+</resources>

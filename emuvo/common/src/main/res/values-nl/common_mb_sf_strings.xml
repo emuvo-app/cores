@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Schermformaat</string>
+    <string name="mb_sf_original">Origineel</string>
+    <string name="mb_sf_full">Volledig scherm</string>
+    <string name="mb_sf_original_note">De eigen verhoudingen van de console of het spel, zonder uitrekken of bijsnijden; aan de randen kunnen zwarte balken staan.</string>
+    <string name="mb_sf_16_9_note">Het beeld in 16:9, gecentreerd; zwarte balken op schermen met een andere vorm.</string>
+    <string name="mb_sf_full_note">Het beeld vult het hele speelveld; zonder breed beeld wordt het uitgerekt.</string>
+    <string name="mb_wide">Breed beeld</string>
+    <string name="mb_wide_note">Vergroot het gezichtsveld zonder het beeld uit te rekken</string>
+    <string name="mb_wide_unsupported">Niet ondersteund</string>
+    <string name="mb_wide_original">Niet beschikbaar bij «Origineel»</string>
+</resources>

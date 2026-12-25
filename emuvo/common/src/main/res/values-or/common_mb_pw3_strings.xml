@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">ଖାଲି · ଟ୍ୟାପ୍ କରନ୍ତୁ</string>
+    <string name="mb_pw_pick_hint">ବାମରେ ସ୍ଥାନ ଟ୍ୟାପ୍ କରି ବାଛନ୍ତୁ କିଏ ଖେଳିବ</string>
+    <string name="mb_pw_slot_how">ଖେଳାଳି %1$d · କିପରି ଯୋଡ଼ିବେ</string>
+    <string name="mb_pw_slot_one">ଖେଳାଳି 1 · କେଉଁଥିରେ ଖେଳିବ</string>
+    <string name="mb_pw_touch_way">ସ୍କ୍ରିନ୍ ବଟନ୍</string>
+    <string name="mb_pw_touch_note">ଏହି ଫୋନ୍ ସ୍କ୍ରିନରେ ଖେଳନ୍ତୁ</string>
+    <string name="mb_pw_pad_way">ଗେମପ୍ୟାଡ୍</string>
+    <string name="mb_pw_pad_note">ଚାହୁଁଥିବା ଗେମପ୍ୟାଡର ବଟନ୍ ଦବାନ୍ତୁ</string>
+    <string name="mb_pw_phone_note">ଏହି ସ୍ଥାନ ପାଇଁ QR କୋଡ୍</string>
+    <string name="mb_pw_net_note">ଏହି ଗେମ୍ ଥିବା ଅନ୍ୟ ଫୋନ୍</string>
+    <string name="mb_pw_press_any">ଗେମପ୍ୟାଡର ଯେକୌଣସି ବଟନ୍ ଦବାନ୍ତୁ</string>
+    <string name="mb_pw_will_be">ଏହା ଖେଳାଳି %1$d ହେବ</string>
+    <string name="mb_pw_new_pad">ନୂଆ Bluetooth ଗେମପ୍ୟାଡ୍</string>
+    <string name="mb_pw_new_pad_note">ଯଦି ଫୋନ୍ ସହ ଏପର୍ଯ୍ୟନ୍ତ ଯୋଡ଼ା ନାହିଁ</string>
+    <string name="mb_pw_give_head">ସ୍ଥାନ ଦିଅନ୍ତୁ</string>
+    <string name="mb_pw_give_row">ଖେଳାଳି %1$d ହେବ, %2$s ଅପେକ୍ଷା କରିବ</string>
+    <string name="mb_pw_free_place">ସ୍ଥାନ ଖାଲି କରନ୍ତୁ</string>
+    <string name="mb_pw_free_note">ଯିଏ ଖେଳୁଛି ଅପେକ୍ଷା କରିବ</string>
+    <string name="mb_pw_src_chosen">ବଛା ସ୍ଥାନ: %1$d · ସ୍ୱତଃ — %2$d</string>
+    <string name="mb_pw_auto">ସ୍ୱତଃ</string>
+    <string name="mb_pw_cancel">ବାତିଲ୍</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Odaberi</string>
+    <string name="mb_nav_back">Natrag</string>
+    <string name="mb_nav_tabs">Kartice</string>
+</resources>

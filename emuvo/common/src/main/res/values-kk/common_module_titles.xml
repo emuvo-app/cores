@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the game module's title (feature module manifests name it: it must be in the base) -->
+<resources>
+    <string name="title_game_retro">Консоль ойындары (libretro)</string>
+</resources>

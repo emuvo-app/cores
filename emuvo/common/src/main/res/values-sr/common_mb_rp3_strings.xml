@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · преко везе</string>
+    <string name="mb_rp_link_places">Места: %1$d · један играч по телефону</string>
+    <string name="mb_rp_link_peer_note">Игра на свом телефону</string>
+    <string name="mb_rp_link_one">Ово место може да игра само други телефон преко везе. Пренос је само за гледање.</string>
+    <string name="mb_rp_link_next">Други телефон са овом игром постаће следећи играч</string>
+    <string name="mb_rp_watch_only">Телефон само гледа — слика и звук, без играча</string>
+</resources>

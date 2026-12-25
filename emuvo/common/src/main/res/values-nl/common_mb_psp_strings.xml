@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Wie speelt</string>
+    <string name="mb_psp_this_phone">Deze telefoon · %1$s</string>
+    <string name="mb_psp_off_line">Netwerkspel staat uit</string>
+    <string name="mb_psp_need_wifi">Wifi nodig</string>
+    <string name="mb_psp_off">Uit</string>
+    <string name="mb_psp_no_wifi">Geen wifi</string>
+    <string name="mb_psp_created_by">Gemaakt door %1$s</string>
+    <string name="mb_psp_connected">Verbonden</string>
+    <string name="mb_psp_waiting_at">Wachten · adres %1$s</string>
+    <string name="mb_psp_joined_to">Verbonden met %1$s</string>
+    <string name="mb_psp_others">Andere telefoons</string>
+    <string name="mb_psp_hint">Hoeveel spelers — dat bepaalt het spel zelf (PSP: tot 16).</string>
+    <string name="mb_psp_created_at">Gemaakt · adres %1$s</string>
+    <string name="mb_psp_way">Netwerkspel (Ad Hoc)</string>
+    <string name="mb_psp_s2">Eén maakt het spel</string>
+    <string name="mb_psp_s2_me">Door jou gemaakt · het spel ging verder op dezelfde plek</string>
+    <string name="mb_psp_s2n">Het spel herstart, de voortgang blijft</string>
+    <string name="mb_psp_create">Maken</string>
+    <string name="mb_psp_s3">De anderen doen mee</string>
+    <string name="mb_psp_s3_host">Op de andere telefoons: Spelers → Deelnemen</string>
+    <string name="mb_psp_s3n">De lijst met telefoons met het spel verschijnt vanzelf</string>
+    <string name="mb_psp_s4">Multiplayer in het menu van het spel</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Multiplayer» — elk spel noemt het anders</string>
+</resources>

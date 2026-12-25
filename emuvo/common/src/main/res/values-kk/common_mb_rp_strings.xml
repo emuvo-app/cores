@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of the libretro consoles (owner, 2026-12-13: the approved prototype emuvo-retro-players) -->
+<resources>
+    <string name="mb_rp_count">Осы ойындағы ойыншылар: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s өзі қосылады</string>
+    <string name="mb_rp_tap_off">%1$s керек емес</string>
+    <string name="mb_rp_tap_two">екі %1$s</string>
+    <string name="mb_rp_auto">Автоматты, ойындар тізімі бойынша</string>
+    <string name="mb_rp_phone_note">Браузердегі бет, QR-код арқылы</string>
+    <string name="mb_rp_stream_note">Сурет пен дыбыс басқа телефондарға</string>
+    <string name="mb_rp_watching">Көріп отыр: %1$d · әрқайсысының өз ойыншысы, дыбысымен</string>
+    <string name="mb_rp_stream_only">Көріп отыр: %1$d · тек сурет пен дыбыс</string>
+    <string name="mb_rp_net_on">Жүріп жатыр · %1$d телефон · тікелей</string>
+    <string name="mb_rp_net_off">%1$d телефонға дейін · PIN бәріне бір</string>
+    <string name="mb_rp_more">%1$s · тағы бір ойыншы</string>
+    <string name="mb_rp_link_gba">Link кабелі</string>
+    <string name="mb_rp_link_nds">DS сымсыз байланысы</string>
+    <string name="mb_rp_link_on">Жүріп жатыр · консольдер жалғанды</string>
+    <string name="mb_rp_link_off">Бір Wi-Fi-да %1$d телефонға дейін</string>
+    <string name="mb_rp_one_each">%1$s: әр консольде бір ойыншы</string>
+</resources>

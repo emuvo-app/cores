@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Kontrollertema · %1$s</string>
+    <string name="mb_skin_default">Standard (Emuvo)</string>
+    <string name="mb_skin_classic">Klassisk</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderne</string>
+    <string name="mb_skin_transparent">Gjennomsiktig</string>
+    <string name="mb_skin_for_portrait">For stående skjerm</string>
+    <string name="mb_skin_for_landscape">For liggende skjerm</string>
+    <string name="mb_skin_this_game">Bare for dette spillet</string>
+    <string name="mb_skin_both">Begge retninger</string>
+    <string name="mb_skin_hide_pad">Skjul skjermkontrolleren når en kontroller er tilkoblet</string>
+    <string name="mb_skin_apply">Bruk</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-kk/mb_store_strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="mb_game_preparing">Ойын дайындалуда…</string>
+    <string name="mb_store_game_failed">«%1$s» ойынын Emuvo бумасынан оқу мүмкін болмады: %2$s</string>
+</resources>

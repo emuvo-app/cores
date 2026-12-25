@@ -1,0 +1,5 @@
+component: emuvo-game_retro
+kind: emuvo
+commit: UNDETERMINED
+licences (archive): GPL-3.0 MIT
+note: Emuvo's libretro screen (:retro / :probe), libmbgl.so (tools/glshim), libmbcoreprobe.so

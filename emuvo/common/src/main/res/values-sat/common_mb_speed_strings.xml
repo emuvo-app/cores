@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_speed_fast">ᱞᱚᱜᱚᱱ</string>
+    <string name="mb_speed_slow">ᱞᱟᱥᱮᱨ</string>
+    <string name="mb_speed_fast_value">ᱞᱚᱜᱚᱱ ᱫᱟᱲᱮ</string>
+    <string name="mb_speed_slow_value">ᱞᱟᱥᱮᱨ ᱫᱟᱲᱮ</string>
+    <string name="mb_speed_mode">ᱤᱪᱤ ᱢᱳᱰ</string>
+    <string name="mb_speed_hold">ᱥᱟᱵ</string>
+    <string name="mb_speed_toggle">ᱪᱟᱹᱞᱩ / ᱵᱚᱸᱫᱽ</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack zh-rTW: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">一起玩：%1$d 支手機（你是玩家 1）。更多手機：PIN %2$s</string>
+    <string name="mb_net_on_player">一起玩（你是玩家 %1$d）</string>
+</resources>

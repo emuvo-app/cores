@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Beide Telefone müssen im selben WLAN oder Hotspot sein.</string>
+    <string name="mb_stream_pick_note">Wähle das Spiel, dem du beitreten möchtest</string>
+    <string name="mb_stream_looking">Suche nach einem Telefon mit laufendem Spiel und aktiver «Spielübertragung»</string>
+    <string name="mb_stream_manual_note">Falls das Spiel nicht automatisch gefunden wurde</string>
+    <string name="mb_stream_addr_note">Adresse des Spieltelefons, z. B. %1$s</string>
+    <string name="mb_stream_next">Weiter</string>
+    <string name="mb_stream_connect">Verbinden</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ur: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">دوسرے کھلاڑیوں کے لیے بس اتنی جگہیں کھلی ہیں</string>
+    <string name="mb_gp_auto_list">خودکار، گیم فہرست سے (%1$d)</string>
+    <string name="mb_gp_line">اس گیم میں کھلاڑی: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d کھلاڑی</item>
+        <item quantity="other">%d کھلاڑی</item>
+    </plurals>
+    <string name="mb_gp_players_auto">خودکار (%1$d)</string>
+    <string name="mb_gp_players_title">اس گیم میں کھلاڑی</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · yhteyden kautta</string>
+    <string name="mb_rp_link_places">Paikkoja: %1$d · yksi pelaaja puhelinta kohden</string>
+    <string name="mb_rp_link_peer_note">Pelaa omalla puhelimellaan</string>
+    <string name="mb_rp_link_one">Tätä paikkaa voi pelata vain toinen puhelin yhteyden kautta. Lähetys on vain katsomista varten.</string>
+    <string name="mb_rp_link_next">Toinen puhelin, jossa on peli, on seuraava pelaaja</string>
+    <string name="mb_rp_watch_only">Puhelin vain katsoo — kuva ja ääni, ei pelaajaa</string>
+</resources>

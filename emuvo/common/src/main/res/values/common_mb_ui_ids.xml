@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values/mb_ui_ids.xml: used by the game modules (common) -->
+<resources>
+    <item name="mb_ui_console" type="id" />
+    <item name="mb_ui_stack_follow" type="id" />
+    <item name="mb_engine_fill" type="id" />
+    <item name="mb_portrait_strip" type="id" />
+    <item name="mb_portrait_strip_set" type="id" />
+    <item name="mb_bars_watched" type="id" />
+    <item name="mb_ad_close" type="id" />
+    <item name="mb_haptic_quiet" type="id" />
+    <item name="mb_haptic_watch" type="id" />
+    <item name="mb_stream_crop_watched" type="id" />
+    <!-- a focusable view that shows the gamepad's place itself (GamepadNav draws no frame round it) -->
+    <item name="mb_own_focus" type="id" />
+    <item name="mb_soft_edges" type="id" />
+    <item name="mb_dialog_settle" type="id" />
+    <item name="mb_dress_fit" type="id" />
+</resources>

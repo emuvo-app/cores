@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi seç</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Hotspotu yandırın və «Geri» basın — oyuna qayıdacaqsınız</string>
+    <string name="mb_tg_help_title">İki nəfər necə oynamaq</string>
+    <string name="mb_tg_h1">1. İkisi üçün bir Wi-Fi</string>
+    <string name="mb_tg_h1n">Adətən evdəki Wi-Fi: ikisi də ona qoşulub. Wi-Fi yoxdursa — biri «Hotspot» basır, digəri onu «Wi-Fi seç»-də seçir.</string>
+    <string name="mb_tg_h2">2. İkisi də oyunu açır</string>
+    <string name="mb_tg_h2n">Eyni oyunu. Onun menyusunda — çox oyunçulu («Bluetooth», «Ad Hoc», «Wireless» ola bilər).</string>
+    <string name="mb_tg_h3">3. Biri — «Yarat», digəri — «Tap»</string>
+    <string name="mb_tg_h3n">Oyunun öz menyusunda («Server» / «Müştəri», «Host» / «Join» ola bilər). Dostunuz «Oyunçular»da solda görünəcək.</string>
+    <string name="mb_tg_ok">Başa düşdüm</string>
+    <string name="mb_tg_you">siz</string>
+    <string name="mb_tg_friend">dost</string>
+    <string name="mb_tg_pic_multi">Çox oyunçulu</string>
+    <string name="mb_tg_pic_create">Yarat</string>
+    <string name="mb_tg_pic_find">Tap</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi üzərindən Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi üzərindən Ad Hoc</string>
+    <string name="mb_tg_same_file">Hər iki telefonda eyni oyun faylı.</string>
+    <string name="mb_tg_here">Şəbəkədə · eyni oyun</string>
+    <string name="mb_tg_appear">Burada özləri görünəcək</string>
+    <string name="mb_tg_s2">Digəri eyni oyunu açır</string>
+    <string name="mb_tg_s2n">O, solda özü görünəcək</string>
+    <string name="mb_tg_s2_done">%1$s buradadır</string>
+    <string name="mb_tg_s3">Oyunun öz menyusunda — çox oyunçulu</string>
+    <string name="mb_tg_s3n_java">Biri — «Yarat», digəri — «Tap»</string>
+</resources>

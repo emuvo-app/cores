@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">থিম</string>
+    <string name="mb_skin_title">কন্ট্রোলার থিম · %1$s</string>
+    <string name="mb_skin_default">ডিফল্ট (Emuvo)</string>
+    <string name="mb_skin_classic">ক্লাসিক</string>
+    <string name="mb_skin_retro">রেট্রো</string>
+    <string name="mb_skin_modern">আধুনিক</string>
+    <string name="mb_skin_transparent">স্বচ্ছ</string>
+    <string name="mb_skin_for_portrait">পোর্ট্রেট স্ক্রিনের জন্য</string>
+    <string name="mb_skin_for_landscape">ল্যান্ডস্কেপ স্ক্রিনের জন্য</string>
+    <string name="mb_skin_this_game">শুধু এই গেমের জন্য</string>
+    <string name="mb_skin_both">দুই দিকই</string>
+    <string name="mb_skin_hide_pad">গেমপ্যাড সংযুক্ত থাকলে স্ক্রিন কন্ট্রোলার লুকান</string>
+    <string name="mb_skin_apply">প্রয়োগ করুন</string>
+    <string name="mb_skin_reset">মানক</string>
+    <string name="mb_skin_applied">থিম: %1$s</string>
+</resources>

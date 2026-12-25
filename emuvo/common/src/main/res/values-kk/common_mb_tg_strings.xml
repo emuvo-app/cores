@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi таңдау</string>
+    <string name="mb_tg_hotspot">Хотспот</string>
+    <string name="mb_tg_hotspot_hint">Хотспотты қосып, «Артқа» басыңыз — ойынға қайтасыз</string>
+    <string name="mb_tg_help_title">Екеулеп қалай ойнау керек</string>
+    <string name="mb_tg_h1">1. Екеуіне бір Wi-Fi</string>
+    <string name="mb_tg_h1n">Әдетте үйдегі Wi-Fi: екеуі де соған қосылған. Wi-Fi жоқ болса — біреуі «Хотспот» басады, екіншісі оны «Wi-Fi таңдау» арқылы таңдайды.</string>
+    <string name="mb_tg_h2">2. Екеуі ойынды ашады</string>
+    <string name="mb_tg_h2n">Бір ойынды. Оның мәзірінде — мультиплеер («Bluetooth», «Ad Hoc», «Wireless» болуы мүмкін).</string>
+    <string name="mb_tg_h3">3. Біреуі — «Құру», екіншісі — «Іздеу»</string>
+    <string name="mb_tg_h3n">Ойынның өз мәзірінде («Сервер» / «Клиент», «Host» / «Join» болуы мүмкін). Досыңыз «Ойыншылар» терезесінде сол жақта шығады.</string>
+    <string name="mb_tg_ok">Түсінікті</string>
+    <string name="mb_tg_you">сіз</string>
+    <string name="mb_tg_friend">дос</string>
+    <string name="mb_tg_pic_multi">Мультиплеер</string>
+    <string name="mb_tg_pic_create">Құру</string>
+    <string name="mb_tg_pic_find">Іздеу</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi арқылы Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi арқылы Ad Hoc</string>
+    <string name="mb_tg_same_file">Екі телефонда да бірдей ойын файлы.</string>
+    <string name="mb_tg_here">Желіде · осы ойын</string>
+    <string name="mb_tg_appear">Мұнда өздері шығады</string>
+    <string name="mb_tg_s2">Екіншісі осы ойынды ашады</string>
+    <string name="mb_tg_s2n">Ол сол жақта өзі шығады</string>
+    <string name="mb_tg_s2_done">%1$s осында</string>
+    <string name="mb_tg_s3">Ойынның өз мәзірінде — мультиплеер</string>
+    <string name="mb_tg_s3n_java">Біреуі — «Құру», екіншісі — «Іздеу»</string>
+</resources>

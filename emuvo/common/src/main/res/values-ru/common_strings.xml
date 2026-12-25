@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-ru/strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="pref_orientation_land">Горизонтально</string>
+    <string name="pref_orientation_port">Вертикально</string>
+    <string name="pref_orientation_auto">Автоматически</string>
+</resources>

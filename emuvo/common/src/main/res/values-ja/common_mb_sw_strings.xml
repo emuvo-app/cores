@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">このゲームのPIN</string>
+    <string name="mb_sw_waiting">接続を待っています…</string>
+    <string name="mb_sw_watching">視聴中 · %1$d</string>
+    <string name="mb_sw_plays">プレイヤー%1$d · プレイ中</string>
+    <string name="mb_sw_watch">視聴中</string>
+    <string name="mb_sw_watch_only">画面と音 · プレイしない</string>
+    <string name="mb_sw_note_play">視聴しているスマホは、次の空きプレイヤーとして遊びます。</string>
+    <string name="mb_sw_note_watch">ここでは本体1台に1人：視聴する人は遊びません。別のプレイヤーは本体どうしの通信で遊びます。</string>
+    <string name="mb_sw_s3n">映像と音声が2台目のスマホに送られます</string>
+</resources>

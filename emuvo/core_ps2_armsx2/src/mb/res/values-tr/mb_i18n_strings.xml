@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">“BIOS ile” PS2 motoru bu sürümde yok.</string>
+    <string name="mb_armsx2_game_missing">Oyun dosyası bulunamıyor.</string>
+    <string name="mb_armsx2_boot_failed">Oyun başlatılamadı: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Kaydedilemedi</string>
+    <string name="mb_armsx2_state_loaded">Yüklendi</string>
+    <string name="mb_armsx2_no_state">Bu yuvada kayıt yok</string>
+    <string name="mb_armsx2_no_picture">Oyun görüntü vermiyor: çekirdek diski veya BIOS\'u başlatamadı. Başka bir oyun dosyası veya BIOS deneyin ya da Menü → Sorun bildir.</string>
+</resources>

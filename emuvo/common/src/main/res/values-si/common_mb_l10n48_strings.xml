@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">තවත් ආපසු යා නොහැක</string>
+    <string name="mb_tune_how">එය ක්‍රියා කරන ආකාරය</string>
+    <string name="mb_tune_inverse">ප්‍රතිලෝම</string>
+    <string name="mb_tune_lr">⇄ වම-දකුණ</string>
+    <string name="mb_tune_ud">⇅ ඉහළ-පහළ</string>
+    <string name="mb_tune_left">වම් ස්ටික්</string>
+    <string name="mb_tune_right">දකුණු ස්ටික්</string>
+    <string name="mb_tune_trigger_label">ට්‍රිගරය</string>
+    <string name="mb_tune_pressed">ඔබා ඇත</string>
+    <string name="mb_tune_not_pressed">ඔබා නැත</string>
+    <string name="mb_pad_setup_standard">↺ පෙරනිමි</string>
+    <string name="mb_gpx_title">ගේම්පෑඩ්</string>
+    <string name="mb_gp_hint_off">ගේම්පෑඩය ක්‍රියාත්මක කර Bluetooth හෝ කේබලයෙන් සම්බන්ධ කරන්න — Emuvo එය තනිවම සොයා ගනී</string>
+    <string name="mb_gp_hint_on">සම්බන්ධයි · %1$s බොත්තම් දැනටමත් සකසා ඇත</string>
+    <string name="mb_gp_setup_sub">ගේම්පෑඩයේ කුමන බොත්තම %1$s හි කුමන බොත්තමද</string>
+    <string name="mb_gp_tune_off">ගේම්පෑඩයක් සම්බන්ධ විට ලබා ගත හැක</string>
+    <string name="mb_pe_hidden_keys">සැඟවුණු බොත්තම්</string>
+    <string name="mb_nav_sections">කොටස්</string>
+    <string name="mb_stream_pin_busy">ක්‍රීඩා දුරකථනයේ වැරදි PIN වැඩියි. තත්පර %1$d කින් නැවත උත්සාහ කරන්න.</string>
+    <string name="mb_save_no_space_progress">ඉඩ මදි: ක්‍රීඩාවේ ප්‍රගතිය සුරැකුණේ නැත. උපාංගයේ ඉඩ නිදහස් කරන්න.</string>
+    <string name="mb_stream_pin_locked">ක්‍රීඩා දුරකථනයේ වැරදි PIN වැඩියි. නැවත උත්සාහය: %1$s කින්</string>
+    <string name="mb_stream_q_res">විභේදනය</string>
+    <string name="mb_stream_q_done">හරි</string>
+    <string name="mb_stream_q_fast_note">අඩු ප්‍රමාදය</string>
+    <string name="mb_stream_q_high_note">වඩා හොඳ පින්තූරය</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · ප්‍රමාදය ≈ %3$d ms</string>
+    <string name="mb_stream_weak">දුර්වල ජාලය: දැනට %1$s</string>
+    <string name="mb_stream_weak30">දුර්වල ජාලය: දැනට %1$s · 30 fps</string>
+    <string name="mb_stream_split">ක්‍රීඩාව තිරය බෙදන ආකාරය</string>
+    <string name="mb_stream_show">පෙන්වන්න</string>
+    <string name="mb_stream_fill">පුරවන්න</string>
+    <string name="mb_stream_fit">ගළපන්න</string>
+    <string name="mb_stream_part_n">කොටස %1$d</string>
+    <string name="mb_stream_split_found">ක්‍රීඩාව තිරය මෙසේ බෙදන බව පෙනේ — පරීක්ෂා කරන්න</string>
+    <string name="mb_ss_on_tv">රූපවාහිනියේ ක්‍රීඩාව</string>
+    <string name="mb_ss_title">දෙවන තිරය (HDMI, Miracast)</string>
+    <string name="mb_ss_full">රූපවාහිනියේ පූර්ණ තිර ක්‍රීඩාව</string>
+    <string name="mb_ss_full_note">ක්‍රීඩාව කළු තීරු නොමැතිව රූපවාහිනියේ, දුරකථනය ගේම්පෑඩයයි.</string>
+    <string name="mb_ss_mirror">දුරකථන තිරය පිළිබිඹු කරන්න</string>
+    <string name="mb_ss_mirror_note">පෙර මෙන්: රූපවාහිනිය දුරකථනයේ ඇති දේ පෙන්වයි.</string>
+    <string name="mb_ss_ask">සම්බන්ධ වන විට අසන්න</string>
+    <string name="mb_ss_connected">රූපවාහිනිය සම්බන්ධයි</string>
+    <string name="mb_ss_play_full">පූර්ණ තිරයෙන් ක්‍රීඩා කරන්න</string>
+    <string name="mb_ss_no">නැත</string>
+    <string name="mb_eng_missing">%1$s: මෙම අනුවාදයේ ක්‍රීඩා තිරය නැත.</string>
+    <string name="mb_eng_no_picture">ක්‍රීඩාව පින්තූරයක් පෙන්වන්නේ නැත. මෙනුව → ගැටලුවක් වාර්තා කරන්න.</string>
+    <string name="mb_eng_no_states">මෙම ඉමියුලේටරයට ක්‍රීඩාවේ තත්ත්වය සුරැකිය නොහැක: ක්‍රීඩාව තුළම සුරකින්න.</string>
+</resources>

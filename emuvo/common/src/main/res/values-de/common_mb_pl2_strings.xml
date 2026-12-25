@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Tippe auf einen Spieler, um sein Gamepad oder Telefon zu wählen</string>
+    <string name="mb_pl2_pad_note">Bluetooth oder USB</string>
+    <string name="mb_pl2_qr_s1">Verbinde das zweite Telefon mit demselben WLAN</string>
+    <string name="mb_pl2_qr_s1n">oder mit dem Hotspot dieses Telefons — kein Internet nötig</string>
+    <string name="mb_pl2_qr_s2">Scanne den QR-Code mit seiner Kamera</string>
+    <string name="mb_pl2_qr_s3">Halte es quer — es wird der nächste Spieler</string>
+    <string name="mb_pl2_qr_browser">oder öffne die Adresse im Browser</string>
+    <string name="mb_pl2_room">Freie Plätze: %1$d von %2$d · noch %3$d Min. offen</string>
+    <string name="mb_pl2_wifi">WLAN-Einstellungen</string>
+    <string name="mb_pl2_pin_for_other">PIN für das zweite Telefon</string>
+    <string name="mb_pl2_h_other">Auf dem anderen Telefon</string>
+    <string name="mb_pl2_net_o1">Öffne dasselbe Spiel</string>
+    <string name="mb_pl2_net_o2">⋮ → Spieler → Netzwerkspiel → Beitreten</string>
+    <string name="mb_pl2_net_o3">Wähle dieses Telefon oder gib die PIN ein</string>
+    <string name="mb_pl2_net_host_n">Du bist Spieler 1</string>
+    <string name="mb_pl2_net_join_n">Du bist Spieler 2</string>
+    <string name="mb_pl2_h_need">Was du brauchst</string>
+    <string name="mb_pl2_need_wifi">Beide Telefone im selben WLAN</string>
+    <string name="mb_pl2_need_wifi_n">oder eines teilt einen Hotspot</string>
+    <string name="mb_pl2_need_file">Dieselbe Spieldatei auf beiden Handys</string>
+    <string name="mb_pl2_need_roles">Eines erstellt das Spiel, das andere tritt bei</string>
+    <string name="mb_pl2_need_roles_n">Das Spiel beginnt auf beiden Telefonen neu</string>
+    <string name="mb_pl2_stream_o1">Öffne Emuvo → + → „Einem Spiel beitreten“</string>
+    <string name="mb_pl2_stream_o2">Wähle dieses Spiel und gib die PIN ein</string>
+    <string name="mb_pl2_pad_how">So verbindest du</string>
+    <string name="mb_pl2_pad_s1">Kopplungstaste gedrückt halten, bis die Anzeige blinkt</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — die Taste an der Oberkante · andere — siehe Anleitung</string>
+    <string name="mb_pl2_pad_s2">Tippe es in der Liste an</string>
+    <string name="mb_pl2_pad_s3">Fertig — das Gamepad wird der nächste Spieler</string>
+    <string name="mb_pl2_pad_usb">Ein USB-Gamepad verbindet sich automatisch</string>
+</resources>

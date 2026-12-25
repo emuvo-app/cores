@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Plats %1$d är låst</string>
+    <string name="mb_fp_locked_note">Den här sparningen är skyddad mot överskrivning. Välj en annan plats eller lås upp den om du verkligen vill ersätta den.</string>
+    <string name="mb_fp_unlock_save">Lås upp och spara</string>
+    <string name="mb_fp_other_slot">Annan plats</string>
+    <string name="mb_fp_locked_short">Platsen är låst</string>
+    <string name="mb_fp_no_copy_title">Ingen kopia av platsen</string>
+    <string name="mb_fp_no_copy_space">Inte tillräckligt med ledigt utrymme för att behålla den nuvarande sparningen för ångra. Spara ändå? Den nuvarande sparningen ersätts för gott.</string>
+    <string name="mb_fp_no_copy_error">Den nuvarande sparningen kunde inte kopieras för ångra. Spara ändå? Den nuvarande sparningen ersätts för gott.</string>
+    <string name="mb_fp_save_anyway">Spara ändå</string>
+    <string name="mb_fp_undo_save">Ångra sparning (plats %1$d)</string>
+    <string name="mb_fp_undo_save_done">Plats %1$d: den förra sparningen är tillbaka</string>
+    <string name="mb_fp_undo_load">Ångra laddning (tillbaka dit du var)</string>
+    <string name="mb_fp_undo_load_done">Spelet är tillbaka till läget före laddningen</string>
+    <string name="mb_fp_undo_failed">Det gick inte att ångra</string>
+    <string name="mb_fp_other_engine">Platsen sparades av en annan emulator (%1$s): den kan inte laddas här</string>
+    <string name="mb_fp_loaded_no_undo">Laddad (ingen väg tillbaka: återställningspunkten kunde inte behållas)</string>
+    <string name="mb_fp_no_restore_point">Ångra laddning blir inte möjligt: återställningspunkten kunde inte behållas</string>
+    <string name="mb_fp_safe_on">Felsäkert läge: spelets inställningar används inte den här gången</string>
+    <string name="mb_fp_slots_title">Sparningar på platser</string>
+    <string name="mb_fp_slot_resume">Fortsättningspunkt</string>
+    <string name="mb_fp_slots_none">Inga sparningar på platser ännu</string>
+    <string name="mb_fp_slots_java">Java-spel sparar sina egna data (inga platser)</string>
+    <string name="mb_fp_act_rename">Byt namn</string>
+    <string name="mb_fp_act_lock">Lås</string>
+    <string name="mb_fp_act_unlock">Lås upp</string>
+    <string name="mb_fp_act_previous">Återställ föregående version</string>
+    <string name="mb_fp_act_delete">Radera (kan återställas)</string>
+    <string name="mb_fp_trash_title">Raderade sparningar</string>
+    <string name="mb_fp_trash_restore">Återställ</string>
+    <string name="mb_fp_done">Klart</string>
+    <string name="mb_fp_locked_cannot_delete">Platsen är låst: lås upp den först</string>
+    <string name="mb_fp_restore_occupied">Platsen är upptagen igen: radera den sparningen först</string>
+    <string name="mb_fp_no_space">Inte tillräckligt med ledigt utrymme: inget ändrades</string>
+    <string name="mb_fp_failed">Det gick inte: inget ändrades</string>
+    <string name="mb_fp_label_hint">Sparningens namn</string>
+    <string name="mb_fp_slot_locked_note">Låst: kan laddas och exporteras, inte skrivas över eller raderas</string>
+    <string name="mb_fp_import_locked">Låsta sparningar ersattes inte: %1$d</string>
+    <string name="mb_fp_delete_locked">Spelet har låsta sparningar: de behålls. Lås upp dem under Sparningar för att radera dem.</string>
+    <string name="mb_fp_safe_failed_title">Spelet startade inte förra gången</string>
+    <string name="mb_fp_safe_failed_note">Det stängdes vid start. Du kan starta det en gång med säkra inställningar: dina inställningar, sparningar, BIOS och spelet ändras inte.</string>
+    <string name="mb_fp_safe_failed_again">Även den säkra starten misslyckades: orsaken ligger troligen inte i inställningarna. Rapportera problemet så att det kan kontrolleras.</string>
+    <string name="mb_fp_safe_start">Säker start</string>
+    <string name="mb_fp_normal_start">Vanlig start</string>
+    <string name="mb_fp_safe_row_note">En gång, med säkra inställningar: dina inställningar och sparningar förblir som de är</string>
+    <string name="mb_fp_safe_keep">Behåll säkra inställningar för spelet</string>
+    <string name="mb_fp_safe_keep_note">Spelets egna bild- och emulatorinställningar återställs (en kopia behålls)</string>
+    <string name="mb_fp_safe_keep_confirm">Återställa spelets egna bild- och emulatorinställningar?</string>
+    <string name="mb_fp_safe_keep_done">De säkra inställningarna gäller nu för spelet</string>
+    <string name="mb_fp_reset">Återställ</string>
+    <string name="mb_fp_import_slots_full">Alla tre platser är upptagna: radera en under Sparningar först (inget ersattes)</string>
+</resources>

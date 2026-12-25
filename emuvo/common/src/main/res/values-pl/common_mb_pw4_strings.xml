@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Co zrobić</string>
+    <string name="mb_pw_net_how">Jak to działa</string>
+    <string name="mb_pw_net_create_note">Jesteś graczem 1, drugi dołączy</string>
+    <string name="mb_pw_net_join_note">Do telefonu, który utworzył grę</string>
+    <string name="mb_pw_net_s1">Połącz się z tą samą siecią Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Oba telefony w jednej sieci lub hotspot</string>
+    <string name="mb_pw_net_s2">Ten sam plik gry na obu telefonach</string>
+    <string name="mb_pw_net_s2n">Inaczej nie połączą się</string>
+    <string name="mb_pw_net_s3">Jeden tworzy, drugi dołącza</string>
+    <string name="mb_pw_net_s3n_restart">Gra zacznie się od nowa na obu</string>
+    <string name="mb_pw_net_s3n">Każdy gra na swoim ekranie</string>
+    <string name="mb_pw_net_foot">Kto tworzy grę, jest graczem 1. Każdy gra na swoim ekranie.</string>
+    <string name="mb_pw_net_now">Trwa</string>
+    <string name="mb_pw_near">Dostępne pady</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Włączony</string>
+    <string name="mb_pw_bt_off">Wyłączony</string>
+    <string name="mb_pw_appears_left">Pojawi się po lewej sam</string>
+    <string name="mb_pw_none_yet">Jeszcze nikogo</string>
+    <string name="mb_pw_tap_to_connect">Dotknij, aby połączyć</string>
+    <string name="mb_pw_qr">Kod QR</string>
+    <string name="mb_pw_connected_n">Połączone · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Nie udało się połączyć. Włącz tryb parowania w gamepadzie i spróbuj ponownie.</string>
+</resources>

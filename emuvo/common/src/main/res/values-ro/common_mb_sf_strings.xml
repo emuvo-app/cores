@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Formatul ecranului</string>
+    <string name="mb_sf_original">Original</string>
+    <string name="mb_sf_full">Ecran complet</string>
+    <string name="mb_sf_original_note">Proporțiile proprii ale consolei sau ale jocului, fără întindere sau decupare; pot apărea benzi negre la margini.</string>
+    <string name="mb_sf_16_9_note">Imaginea în 16:9, centrată; benzi negre pe ecranele cu altă formă.</string>
+    <string name="mb_sf_full_note">Imaginea umple toată zona de joc; fără vizualizare largă este întinsă.</string>
+    <string name="mb_wide">Vizualizare largă</string>
+    <string name="mb_wide_note">Lărgește câmpul vizual fără a întinde imaginea</string>
+    <string name="mb_wide_unsupported">Nu este acceptat</string>
+    <string name="mb_wide_original">Indisponibil cu «Original»</string>
+</resources>

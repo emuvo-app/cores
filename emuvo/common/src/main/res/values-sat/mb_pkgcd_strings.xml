@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pkgcd_disk">ᱰᱤᱥᱠ ᱵᱚᱫᱚᱞ</string>
+    <string name="mb_pkgcd_disk_n">%2$d ᱠᱷᱚᱱ ᱰᱤᱥᱠ %1$d</string>
+</resources>

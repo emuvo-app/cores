@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Livre · toque</string>
+    <string name="mb_pw_pick_hint">Toque num lugar à esquerda para escolher quem o joga</string>
+    <string name="mb_pw_slot_how">Jogador %1$d · como ligar</string>
+    <string name="mb_pw_slot_one">Jogador 1 · com que jogar</string>
+    <string name="mb_pw_touch_way">Botões no ecrã</string>
+    <string name="mb_pw_touch_note">Jogar no ecrã deste telemóvel</string>
+    <string name="mb_pw_pad_way">Comando</string>
+    <string name="mb_pw_pad_note">Prima um botão no comando que quer</string>
+    <string name="mb_pw_phone_note">Código QR para este lugar</string>
+    <string name="mb_pw_net_note">Outro telemóvel com este jogo</string>
+    <string name="mb_pw_press_any">Prima qualquer botão do comando</string>
+    <string name="mb_pw_will_be">Será o jogador %1$d</string>
+    <string name="mb_pw_new_pad">Novo comando Bluetooth</string>
+    <string name="mb_pw_new_pad_note">Se ainda não estiver ligado ao telemóvel</string>
+    <string name="mb_pw_give_head">Ceder o lugar</string>
+    <string name="mb_pw_give_row">Será o jogador %1$d, %2$s vai esperar</string>
+    <string name="mb_pw_free_place">Libertar o lugar</string>
+    <string name="mb_pw_free_note">Quem o joga vai esperar</string>
+    <string name="mb_pw_src_chosen">Lugares escolhidos: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Cancelar</string>
+</resources>

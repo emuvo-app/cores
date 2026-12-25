@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ar: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">من يلعب · %1$d</string>
+    <string name="mb_pw_you">اللاعب ١ · أنت</string>
+    <string name="mb_pw_touch">أزرار الشاشة</string>
+    <string name="mb_pw_src_pad">%1$s · ذراع تحكم</string>
+    <string name="mb_pw_src_stream">%1$s · بث</string>
+    <string name="mb_pw_src_phone">%1$s · الهاتف كذراع تحكم</string>
+    <string name="mb_pw_src_net">%1$s · لعب عبر الشبكة</string>
+    <string name="mb_pw_src_via">عبر %1$s</string>
+    <string name="mb_pw_phone_n">الهاتف %1$d</string>
+    <string name="mb_pw_free">مكان شاغر</string>
+    <string name="mb_pw_free_n">%1$d أخرى من %2$d</string>
+    <string name="mb_pw_over">يشاهدون دون مكان: %1$d</string>
+    <string name="mb_pw_over_n">كل الأماكن (%1$d) مشغولة</string>
+    <string name="mb_pw_ways">اللعب معًا</string>
+    <string name="mb_pw_pads_n">متصل: %1$d</string>
+    <string name="mb_pw_watching">يشاهدون: %1$d · لكل واحد لاعبه</string>
+    <string name="mb_pw_watching_some">يشاهدون: %1$d · يلعبون: %2$d</string>
+    <string name="mb_pw_net_on">جارٍ · %1$d هواتف</string>
+</resources>

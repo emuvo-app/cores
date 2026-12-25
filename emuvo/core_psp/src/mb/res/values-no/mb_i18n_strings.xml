@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Norwegian (no): copied from the Bokmål (nb) pack, machine-prepared, for native review -->
+<resources>
+    <string name="mb_psp_no_state">Ingen hurtiglagring ennå</string>
+    <string name="mb_psp_state_loaded">Lastet inn</string>
+    <string name="mb_psp_state_save_failed">Kunne ikke lagre</string>
+    <string name="mb_psp_game_missing">Spillfilen ble ikke funnet</string>
+</resources>

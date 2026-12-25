@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">진동</string>
+    <string name="mb_hap_master">진동</string>
+    <string name="mb_hap_master_note">끄기: 버튼, 게임, 게임패드 모두 진동하지 않음</string>
+    <string name="mb_hap_buttons">화면 버튼</string>
+    <string name="mb_hap_button_strength">버튼 진동 세기</string>
+    <string name="mb_hap_light">약하게</string>
+    <string name="mb_hap_medium">보통</string>
+    <string name="mb_hap_strong">강하게</string>
+    <string name="mb_hap_no_strength">이 휴대폰은 세기를 바꿀 수 없음</string>
+    <string name="mb_hap_rumble">게임 진동 세기</string>
+    <string name="mb_hap_rumble_note">휴대폰과 게임패드 모터, 진동을 지원하는 모든 콘솔</string>
+    <string name="mb_hap_rumble_note_pad">게임패드 모터. 이 휴대폰의 모터는 세기가 하나뿐임</string>
+</resources>

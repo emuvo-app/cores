@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">空位 · 点按</string>
+    <string name="mb_pw_pick_hint">点按左侧的位置，选择由谁来玩</string>
+    <string name="mb_pw_slot_how">玩家 %1$d · 如何连接</string>
+    <string name="mb_pw_slot_one">玩家 1 · 用什么玩</string>
+    <string name="mb_pw_touch_way">屏幕按键</string>
+    <string name="mb_pw_touch_note">用这部手机的屏幕玩</string>
+    <string name="mb_pw_pad_way">手柄</string>
+    <string name="mb_pw_pad_note">在想用的手柄上按一个键</string>
+    <string name="mb_pw_phone_note">此位置的二维码</string>
+    <string name="mb_pw_net_note">打开了这个游戏的另一部手机</string>
+    <string name="mb_pw_press_any">按手柄上的任意键</string>
+    <string name="mb_pw_will_be">它将成为玩家 %1$d</string>
+    <string name="mb_pw_new_pad">新的蓝牙手柄</string>
+    <string name="mb_pw_new_pad_note">如果还没连接到手机</string>
+    <string name="mb_pw_give_head">让出位置</string>
+    <string name="mb_pw_give_row">成为玩家 %1$d，%2$s 将等待</string>
+    <string name="mb_pw_free_place">空出位置</string>
+    <string name="mb_pw_free_note">正在玩的人将等待</string>
+    <string name="mb_pw_src_chosen">已选位置：%1$d · 自动 — %2$d</string>
+    <string name="mb_pw_auto">自动</string>
+    <string name="mb_pw_cancel">取消</string>
+</resources>

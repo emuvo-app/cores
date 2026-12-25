@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Hindi na maaaring umatras pa</string>
+    <string name="mb_tune_how">Paano ito gumagana</string>
+    <string name="mb_tune_inverse">Baligtad</string>
+    <string name="mb_tune_lr">⇄ Kaliwa-kanan</string>
+    <string name="mb_tune_ud">⇅ Taas-baba</string>
+    <string name="mb_tune_left">Kaliwang stick</string>
+    <string name="mb_tune_right">Kanang stick</string>
+    <string name="mb_tune_trigger_label">Trigger</string>
+    <string name="mb_tune_pressed">Nakapindot</string>
+    <string name="mb_tune_not_pressed">Hindi nakapindot</string>
+    <string name="mb_pad_setup_standard">↺ Default</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">I-on ang gamepad at ikonekta sa Bluetooth o kable — kusa itong mahahanap ng Emuvo</string>
+    <string name="mb_gp_hint_on">Nakakonekta · nakatakda na ang mga button ng %1$s</string>
+    <string name="mb_gp_setup_sub">Aling button ng gamepad ang aling button ng %1$s</string>
+    <string name="mb_gp_tune_off">Magagamit kapag may nakakonektang gamepad</string>
+    <string name="mb_pe_hidden_keys">Mga nakatagong button</string>
+    <string name="mb_nav_sections">Mga seksyon</string>
+    <string name="mb_stream_pin_busy">Masyadong maraming maling PIN sa teleponong may laro. Subukan ulit sa loob ng %1$d s.</string>
+    <string name="mb_save_no_space_progress">Kulang ang espasyo: hindi na-save ang progreso ng laro. Magbakante ng espasyo sa device.</string>
+    <string name="mb_stream_pin_locked">Masyadong maraming maling PIN sa teleponong may laro. Subukan ulit sa loob ng %1$s</string>
+    <string name="mb_stream_q_res">Resolusyon</string>
+    <string name="mb_stream_q_done">Tapos na</string>
+    <string name="mb_stream_q_fast_note">mas kaunting antala</string>
+    <string name="mb_stream_q_high_note">mas magandang larawan</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · antala ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Mahina ang network: %1$s muna</string>
+    <string name="mb_stream_weak30">Mahina ang network: %1$s · 30 fps muna</string>
+    <string name="mb_stream_split">Paano hinahati ng laro ang screen</string>
+    <string name="mb_stream_show">Ipakita</string>
+    <string name="mb_stream_fill">Punuin</string>
+    <string name="mb_stream_fit">Isakto</string>
+    <string name="mb_stream_part_n">Bahagi %1$d</string>
+    <string name="mb_stream_split_found">Mukhang ganito hinahati ng laro ang screen — tingnan</string>
+    <string name="mb_ss_on_tv">Laro sa TV</string>
+    <string name="mb_ss_title">Ikalawang screen (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Laro sa buong screen ng TV</string>
+    <string name="mb_ss_full_note">Nasa TV ang laro nang walang itim na gilid, at ang telepono ang gamepad.</string>
+    <string name="mb_ss_mirror">I-mirror ang screen ng telepono</string>
+    <string name="mb_ss_mirror_note">Gaya ng dati: ipinapakita ng TV ang nasa telepono.</string>
+    <string name="mb_ss_ask">Magtanong kapag nakakonekta</string>
+    <string name="mb_ss_connected">Nakakonekta ang TV</string>
+    <string name="mb_ss_play_full">Maglaro sa buong screen</string>
+    <string name="mb_ss_no">Hindi</string>
+    <string name="mb_eng_missing">%1$s: wala sa bersyong ito ang screen ng laro.</string>
+    <string name="mb_eng_no_picture">Walang larawang ipinapakita ang laro. Menu → Mag-ulat ng problema.</string>
+    <string name="mb_eng_no_states">Hindi kayang i-save ng emulator na ito ang estado: mag-save sa loob ng laro.</string>
+</resources>

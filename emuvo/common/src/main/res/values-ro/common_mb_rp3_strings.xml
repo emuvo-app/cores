@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · prin legătură</string>
+    <string name="mb_rp_link_places">Locuri: %1$d · un jucător pe telefon</string>
+    <string name="mb_rp_link_peer_note">Joacă pe propriul telefon</string>
+    <string name="mb_rp_link_one">Acest loc îl poate juca doar alt telefon, prin legătură. Transmisia e doar pentru privit.</string>
+    <string name="mb_rp_link_next">Alt telefon cu acest joc va fi următorul jucător</string>
+    <string name="mb_rp_watch_only">Telefonul doar privește — imagine și sunet, fără jucător</string>
+</resources>

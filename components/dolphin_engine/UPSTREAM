@@ -1,0 +1,11 @@
+ID=dolphin_engine
+KIND=lock
+NAME=dolphin_engine
+REPO=https://github.com/dolphin-emu/dolphin.git
+COMMIT=f84df02055ab9610feec48e65648cac5a3c098fa
+TAG=
+ARTIFACT=
+LICENCES=GPL-2.0
+SKIP_SUBMODULES=Externals/Qt Externals/FFmpeg-bin Externals/wil
+NOTE=GameCube/Wii engine libdolphinmain.so (+ hook libs) + Kotlin/res/Data/Sys; dolphin-mb.patch, trim-ui.py, replaced ui/ files
+MIRROR_ARCHIVE=

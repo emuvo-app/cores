@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_dolphin_no_state">No hi ha cap desada en aquesta ranura</string>
+    <string name="mb_dolphin_menu">Menú</string>
+    <string name="mb_dolphin_game_missing">No s\'ha trobat el fitxer del joc</string>
+    <string name="mb_dolphin_alert_title">No es pot iniciar el joc</string>
+    <string name="mb_dolphin_bad_disc">Aquest fitxer no és un disc de GameCube o Wii, o està malmès. Torna a copiar el joc del teu disc.</string>
+    <string name="mb_dolphin_stereo_vulkan">És possible que l\'estereoscòpia no funcioni amb OpenGL al xip gràfic d\'aquest telèfon. Es recomana Vulkan (Motor de vídeo).</string>
+</resources>

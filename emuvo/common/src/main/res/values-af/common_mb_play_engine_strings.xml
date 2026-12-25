@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_playeng_load_failed">Kon nie laai nie: nog geen vinnige stoor nie, of dit is van ’n ander speletjie</string>
+    <string name="mb_playeng_loaded">Gelaai</string>
+    <string name="mb_playeng_not_started">Die speletjie begin nog</string>
+    <string name="mb_playeng_boot_failed">Die PS2-emulator kon nie hierdie speletjie begin nie: %1$s</string>
+    <string name="mb_playeng_save_failed">Kon nie stoor nie. Kontroleer die vrye spasie en probeer weer.</string>
+    <string name="mb_playeng_game_missing">Die speletjielêer kan nie oopgemaak word nie.</string>
+</resources>

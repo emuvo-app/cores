@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">එක්ව: දුරකථන %1$d (ඔබ ක්‍රීඩක 1). තවත් දුරකථන: PIN %2$s</string>
+    <string name="mb_net_on_player">එක්ව (ඔබ ක්‍රීඩක %1$d)</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Rig die ander foon se kamera hierheen</string>
+    <string name="mb_ph_nowifi">Geen Wi-Fi nie</string>
+    <string name="mb_ph_nowifi_n">Koppel aan Wi-Fi of skakel die warmkol aan — die QR-kode verskyn vanself</string>
+    <string name="mb_ph_open_wifi">Maak Wi-Fi oop</string>
+    <string name="mb_ph_wifi">Dieselfde Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi is daar · geen internet nodig nie</string>
+    <string name="mb_ph_wifi_no">of hierdie foon se warmkol</string>
+    <string name="mb_ph_scan">Skandeer die QR-kode</string>
+    <string name="mb_ph_scan_n">’n Bladsy met knoppies maak oop — geen toep nodig nie</string>
+    <string name="mb_ph_hold">Hou die foon dwars</string>
+    <string name="mb_ph_hold_n">Elke foon — die volgende vrye plek</string>
+</resources>

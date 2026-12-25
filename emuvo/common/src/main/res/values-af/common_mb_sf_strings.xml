@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sf_title">Skermformaat</string>
+    <string name="mb_sf_original">Oorspronklik</string>
+    <string name="mb_sf_full">Volskerm</string>
+    <string name="mb_sf_original_note">Die konsole of speletjie se eie verhoudings, nie gerek of gesny nie; swart stawe kan by die rande wys.</string>
+    <string name="mb_sf_16_9_note">Die beeld in 16:9, gesentreer; swart stawe op skerms van ’n ander vorm.</string>
+    <string name="mb_sf_full_note">Die beeld vul die hele speletjiearea; sonder wye aansig word dit gerek.</string>
+    <string name="mb_wide">Wye aansig</string>
+    <string name="mb_wide_note">Brei die gesigsveld uit sonder om die beeld te rek</string>
+    <string name="mb_wide_unsupported">Nie ondersteun nie</string>
+    <string name="mb_wide_original">Nie beskikbaar met «Oorspronklik» nie</string>
+</resources>

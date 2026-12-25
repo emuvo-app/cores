@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Что сделать</string>
+    <string name="mb_pw_net_how">Как это работает</string>
+    <string name="mb_pw_net_create_note">Вы — игрок 1, второй присоединится</string>
+    <string name="mb_pw_net_join_note">К телефону, который создал игру</string>
+    <string name="mb_pw_net_s1">Подключитесь к одной сети Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Оба телефона в одной сети или точка доступа</string>
+    <string name="mb_pw_net_s2">Одинаковый файл игры на обоих телефонах</string>
+    <string name="mb_pw_net_s2n">Иначе подключиться не получится</string>
+    <string name="mb_pw_net_s3">Один создаёт, второй присоединяется</string>
+    <string name="mb_pw_net_s3n_restart">Игра начнётся заново на обоих</string>
+    <string name="mb_pw_net_s3n">Каждый играет на своём экране</string>
+    <string name="mb_pw_net_foot">Создатель игры — игрок 1. Каждый играет на своём экране.</string>
+    <string name="mb_pw_net_now">Идёт</string>
+    <string name="mb_pw_near">Доступные геймпады</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Включён</string>
+    <string name="mb_pw_bt_off">Выключен</string>
+    <string name="mb_pw_appears_left">Слева появится сам</string>
+    <string name="mb_pw_none_yet">Пока никого</string>
+    <string name="mb_pw_tap_to_connect">Нажмите, чтобы подключить</string>
+    <string name="mb_pw_qr">QR-код</string>
+    <string name="mb_pw_connected_n">Подключено · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Не удалось подключить. Включите на геймпаде режим сопряжения и попробуйте снова.</string>
+</resources>

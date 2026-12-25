@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Növbəti boş oyunçu olacaq</string>
+    <string name="mb_net_search_title">Şəbəkə oyunu axtarılır…</string>
+    <string name="mb_net_searching">Axtarılır…</string>
+    <string name="mb_net_manual_note">Telefon siyahıda yoxdursa</string>
+    <string name="mb_net_none_h">Heç kim yoxdursa</string>
+    <string name="mb_net_none_s1">Digər telefonda «%1$s» düyməsinə basın</string>
+    <string name="mb_net_none_s2n">Və ya telefonlardan birinin giriş nöqtəsinə</string>
+    <string name="mb_net_cancel_game">Oyunu ləğv et</string>
+    <string name="mb_net_back_to_game">Oyuna qayıt</string>
+</resources>

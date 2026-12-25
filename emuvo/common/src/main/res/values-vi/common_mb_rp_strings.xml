@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack vi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Số người chơi trong trò chơi này: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s tự bật</string>
+    <string name="mb_rp_tap_off">Không cần %1$s</string>
+    <string name="mb_rp_tap_two">hai × %1$s</string>
+    <string name="mb_rp_auto">Tự động, theo danh sách trò chơi</string>
+    <string name="mb_rp_phone_note">Một trang trong trình duyệt, qua mã QR</string>
+    <string name="mb_rp_stream_note">Hình và tiếng sang điện thoại khác</string>
+    <string name="mb_rp_watching">Đang xem: %1$d · mỗi người một nhân vật, có tiếng</string>
+    <string name="mb_rp_stream_only">Đang xem: %1$d · chỉ hình và tiếng</string>
+    <string name="mb_rp_net_on">Đang chạy · %1$d điện thoại · trực tiếp</string>
+    <string name="mb_rp_net_off">Tối đa %1$d điện thoại · một PIN cho tất cả</string>
+    <string name="mb_rp_more">%1$s · thêm một người chơi ở đó</string>
+    <string name="mb_rp_link_gba">Cáp Link</string>
+    <string name="mb_rp_link_nds">Không dây DS</string>
+    <string name="mb_rp_link_on">Đang chạy · đã nối máy</string>
+    <string name="mb_rp_link_off">Tối đa %1$d điện thoại trong một Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: mỗi máy một người chơi</string>
+</resources>

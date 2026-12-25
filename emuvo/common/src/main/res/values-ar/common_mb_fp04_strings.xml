@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">السمة</string>
+    <string name="mb_skin_title">سمة أداة التحكم · %1$s</string>
+    <string name="mb_skin_default">الافتراضية (Emuvo)</string>
+    <string name="mb_skin_classic">كلاسيكية</string>
+    <string name="mb_skin_retro">ريترو</string>
+    <string name="mb_skin_modern">حديثة</string>
+    <string name="mb_skin_transparent">شفافة</string>
+    <string name="mb_skin_for_portrait">للشاشة العمودية</string>
+    <string name="mb_skin_for_landscape">للشاشة الأفقية</string>
+    <string name="mb_skin_this_game">لهذه اللعبة فقط</string>
+    <string name="mb_skin_both">كلا الاتجاهين</string>
+    <string name="mb_skin_hide_pad">إخفاء أداة التحكم على الشاشة عند توصيل وحدة تحكم</string>
+    <string name="mb_skin_apply">تطبيق</string>
+    <string name="mb_skin_reset">قياسية</string>
+    <string name="mb_skin_applied">السمة: %1$s</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Екі телефон бір Wi-Fi желісінде немесе хотспотта болуы керек.</string>
+    <string name="mb_stream_pick_note">Қосылғыңыз келетін ойынды таңдаңыз</string>
+    <string name="mb_stream_looking">«Ойынды тарату» қосулы ойын жүріп тұрған телефон ізделуде</string>
+    <string name="mb_stream_manual_note">Ойын өзі табылмаса</string>
+    <string name="mb_stream_addr_note">Ойын телефонының мекенжайы, мысалы %1$s</string>
+    <string name="mb_stream_next">Әрі қарай</string>
+    <string name="mb_stream_connect">Қосылу</string>
+</resources>

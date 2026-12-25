@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Kuka pelaa</string>
+    <string name="mb_psp_this_phone">Tämä puhelin · %1$s</string>
+    <string name="mb_psp_off_line">Verkkopeli on pois päältä</string>
+    <string name="mb_psp_need_wifi">Wi-Fi tarvitaan</string>
+    <string name="mb_psp_off">Pois</string>
+    <string name="mb_psp_no_wifi">Ei Wi-Fiä</string>
+    <string name="mb_psp_created_by">Luoja: %1$s</string>
+    <string name="mb_psp_connected">Yhdistetty</string>
+    <string name="mb_psp_waiting_at">Odotetaan · osoite %1$s</string>
+    <string name="mb_psp_joined_to">Yhdistetty: %1$s</string>
+    <string name="mb_psp_others">Muut puhelimet</string>
+    <string name="mb_psp_hint">Pelaajien määrän päättää peli itse (PSP: enintään 16).</string>
+    <string name="mb_psp_created_at">Luotu · osoite %1$s</string>
+    <string name="mb_psp_way">Verkkopeli (Ad Hoc)</string>
+    <string name="mb_psp_s2">Yksi luo pelin</string>
+    <string name="mb_psp_s2_me">Sinä loit sen · peli jatkui samasta kohdasta</string>
+    <string name="mb_psp_s2n">Peli käynnistyy uudelleen, edistyminen säilyy</string>
+    <string name="mb_psp_create">Luo</string>
+    <string name="mb_psp_s3">Muut liittyvät</string>
+    <string name="mb_psp_s3_host">Muissa puhelimissa: Pelaajat → Liity</string>
+    <string name="mb_psp_s3n">Luettelo puhelimista, joissa peli on, tulee itsestään</string>
+    <string name="mb_psp_s4">Moninpeli pelin omassa valikossa</string>
+    <string name="mb_psp_s4n">Ad Hoc / ”Moninpeli” — kukin peli nimeää sen omalla tavallaan</string>
+</resources>

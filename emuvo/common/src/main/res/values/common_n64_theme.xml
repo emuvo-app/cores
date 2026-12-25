@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The N64 screen's theme (core_n64, process ":n64"): like MbGameTheme, but on the platform's
+     Material theme, because that screen runs no AndroidX / AppCompat (docs/licences.md). Always
+     dark with Emuvo's night colours, as the app's screens are (the app sets AppCompat's night
+     mode, which a platform theme does not follow). MIT. -->
+<resources>
+    <style name="MbN64Theme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#0B1631</item>
+        <item name="android:colorPrimaryDark">#0B1631</item>
+        <item name="android:colorAccent">#5EC8FF</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

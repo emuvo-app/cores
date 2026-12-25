@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_speed_fast">Acceleració</string>
+    <string name="mb_speed_slow">Alentiment</string>
+    <string name="mb_speed_fast_value">Grau d\'acceleració</string>
+    <string name="mb_speed_slow_value">Grau d\'alentiment</string>
+    <string name="mb_speed_mode">Mode de pulsació</string>
+    <string name="mb_speed_hold">Mantenir</string>
+    <string name="mb_speed_toggle">Commutar</string>
+</resources>

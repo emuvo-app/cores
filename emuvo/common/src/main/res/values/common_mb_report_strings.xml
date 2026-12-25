@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values/mb_report_strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="mb_report_title">Report a problem</string>
+</resources>

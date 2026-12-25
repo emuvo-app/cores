@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Plass %1$d er låst</string>
+    <string name="mb_fp_locked_note">Denne lagringen er beskyttet mot overskriving. Velg en annen plass, eller lås den opp hvis du virkelig vil erstatte den.</string>
+    <string name="mb_fp_unlock_save">Lås opp og lagre</string>
+    <string name="mb_fp_other_slot">Annen plass</string>
+    <string name="mb_fp_locked_short">Plassen er låst</string>
+    <string name="mb_fp_no_copy_title">Ingen kopi av plassen</string>
+    <string name="mb_fp_no_copy_space">Ikke nok ledig plass til å beholde den nåværende lagringen for angre. Lagre likevel? Den nåværende lagringen erstattes for godt.</string>
+    <string name="mb_fp_no_copy_error">Den nåværende lagringen kunne ikke kopieres for angre. Lagre likevel? Den nåværende lagringen erstattes for godt.</string>
+    <string name="mb_fp_save_anyway">Lagre likevel</string>
+    <string name="mb_fp_undo_save">Angre lagring (plass %1$d)</string>
+    <string name="mb_fp_undo_save_done">Plass %1$d: den forrige lagringen er tilbake</string>
+    <string name="mb_fp_undo_load">Angre lasting (tilbake dit du var)</string>
+    <string name="mb_fp_undo_load_done">Spillet er tilbake til øyeblikket før lastingen</string>
+    <string name="mb_fp_undo_failed">Kunne ikke angre</string>
+    <string name="mb_fp_other_engine">Plassen ble lagret av en annen emulator (%1$s): den kan ikke lastes her</string>
+    <string name="mb_fp_loaded_no_undo">Lastet (ingen vei tilbake: gjenopprettingspunktet kunne ikke beholdes)</string>
+    <string name="mb_fp_no_restore_point">Angre lasting blir ikke mulig: gjenopprettingspunktet kunne ikke beholdes</string>
+    <string name="mb_fp_safe_on">Sikker modus: spillets innstillinger brukes ikke denne gangen</string>
+    <string name="mb_fp_slots_title">Lagringer på plasser</string>
+    <string name="mb_fp_slot_resume">Fortsettelsespunkt</string>
+    <string name="mb_fp_slots_none">Ingen lagringer på plasser ennå</string>
+    <string name="mb_fp_slots_java">Java-spill lagrer sine egne data (ingen plasser)</string>
+    <string name="mb_fp_act_rename">Gi nytt navn</string>
+    <string name="mb_fp_act_lock">Lås</string>
+    <string name="mb_fp_act_unlock">Lås opp</string>
+    <string name="mb_fp_act_previous">Gjenopprett forrige versjon</string>
+    <string name="mb_fp_act_delete">Slett (kan gjenopprettes)</string>
+    <string name="mb_fp_trash_title">Slettede lagringer</string>
+    <string name="mb_fp_trash_restore">Gjenopprett</string>
+    <string name="mb_fp_done">Ferdig</string>
+    <string name="mb_fp_locked_cannot_delete">Plassen er låst: lås den opp først</string>
+    <string name="mb_fp_restore_occupied">Plassen er opptatt igjen: slett den lagringen først</string>
+    <string name="mb_fp_no_space">Ikke nok ledig plass: ingenting ble endret</string>
+    <string name="mb_fp_failed">Det gikk ikke: ingenting ble endret</string>
+    <string name="mb_fp_label_hint">Navn på lagringen</string>
+    <string name="mb_fp_slot_locked_note">Låst: kan lastes og eksporteres, ikke overskrives eller slettes</string>
+    <string name="mb_fp_import_locked">Låste lagringer ble ikke erstattet: %1$d</string>
+    <string name="mb_fp_delete_locked">Spillet har låste lagringer: de beholdes. Lås dem opp under Lagringer for å slette dem.</string>
+    <string name="mb_fp_safe_failed_title">Spillet startet ikke forrige gang</string>
+    <string name="mb_fp_safe_failed_note">Det lukket seg under oppstart. Du kan starte det én gang med sikre innstillinger: innstillingene, lagringene, BIOS og spillet endres ikke.</string>
+    <string name="mb_fp_safe_failed_again">Også den sikre oppstarten mislyktes: årsaken ligger trolig ikke i innstillingene. Rapporter problemet så det kan sjekkes.</string>
+    <string name="mb_fp_safe_start">Sikker oppstart</string>
+    <string name="mb_fp_normal_start">Vanlig oppstart</string>
+    <string name="mb_fp_safe_row_note">Én gang, med sikre innstillinger: innstillingene og lagringene forblir som de er</string>
+    <string name="mb_fp_safe_keep">Behold sikre innstillinger for spillet</string>
+    <string name="mb_fp_safe_keep_note">Spillets egne bilde- og emulatorinnstillinger tilbakestilles (en kopi beholdes)</string>
+    <string name="mb_fp_safe_keep_confirm">Tilbakestille spillets egne bilde- og emulatorinnstillinger?</string>
+    <string name="mb_fp_safe_keep_done">De sikre innstillingene gjelder nå for spillet</string>
+    <string name="mb_fp_reset">Tilbakestill</string>
+    <string name="mb_fp_import_slots_full">Alle tre plassene er opptatt: slett én under Lagringer først (ingenting ble erstattet)</string>
+</resources>

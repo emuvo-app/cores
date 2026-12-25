@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Irányítsd ide a másik telefon kameráját</string>
+    <string name="mb_ph_nowifi">Nincs Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Csatlakozz Wi-Fi-hez vagy kapcsold be a hotspotot — a QR-kód magától megjelenik</string>
+    <string name="mb_ph_open_wifi">Wi-Fi megnyitása</string>
+    <string name="mb_ph_wifi">Ugyanaz a Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Van Wi-Fi · internet nem kell</string>
+    <string name="mb_ph_wifi_no">vagy ennek a telefonnak a hotspotja</string>
+    <string name="mb_ph_scan">Olvasd be a QR-kódot</string>
+    <string name="mb_ph_scan_n">Gombos oldal nyílik meg — alkalmazás nem kell</string>
+    <string name="mb_ph_hold">Tartsd fekvő helyzetben a telefont</string>
+    <string name="mb_ph_hold_n">Minden telefon — a következő szabad hely</string>
+</resources>

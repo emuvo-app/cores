@@ -1,0 +1,11 @@
+ID=mupen64plus_next_gles3
+KIND=lock
+NAME=mupen64plus_next_gles3
+REPO=https://github.com/libretro/mupen64plus-libretro-nx.git
+COMMIT=15bada85906593376e8fd697f1b0b3af3a20f512
+TAG=
+ARTIFACT=
+LICENCES=GPL-2.0
+SKIP_SUBMODULES=
+NOTE=N64; GLideN64 is GPL-2.0-only; Emuvo replaces TextureFilters_xbrz.h and inserts into Android.mk; frontend libmbn64.so (tools/ps2front, MIT)
+MIRROR_ARCHIVE=

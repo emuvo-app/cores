@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Geen save in dit slot</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">Het gamebestand is niet gevonden</string>
+    <string name="mb_dolphin_alert_title">Kan de game niet starten</string>
+    <string name="mb_dolphin_bad_disc">Dit bestand is geen GameCube- of Wii-schijf of is beschadigd. Kopieer de game opnieuw van je eigen schijf.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoscopie werkt mogelijk niet met OpenGL op de grafische chip van deze telefoon. Vulkan wordt aanbevolen (Video-backend).</string>
+</resources>

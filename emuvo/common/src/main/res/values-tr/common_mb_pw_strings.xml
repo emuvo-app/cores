@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack tr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Kim oynuyor · %1$d</string>
+    <string name="mb_pw_you">Oyuncu 1 · sen</string>
+    <string name="mb_pw_touch">Ekran düğmeleri</string>
+    <string name="mb_pw_src_pad">%1$s · oyun kumandası</string>
+    <string name="mb_pw_src_stream">%1$s · yayın</string>
+    <string name="mb_pw_src_phone">%1$s · kumanda olarak telefon</string>
+    <string name="mb_pw_src_net">%1$s · ağ oyunu</string>
+    <string name="mb_pw_src_via">%1$s üzerinden</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Boş yer</string>
+    <string name="mb_pw_free_n">%2$d yerden %1$d tane daha</string>
+    <string name="mb_pw_over">Yeri olmadan izleyen: %1$d</string>
+    <string name="mb_pw_over_n">%1$d yerin hepsi dolu</string>
+    <string name="mb_pw_ways">Birlikte oyna</string>
+    <string name="mb_pw_pads_n">Bağlı: %1$d</string>
+    <string name="mb_pw_watching">İzleyen: %1$d · herkesin kendi oyuncusu</string>
+    <string name="mb_pw_watching_some">İzleyen: %1$d · oynayan: %2$d</string>
+    <string name="mb_pw_net_on">Sürüyor · %1$d telefon</string>
+</resources>

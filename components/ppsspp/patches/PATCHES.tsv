@@ -1,0 +1,3 @@
+patch file	tools/cores/ppsspp/ppsspp-mb.patch	yes
+replacement/added file(s)	tools/cores/ppsspp/mb_bridge.cpp	yes
+replacement/added file(s)	tools/cores/ppsspp/mb_bridge.h	yes

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack th: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">เล่นด้วยกัน: โทรศัพท์ %1$d เครื่อง (คุณคือผู้เล่น 1) โทรศัพท์เพิ่ม: PIN %2$s</string>
+    <string name="mb_net_on_player">เล่นด้วยกัน (คุณคือผู้เล่น %1$d)</string>
+</resources>

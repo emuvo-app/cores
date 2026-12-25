@@ -1,0 +1,9 @@
+component: libretrodroid
+kind: maven
+upstream: https://github.com/Swordfish90/LibretroDroid.git
+artifact: com.github.Swordfish90:LibretroDroid:0.14.0
+tag/version: 0.14.0
+commit: 8835c3098514390a271e36983957f7bb5f40abf1
+licences (archive): GPL-3.0
+note: prebuilt AAR from JitPack (game_retro/build.gradle); liblibretrodroid.so + Kotlin in :retro
+upstream tree: MISSING (prebuilt Maven artifact; source of exactly this version not in this repository)

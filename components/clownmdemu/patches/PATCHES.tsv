@@ -1,0 +1,2 @@
+patch script	tools/cores/clownmdemu/resume-palette.py	yes
+patch script	tools/cores/clownmdemu/team-player-8.py	yes

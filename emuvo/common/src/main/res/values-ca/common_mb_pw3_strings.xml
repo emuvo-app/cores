@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Lliure · toca</string>
+    <string name="mb_pw_pick_hint">Toca un lloc a l’esquerra per triar qui el juga</string>
+    <string name="mb_pw_slot_how">Jugador %1$d · com connectar</string>
+    <string name="mb_pw_slot_one">Jugador 1 · amb què jugar</string>
+    <string name="mb_pw_touch_way">Botons a la pantalla</string>
+    <string name="mb_pw_touch_note">Juga amb la pantalla d’aquest telèfon</string>
+    <string name="mb_pw_pad_way">Comandament</string>
+    <string name="mb_pw_pad_note">Prem un botó del comandament que vulguis</string>
+    <string name="mb_pw_phone_note">Codi QR per a aquest lloc</string>
+    <string name="mb_pw_net_note">Un altre telèfon amb aquest joc</string>
+    <string name="mb_pw_press_any">Prem qualsevol botó del comandament</string>
+    <string name="mb_pw_will_be">Serà el jugador %1$d</string>
+    <string name="mb_pw_new_pad">Comandament Bluetooth nou</string>
+    <string name="mb_pw_new_pad_note">Si encara no està connectat al telèfon</string>
+    <string name="mb_pw_give_head">Cedir el lloc</string>
+    <string name="mb_pw_give_row">Serà el jugador %1$d, %2$s esperarà</string>
+    <string name="mb_pw_free_place">Alliberar el lloc</string>
+    <string name="mb_pw_free_note">Qui el juga esperarà</string>
+    <string name="mb_pw_src_chosen">Llocs triats: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Cancel·la</string>
+</resources>

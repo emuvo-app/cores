@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI-56: the graphite look of the settings (design tokens, one place for the next redesigns) -->
+<resources>
+    <item name="mb_ui_graphite" type="id" />
+    <item name="mb_ui_row_kind" type="id" />
+    <item name="mb_ui_device" type="id" />
+
+    <color name="mb_g_bg">#FF20242E</color>
+    <color name="mb_g_bg_dark">#FF11141C</color>
+    <color name="mb_g_bg_light">#FF303745</color>
+    <color name="mb_g_text">#FFF0F1F5</color>
+    <color name="mb_g_text2">#FFA0A9B9</color>
+    <color name="mb_g_icon">#FFC5CCD9</color>
+    <color name="mb_g_card">#05FFFFFF</color>
+    <color name="mb_g_card_pressed">#0FFFFFFF</color>
+    <color name="mb_g_line">#0FFFFFFF</color>
+    <color name="mb_g_active">#17FFFFFF</color>
+    <color name="mb_g_focus">#FFF0F1F5</color>
+    <color name="mb_g_dialog">#FF1B1F28</color>
+    <color name="mb_g_on_track">#FFE1E5ED</color>
+    <color name="mb_g_on_thumb">#FF414956</color>
+    <color name="mb_g_off_track">#FF414651</color>
+    <color name="mb_g_off_thumb">#FFC6CAD3</color>
+
+    <!-- the settings screen: text, controls and dialogs in graphite (after MbUiOverlay) -->
+    <style name="MbGraphiteOverlay" parent="">
+        <item name="colorAccent">@color/mb_g_on_track</item>
+        <item name="colorControlActivated">@color/mb_g_on_track</item>
+        <item name="colorControlNormal">@color/mb_g_text2</item>
+        <item name="colorControlHighlight">@color/mb_g_card_pressed</item>
+        <item name="android:textColorPrimary">@color/mb_g_text</item>
+        <item name="android:textColorSecondary">@color/mb_g_text2</item>
+        <item name="android:textColorLink">@color/mb_g_text</item>
+        <item name="alertDialogTheme">@style/MbGraphiteDialog</item>
+    </style>
+    <style name="MbGraphiteDialog" parent="MbUiDialog">
+        <item name="android:windowBackground">@drawable/mb_g_dialog_bg</item>
+        <item name="colorAccent">@color/mb_g_on_track</item>
+        <item name="colorControlActivated">@color/mb_g_on_track</item>
+        <item name="colorControlNormal">@color/mb_g_text2</item>
+        <item name="colorControlHighlight">@color/mb_g_card_pressed</item>
+        <item name="android:textColorPrimary">@color/mb_g_text</item>
+        <item name="android:textColorSecondary">@color/mb_g_text2</item>
+        <item name="android:textColorAlertDialogListItem">@color/mb_g_text</item>
+    </style>
+    <!-- UI-72: the graphite alert of the game screens (framework dialogs: no AndroidX in the engines) -->
+    <style name="MbGraphiteDialogFw" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/mb_g_dialog_bg</item>
+        <item name="android:colorAccent">@color/mb_g_on_track</item>
+        <item name="android:colorControlActivated">@color/mb_g_on_track</item>
+        <item name="android:colorControlNormal">@color/mb_g_text2</item>
+        <item name="android:colorControlHighlight">@color/mb_g_card_pressed</item>
+        <item name="android:textColorPrimary">@color/mb_g_text</item>
+        <item name="android:textColorSecondary">@color/mb_g_text2</item>
+        <item name="android:textColorAlertDialogListItem">@color/mb_g_text</item>
+        <item name="android:windowAnimationStyle">@style/MbUiDialogMotion</item>
+    </style>
+</resources>

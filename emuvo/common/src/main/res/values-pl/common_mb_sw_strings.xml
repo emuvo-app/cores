@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN tej gry</string>
+    <string name="mb_sw_waiting">Oczekiwanie na połączenie…</string>
+    <string name="mb_sw_watching">Oglądają · %1$d</string>
+    <string name="mb_sw_plays">Gracz %1$d · gra</string>
+    <string name="mb_sw_watch">Ogląda</string>
+    <string name="mb_sw_watch_only">Obraz i dźwięk · nie gra</string>
+    <string name="mb_sw_note_play">Każdy oglądający telefon gra jako następny wolny gracz.</string>
+    <string name="mb_sw_note_watch">Tu jeden gracz na konsolę: kto ogląda, nie gra. Inny gracz gra przez połączenie konsol.</string>
+    <string name="mb_sw_s3n">Obraz i dźwięk będą przesyłane na drugi telefon</string>
+</resources>

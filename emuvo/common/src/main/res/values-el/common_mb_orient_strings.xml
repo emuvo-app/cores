@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack el: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Αυτόματη περιστροφή</string>
+    <string name="mb_orient_landscape">Οριζόντιος</string>
+    <string name="mb_orient_portrait">Κατακόρυφος</string>
+</resources>

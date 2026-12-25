@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">स्वतः घुमाव</string>
+    <string name="mb_orient_landscape">लैंडस्केप</string>
+    <string name="mb_orient_portrait">पोर्ट्रेट</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">正在玩 · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">等待位置 · %1$d</string>
+    <string name="mb_pw_waits">等待中 · 遊戲位置：%1$d</string>
+    <string name="mb_pw_src_list">遊戲位置：%1$d — 依據遊戲清單</string>
+    <string name="mb_pw_src_most">遊戲位置：%1$d — 不在清單中，依主機上限</string>
+    <string name="mb_pw_give">玩家 %1$d · %2$s — 讓出位置</string>
+    <string name="mb_pw_becomes">將成為玩家 %1$d</string>
+    <string name="mb_pw_take">%1$s — 佔一個位置</string>
+    <string name="mb_pw_instead">代替玩家 %1$d</string>
+    <string name="mb_pw_will_wait">%1$s 將等待</string>
+</resources>

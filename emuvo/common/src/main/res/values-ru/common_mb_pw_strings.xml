@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of the engines (owner, 2026-12-13: the approved mockup emuvo-console-players) -->
+<resources>
+    <string name="mb_pw_who">Кто играет · %1$d</string>
+    <string name="mb_pw_you">Игрок 1 · вы</string>
+    <string name="mb_pw_touch">Экранные кнопки</string>
+    <string name="mb_pw_src_pad">%1$s · геймпад</string>
+    <string name="mb_pw_src_stream">%1$s · трансляция</string>
+    <string name="mb_pw_src_phone">%1$s · телефон-геймпад</string>
+    <string name="mb_pw_src_net">%1$s · сетевая игра</string>
+    <string name="mb_pw_src_via">Через %1$s</string>
+    <string name="mb_pw_phone_n">Телефон %1$d</string>
+    <string name="mb_pw_free">Свободное место</string>
+    <string name="mb_pw_free_n">Можно ещё %1$d из %2$d</string>
+    <string name="mb_pw_over">Смотрят без места: %1$d</string>
+    <string name="mb_pw_over_n">Все места заняты: %1$d</string>
+    <string name="mb_pw_ways">Как играть вместе</string>
+    <string name="mb_pw_pads_n">Подключено: %1$d</string>
+    <string name="mb_pw_watching">Смотрят: %1$d · у каждого свой игрок</string>
+    <string name="mb_pw_watching_some">Смотрят: %1$d · играют: %2$d</string>
+    <string name="mb_pw_net_on">Идёт · телефонов: %1$d</string>
+</resources>

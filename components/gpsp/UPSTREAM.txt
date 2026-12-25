@@ -1,0 +1,8 @@
+component: gpsp
+kind: lock
+upstream: https://github.com/libretro/gpsp.git
+commit: 5819380c2ffb0900219d700a382ee68c464ebb99
+cores.lock: https://github.com/libretro/gpsp.git                 5819380c2ffb0900219d700a382ee68c464ebb99  GPL-2.0-or-later (GBA link cable over Wi-Fi: netpacket through libmbgl) [API 23: runs on Android 6]
+licences (archive): GPL-2.0
+note: GBA; jni/Android.mk (ndk-build), no Emuvo patch
+upstream tree: MISSING (not in this repository; not downloaded)

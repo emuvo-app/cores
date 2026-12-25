@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Junts: %1$d telèfons (ets el jugador 1). Més telèfons: PIN %2$s</string>
+    <string name="mb_net_on_player">Junts (ets el jugador %1$d)</string>
+</resources>

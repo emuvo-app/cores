@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · qua kết nối</string>
+    <string name="mb_rp_link_places">Số chỗ: %1$d · mỗi điện thoại một người</string>
+    <string name="mb_rp_link_peer_note">Chơi trên điện thoại của mình</string>
+    <string name="mb_rp_link_one">Chỉ điện thoại khác qua kết nối mới chơi được chỗ này. Chế độ phát trò chơi chỉ để xem.</string>
+    <string name="mb_rp_link_next">Điện thoại khác có game này sẽ là người chơi tiếp theo</string>
+    <string name="mb_rp_watch_only">Điện thoại chỉ xem — hình và tiếng, không chơi</string>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">חריץ %1$d נעול</string>
+    <string name="mb_fp_locked_note">השמירה הזו מוגנת מפני דריסה. בחרו חריץ אחר או בטלו את הנעילה אם אתם באמת רוצים להחליף אותה.</string>
+    <string name="mb_fp_unlock_save">ביטול נעילה ושמירה</string>
+    <string name="mb_fp_other_slot">חריץ אחר</string>
+    <string name="mb_fp_locked_short">החריץ נעול</string>
+    <string name="mb_fp_no_copy_title">אין גיבוי של החריץ</string>
+    <string name="mb_fp_no_copy_space">אין מספיק מקום פנוי לשמור את השמירה הנוכחית לביטול. לשמור בכל זאת? השמירה הנוכחית תוחלף לצמיתות.</string>
+    <string name="mb_fp_no_copy_error">לא ניתן היה להעתיק את השמירה הנוכחית לביטול. לשמור בכל זאת? השמירה הנוכחית תוחלף לצמיתות.</string>
+    <string name="mb_fp_save_anyway">לשמור בכל זאת</string>
+    <string name="mb_fp_undo_save">ביטול שמירה (חריץ %1$d)</string>
+    <string name="mb_fp_undo_save_done">חריץ %1$d: השמירה הקודמת חזרה</string>
+    <string name="mb_fp_undo_load">ביטול טעינה (חזרה למקום הקודם)</string>
+    <string name="mb_fp_undo_load_done">המשחק חזר לרגע שלפני הטעינה</string>
+    <string name="mb_fp_undo_failed">לא ניתן לבטל</string>
+    <string name="mb_fp_other_engine">החריץ נשמר באמולטור אחר (%1$s): לא ניתן לטעון אותו כאן</string>
+    <string name="mb_fp_loaded_no_undo">נטען (אין דרך חזרה: לא ניתן היה לשמור נקודת שחזור)</string>
+    <string name="mb_fp_no_restore_point">לא יהיה אפשר לבטל את הטעינה: לא ניתן היה לשמור נקודת שחזור</string>
+    <string name="mb_fp_safe_on">מצב בטוח: הגדרות המשחק אינן בשימוש הפעם</string>
+    <string name="mb_fp_slots_title">שמירות בחריצים</string>
+    <string name="mb_fp_slot_resume">נקודת המשך</string>
+    <string name="mb_fp_slots_none">אין עדיין שמירות בחריצים</string>
+    <string name="mb_fp_slots_java">משחקי Java שומרים את הנתונים שלהם בעצמם (ללא חריצים)</string>
+    <string name="mb_fp_act_rename">שינוי שם</string>
+    <string name="mb_fp_act_lock">נעילה</string>
+    <string name="mb_fp_act_unlock">ביטול נעילה</string>
+    <string name="mb_fp_act_previous">שחזור הגרסה הקודמת</string>
+    <string name="mb_fp_act_delete">מחיקה (ניתן לשחזר)</string>
+    <string name="mb_fp_trash_title">שמירות שנמחקו</string>
+    <string name="mb_fp_trash_restore">שחזור</string>
+    <string name="mb_fp_done">בוצע</string>
+    <string name="mb_fp_locked_cannot_delete">החריץ נעול: בטלו קודם את הנעילה</string>
+    <string name="mb_fp_restore_occupied">החריץ תפוס שוב: מחקו קודם את השמירה ההיא</string>
+    <string name="mb_fp_no_space">אין מספיק מקום פנוי: דבר לא השתנה</string>
+    <string name="mb_fp_failed">לא הצליח: דבר לא השתנה</string>
+    <string name="mb_fp_label_hint">שם השמירה</string>
+    <string name="mb_fp_slot_locked_note">נעול: אפשר לטעון ולייצא, אי אפשר לדרוס או למחוק</string>
+    <string name="mb_fp_import_locked">שמירות נעולות לא הוחלפו: %1$d</string>
+    <string name="mb_fp_delete_locked">למשחק יש שמירות נעולות: הן נשמרו. כדי למחוק, בטלו את הנעילה ב\'שמירות\'.</string>
+    <string name="mb_fp_safe_failed_title">המשחק לא עלה בפעם הקודמת</string>
+    <string name="mb_fp_safe_failed_note">הוא נסגר בעלייה. אפשר להפעיל אותו פעם אחת בהגדרות בטוחות: ההגדרות, השמירות, ה־BIOS והמשחק לא משתנים.</string>
+    <string name="mb_fp_safe_failed_again">גם ההפעלה הבטוחה נכשלה: כנראה הסיבה אינה בהגדרות. דווחו על הבעיה כדי שתיבדק.</string>
+    <string name="mb_fp_safe_start">הפעלה בטוחה</string>
+    <string name="mb_fp_normal_start">הפעלה רגילה</string>
+    <string name="mb_fp_safe_row_note">פעם אחת, בהגדרות בטוחות: ההגדרות והשמירות נשארים כמו שהם</string>
+    <string name="mb_fp_safe_keep">להשאיר הגדרות בטוחות למשחק הזה</string>
+    <string name="mb_fp_safe_keep_note">הגדרות התמונה והאמולטור של המשחק יאופסו (נשמר עותק)</string>
+    <string name="mb_fp_safe_keep_confirm">לאפס את הגדרות התמונה והאמולטור של המשחק?</string>
+    <string name="mb_fp_safe_keep_done">ההגדרות הבטוחות הן עכשיו ההגדרות של המשחק</string>
+    <string name="mb_fp_reset">איפוס</string>
+    <string name="mb_fp_import_slots_full">שלושת החריצים תפוסים: מחקו קודם אחד ב\'שמירות\' (דבר לא הוחלף)</string>
+</resources>

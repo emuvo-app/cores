@@ -1,0 +1,26 @@
+    mupen64plus_next_gles3)
+      # Emuvo (licence split, docs/n64-engine.md): GLideN64 only, and nothing under
+      # GPL-3.0 / LGPL-3.0 next to GLideN64 (GPL-2.0 only) in the N64 process: no xBRZ (our
+      # stand-in header, TextureFilters_xbrz.cpp left out), no ParaLLEl-RSP (it links GNU
+      # Lightning statically: HAVE_PARALLEL_RSP=0), no ParaLLEl-RDP (Vulkan; not on most phones'
+      # drivers: HAVE_PARALLEL_RDP=0), no Angrylion (no licence header: HAVE_THR_AL=0).
+      local MB="$ROOT/tools/cores/mupen64/mb"
+      # the cached checkout may hold earlier Emuvo edits: back to the pinned commit first
+      git -C "$src" checkout -q -- . && git -C "$src" clean -fdq
+      cp "$MB/TextureFilters_xbrz.h" "$src/GLideN64/src/GLideNHQ/TextureFilters_xbrz.h"
+      if ! grep -q "Emuvo: no xBRZ" "$src/libretro/jni/Android.mk"; then
+        awk -v ins="$MB/android-mk.patch.txt" '{ print } /^include \$\(ROOT_DIR\)\/Makefile.common/ { while ((getline l < ins) > 0) print l }' \
+          "$src/libretro/jni/Android.mk" > "$src/libretro/jni/Android.mk.mb" && mv "$src/libretro/jni/Android.mk.mb" "$src/libretro/jni/Android.mk"
+      fi
+      grep -q "Emuvo: no xBRZ" "$src/libretro/jni/Android.mk" || { echo "!! mupen64: Android.mk insert did not apply" >&2; return 1; }
+      # (the asm offsets header is made with llvm-strings: Android.mk names the Linux NDK's copy)
+      local strs; strs=$(echo "$NDK"/toolchains/llvm/prebuilt/*/bin/llvm-strings)
+      so=$(ndk_core "$src/libretro/jni" "libretro.so" GLES3=1 HAVE_THR_AL=0 HAVE_PARALLEL_RSP=0 HAVE_PARALLEL_RDP=0 STRINGS="$strs") || return 1
+      # none of the left-out code may be in the library
+      if "$NDK"/toolchains/llvm/prebuilt/*/bin/llvm-nm -D --defined-only "$so" 2>/dev/null | grep -qE "xbrz|jit_new_state|angrylion"; then
+        echo "!! mupen64: xBRZ, Lightning or Angrylion code still in $so" >&2; return 1
+      fi
+      # ParaLLEl-RDP loads Vulkan by name (volk): no such name may be in the library
+      if "$strs" "$so" | grep -qE "vkCreateShaderModule|parallel-rdp-upscaling"; then
+        echo "!! mupen64: ParaLLEl-RDP still in $so" >&2; return 1
+      fi ;;

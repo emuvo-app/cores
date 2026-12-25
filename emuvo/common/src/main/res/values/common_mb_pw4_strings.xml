@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">What to do</string>
+    <string name="mb_pw_net_how">How it works</string>
+    <string name="mb_pw_net_create_note">You are player 1, the other joins</string>
+    <string name="mb_pw_net_join_note">To the phone that created the game</string>
+    <string name="mb_pw_net_s1">Connect to the same Wi-Fi network</string>
+    <string name="mb_pw_net_s1n">Both phones on one network, or a hotspot</string>
+    <string name="mb_pw_net_s2">The same game file on both phones</string>
+    <string name="mb_pw_net_s2n">Otherwise they cannot connect</string>
+    <string name="mb_pw_net_s3">One creates, the other joins</string>
+    <string name="mb_pw_net_s3n_restart">The game starts again on both</string>
+    <string name="mb_pw_net_s3n">Each plays on their own screen</string>
+    <string name="mb_pw_net_foot">Who creates the game is player 1. Each plays on their own screen.</string>
+    <string name="mb_pw_net_now">Playing</string>
+    <string name="mb_pw_near">Available gamepads</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">On</string>
+    <string name="mb_pw_bt_off">Off</string>
+    <string name="mb_pw_appears_left">It appears on the left by itself</string>
+    <string name="mb_pw_none_yet">Nobody yet</string>
+    <string name="mb_pw_tap_to_connect">Tap to connect</string>
+    <string name="mb_pw_qr">QR code</string>
+    <string name="mb_pw_connected_n">Connected · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Could not connect. Put the gamepad in pairing mode and try again.</string>
+</resources>

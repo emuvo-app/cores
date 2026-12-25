@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Du kan ikke gå lenger tilbake</string>
+    <string name="mb_tune_how">Slik fungerer det</string>
+    <string name="mb_tune_inverse">Omvendt</string>
+    <string name="mb_tune_lr">⇄ Venstre-høyre</string>
+    <string name="mb_tune_ud">⇅ Opp-ned</string>
+    <string name="mb_tune_left">Venstre spak</string>
+    <string name="mb_tune_right">Høyre spak</string>
+    <string name="mb_tune_trigger_label">Avtrekker</string>
+    <string name="mb_tune_pressed">Trykket inn</string>
+    <string name="mb_tune_not_pressed">Ikke trykket inn</string>
+    <string name="mb_pad_setup_standard">↺ Standard</string>
+    <string name="mb_gpx_title">SPILLKONTROLL</string>
+    <string name="mb_gp_hint_off">Slå på spillkontrollen og koble den til med Bluetooth eller kabel — Emuvo finner den selv</string>
+    <string name="mb_gp_hint_on">Tilkoblet · knappene for %1$s er allerede satt</string>
+    <string name="mb_gp_setup_sub">Hvilken knapp på spillkontrollen som er hvilken %1$s-knapp</string>
+    <string name="mb_gp_tune_off">Tilgjengelig når en spillkontroll er tilkoblet</string>
+    <string name="mb_pe_hidden_keys">Skjulte knapper</string>
+    <string name="mb_nav_sections">Deler</string>
+    <string name="mb_stream_pin_busy">For mange feil PIN-koder på spilltelefonen. Prøv igjen om %1$d s.</string>
+    <string name="mb_save_no_space_progress">For lite plass: fremgangen i spillet ble ikke lagret. Frigjør plass på enheten.</string>
+    <string name="mb_stream_pin_locked">For mange feil PIN-koder på spilltelefonen. Prøv igjen om %1$s</string>
+    <string name="mb_stream_q_res">Oppløsning</string>
+    <string name="mb_stream_q_done">Ferdig</string>
+    <string name="mb_stream_q_fast_note">mindre forsinkelse</string>
+    <string name="mb_stream_q_high_note">bedre bilde</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · forsinkelse ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Svakt nettverk: %1$s inntil videre</string>
+    <string name="mb_stream_weak30">Svakt nettverk: %1$s · 30 fps inntil videre</string>
+    <string name="mb_stream_split">Hvordan spillet deler skjermen</string>
+    <string name="mb_stream_show">Vis</string>
+    <string name="mb_stream_fill">Fyll</string>
+    <string name="mb_stream_fit">Tilpass</string>
+    <string name="mb_stream_part_n">Del %1$d</string>
+    <string name="mb_stream_split_found">Det ser ut som spillet deler skjermen slik — sjekk</string>
+    <string name="mb_ss_on_tv">Spill på TV-en</string>
+    <string name="mb_ss_title">Andre skjerm (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Spill i fullskjerm på TV-en</string>
+    <string name="mb_ss_full_note">Spillet er på TV-en uten svarte striper, og telefonen er spillkontroll.</string>
+    <string name="mb_ss_mirror">Speil telefonskjermen</string>
+    <string name="mb_ss_mirror_note">Som før: TV-en viser det telefonen viser.</string>
+    <string name="mb_ss_ask">Spør ved tilkobling</string>
+    <string name="mb_ss_connected">TV tilkoblet</string>
+    <string name="mb_ss_play_full">Spill i fullskjerm</string>
+    <string name="mb_ss_no">Nei</string>
+    <string name="mb_eng_missing">%1$s: spillskjermen mangler i denne versjonen.</string>
+    <string name="mb_eng_no_picture">Spillet viser ikke noe bilde. Meny → Rapporter et problem.</string>
+    <string name="mb_eng_no_states">Denne emulatoren kan ikke lagre spillets tilstand: lagre i selve spillet.</string>
+</resources>

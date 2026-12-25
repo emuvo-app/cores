@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Не істеу керек</string>
+    <string name="mb_pw_net_how">Бұл қалай жұмыс істейді</string>
+    <string name="mb_pw_net_create_note">Сіз — 1-ойыншы, екіншісі қосылады</string>
+    <string name="mb_pw_net_join_note">Ойынды ашқан телефонға</string>
+    <string name="mb_pw_net_s1">Бір Wi-Fi желісіне қосылыңыз</string>
+    <string name="mb_pw_net_s1n">Екі телефон бір желіде немесе хотспот</string>
+    <string name="mb_pw_net_s2">Екі телефонда да ойын файлы бірдей</string>
+    <string name="mb_pw_net_s2n">Әйтпесе қосыла алмайды</string>
+    <string name="mb_pw_net_s3">Біреуі ашады, екіншісі қосылады</string>
+    <string name="mb_pw_net_s3n_restart">Ойын екеуінде де басынан басталады</string>
+    <string name="mb_pw_net_s3n">Әркім өз экранында ойнайды</string>
+    <string name="mb_pw_net_foot">Ойынды ашқан — 1-ойыншы. Әркім өз экранында ойнайды.</string>
+    <string name="mb_pw_net_now">Жүріп жатыр</string>
+    <string name="mb_pw_near">Қолжетімді геймпадтар</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Қосулы</string>
+    <string name="mb_pw_bt_off">Өшірулі</string>
+    <string name="mb_pw_appears_left">Сол жақта өзі шығады</string>
+    <string name="mb_pw_none_yet">Әзірге ешкім жоқ</string>
+    <string name="mb_pw_tap_to_connect">Қосу үшін басыңыз</string>
+    <string name="mb_pw_qr">QR-код</string>
+    <string name="mb_pw_connected_n">Қосылды · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Қосылмады. Геймпадта жұптасу режимін қосып, қайталап көріңіз.</string>
+</resources>

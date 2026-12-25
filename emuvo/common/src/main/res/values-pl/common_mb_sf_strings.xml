@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Format ekranu</string>
+    <string name="mb_sf_original">Oryginalny</string>
+    <string name="mb_sf_full">Pełny ekran</string>
+    <string name="mb_sf_original_note">Własne proporcje konsoli lub gry, bez rozciągania i przycinania; po bokach mogą być czarne pasy.</string>
+    <string name="mb_sf_16_9_note">Obraz w formacie 16:9 na środku; na ekranach o innym kształcie czarne pasy.</string>
+    <string name="mb_sf_full_note">Obraz wypełnia cały obszar gry; bez szerokiego widoku jest rozciągany.</string>
+    <string name="mb_wide">Szeroki widok</string>
+    <string name="mb_wide_note">Poszerza pole widzenia bez rozciągania obrazu</string>
+    <string name="mb_wide_unsupported">Nieobsługiwane</string>
+    <string name="mb_wide_original">Niedostępne przy «Oryginalny»</string>
+</resources>

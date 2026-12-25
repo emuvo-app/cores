@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Slot %1$d jest zablokowany</string>
+    <string name="mb_fp_locked_note">Ten zapis jest chroniony przed nadpisaniem. Wybierz inny slot albo odblokuj go, jeśli naprawdę chcesz go zastąpić.</string>
+    <string name="mb_fp_unlock_save">Odblokuj i zapisz</string>
+    <string name="mb_fp_other_slot">Inny slot</string>
+    <string name="mb_fp_locked_short">Ten slot jest zablokowany</string>
+    <string name="mb_fp_no_copy_title">Brak kopii tego slotu</string>
+    <string name="mb_fp_no_copy_space">Za mało wolnego miejsca, by zachować obecny zapis do cofnięcia. Zapisać mimo to? Obecny zapis zostanie zastąpiony na zawsze.</string>
+    <string name="mb_fp_no_copy_error">Nie udało się skopiować obecnego zapisu do cofnięcia. Zapisać mimo to? Obecny zapis zostanie zastąpiony na zawsze.</string>
+    <string name="mb_fp_save_anyway">Zapisz mimo to</string>
+    <string name="mb_fp_undo_save">Cofnij zapis (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: poprzedni zapis wrócił</string>
+    <string name="mb_fp_undo_load">Cofnij wczytanie (powrót do poprzedniego miejsca)</string>
+    <string name="mb_fp_undo_load_done">Gra wróciła do chwili sprzed wczytania</string>
+    <string name="mb_fp_undo_failed">Nie udało się cofnąć</string>
+    <string name="mb_fp_other_engine">Ten slot zapisał inny emulator (%1$s): nie można go tu wczytać</string>
+    <string name="mb_fp_loaded_no_undo">Wczytano (bez powrotu: nie udało się zachować punktu przywracania)</string>
+    <string name="mb_fp_no_restore_point">Cofnięcie wczytania nie będzie możliwe: nie udało się zachować punktu przywracania</string>
+    <string name="mb_fp_safe_on">Tryb bezpieczny: ustawienia tej gry nie są tym razem używane</string>
+    <string name="mb_fp_slots_title">Zapisy w slotach</string>
+    <string name="mb_fp_slot_resume">Punkt kontynuacji</string>
+    <string name="mb_fp_slots_none">Brak zapisów w slotach</string>
+    <string name="mb_fp_slots_java">Gry Java przechowują własne dane (bez slotów)</string>
+    <string name="mb_fp_act_rename">Zmień nazwę</string>
+    <string name="mb_fp_act_lock">Zablokuj</string>
+    <string name="mb_fp_act_unlock">Odblokuj</string>
+    <string name="mb_fp_act_previous">Przywróć poprzednią wersję</string>
+    <string name="mb_fp_act_delete">Usuń (można przywrócić)</string>
+    <string name="mb_fp_trash_title">Usunięte zapisy</string>
+    <string name="mb_fp_trash_restore">Przywróć</string>
+    <string name="mb_fp_done">Gotowe</string>
+    <string name="mb_fp_locked_cannot_delete">Slot jest zablokowany: najpierw go odblokuj</string>
+    <string name="mb_fp_restore_occupied">Slot jest znów zajęty: najpierw usuń ten zapis</string>
+    <string name="mb_fp_no_space">Za mało wolnego miejsca: nic nie zmieniono</string>
+    <string name="mb_fp_failed">Nie udało się: nic nie zmieniono</string>
+    <string name="mb_fp_label_hint">Nazwa zapisu</string>
+    <string name="mb_fp_slot_locked_note">Zablokowany: można go wczytać i wyeksportować, nie nadpisać ani usunąć</string>
+    <string name="mb_fp_import_locked">Zablokowane zapisy nie zostały zastąpione: %1$d</string>
+    <string name="mb_fp_delete_locked">Ta gra ma zablokowane zapisy: zostają zachowane. Odblokuj je w Zapisach, aby je usunąć.</string>
+    <string name="mb_fp_safe_failed_title">Gra nie uruchomiła się ostatnim razem</string>
+    <string name="mb_fp_safe_failed_note">Zamknęła się podczas uruchamiania. Możesz ją raz uruchomić z bezpiecznymi ustawieniami: Twoje ustawienia, zapisy, BIOS i gra się nie zmienią.</string>
+    <string name="mb_fp_safe_failed_again">Bezpieczne uruchomienie też się nie udało: przyczyna raczej nie leży w ustawieniach. Zgłoś problem, aby go sprawdzono.</string>
+    <string name="mb_fp_safe_start">Bezpieczne uruchomienie</string>
+    <string name="mb_fp_normal_start">Zwykłe uruchomienie</string>
+    <string name="mb_fp_safe_row_note">Jeden raz, z bezpiecznymi ustawieniami: Twoje ustawienia i zapisy zostają bez zmian</string>
+    <string name="mb_fp_safe_keep">Zachowaj bezpieczne ustawienia dla tej gry</string>
+    <string name="mb_fp_safe_keep_note">Własne ustawienia obrazu i emulatora tej gry zostaną zresetowane (kopia zostaje)</string>
+    <string name="mb_fp_safe_keep_confirm">Zresetować własne ustawienia obrazu i emulatora tej gry?</string>
+    <string name="mb_fp_safe_keep_done">Bezpieczne ustawienia są teraz ustawieniami tej gry</string>
+    <string name="mb_fp_reset">Resetuj</string>
+    <string name="mb_fp_import_slots_full">Wszystkie trzy sloty są zajęte: najpierw usuń jeden w Zapisach (nic nie zastąpiono)</string>
+</resources>

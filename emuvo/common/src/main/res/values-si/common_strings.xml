@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="pref_orientation_land">තිරස්</string>
+    <string name="pref_orientation_port">සිරස්</string>
+    <string name="pref_orientation_auto">ස්වයංක්‍රීය</string>
+</resources>

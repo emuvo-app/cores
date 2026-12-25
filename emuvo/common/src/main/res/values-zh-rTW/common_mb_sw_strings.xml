@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">本遊戲的 PIN</string>
+    <string name="mb_sw_waiting">正在等待連線…</string>
+    <string name="mb_sw_watching">觀看中 · %1$d</string>
+    <string name="mb_sw_plays">玩家 %1$d · 在玩</string>
+    <string name="mb_sw_watch">觀看中</string>
+    <string name="mb_sw_watch_only">畫面和聲音 · 不玩</string>
+    <string name="mb_sw_note_play">每支觀看的手機都作為下一個空位玩家來玩。</string>
+    <string name="mb_sw_note_watch">這裡每台主機一名玩家：觀看者不玩。其他玩家透過主機連線來玩。</string>
+    <string name="mb_sw_s3n">畫面和聲音將傳送到第二支手機</string>
+</resources>

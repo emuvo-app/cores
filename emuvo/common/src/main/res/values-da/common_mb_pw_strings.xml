@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack da: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Hvem spiller · %1$d</string>
+    <string name="mb_pw_you">Spiller 1 · dig</string>
+    <string name="mb_pw_touch">Knapper på skærmen</string>
+    <string name="mb_pw_src_pad">%1$s · controller</string>
+    <string name="mb_pw_src_stream">%1$s · udsendelse</string>
+    <string name="mb_pw_src_phone">%1$s · telefon som controller</string>
+    <string name="mb_pw_src_net">%1$s · netværksspil</string>
+    <string name="mb_pw_src_via">Via %1$s</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Ledig plads</string>
+    <string name="mb_pw_free_n">%1$d mere af %2$d</string>
+    <string name="mb_pw_over">Ser uden plads: %1$d</string>
+    <string name="mb_pw_over_n">Alle %1$d pladser optaget</string>
+    <string name="mb_pw_ways">Spil sammen</string>
+    <string name="mb_pw_pads_n">Forbundet: %1$d</string>
+    <string name="mb_pw_watching">Ser med: %1$d · hver sin spiller</string>
+    <string name="mb_pw_watching_some">Ser med: %1$d · spiller: %2$d</string>
+    <string name="mb_pw_net_on">Kører · %1$d telefoner</string>
+</resources>

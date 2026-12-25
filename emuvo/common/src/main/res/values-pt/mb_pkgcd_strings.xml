@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PLATFORM EXPANSION PACKAGE C+D (2026-12-07): disk swap in the pause menu. MASTER-04 pack C+D: machine-prepared, needs review by a native speaker -->
+<resources>
+    <string name="mb_pkgcd_disk">Mudar de disco</string>
+    <string name="mb_pkgcd_disk_n">Disco %1$d de %2$d</string>
+</resources>

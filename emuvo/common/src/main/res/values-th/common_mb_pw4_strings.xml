@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">ต้องทำอะไร</string>
+    <string name="mb_pw_net_how">ทำงานอย่างไร</string>
+    <string name="mb_pw_net_create_note">คุณเป็นผู้เล่น 1 อีกเครื่องเข้าร่วม</string>
+    <string name="mb_pw_net_join_note">ไปยังโทรศัพท์ที่สร้างเกม</string>
+    <string name="mb_pw_net_s1">เชื่อมต่อ Wi-Fi เครือข่ายเดียวกัน</string>
+    <string name="mb_pw_net_s1n">โทรศัพท์ทั้งสองอยู่ในเครือข่ายหรือฮอตสปอตเดียวกัน</string>
+    <string name="mb_pw_net_s2">ไฟล์เกมเดียวกันในโทรศัพท์ทั้งสองเครื่อง</string>
+    <string name="mb_pw_net_s2n">ไม่เช่นนั้นจะเชื่อมต่อไม่ได้</string>
+    <string name="mb_pw_net_s3">เครื่องหนึ่งสร้าง อีกเครื่องเข้าร่วม</string>
+    <string name="mb_pw_net_s3n_restart">เกมจะเริ่มใหม่ทั้งสองเครื่อง</string>
+    <string name="mb_pw_net_s3n">แต่ละคนเล่นบนจอของตัวเอง</string>
+    <string name="mb_pw_net_foot">ผู้สร้างเกมเป็นผู้เล่น 1 แต่ละคนเล่นบนจอของตัวเอง</string>
+    <string name="mb_pw_net_now">กำลังเล่น</string>
+    <string name="mb_pw_near">จอยเกมที่ใช้ได้</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">เปิด</string>
+    <string name="mb_pw_bt_off">ปิด</string>
+    <string name="mb_pw_appears_left">จะขึ้นทางซ้ายเอง</string>
+    <string name="mb_pw_none_yet">ยังไม่มีใคร</string>
+    <string name="mb_pw_tap_to_connect">แตะเพื่อเชื่อมต่อ</string>
+    <string name="mb_pw_qr">QR โค้ด</string>
+    <string name="mb_pw_connected_n">เชื่อมต่อแล้ว · %1$d</string>
+    <string name="mb_pad_pair_failed_short">เชื่อมต่อไม่สำเร็จ ตั้งจอยเกมเป็นโหมดจับคู่แล้วลองอีกครั้ง</string>
+</resources>

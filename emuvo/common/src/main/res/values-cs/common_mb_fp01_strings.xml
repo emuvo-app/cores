@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Slot %1$d je zamčený</string>
+    <string name="mb_fp_locked_note">Toto uložení je chráněné proti přepsání. Vyberte jiný slot nebo ho odemkněte, pokud ho opravdu chcete nahradit.</string>
+    <string name="mb_fp_unlock_save">Odemknout a uložit</string>
+    <string name="mb_fp_other_slot">Jiný slot</string>
+    <string name="mb_fp_locked_short">Tento slot je zamčený</string>
+    <string name="mb_fp_no_copy_title">Žádná kopie tohoto slotu</string>
+    <string name="mb_fp_no_copy_space">Nedostatek volného místa na ponechání současného uložení pro vrácení. Přesto uložit? Současné uložení bude nahrazeno natrvalo.</string>
+    <string name="mb_fp_no_copy_error">Současné uložení se nepodařilo zkopírovat pro vrácení. Přesto uložit? Současné uložení bude nahrazeno natrvalo.</string>
+    <string name="mb_fp_save_anyway">Přesto uložit</string>
+    <string name="mb_fp_undo_save">Vrátit uložení (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: předchozí uložení je zpět</string>
+    <string name="mb_fp_undo_load">Vrátit načtení (zpět, kde jste byli)</string>
+    <string name="mb_fp_undo_load_done">Hra je zpět ve chvíli před načtením</string>
+    <string name="mb_fp_undo_failed">Vrátit se nepodařilo</string>
+    <string name="mb_fp_other_engine">Tento slot uložil jiný emulátor (%1$s): zde ho nelze načíst</string>
+    <string name="mb_fp_loaded_no_undo">Načteno (bez cesty zpět: bod obnovení se nepodařilo zachovat)</string>
+    <string name="mb_fp_no_restore_point">Vrátit načtení nebude možné: bod obnovení se nepodařilo zachovat</string>
+    <string name="mb_fp_safe_on">Nouzový režim: nastavení této hry se tentokrát nepoužije</string>
+    <string name="mb_fp_slots_title">Uložení ve slotech</string>
+    <string name="mb_fp_slot_resume">Bod pokračování</string>
+    <string name="mb_fp_slots_none">Zatím žádná uložení ve slotech</string>
+    <string name="mb_fp_slots_java">Hry Java si ukládají vlastní data (bez slotů)</string>
+    <string name="mb_fp_act_rename">Přejmenovat</string>
+    <string name="mb_fp_act_lock">Zamknout</string>
+    <string name="mb_fp_act_unlock">Odemknout</string>
+    <string name="mb_fp_act_previous">Obnovit předchozí verzi</string>
+    <string name="mb_fp_act_delete">Smazat (lze obnovit)</string>
+    <string name="mb_fp_trash_title">Smazaná uložení</string>
+    <string name="mb_fp_trash_restore">Obnovit</string>
+    <string name="mb_fp_done">Hotovo</string>
+    <string name="mb_fp_locked_cannot_delete">Slot je zamčený: nejdřív ho odemkněte</string>
+    <string name="mb_fp_restore_occupied">Slot je znovu obsazený: nejdřív smažte to uložení</string>
+    <string name="mb_fp_no_space">Nedostatek volného místa: nic se nezměnilo</string>
+    <string name="mb_fp_failed">Nepodařilo se: nic se nezměnilo</string>
+    <string name="mb_fp_label_hint">Název uložení</string>
+    <string name="mb_fp_slot_locked_note">Zamčené: lze načíst a exportovat, nelze přepsat ani smazat</string>
+    <string name="mb_fp_import_locked">Zamčená uložení nebyla nahrazena: %1$d</string>
+    <string name="mb_fp_delete_locked">Tato hra má zamčená uložení: zůstávají. Chcete-li je smazat, odemkněte je v Uloženích.</string>
+    <string name="mb_fp_safe_failed_title">Hra se minule nespustila</string>
+    <string name="mb_fp_safe_failed_note">Při spouštění se zavřela. Můžete ji jednou spustit s bezpečným nastavením: vaše nastavení, uložení, BIOS i hra se nezmění.</string>
+    <string name="mb_fp_safe_failed_again">Ani bezpečné spuštění se nepodařilo: příčina nejspíš není v nastavení. Nahlaste problém, aby se prověřil.</string>
+    <string name="mb_fp_safe_start">Bezpečné spuštění</string>
+    <string name="mb_fp_normal_start">Běžné spuštění</string>
+    <string name="mb_fp_safe_row_note">Jednou, s bezpečným nastavením: vaše nastavení a uložení zůstanou, jak jsou</string>
+    <string name="mb_fp_safe_keep">Ponechat bezpečné nastavení pro tuto hru</string>
+    <string name="mb_fp_safe_keep_note">Vlastní nastavení obrazu a emulátoru této hry se obnoví na výchozí (kopie zůstane)</string>
+    <string name="mb_fp_safe_keep_confirm">Obnovit vlastní nastavení obrazu a emulátoru této hry na výchozí?</string>
+    <string name="mb_fp_safe_keep_done">Bezpečné nastavení teď platí pro tuto hru</string>
+    <string name="mb_fp_reset">Obnovit</string>
+    <string name="mb_fp_import_slots_full">Všechny tři sloty jsou obsazené: nejdřív jeden smažte v Uloženích (nic nebylo nahrazeno)</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · aloqa orqali</string>
+    <string name="mb_rp_link_places">Joylar: %1$d · har telefonda bitta oʻyinchi</string>
+    <string name="mb_rp_link_peer_note">Oʻz telefonida oʻynayapti</string>
+    <string name="mb_rp_link_one">Bu joyda faqat boshqa telefon aloqa orqali oʻynay oladi. Translyatsiya faqat koʻrish uchun.</string>
+    <string name="mb_rp_link_next">Shu oʻyin ochiq boshqa telefon keyingi oʻyinchi boʻladi</string>
+    <string name="mb_rp_watch_only">Telefon faqat koʻradi — tasvir va ovoz, oʻyinchisiz</string>
+</resources>

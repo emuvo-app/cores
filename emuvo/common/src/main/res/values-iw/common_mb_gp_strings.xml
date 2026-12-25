@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack iw: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">רק כמה מקומות פתוחים לשחקנים אחרים</string>
+    <string name="mb_gp_auto_list">אוטומטי, מרשימת המשחקים (%1$d)</string>
+    <string name="mb_gp_line">שחקנים במשחק הזה: %1$d</string>
+    <!-- MASTER-04 pack iw: machine-prepared, needs review by a native speaker -->
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d שחקן</item>
+        <item quantity="two">%d שחקנים</item>
+        <item quantity="other">%d שחקנים</item>
+    </plurals>
+    <string name="mb_gp_players_auto">אוטומטי (%1$d)</string>
+    <string name="mb_gp_players_title">שחקנים במשחק הזה</string>
+</resources>

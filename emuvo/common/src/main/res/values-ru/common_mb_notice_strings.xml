@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_notice_title">Emuvo</string>
+    <string name="mb_notice_yes">Да</string>
+    <string name="mb_notice_no">Нет</string>
+    <string name="mb_notice_saved_slot">Сохранено в слот %1$d</string>
+    <string name="mb_notice_loaded_slot">Слот %1$d загружен</string>
+    <string name="mb_notice_save_failed">Не удалось сохранить в слот %1$d. Попробуйте другой слот.</string>
+    <string name="mb_ff_off">выкл.</string>
+    <string name="mb_ff_on">Ускорение %1$s</string>
+    <string name="mb_state_confirm_save">Перезаписать слот %1$d?</string>
+    <string name="mb_state_confirm_save_note">Сохранение в этом слоте будет заменено.</string>
+    <string name="mb_state_confirm_save_yes">Перезаписать</string>
+    <string name="mb_state_confirm_load">Загрузить слот %1$d?</string>
+    <string name="mb_state_confirm_load_note">Прогресс после выбранного сохранения будет потерян.</string>
+    <string name="mb_state_confirm_load_yes">Загрузить</string>
+    <string name="mb_state_confirm_never">Больше не спрашивать</string>
+    <string name="mb_state_confirm_never_note">Сохранение и загрузка больше не спрашивают. Вернуть вопрос: Настройки → Сохранения и файлы → Подтверждение перезаписи и загрузки сохранений.</string>
+    <string name="mb_shot_saved">Снимок сохранён: %1$s</string>
+    <string name="mb_shot_failed">Не удалось сделать снимок экрана</string>
+</resources>

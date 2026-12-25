@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">گرافکس کی خرابی</string>
+    <string name="mb_dolphin_gfx_text">ایمولیٹر پروسیسر اور گرافکس کی ہم آہنگی کھو بیٹھا۔ گیم رک سکتا ہے۔ عام طور پر اس گیم کے لیے «Dual Core» بند کرنا مدد دیتا ہے — یہ تھوڑا آہستہ چلے گا مگر یہ خرابی نہیں آئے گی۔</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» بند ہونے کے باوجود ایمولیٹر نے دوبارہ گرافکس کی ہم آہنگی کھو دی۔ لگتا ہے یہ گیم ابھی ایمولیٹر میں ٹھیک نہیں چلتا۔ ہمیں بتائیں — ہم دیکھیں گے۔</string>
+    <string name="mb_dolphin_gfx_continue">ایسے ہی جاری رکھیں</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core بند کر کے دوبارہ شروع کریں</string>
+    <string name="mb_dolphin_gfx_off">اس گیم کے لیے «Dual Core» بند ہے</string>
+    <string name="mb_dolphin_gfx_off_note">گیم دوبارہ شروع ہو رہا ہے۔ گیم کی سیوز اور آپ کے سلاٹ محفوظ ہیں۔</string>
+    <string name="mb_dolphin_gfx_done">%1$s کے لیے «Dual Core» بند ہے · «گیم کی ترتیبات» میں آن کر سکتے ہیں</string>
+</resources>

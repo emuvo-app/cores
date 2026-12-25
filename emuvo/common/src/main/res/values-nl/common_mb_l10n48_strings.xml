@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Verder terug kan niet</string>
+    <string name="mb_tune_how">Zo werkt het</string>
+    <string name="mb_tune_inverse">Omgekeerd</string>
+    <string name="mb_tune_lr">⇄ Links-rechts</string>
+    <string name="mb_tune_ud">⇅ Omhoog-omlaag</string>
+    <string name="mb_tune_left">Linkerstick</string>
+    <string name="mb_tune_right">Rechterstick</string>
+    <string name="mb_tune_trigger_label">Trekker</string>
+    <string name="mb_tune_pressed">Ingedrukt</string>
+    <string name="mb_tune_not_pressed">Niet ingedrukt</string>
+    <string name="mb_pad_setup_standard">↺ Standaard</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Zet de gamepad aan en verbind hem via bluetooth of kabel — Emuvo vindt hem vanzelf</string>
+    <string name="mb_gp_hint_on">Verbonden · knoppen van %1$s zijn al ingesteld</string>
+    <string name="mb_gp_setup_sub">Welke gamepadknop welke knop van %1$s is</string>
+    <string name="mb_gp_tune_off">Beschikbaar als er een gamepad is verbonden</string>
+    <string name="mb_pe_hidden_keys">Verborgen knoppen</string>
+    <string name="mb_nav_sections">Onderdelen</string>
+    <string name="mb_stream_pin_busy">Te veel verkeerde pincodes op de speltelefoon. Probeer het over %1$d s opnieuw.</string>
+    <string name="mb_save_no_space_progress">Te weinig ruimte: de voortgang is niet opgeslagen. Maak ruimte vrij op het apparaat.</string>
+    <string name="mb_stream_pin_locked">Te veel verkeerde pincodes op de speltelefoon. Probeer het opnieuw over %1$s</string>
+    <string name="mb_stream_q_res">Resolutie</string>
+    <string name="mb_stream_q_done">Klaar</string>
+    <string name="mb_stream_q_fast_note">minder vertraging</string>
+    <string name="mb_stream_q_high_note">beter beeld</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · vertraging ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Zwak netwerk: voorlopig %1$s</string>
+    <string name="mb_stream_weak30">Zwak netwerk: voorlopig %1$s · 30 fps</string>
+    <string name="mb_stream_split">Hoe het spel het scherm deelt</string>
+    <string name="mb_stream_show">Tonen</string>
+    <string name="mb_stream_fill">Vullen</string>
+    <string name="mb_stream_fit">Passend</string>
+    <string name="mb_stream_part_n">Deel %1$d</string>
+    <string name="mb_stream_split_found">Het spel lijkt het scherm zo te delen — controleer het</string>
+    <string name="mb_ss_on_tv">Spel op de tv</string>
+    <string name="mb_ss_title">Tweede scherm (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Spel op volledig scherm op de tv</string>
+    <string name="mb_ss_full_note">Het spel staat op de tv zonder zwarte balken, de telefoon is de gamepad.</string>
+    <string name="mb_ss_mirror">Telefoonscherm spiegelen</string>
+    <string name="mb_ss_mirror_note">Zoals eerst: de tv toont wat de telefoon toont.</string>
+    <string name="mb_ss_ask">Vragen bij verbinden</string>
+    <string name="mb_ss_connected">Tv verbonden</string>
+    <string name="mb_ss_play_full">Op volledig scherm spelen</string>
+    <string name="mb_ss_no">Nee</string>
+    <string name="mb_eng_missing">%1$s: het spelscherm ontbreekt in deze versie.</string>
+    <string name="mb_eng_no_picture">Het spel toont geen beeld. Menu → Probleem melden.</string>
+    <string name="mb_eng_no_states">Deze emulator kan de spelstand niet bewaren: sla op in het spel zelf.</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Hvem spiller · %1$d av %2$d</string>
+    <string name="mb_pw_waiting">Venter på plass · %1$d</string>
+    <string name="mb_pw_waits">Venter · plasser i spillet: %1$d</string>
+    <string name="mb_pw_src_list">Plasser i spillet: %1$d — fra spillisten</string>
+    <string name="mb_pw_src_most">Plasser i spillet: %1$d — ikke i listen, konsollens maks</string>
+    <string name="mb_pw_give">Spiller %1$d · %2$s — gi fra deg plassen</string>
+    <string name="mb_pw_becomes">blir spiller %1$d</string>
+    <string name="mb_pw_take">%1$s — ta en plass</string>
+    <string name="mb_pw_instead">I stedet for spiller %1$d</string>
+    <string name="mb_pw_will_wait">%1$s venter</string>
+</resources>

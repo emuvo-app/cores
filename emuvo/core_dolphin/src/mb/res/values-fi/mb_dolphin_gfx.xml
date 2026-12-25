@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Grafiikkavirhe</string>
+    <string name="mb_dolphin_gfx_text">Emulaattori menetti suorittimen ja grafiikan tahdistuksen. Peli voi jumittua. Yleensä auttaa, kun ”Dual Core” poistetaan käytöstä tältä peliltä — peli on hieman hitaampi, mutta ilman tätä virhettä.</string>
+    <string name="mb_dolphin_gfx_again">Emulaattori menetti grafiikan tahdistuksen uudelleen, vaikka ”Dual Core” on jo pois päältä. Tämä peli ei näytä vielä toimivan hyvin emulaattorissa. Kerro meille — tutkimme asiaa.</string>
+    <string name="mb_dolphin_gfx_continue">Jatka silti</string>
+    <string name="mb_dolphin_gfx_fix">Poista Dual Core ja käynnistä uudelleen</string>
+    <string name="mb_dolphin_gfx_off">”Dual Core” on pois päältä tältä peliltä</string>
+    <string name="mb_dolphin_gfx_off_note">Peli käynnistyy uudelleen. Pelitallennukset ja paikkasi säilyvät.</string>
+    <string name="mb_dolphin_gfx_done">”Dual Core” on pois päältä: %1$s · ota käyttöön ”Pelin asetuksista”</string>
+</resources>

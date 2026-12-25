@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Velg</string>
+    <string name="mb_nav_back">Tilbake</string>
+    <string name="mb_nav_tabs">Faner</string>
+</resources>

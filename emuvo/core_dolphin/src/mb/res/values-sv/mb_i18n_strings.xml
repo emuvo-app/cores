@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Ingen sparning i den här platsen</string>
+    <string name="mb_dolphin_menu">Meny</string>
+    <string name="mb_dolphin_game_missing">Spelfilen hittades inte</string>
+    <string name="mb_dolphin_alert_title">Kan inte starta spelet</string>
+    <string name="mb_dolphin_bad_disc">Den här filen är inte en GameCube- eller Wii-skiva, eller så är den skadad. Kopiera spelet igen från din egen skiva.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopi kanske inte fungerar med OpenGL på telefonens grafikkrets. Vulkan rekommenderas (Video Backend).</string>
+</resources>

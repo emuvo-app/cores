@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Разом: телефонів %1$d (ви — гравець 1). Ще телефони: PIN %2$s</string>
+    <string name="mb_net_on_player">Разом (ви — гравець %1$d)</string>
+</resources>

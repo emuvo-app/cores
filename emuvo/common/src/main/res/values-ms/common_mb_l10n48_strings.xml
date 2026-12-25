@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Tidak boleh undur lagi</string>
+    <string name="mb_tune_how">Cara ia berfungsi</string>
+    <string name="mb_tune_inverse">Terbalik</string>
+    <string name="mb_tune_lr">⇄ Kiri-kanan</string>
+    <string name="mb_tune_ud">⇅ Atas-bawah</string>
+    <string name="mb_tune_left">Kayu kiri</string>
+    <string name="mb_tune_right">Kayu kanan</string>
+    <string name="mb_tune_trigger_label">Picu</string>
+    <string name="mb_tune_pressed">Ditekan</string>
+    <string name="mb_tune_not_pressed">Tidak ditekan</string>
+    <string name="mb_pad_setup_standard">↺ Lalai</string>
+    <string name="mb_gpx_title">PAD PERMAINAN</string>
+    <string name="mb_gp_hint_off">Hidupkan pad permainan dan sambungkannya melalui Bluetooth atau kabel — Emuvo menemuinya sendiri</string>
+    <string name="mb_gp_hint_on">Disambungkan · butang %1$s sudah ditetapkan</string>
+    <string name="mb_gp_setup_sub">Butang pad permainan yang mana ialah butang %1$s yang mana</string>
+    <string name="mb_gp_tune_off">Tersedia apabila pad permainan disambungkan</string>
+    <string name="mb_pe_hidden_keys">Butang tersembunyi</string>
+    <string name="mb_nav_sections">Bahagian</string>
+    <string name="mb_stream_pin_busy">Terlalu banyak PIN salah pada telefon permainan. Cuba lagi dalam %1$d s.</string>
+    <string name="mb_save_no_space_progress">Ruang tidak cukup: kemajuan permainan tidak disimpan. Kosongkan ruang pada peranti.</string>
+    <string name="mb_stream_pin_locked">Terlalu banyak PIN salah pada telefon permainan. Cuba lagi dalam %1$s</string>
+    <string name="mb_stream_q_res">Resolusi</string>
+    <string name="mb_stream_q_done">Selesai</string>
+    <string name="mb_stream_q_fast_note">kurang lengah</string>
+    <string name="mb_stream_q_high_note">gambar lebih baik</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · lengah ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Rangkaian lemah: %1$s buat masa ini</string>
+    <string name="mb_stream_weak30">Rangkaian lemah: %1$s · 30 fps buat masa ini</string>
+    <string name="mb_stream_split">Cara permainan membahagi skrin</string>
+    <string name="mb_stream_show">Tunjuk</string>
+    <string name="mb_stream_fill">Penuhkan</string>
+    <string name="mb_stream_fit">Muatkan</string>
+    <string name="mb_stream_part_n">Bahagian %1$d</string>
+    <string name="mb_stream_split_found">Nampaknya permainan membahagi skrin begini — semak</string>
+    <string name="mb_ss_on_tv">Permainan di TV</string>
+    <string name="mb_ss_title">Skrin kedua (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Permainan skrin penuh di TV</string>
+    <string name="mb_ss_full_note">Permainan di TV tanpa jalur hitam, telefon menjadi pad permainan.</string>
+    <string name="mb_ss_mirror">Cerminkan skrin telefon</string>
+    <string name="mb_ss_mirror_note">Seperti dahulu: TV menunjukkan apa yang ada pada telefon.</string>
+    <string name="mb_ss_ask">Tanya apabila disambungkan</string>
+    <string name="mb_ss_connected">TV disambungkan</string>
+    <string name="mb_ss_play_full">Main skrin penuh</string>
+    <string name="mb_ss_no">Tidak</string>
+    <string name="mb_eng_missing">%1$s: skrin permainan tiada dalam versi ini.</string>
+    <string name="mb_eng_no_picture">Permainan tidak menunjukkan gambar. Menu → Laporkan masalah.</string>
+    <string name="mb_eng_no_states">Emulator ini tidak boleh menyimpan keadaan permainan: simpan dalam permainan itu sendiri.</string>
+</resources>

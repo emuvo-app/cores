@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_title">තිරය</string>
+    <string name="mb_sq_close">වසන්න</string>
+    <string name="mb_sq_restart">ක්‍රීඩාව නැවත ආරම්භ කළ පසු යෙදේ</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">රූපය කරකවන්න</string>
+</resources>

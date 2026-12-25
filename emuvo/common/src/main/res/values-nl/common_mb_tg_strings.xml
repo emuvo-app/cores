@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wifi kiezen</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Zet de hotspot aan en druk op «Terug» — je bent weer in het spel</string>
+    <string name="mb_tg_help_title">Zo speel je met z\'n tweeën</string>
+    <string name="mb_tg_h1">1. Eén wifi voor beiden</string>
+    <string name="mb_tg_h1n">Meestal de wifi thuis: beiden zijn ermee verbonden. Geen wifi — de een tikt «Hotspot», de ander kiest die bij «Wifi kiezen».</string>
+    <string name="mb_tg_h2">2. Beiden openen het spel</string>
+    <string name="mb_tg_h2n">Hetzelfde spel. In het menu — multiplayer (heet soms «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. De een — «Maken», de ander — «Zoeken»</string>
+    <string name="mb_tg_h3n">In het menu van het spel zelf (soms «Server» / «Client», «Host» / «Join»). Je vriend verschijnt links bij «Spelers».</string>
+    <string name="mb_tg_ok">Begrepen</string>
+    <string name="mb_tg_you">jij</string>
+    <string name="mb_tg_friend">vriend</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Maken</string>
+    <string name="mb_tg_pic_find">Zoeken</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth via wifi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc via wifi</string>
+    <string name="mb_tg_same_file">Hetzelfde spelbestand op beide telefoons.</string>
+    <string name="mb_tg_here">Online · hetzelfde spel</string>
+    <string name="mb_tg_appear">Verschijnen hier vanzelf</string>
+    <string name="mb_tg_s2">De ander opent hetzelfde spel</string>
+    <string name="mb_tg_s2n">Hij verschijnt links vanzelf</string>
+    <string name="mb_tg_s2_done">%1$s is er</string>
+    <string name="mb_tg_s3">In het menu van het spel — multiplayer</string>
+    <string name="mb_tg_s3n_java">De een — «Maken», de ander — «Zoeken»</string>
+</resources>

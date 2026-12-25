@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Tko igra</string>
+    <string name="mb_psp_this_phone">Ovaj telefon · %1$s</string>
+    <string name="mb_psp_off_line">Igra preko mreže je isključena</string>
+    <string name="mb_psp_need_wifi">Potreban je Wi-Fi</string>
+    <string name="mb_psp_off">Isključeno</string>
+    <string name="mb_psp_no_wifi">Nema Wi-Fija</string>
+    <string name="mb_psp_created_by">Domaćin: %1$s</string>
+    <string name="mb_psp_connected">Povezano</string>
+    <string name="mb_psp_waiting_at">Čekamo · adresa %1$s</string>
+    <string name="mb_psp_joined_to">Povezano s %1$s</string>
+    <string name="mb_psp_others">Drugi telefoni</string>
+    <string name="mb_psp_hint">Koliko igrača — odlučuje sama igra (PSP: do 16).</string>
+    <string name="mb_psp_created_at">Stvorena · adresa %1$s</string>
+    <string name="mb_psp_way">Igra preko mreže (Ad Hoc)</string>
+    <string name="mb_psp_s2">Jedan stvara igru</string>
+    <string name="mb_psp_s2_me">Stvorili ste je vi · igra se nastavila s istog mjesta</string>
+    <string name="mb_psp_s2n">Igra se ponovno pokreće, napredak ostaje</string>
+    <string name="mb_psp_create">Stvori</string>
+    <string name="mb_psp_s3">Ostali se pridružuju</string>
+    <string name="mb_psp_s3_host">Na drugim telefonima: Igrači → Pridruži se</string>
+    <string name="mb_psp_s3n">Popis telefona s igrom pojavit će se sam</string>
+    <string name="mb_psp_s4">Multiplayer u izborniku same igre</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Multiplayer» — svaka igra to drukčije zove</string>
+</resources>

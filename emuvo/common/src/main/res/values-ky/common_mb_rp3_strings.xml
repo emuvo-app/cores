@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · байланыш аркылуу</string>
+    <string name="mb_rp_link_places">Орун: %1$d · ар бир телефондо бир оюнчу</string>
+    <string name="mb_rp_link_peer_note">Өз телефонунда ойнойт</string>
+    <string name="mb_rp_link_one">Бул орунда башка телефон гана байланыш аркылуу ойной алат. Трансляция — көрүү үчүн гана.</string>
+    <string name="mb_rp_link_next">Бул оюну бар башка телефон кийинки оюнчу болот</string>
+    <string name="mb_rp_watch_only">Телефон көрөт гана — сүрөт жана үн, оюнчусуз</string>
+</resources>

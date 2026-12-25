@@ -1,0 +1,11 @@
+ID=clownmdemu
+KIND=lock
+NAME=clownmdemu
+REPO=https://github.com/clownacy/clownmdemu-libretro.git
+COMMIT=004044c2cee2b3e3c7452145a40f7b5ea648d8c4
+TAG=
+ARTIFACT=
+LICENCES=AGPL-3.0 GPL-3.0
+SKIP_SUBMODULES=
+NOTE=Mega Drive; Emuvo patches tools/cores/clownmdemu/*.py (lp64-state.py is not applied)
+MIRROR_ARCHIVE=

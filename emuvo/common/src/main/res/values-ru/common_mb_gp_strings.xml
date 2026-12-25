@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроков в этой игре» (owner, 2026-12-13: a game's own number of players, GamePlayers) -->
+<resources>
+    <string name="mb_gp_players_title">Игроков в этой игре</string>
+    <string name="mb_gp_note">Столько мест откроется для других игроков</string>
+    <string name="mb_gp_players_auto">Автоматически (%1$d)</string>
+    <string name="mb_gp_auto_list">Автоматически, по списку игр (%1$d)</string>
+    <string name="mb_gp_line">Игроков в этой игре: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d игрок</item>
+        <item quantity="few">%d игрока</item>
+        <item quantity="many">%d игроков</item>
+        <item quantity="other">%d игрока</item>
+    </plurals>
+</resources>

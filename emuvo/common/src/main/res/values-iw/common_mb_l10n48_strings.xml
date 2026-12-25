@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">אי אפשר לחזור אחורה יותר</string>
+    <string name="mb_tune_how">איך זה עובד</string>
+    <string name="mb_tune_inverse">הפוך</string>
+    <string name="mb_tune_lr">⇄ שמאל-ימין</string>
+    <string name="mb_tune_ud">⇅ למעלה-למטה</string>
+    <string name="mb_tune_left">סטיק שמאלי</string>
+    <string name="mb_tune_right">סטיק ימני</string>
+    <string name="mb_tune_trigger_label">הדק</string>
+    <string name="mb_tune_pressed">לחוץ</string>
+    <string name="mb_tune_not_pressed">לא לחוץ</string>
+    <string name="mb_pad_setup_standard">↺ ברירת מחדל</string>
+    <string name="mb_gpx_title">בקר משחק</string>
+    <string name="mb_gp_hint_off">הדליקו את הבקר וחברו אותו ב-Bluetooth או בכבל — Emuvo ימצא אותו לבד</string>
+    <string name="mb_gp_hint_on">מחובר · הכפתורים של %1$s כבר מוגדרים</string>
+    <string name="mb_gp_setup_sub">איזה כפתור בבקר הוא איזה כפתור של %1$s</string>
+    <string name="mb_gp_tune_off">זמין כשבקר מחובר</string>
+    <string name="mb_pe_hidden_keys">כפתורים מוסתרים</string>
+    <string name="mb_nav_sections">מדורים</string>
+    <string name="mb_stream_pin_busy">יותר מדי קודי PIN שגויים בטלפון עם המשחק. נסו שוב בעוד %1$d שנ׳.</string>
+    <string name="mb_save_no_space_progress">אין מספיק מקום: ההתקדמות במשחק לא נשמרה. פנו מקום במכשיר.</string>
+    <string name="mb_stream_pin_locked">יותר מדי קודי PIN שגויים בטלפון עם המשחק. נסו שוב בעוד %1$s</string>
+    <string name="mb_stream_q_res">רזולוציה</string>
+    <string name="mb_stream_q_done">סיום</string>
+    <string name="mb_stream_q_fast_note">פחות השהיה</string>
+    <string name="mb_stream_q_high_note">תמונה טובה יותר</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · השהיה ≈ %3$d ms</string>
+    <string name="mb_stream_weak">רשת חלשה: בינתיים %1$s</string>
+    <string name="mb_stream_weak30">רשת חלשה: בינתיים %1$s · 30 fps</string>
+    <string name="mb_stream_split">איך המשחק מחלק את המסך</string>
+    <string name="mb_stream_show">הצגה</string>
+    <string name="mb_stream_fill">מילוי</string>
+    <string name="mb_stream_fit">התאמה</string>
+    <string name="mb_stream_part_n">חלק %1$d</string>
+    <string name="mb_stream_split_found">נראה שהמשחק מחלק כך את המסך — בדקו</string>
+    <string name="mb_ss_on_tv">משחק בטלוויזיה</string>
+    <string name="mb_ss_title">מסך שני (HDMI, Miracast)</string>
+    <string name="mb_ss_full">משחק במסך מלא בטלוויזיה</string>
+    <string name="mb_ss_full_note">המשחק בטלוויזיה בלי פסים שחורים, והטלפון הוא הבקר.</string>
+    <string name="mb_ss_mirror">שיקוף מסך הטלפון</string>
+    <string name="mb_ss_mirror_note">כמו קודם: הטלוויזיה מציגה את מה שבטלפון.</string>
+    <string name="mb_ss_ask">לשאול בעת חיבור</string>
+    <string name="mb_ss_connected">הטלוויזיה מחוברת</string>
+    <string name="mb_ss_play_full">משחק במסך מלא</string>
+    <string name="mb_ss_no">לא</string>
+    <string name="mb_eng_missing">%1$s: מסך המשחק חסר בגרסה הזו.</string>
+    <string name="mb_eng_no_picture">המשחק לא מציג תמונה. תפריט ← דיווח על בעיה.</string>
+    <string name="mb_eng_no_states">האמולטור הזה לא יכול לשמור את מצב המשחק: שמרו בתוך המשחק עצמו.</string>
+</resources>

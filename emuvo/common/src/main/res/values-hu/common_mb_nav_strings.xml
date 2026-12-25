@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Kiválasztás</string>
+    <string name="mb_nav_back">Vissza</string>
+    <string name="mb_nav_tabs">Lapok</string>
+</resources>

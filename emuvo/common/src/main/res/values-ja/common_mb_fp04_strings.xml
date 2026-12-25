@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">テーマ</string>
+    <string name="mb_skin_title">コントローラーのテーマ · %1$s</string>
+    <string name="mb_skin_default">デフォルト（Emuvo）</string>
+    <string name="mb_skin_classic">クラシック</string>
+    <string name="mb_skin_retro">レトロ</string>
+    <string name="mb_skin_modern">モダン</string>
+    <string name="mb_skin_transparent">透明</string>
+    <string name="mb_skin_for_portrait">縦画面用</string>
+    <string name="mb_skin_for_landscape">横画面用</string>
+    <string name="mb_skin_this_game">このゲームのみ</string>
+    <string name="mb_skin_both">両方の向き</string>
+    <string name="mb_skin_hide_pad">ゲームパッド接続時に画面上のコントローラーを隠す</string>
+    <string name="mb_skin_apply">適用</string>
+    <string name="mb_skin_reset">標準</string>
+    <string name="mb_skin_applied">テーマ：%1$s</string>
+</resources>

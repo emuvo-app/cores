@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Ким ойноп жатат</string>
+    <string name="mb_psp_this_phone">Бул телефон · %1$s</string>
+    <string name="mb_psp_off_line">Тармак аркылуу оюн өчүк</string>
+    <string name="mb_psp_need_wifi">Wi-Fi керек</string>
+    <string name="mb_psp_off">Өчүк</string>
+    <string name="mb_psp_no_wifi">Wi-Fi жок</string>
+    <string name="mb_psp_created_by">%1$s түздү</string>
+    <string name="mb_psp_connected">Туташты</string>
+    <string name="mb_psp_waiting_at">Күтүлүүдө · дарек %1$s</string>
+    <string name="mb_psp_joined_to">%1$s телефонуна туташты</string>
+    <string name="mb_psp_others">Башка телефондор</string>
+    <string name="mb_psp_hint">Оюнчулардын санын оюндун өзү чечет (PSP: 16га чейин).</string>
+    <string name="mb_psp_created_at">Түзүлдү · дарек %1$s</string>
+    <string name="mb_psp_way">Тармактык оюн (Ad Hoc)</string>
+    <string name="mb_psp_s2">Бирөө оюн түзөт</string>
+    <string name="mb_psp_s2_me">Сиз түздүңүз · оюн ошол жерден уланды</string>
+    <string name="mb_psp_s2n">Оюн кайра башталат, прогресс сакталат</string>
+    <string name="mb_psp_create">Түзүү</string>
+    <string name="mb_psp_s3">Башкалары кошулат</string>
+    <string name="mb_psp_s3_host">Башка телефондордо: Оюнчулар → Кошулуу</string>
+    <string name="mb_psp_s3n">Оюну бар телефондордун тизмеси өзү чыгат</string>
+    <string name="mb_psp_s4">Оюндун өз менюсунда — мультиплеер</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Мультиплеер» — ар бир оюнда ар кандай аталат</string>
+</resources>

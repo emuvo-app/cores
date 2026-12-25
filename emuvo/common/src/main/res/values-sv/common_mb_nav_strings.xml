@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Välj</string>
+    <string name="mb_nav_back">Tillbaka</string>
+    <string name="mb_nav_tabs">Flikar</string>
+</resources>

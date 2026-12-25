@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack iw: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">ביחד: %1$d טלפונים (אתם שחקן 1). עוד טלפונים: PIN %2$s</string>
+    <string name="mb_net_on_player">ביחד (אתם שחקן %1$d)</string>
+</resources>

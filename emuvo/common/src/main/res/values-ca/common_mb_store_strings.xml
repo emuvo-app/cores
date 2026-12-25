@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_game_preparing">S\'està preparant el joc…</string>
+    <string name="mb_store_game_failed">No s\'ha pogut llegir «%1$s» de la carpeta d\'Emuvo: %2$s</string>
+</resources>

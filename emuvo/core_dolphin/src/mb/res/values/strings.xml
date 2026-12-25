@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo's GameCube/Wii game screen around Dolphin's engine (MbDolphinActivity) -->
+<resources>
+    <string name="mb_dolphin_no_state">No save in this slot</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">The game file was not found</string>
+    <string name="mb_dolphin_alert_title">Can\'t start the game</string>
+    <string name="mb_dolphin_bad_disc">This file is not a GameCube or Wii disc, or it is damaged. Copy the game again from your own disc.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoscopy may not work with OpenGL on this phone\'s graphics chip. Vulkan is recommended (Video Backend).</string>
+</resources>

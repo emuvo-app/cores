@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ur: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">ساتھ: %1$d فون (آپ کھلاڑی 1 ہیں)۔ مزید فون: PIN %2$s</string>
+    <string name="mb_net_on_player">ساتھ (آپ کھلاڑی %1$d ہیں)</string>
+</resources>

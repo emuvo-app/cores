@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack el: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Ποιος παίζει · %1$d</string>
+    <string name="mb_pw_you">Παίκτης 1 · εσείς</string>
+    <string name="mb_pw_touch">Κουμπιά οθόνης</string>
+    <string name="mb_pw_src_pad">%1$s · χειριστήριο</string>
+    <string name="mb_pw_src_stream">%1$s · μετάδοση</string>
+    <string name="mb_pw_src_phone">%1$s · τηλέφωνο ως χειριστήριο</string>
+    <string name="mb_pw_src_net">%1$s · παιχνίδι δικτύου</string>
+    <string name="mb_pw_src_via">Μέσω %1$s</string>
+    <string name="mb_pw_phone_n">Τηλέφωνο %1$d</string>
+    <string name="mb_pw_free">Ελεύθερη θέση</string>
+    <string name="mb_pw_free_n">Ακόμη %1$d από %2$d</string>
+    <string name="mb_pw_over">Παρακολουθούν χωρίς θέση: %1$d</string>
+    <string name="mb_pw_over_n">Και οι %1$d θέσεις πιασμένες</string>
+    <string name="mb_pw_ways">Παιχνίδι μαζί</string>
+    <string name="mb_pw_pads_n">Συνδεδεμένα: %1$d</string>
+    <string name="mb_pw_watching">Παρακολουθούν: %1$d · ο καθένας με δικό του παίκτη</string>
+    <string name="mb_pw_watching_some">Παρακολουθούν: %1$d · παίζουν: %2$d</string>
+    <string name="mb_pw_net_on">Σε εξέλιξη · %1$d τηλέφωνα</string>
+</resources>

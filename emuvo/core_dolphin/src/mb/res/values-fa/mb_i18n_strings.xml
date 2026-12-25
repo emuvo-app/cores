@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">در این جایگاه ذخیره‌ای نیست</string>
+    <string name="mb_dolphin_menu">منو</string>
+    <string name="mb_dolphin_game_missing">فایل بازی پیدا نشد</string>
+    <string name="mb_dolphin_alert_title">بازی اجرا نمی‌شود</string>
+    <string name="mb_dolphin_bad_disc">این فایل دیسک GameCube یا Wii نیست، یا خراب است. بازی را دوباره از دیسک خودتان کپی کنید.</string>
+    <string name="mb_dolphin_stereo_vulkan">ممکن است استریوسکوپی با OpenGL روی تراشه گرافیکی این گوشی کار نکند. استفاده از Vulkan توصیه می‌شود (موتور ویدیو).</string>
+</resources>

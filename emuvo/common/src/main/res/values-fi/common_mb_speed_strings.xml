@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">Nopeutus</string>
+    <string name="mb_speed_slow">Hidastus</string>
+    <string name="mb_speed_fast_value">Nopeutuksen määrä</string>
+    <string name="mb_speed_slow_value">Hidastuksen määrä</string>
+    <string name="mb_speed_mode">Painallustila</string>
+    <string name="mb_speed_hold">Pidä pohjassa</string>
+    <string name="mb_speed_toggle">Vaihto</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">プレイ中 · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">空き待ち · %1$d</string>
+    <string name="mb_pw_waits">待機中 · ゲームの枠: %1$d</string>
+    <string name="mb_pw_src_list">ゲームの枠: %1$d — ゲームリストより</string>
+    <string name="mb_pw_src_most">ゲームの枠: %1$d — リストにないため本体の最大</string>
+    <string name="mb_pw_give">プレイヤー%1$d · %2$s — 枠をゆずる</string>
+    <string name="mb_pw_becomes">プレイヤー%1$dになります</string>
+    <string name="mb_pw_take">%1$s — 枠に入る</string>
+    <string name="mb_pw_instead">プレイヤー%1$dの代わりに</string>
+    <string name="mb_pw_will_wait">%1$sは待機します</string>
+</resources>

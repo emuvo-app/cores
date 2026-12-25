@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">ماذا تفعل</string>
+    <string name="mb_pw_net_how">كيف يعمل</string>
+    <string name="mb_pw_net_create_note">أنت اللاعب 1 والآخر ينضم</string>
+    <string name="mb_pw_net_join_note">إلى الهاتف الذي أنشأ اللعبة</string>
+    <string name="mb_pw_net_s1">اتصل بشبكة Wi-Fi نفسها</string>
+    <string name="mb_pw_net_s1n">الهاتفان على شبكة واحدة أو نقطة اتصال</string>
+    <string name="mb_pw_net_s2">ملف اللعبة نفسه على الهاتفين</string>
+    <string name="mb_pw_net_s2n">وإلا فلن يتصلا</string>
+    <string name="mb_pw_net_s3">أحدهما ينشئ والآخر ينضم</string>
+    <string name="mb_pw_net_s3n_restart">تبدأ اللعبة من جديد على الهاتفين</string>
+    <string name="mb_pw_net_s3n">كلٌّ يلعب على شاشته</string>
+    <string name="mb_pw_net_foot">من ينشئ اللعبة هو اللاعب 1. كلٌّ يلعب على شاشته.</string>
+    <string name="mb_pw_net_now">جارٍ</string>
+    <string name="mb_pw_near">أذرع التحكم المتاحة</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">مفعّل</string>
+    <string name="mb_pw_bt_off">متوقف</string>
+    <string name="mb_pw_appears_left">سيظهر على اليسار تلقائيًا</string>
+    <string name="mb_pw_none_yet">لا أحد بعد</string>
+    <string name="mb_pw_tap_to_connect">انقر للاتصال</string>
+    <string name="mb_pw_qr">رمز QR</string>
+    <string name="mb_pw_connected_n">متصل · %1$d</string>
+    <string name="mb_pad_pair_failed_short">تعذّر الاتصال. ضع ذراع التحكم في وضع الاقتران وحاول مجددًا.</string>
+</resources>

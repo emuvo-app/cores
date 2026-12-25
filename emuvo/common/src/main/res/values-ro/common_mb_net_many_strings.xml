@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ro: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Împreună: %1$d telefoane (sunteți jucătorul 1). Alte telefoane: PIN %2$s</string>
+    <string name="mb_net_on_player">Împreună (sunteți jucătorul %1$d)</string>
+</resources>

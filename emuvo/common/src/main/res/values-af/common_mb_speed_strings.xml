@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_speed_fast">Versnelling</string>
+    <string name="mb_speed_slow">Vertraging</string>
+    <string name="mb_speed_fast_value">Versnellingstempo</string>
+    <string name="mb_speed_slow_value">Vertragingstempo</string>
+    <string name="mb_speed_mode">Drukmodus</string>
+    <string name="mb_speed_hold">Hou</string>
+    <string name="mb_speed_toggle">Wissel</string>
+</resources>

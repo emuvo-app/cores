@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Oba telefony musí být ve stejné síti Wi-Fi nebo hotspotu.</string>
+    <string name="mb_stream_pick_note">Vyberte hru, ke které se chcete připojit</string>
+    <string name="mb_stream_looking">Hledáme telefon se spuštěnou hrou se zapnutou funkcí «Přenos hry»</string>
+    <string name="mb_stream_manual_note">Pokud se hra nenašla sama</string>
+    <string name="mb_stream_addr_note">Adresa telefonu se hrou, např. %1$s</string>
+    <string name="mb_stream_next">Další</string>
+    <string name="mb_stream_connect">Připojit</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Ret den anden telefons kamera hertil</string>
+    <string name="mb_ph_nowifi">Intet wi-fi</string>
+    <string name="mb_ph_nowifi_n">Opret forbindelse til wi-fi eller slå hotspot til — QR-koden vises af sig selv</string>
+    <string name="mb_ph_open_wifi">Åbn wi-fi</string>
+    <string name="mb_ph_wifi">Samme wi-fi</string>
+    <string name="mb_ph_wifi_n">Wi-fi er der · intet internet nødvendigt</string>
+    <string name="mb_ph_wifi_no">eller denne telefons hotspot</string>
+    <string name="mb_ph_scan">Scan QR-koden</string>
+    <string name="mb_ph_scan_n">En side med knapper åbnes — ingen app nødvendig</string>
+    <string name="mb_ph_hold">Hold telefonen vandret</string>
+    <string name="mb_ph_hold_n">Hver telefon — næste ledige plads</string>
+</resources>

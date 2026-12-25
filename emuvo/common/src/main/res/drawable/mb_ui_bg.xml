@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Console-style settings background: lighter grey-blue top left, deep blue bottom right -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:centerColor="@color/mb_ui_bg_center"
+        android:endColor="@color/mb_ui_bg_end"
+        android:startColor="@color/mb_ui_bg_start"
+        android:type="linear" />
+</shape>

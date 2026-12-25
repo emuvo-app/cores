@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ko: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">다른 플레이어에게는 이만큼의 자리만 열립니다</string>
+    <string name="mb_gp_auto_list">자동, 게임 목록에서 (%1$d)</string>
+    <string name="mb_gp_line">이 게임의 플레이어 수: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="other">%d명</item>
+    </plurals>
+    <string name="mb_gp_players_auto">자동 (%1$d)</string>
+    <string name="mb_gp_players_title">이 게임의 플레이어 수</string>
+</resources>

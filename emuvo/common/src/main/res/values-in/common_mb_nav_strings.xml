@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Pilih</string>
+    <string name="mb_nav_back">Kembali</string>
+    <string name="mb_nav_tabs">Tab</string>
+</resources>

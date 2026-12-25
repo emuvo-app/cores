@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Επιλογή Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Ενεργοποιήστε το hotspot και πατήστε «Πίσω» — θα επιστρέψετε στο παιχνίδι</string>
+    <string name="mb_tg_help_title">Πώς παίζετε δύο</string>
+    <string name="mb_tg_h1">1. Ένα Wi-Fi και για τους δύο</string>
+    <string name="mb_tg_h1n">Συνήθως το Wi-Fi του σπιτιού: και οι δύο συνδεδεμένοι σε αυτό. Χωρίς Wi-Fi — ο ένας πατά «Hotspot», ο άλλος το επιλέγει στο «Επιλογή Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Και οι δύο ανοίγουν το παιχνίδι</string>
+    <string name="mb_tg_h2n">Το ίδιο παιχνίδι. Στο μενού του — πολλοί παίκτες (μπορεί «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Ο ένας — «Δημιουργία», ο άλλος — «Εύρεση»</string>
+    <string name="mb_tg_h3n">Στο μενού του ίδιου του παιχνιδιού (μπορεί «Διακομιστής» / «Πελάτης», «Host» / «Join»). Ο φίλος θα εμφανιστεί αριστερά στο «Παίκτες».</string>
+    <string name="mb_tg_ok">Κατάλαβα</string>
+    <string name="mb_tg_you">εσείς</string>
+    <string name="mb_tg_friend">φίλος</string>
+    <string name="mb_tg_pic_multi">Πολλοί παίκτες</string>
+    <string name="mb_tg_pic_create">Δημιουργία</string>
+    <string name="mb_tg_pic_find">Εύρεση</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth μέσω Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc μέσω Wi-Fi</string>
+    <string name="mb_tg_same_file">Το ίδιο αρχείο παιχνιδιού και στα δύο τηλέφωνα.</string>
+    <string name="mb_tg_here">Στο δίκτυο · το ίδιο παιχνίδι</string>
+    <string name="mb_tg_appear">Θα εμφανιστούν εδώ μόνοι τους</string>
+    <string name="mb_tg_s2">Ο άλλος ανοίγει το ίδιο παιχνίδι</string>
+    <string name="mb_tg_s2n">Θα εμφανιστεί αριστερά μόνος του</string>
+    <string name="mb_tg_s2_done">Ο %1$s είναι εδώ</string>
+    <string name="mb_tg_s3">Στο μενού του παιχνιδιού — πολλοί παίκτες</string>
+    <string name="mb_tg_s3n_java">Ο ένας — «Δημιουργία», ο άλλος — «Εύρεση»</string>
+</resources>

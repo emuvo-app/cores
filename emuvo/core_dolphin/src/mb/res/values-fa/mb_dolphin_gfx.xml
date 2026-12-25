@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">خطای گرافیک</string>
+    <string name="mb_dolphin_gfx_text">شبیه‌ساز هماهنگی پردازنده و گرافیک را از دست داد. ممکن است بازی هنگ کند. معمولاً خاموش کردن «Dual Core» برای این بازی کمک می‌کند — کمی کندتر می‌شود اما بدون این خطا.</string>
+    <string name="mb_dolphin_gfx_again">با اینکه «Dual Core» خاموش است، شبیه‌ساز دوباره هماهنگی گرافیک را از دست داد. به نظر می‌رسد این بازی هنوز در شبیه‌ساز خوب اجرا نمی‌شود. به ما اطلاع دهید تا بررسی کنیم.</string>
+    <string name="mb_dolphin_gfx_continue">ادامه با همین حالت</string>
+    <string name="mb_dolphin_gfx_fix">خاموش کردن Dual Core و اجرای دوباره</string>
+    <string name="mb_dolphin_gfx_off">«Dual Core» برای این بازی خاموش شد</string>
+    <string name="mb_dolphin_gfx_off_note">بازی دوباره شروع می‌شود. ذخیره‌های بازی و جایگاه‌های شما سر جایشان هستند.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» برای %1$s خاموش است · روشن کردن در «تنظیمات بازی»</string>
+</resources>

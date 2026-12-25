@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · через зв’язок</string>
+    <string name="mb_rp_link_places">Місць: %1$d · на кожному телефоні один гравець</string>
+    <string name="mb_rp_link_peer_note">Грає на своєму телефоні</string>
+    <string name="mb_rp_link_one">Грати цим гравцем можна лише з іншого телефона через зв’язок. Трансляція — лише подивитися.</string>
+    <string name="mb_rp_link_next">Інший телефон із цією грою стане наступним гравцем</string>
+    <string name="mb_rp_watch_only">Телефон лише дивиться — зображення й звук, без гравця</string>
+</resources>

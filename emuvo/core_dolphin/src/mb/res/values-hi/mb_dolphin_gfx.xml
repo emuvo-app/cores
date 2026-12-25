@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">ग्राफ़िक्स त्रुटि</string>
+    <string name="mb_dolphin_gfx_text">एमुलेटर ने प्रोसेसर और ग्राफ़िक्स का तालमेल खो दिया। गेम अटक सकता है। आमतौर पर इस गेम के लिए «Dual Core» बंद करने से मदद मिलती है — गेम थोड़ा धीमा चलेगा, पर यह त्रुटि नहीं आएगी।</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» पहले से बंद होने पर भी एमुलेटर ने फिर ग्राफ़िक्स का तालमेल खो दिया। लगता है यह गेम अभी एमुलेटर में ठीक नहीं चलता। हमें बताएँ — हम देखेंगे।</string>
+    <string name="mb_dolphin_gfx_continue">ऐसे ही जारी रखें</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core बंद करें और फिर से शुरू करें</string>
+    <string name="mb_dolphin_gfx_off">इस गेम के लिए «Dual Core» बंद है</string>
+    <string name="mb_dolphin_gfx_off_note">गेम फिर से शुरू हो रहा है। गेम की सेव और आपके स्लॉट सुरक्षित हैं।</string>
+    <string name="mb_dolphin_gfx_done">%1$s के लिए «Dual Core» बंद है · «गेम सेटिंग्स» में चालू कर सकते हैं</string>
+</resources>

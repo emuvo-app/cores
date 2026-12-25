@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Osoita toisen puhelimen kameralla tähän</string>
+    <string name="mb_ph_nowifi">Ei Wi-Fiä</string>
+    <string name="mb_ph_nowifi_n">Yhdistä Wi-Fiin tai laita hotspot päälle — QR-koodi tulee itsestään</string>
+    <string name="mb_ph_open_wifi">Avaa Wi-Fi</string>
+    <string name="mb_ph_wifi">Sama Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi on · internetiä ei tarvita</string>
+    <string name="mb_ph_wifi_no">tai tämän puhelimen hotspot</string>
+    <string name="mb_ph_scan">Skannaa QR-koodi</string>
+    <string name="mb_ph_scan_n">Avautuu sivu, jossa on painikkeet — sovellusta ei tarvita</string>
+    <string name="mb_ph_hold">Pidä puhelinta vaakasuunnassa</string>
+    <string name="mb_ph_hold_n">Jokainen puhelin — seuraava vapaa paikka</string>
+</resources>

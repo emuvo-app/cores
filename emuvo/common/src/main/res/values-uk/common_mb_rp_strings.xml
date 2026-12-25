@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Гравців у цій грі: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s увімкнеться сам</string>
+    <string name="mb_rp_tap_off">%1$s не потрібен</string>
+    <string name="mb_rp_tap_two">два × %1$s</string>
+    <string name="mb_rp_auto">Автоматично, за списком ігор</string>
+    <string name="mb_rp_phone_note">Сторінка в браузері, за QR-кодом</string>
+    <string name="mb_rp_stream_note">Зображення і звук на інші телефони</string>
+    <string name="mb_rp_watching">Дивляться: %1$d · у кожного свій гравець, зі звуком</string>
+    <string name="mb_rp_stream_only">Дивляться: %1$d · лише зображення і звук</string>
+    <string name="mb_rp_net_on">Триває · телефонів: %1$d · напряму</string>
+    <string name="mb_rp_net_off">До %1$d телефонів · один PIN для всіх</string>
+    <string name="mb_rp_more">%1$s · ще один гравець там</string>
+    <string name="mb_rp_link_gba">Кабель Link</string>
+    <string name="mb_rp_link_nds">Бездротовий зв’язок DS</string>
+    <string name="mb_rp_link_on">Триває · консолі з’єднано</string>
+    <string name="mb_rp_link_off">До %1$d телефонів в одній Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: один гравець на консоль</string>
+</resources>

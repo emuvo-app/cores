@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">ක්‍රීඩා කරන්නේ කවුද · %1$d</string>
+    <string name="mb_pw_you">ක්‍රීඩක 1 · ඔබ</string>
+    <string name="mb_pw_touch">තිරයේ බොත්තම්</string>
+    <string name="mb_pw_src_pad">%1$s · ගේම්පෑඩ්</string>
+    <string name="mb_pw_src_stream">%1$s · විකාශනය</string>
+    <string name="mb_pw_src_phone">%1$s · ගේම්පෑඩ් ලෙස දුරකථනය</string>
+    <string name="mb_pw_src_net">%1$s · ජාල ක්‍රීඩාව</string>
+    <string name="mb_pw_src_via">%1$s හරහා</string>
+    <string name="mb_pw_phone_n">දුරකථනය %1$d</string>
+    <string name="mb_pw_free">හිස් ස්ථානය</string>
+    <string name="mb_pw_free_n">%2$d න් තවත් %1$d</string>
+    <string name="mb_pw_over">ස්ථානයක් නැතිව නරඹයි: %1$d</string>
+    <string name="mb_pw_over_n">ස්ථාන %1$d ම පිරී ඇත</string>
+    <string name="mb_pw_ways">එක්ව ක්‍රීඩා කරන්න</string>
+    <string name="mb_pw_pads_n">සම්බන්ධයි: %1$d</string>
+    <string name="mb_pw_watching">නරඹයි: %1$d · එක් එක් අයට තම ක්‍රීඩකයා</string>
+    <string name="mb_pw_watching_some">නරඹයි: %1$d · ක්‍රීඩා කරයි: %2$d</string>
+    <string name="mb_pw_net_on">ක්‍රියාත්මකයි · දුරකථන %1$d</string>
+</resources>

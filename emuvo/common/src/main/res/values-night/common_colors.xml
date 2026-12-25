@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-night/colors.xml: used by the game modules (common) -->
+<resources>
+    <color name="primary_dark">#0B1631</color>
+    <color name="accent">#5EC8FF</color>
+    <color name="primary">#0B1631</color>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Pilih Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Nyalakan hotspot lalu tekan «Kembali» — Anda kembali ke game</string>
+    <string name="mb_tg_help_title">Cara bermain berdua</string>
+    <string name="mb_tg_h1">1. Satu Wi-Fi untuk berdua</string>
+    <string name="mb_tg_h1n">Biasanya Wi-Fi rumah: keduanya terhubung. Tidak ada Wi-Fi — satu menekan «Hotspot», yang lain memilihnya di «Pilih Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Keduanya membuka game</string>
+    <string name="mb_tg_h2n">Game yang sama. Di menunya — multipemain (bisa «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Satu — «Buat», yang lain — «Cari»</string>
+    <string name="mb_tg_h3n">Di menu game itu sendiri (bisa «Server» / «Klien», «Host» / «Join»). Teman akan muncul di kiri pada «Pemain».</string>
+    <string name="mb_tg_ok">Mengerti</string>
+    <string name="mb_tg_you">Anda</string>
+    <string name="mb_tg_friend">teman</string>
+    <string name="mb_tg_pic_multi">Multipemain</string>
+    <string name="mb_tg_pic_create">Buat</string>
+    <string name="mb_tg_pic_find">Cari</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth lewat Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc lewat Wi-Fi</string>
+    <string name="mb_tg_same_file">File game yang sama di kedua ponsel.</string>
+    <string name="mb_tg_here">Di jaringan · game yang sama</string>
+    <string name="mb_tg_appear">Akan muncul di sini sendiri</string>
+    <string name="mb_tg_s2">Yang lain membuka game yang sama</string>
+    <string name="mb_tg_s2n">Dia akan muncul di kiri sendiri</string>
+    <string name="mb_tg_s2_done">%1$s ada di sini</string>
+    <string name="mb_tg_s3">Di menu game itu sendiri — multipemain</string>
+    <string name="mb_tg_s3n_java">Satu — «Buat», yang lain — «Cari»</string>
+</resources>

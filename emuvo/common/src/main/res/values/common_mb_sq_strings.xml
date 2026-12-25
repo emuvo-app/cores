@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Screen</string>
+    <string name="mb_sq_close">Close</string>
+    <string name="mb_sq_restart">Applies after the game restarts</string>
+    <string name="mb_sq_turn">Turn the picture</string>
+</resources>

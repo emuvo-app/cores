@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Només aquestes places queden obertes a altres jugadors</string>
+    <string name="mb_gp_auto_list">Automàtic, de la llista de jocs (%1$d)</string>
+    <string name="mb_gp_line">Jugadors en aquest joc: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d jugador</item>
+        <item quantity="other">%d jugadors</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automàtic (%1$d)</string>
+    <string name="mb_gp_players_title">Jugadors en aquest joc</string>
+</resources>

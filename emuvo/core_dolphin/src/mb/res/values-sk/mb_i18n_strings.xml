@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">V tomto slote nie je žiadna pozícia</string>
+    <string name="mb_dolphin_menu">Ponuka</string>
+    <string name="mb_dolphin_game_missing">Súbor hry sa nenašiel</string>
+    <string name="mb_dolphin_alert_title">Hru nemožno spustiť</string>
+    <string name="mb_dolphin_bad_disc">Tento súbor nie je disk GameCube ani Wii, alebo je poškodený. Skopírujte hru znova z vlastného disku.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopia nemusí na grafickom čipe tohto telefónu fungovať s OpenGL. Odporúčame Vulkan (Grafické rozhranie).</string>
+</resources>

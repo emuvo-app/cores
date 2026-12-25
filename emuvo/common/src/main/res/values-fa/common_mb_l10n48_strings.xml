@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">عقب‌تر از این ممکن نیست</string>
+    <string name="mb_tune_how">نحوهٔ کار</string>
+    <string name="mb_tune_inverse">برعکس</string>
+    <string name="mb_tune_lr">⇄ چپ-راست</string>
+    <string name="mb_tune_ud">⇅ بالا-پایین</string>
+    <string name="mb_tune_left">دستهٔ چپ</string>
+    <string name="mb_tune_right">دستهٔ راست</string>
+    <string name="mb_tune_trigger_label">ماشه</string>
+    <string name="mb_tune_pressed">فشرده</string>
+    <string name="mb_tune_not_pressed">فشرده نشده</string>
+    <string name="mb_pad_setup_standard">↺ پیش‌فرض</string>
+    <string name="mb_gpx_title">دستهٔ بازی</string>
+    <string name="mb_gp_hint_off">دستهٔ بازی را روشن و با بلوتوث یا کابل وصل کنید — Emuvo خودش آن را پیدا می‌کند</string>
+    <string name="mb_gp_hint_on">وصل است · دکمه‌های %1$s از قبل تنظیم شده‌اند</string>
+    <string name="mb_gp_setup_sub">کدام دکمهٔ دسته، کدام دکمهٔ %1$s است</string>
+    <string name="mb_gp_tune_off">وقتی دستهٔ بازی وصل باشد در دسترس است</string>
+    <string name="mb_pe_hidden_keys">دکمه‌های پنهان</string>
+    <string name="mb_nav_sections">بخش‌ها</string>
+    <string name="mb_stream_pin_busy">پین اشتباه بیش از حد روی تلفن بازی. %1$d ثانیهٔ دیگر امتحان کنید.</string>
+    <string name="mb_save_no_space_progress">فضا کافی نیست: پیشرفت بازی ذخیره نشد. در دستگاه فضا خالی کنید.</string>
+    <string name="mb_stream_pin_locked">پین اشتباه بیش از حد روی تلفن بازی. تلاش دوباره پس از %1$s</string>
+    <string name="mb_stream_q_res">وضوح</string>
+    <string name="mb_stream_q_done">انجام شد</string>
+    <string name="mb_stream_q_fast_note">تأخیر کمتر</string>
+    <string name="mb_stream_q_high_note">تصویر بهتر</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · تأخیر ≈ %3$d ms</string>
+    <string name="mb_stream_weak">شبکه ضعیف است: فعلاً %1$s</string>
+    <string name="mb_stream_weak30">شبکه ضعیف است: فعلاً %1$s · 30 fps</string>
+    <string name="mb_stream_split">بازی صفحه را چگونه تقسیم می‌کند</string>
+    <string name="mb_stream_show">نمایش</string>
+    <string name="mb_stream_fill">پر کردن</string>
+    <string name="mb_stream_fit">جا دادن</string>
+    <string name="mb_stream_part_n">بخش %1$d</string>
+    <string name="mb_stream_split_found">به نظر می‌رسد بازی صفحه را این‌طور تقسیم می‌کند — بررسی کنید</string>
+    <string name="mb_ss_on_tv">بازی روی تلویزیون</string>
+    <string name="mb_ss_title">صفحهٔ دوم (HDMI، Miracast)</string>
+    <string name="mb_ss_full">بازی تمام‌صفحه روی تلویزیون</string>
+    <string name="mb_ss_full_note">بازی بدون نوار سیاه روی تلویزیون است و تلفن دستهٔ بازی است.</string>
+    <string name="mb_ss_mirror">بازتاب صفحهٔ تلفن</string>
+    <string name="mb_ss_mirror_note">مثل قبل: تلویزیون همان را نشان می‌دهد که تلفن نشان می‌دهد.</string>
+    <string name="mb_ss_ask">پرسیدن هنگام اتصال</string>
+    <string name="mb_ss_connected">تلویزیون وصل شد</string>
+    <string name="mb_ss_play_full">بازی تمام‌صفحه</string>
+    <string name="mb_ss_no">نه</string>
+    <string name="mb_eng_missing">%1$s: صفحهٔ بازی در این نسخه نیست.</string>
+    <string name="mb_eng_no_picture">بازی تصویری نشان نمی‌دهد. منو ← گزارش مشکل.</string>
+    <string name="mb_eng_no_states">این شبیه‌ساز نمی‌تواند وضعیت بازی را ذخیره کند: داخل خود بازی ذخیره کنید.</string>
+</resources>

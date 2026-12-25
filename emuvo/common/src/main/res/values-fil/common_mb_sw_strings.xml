@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN ng larong ito</string>
+    <string name="mb_sw_waiting">Naghihintay ng koneksyon…</string>
+    <string name="mb_sw_watching">Nanonood · %1$d</string>
+    <string name="mb_sw_plays">Player %1$d · naglalaro</string>
+    <string name="mb_sw_watch">Nanonood</string>
+    <string name="mb_sw_watch_only">Larawan at tunog · hindi naglalaro</string>
+    <string name="mb_sw_note_play">Bawat phone na nanonood ay naglalaro bilang susunod na bakanteng player.</string>
+    <string name="mb_sw_note_watch">Dito isang player bawat console: hindi naglalaro ang nanonood. Ang ibang player ay naglalaro sa link ng mga console.</string>
+    <string name="mb_sw_s3n">Ipapasa ang larawan at tunog sa pangalawang phone</string>
+</resources>

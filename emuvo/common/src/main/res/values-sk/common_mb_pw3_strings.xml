@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Voľné · ťuknite</string>
+    <string name="mb_pw_pick_hint">Ťuknite vľavo na miesto a vyberte, kto na ňom hrá</string>
+    <string name="mb_pw_slot_how">Hráč %1$d · ako pripojiť</string>
+    <string name="mb_pw_slot_one">Hráč 1 · čím hrať</string>
+    <string name="mb_pw_touch_way">Tlačidlá na obrazovke</string>
+    <string name="mb_pw_touch_note">Hrať na obrazovke tohto telefónu</string>
+    <string name="mb_pw_pad_way">Gamepad</string>
+    <string name="mb_pw_pad_note">Stlačte tlačidlo na požadovanom gamepade</string>
+    <string name="mb_pw_phone_note">QR kód pre toto miesto</string>
+    <string name="mb_pw_net_note">Iný telefón s touto hrou</string>
+    <string name="mb_pw_press_any">Stlačte ľubovoľné tlačidlo na gamepade</string>
+    <string name="mb_pw_will_be">Bude hráčom %1$d</string>
+    <string name="mb_pw_new_pad">Nový gamepad Bluetooth</string>
+    <string name="mb_pw_new_pad_note">Ak ešte nie je pripojený k telefónu</string>
+    <string name="mb_pw_give_head">Prenechať miesto</string>
+    <string name="mb_pw_give_row">Bude hráčom %1$d, %2$s bude čakať</string>
+    <string name="mb_pw_free_place">Uvoľniť miesto</string>
+    <string name="mb_pw_free_note">Kto na ňom hrá, bude čakať</string>
+    <string name="mb_pw_src_chosen">Zvolené miesta: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Zrušiť</string>
+</resources>

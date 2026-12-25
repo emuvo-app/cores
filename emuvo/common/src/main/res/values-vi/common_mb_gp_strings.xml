@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack vi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Chỉ mở chừng này chỗ cho người chơi khác</string>
+    <string name="mb_gp_auto_list">Tự động, theo danh sách trò chơi (%1$d)</string>
+    <string name="mb_gp_line">Số người chơi trong trò chơi này: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="other">%d người chơi</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Tự động (%1$d)</string>
+    <string name="mb_gp_players_title">Số người chơi trong trò chơi này</string>
+</resources>

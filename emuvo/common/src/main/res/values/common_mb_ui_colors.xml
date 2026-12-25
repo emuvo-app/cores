@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values/mb_ui_colors.xml: used by the game modules (common) -->
+<resources>
+    <color name="mb_ui_activated">#99FFFFFF</color>
+    <color name="mb_ui_focus">#F2FFFFFF</color>
+    <color name="mb_ui_text">#FFF2F4F8</color>
+    <color name="mb_ui_dialog">#FF2A3350</color>
+    <color name="mb_ui_bg_end">#FF1D2540</color>
+    <color name="mb_ui_header">#FF9FB7E3</color>
+    <color name="mb_ui_bg_start">#FF59647C</color>
+    <color name="mb_ui_fill_focus">#14FFFFFF</color>
+    <color name="mb_ui_line">#33FFFFFF</color>
+    <color name="mb_ui_fill_pressed">#26FFFFFF</color>
+    <color name="mb_ui_text_value">#FFBFD0F0</color>
+    <color name="mb_ui_text_dim">#FFAAB4C6</color>
+    <color name="mb_ui_accent">#FF8AB4F8</color>
+    <color name="mb_ui_text_hint">#8CDCE3F0</color>
+    <color name="mb_ui_bg_center">#FF39445F</color>
+</resources>

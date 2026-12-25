@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Grafiese fout</string>
+    <string name="mb_dolphin_gfx_text">Die emulator het die sinkronisering tussen verwerker en grafika verloor. Die speletjie kan vries. Gewoonlik help dit om “Dual Core” vir hierdie speletjie af te skakel — dit loop ’n bietjie stadiger, maar sonder hierdie fout.</string>
+    <string name="mb_dolphin_gfx_again">Die emulator het die grafiese sinkronisering weer verloor, al is “Dual Core” reeds af. Dit lyk asof hierdie speletjie nog nie goed in die emulator werk nie. Laat weet ons — ons sal kyk.</string>
+    <string name="mb_dolphin_gfx_continue">Gaan steeds voort</string>
+    <string name="mb_dolphin_gfx_fix">Skakel Dual Core af en herbegin</string>
+    <string name="mb_dolphin_gfx_off">“Dual Core” is af vir hierdie speletjie</string>
+    <string name="mb_dolphin_gfx_off_note">Die speletjie begin weer. Jou speletjie-stoorplekke en gleuwe bly.</string>
+    <string name="mb_dolphin_gfx_done">“Dual Core” is af vir %1$s · skakel aan in “Speletjie-instellings”</string>
+</resources>

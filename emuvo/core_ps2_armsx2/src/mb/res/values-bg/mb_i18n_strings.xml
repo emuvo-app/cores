@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">PS2 емулаторът „С BIOS“ липсва в тази версия.</string>
+    <string name="mb_armsx2_game_missing">Файлът на играта не може да бъде намерен.</string>
+    <string name="mb_armsx2_boot_failed">Играта не можа да се стартира: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Неуспешен запис</string>
+    <string name="mb_armsx2_state_loaded">Заредено</string>
+    <string name="mb_armsx2_no_state">В този слот няма нищо запазено</string>
+    <string name="mb_armsx2_no_picture">Играта не показва картина: ядрото не можа да стартира диска или BIOS. Опитайте друг файл на играта или BIOS, или Меню → Докладвай проблем.</string>
+</resources>

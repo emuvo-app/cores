@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution">
+
+    <dist:module dist:title="@string/title_core_dc">
+        <dist:delivery>
+            <dist:on-demand />
+        </dist:delivery>
+        <!-- included in universal (sideload) APKs so test builds contain every system -->
+        <dist:fusing dist:include="true" />
+    </dist:module>
+
+    <application android:hasCode="false" />
+</manifest>

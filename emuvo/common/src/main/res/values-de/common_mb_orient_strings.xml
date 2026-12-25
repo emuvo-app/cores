@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack de: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Automatisch drehen</string>
+    <string name="mb_orient_landscape">Querformat</string>
+    <string name="mb_orient_portrait">Hochformat</string>
+</resources>

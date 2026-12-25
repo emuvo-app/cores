@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · 联机</string>
+    <string name="mb_rp_link_places">位置：%1$d · 每部手机一名玩家</string>
+    <string name="mb_rp_link_peer_note">在自己的手机上玩</string>
+    <string name="mb_rp_link_one">只有通过联机的另一部手机才能玩这个位置。投送只能观看。</string>
+    <string name="mb_rp_link_next">打开此游戏的另一部手机将成为下一名玩家</string>
+    <string name="mb_rp_watch_only">手机仅观看 — 画面和声音，不作为玩家</string>
+</resources>

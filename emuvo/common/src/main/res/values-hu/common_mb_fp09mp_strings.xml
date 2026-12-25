@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Ő lesz a következő szabad játékos</string>
+    <string name="mb_net_search_title">Hálózati játék keresése…</string>
+    <string name="mb_net_searching">Keresés…</string>
+    <string name="mb_net_manual_note">Ha a telefon nincs a listában</string>
+    <string name="mb_net_none_h">Ha nincs ott senki</string>
+    <string name="mb_net_none_s1">A másik telefonon koppints a „%1$s” gombra</string>
+    <string name="mb_net_none_s2n">Vagy az egyik telefon hotspotjához</string>
+    <string name="mb_net_cancel_game">Játék megszakítása</string>
+    <string name="mb_net_back_to_game">Vissza a játékhoz</string>
+</resources>

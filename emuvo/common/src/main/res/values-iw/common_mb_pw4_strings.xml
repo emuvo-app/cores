@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">מה לעשות</string>
+    <string name="mb_pw_net_how">איך זה עובד</string>
+    <string name="mb_pw_net_create_note">אתם שחקן 1, השני מצטרף</string>
+    <string name="mb_pw_net_join_note">לטלפון שיצר את המשחק</string>
+    <string name="mb_pw_net_s1">יש להתחבר לאותה רשת Wi-Fi</string>
+    <string name="mb_pw_net_s1n">שני הטלפונים באותה רשת או נקודה חמה</string>
+    <string name="mb_pw_net_s2">אותו קובץ משחק בשני הטלפונים</string>
+    <string name="mb_pw_net_s2n">אחרת לא יתחברו</string>
+    <string name="mb_pw_net_s3">אחד יוצר, השני מצטרף</string>
+    <string name="mb_pw_net_s3n_restart">המשחק מתחיל מחדש בשניהם</string>
+    <string name="mb_pw_net_s3n">כל אחד משחק במסך שלו</string>
+    <string name="mb_pw_net_foot">מי שיוצר את המשחק הוא שחקן 1. כל אחד משחק במסך שלו.</string>
+    <string name="mb_pw_net_now">מתקיים</string>
+    <string name="mb_pw_near">בקרי משחק זמינים</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">מופעל</string>
+    <string name="mb_pw_bt_off">כבוי</string>
+    <string name="mb_pw_appears_left">יופיע משמאל מעצמו</string>
+    <string name="mb_pw_none_yet">עדיין אף אחד</string>
+    <string name="mb_pw_tap_to_connect">הקישו כדי לחבר</string>
+    <string name="mb_pw_qr">קוד QR</string>
+    <string name="mb_pw_connected_n">מחוברים · %1$d</string>
+    <string name="mb_pad_pair_failed_short">החיבור נכשל. יש להעביר את הבקר למצב צימוד ולנסות שוב.</string>
+</resources>

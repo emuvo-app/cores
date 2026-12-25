@@ -1,0 +1,11 @@
+ID=melondsds
+KIND=lock
+NAME=melondsds
+REPO=https://github.com/JesseTG/melonds-ds.git
+COMMIT=f394adbacb5722ee97c1b37c8064da9a25818310
+TAG=
+ARTIFACT=
+LICENCES=GPL-3.0
+SKIP_SUBMODULES=
+NOTE=NDS; no Emuvo patch; CMake fetches further dependencies at configure time (see MISSING)
+MIRROR_ARCHIVE=

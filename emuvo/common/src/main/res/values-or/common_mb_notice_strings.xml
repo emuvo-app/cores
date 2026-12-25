@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_yes">ହଁ</string>
+    <string name="mb_notice_no">ନା</string>
+    <string name="mb_notice_saved_slot">ସ୍ଲଟ୍ %1$d ରେ ସେଭ୍ ହେଲା</string>
+    <string name="mb_notice_loaded_slot">ସ୍ଲଟ୍ %1$d ଲୋଡ୍ ହେଲା</string>
+    <string name="mb_notice_save_failed">ସ୍ଲଟ୍ %1$d ରେ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="mb_ff_off">ବନ୍ଦ</string>
+    <string name="mb_ff_on">ଦ୍ରୁତ ଆଗକୁ %1$s</string>
+    <string name="mb_state_confirm_save">ସ୍ଲଟ୍ %1$d ଓଭରରାଇଟ୍ କରିବେ?</string>
+    <string name="mb_state_confirm_save_note">ଏହି ସ୍ଲଟର ସେଭ୍ ବଦଳିବ।</string>
+    <string name="mb_state_confirm_save_yes">ଓଭରରାଇଟ୍</string>
+    <string name="mb_state_confirm_load">ସ୍ଲଟ୍ %1$d ଲୋଡ୍ କରିବେ?</string>
+    <string name="mb_state_confirm_load_note">ସେହି ସେଭ୍ ପରେ ଆପଣ ଯାହା ଖେଳିଛନ୍ତି ତାହା ହଜିବ।</string>
+    <string name="mb_state_confirm_load_yes">ଲୋଡ୍</string>
+    <string name="mb_state_confirm_never">ଆଉ ପଚାରନ୍ତୁ ନାହିଁ</string>
+    <string name="mb_state_confirm_never_note">ସେଭ ଓ ଲୋଡ ଆଉ ପଚାରିବ ନାହିଁ। ପ୍ରଶ୍ନ ପୁଣି ଚାଲୁ କରିବାକୁ: ସେଟିଂସ୍ → ସେଭ୍ ଏବଂ ଫାଇଲ୍ → ସେଭ୍ ଓଭରରାଇଟ୍ ଓ ଲୋଡ୍ ନିଶ୍ଚିତ କରନ୍ତୁ।</string>
+    <string name="mb_shot_saved">ସ୍କ୍ରିନସଟ୍ ସେଭ୍ ହେଲା: %1$s</string>
+    <string name="mb_shot_failed">ସ୍କ୍ରିନସଟ୍ ନିଆଯାଇପାରିଲା ନାହିଁ</string>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_title">Emuvo</string>
+</resources>

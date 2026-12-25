@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Thème</string>
+    <string name="mb_skin_title">Thème de manette · %1$s</string>
+    <string name="mb_skin_default">Par défaut (Emuvo)</string>
+    <string name="mb_skin_classic">Classique</string>
+    <string name="mb_skin_retro">Rétro</string>
+    <string name="mb_skin_modern">Moderne</string>
+    <string name="mb_skin_transparent">Transparent</string>
+    <string name="mb_skin_for_portrait">Pour l\'écran en portrait</string>
+    <string name="mb_skin_for_landscape">Pour l\'écran en paysage</string>
+    <string name="mb_skin_this_game">Uniquement pour ce jeu</string>
+    <string name="mb_skin_both">Les deux orientations</string>
+    <string name="mb_skin_hide_pad">Masquer la manette à l\'écran quand une manette est connectée</string>
+    <string name="mb_skin_apply">Appliquer</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Thème : %1$s</string>
+</resources>

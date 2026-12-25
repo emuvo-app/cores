@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_game_preparing">ක්‍රීඩාව සූදානම් කරමින්…</string>
+    <string name="mb_store_game_failed">Emuvo ෆෝල්ඩරයෙන් “%1$s” කියවිය නොහැකි විය: %2$s</string>
+</resources>

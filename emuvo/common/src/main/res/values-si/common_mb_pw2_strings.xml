@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">කවුද ක්‍රීඩා කරන්නේ · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">ස්ථානයක් බලාපොරොත්තුවෙන් · %1$d</string>
+    <string name="mb_pw_waits">බලා සිටී · ක්‍රීඩාවේ ස්ථාන: %1$d</string>
+    <string name="mb_pw_src_list">ක්‍රීඩාවේ ස්ථාන: %1$d — ක්‍රීඩා ලැයිස්තුවට අනුව</string>
+    <string name="mb_pw_src_most">ක්‍රීඩාවේ ස්ථාන: %1$d — ලැයිස්තුවේ නැත, කොන්සෝලයේ උපරිමය</string>
+    <string name="mb_pw_give">ක්‍රීඩක %1$d · %2$s — ස්ථානය දෙන්න</string>
+    <string name="mb_pw_becomes">ක්‍රීඩක %1$d වේ</string>
+    <string name="mb_pw_take">%1$s — ස්ථානයක් ගන්න</string>
+    <string name="mb_pw_instead">ක්‍රීඩක %1$d වෙනුවට</string>
+    <string name="mb_pw_will_wait">%1$s බලා සිටී</string>
+</resources>

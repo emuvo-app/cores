@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Mindkét telefonnak ugyanazon a Wi-Fi hálózaton vagy hotspoton kell lennie.</string>
+    <string name="mb_stream_pick_note">Válaszd ki a játékot, amelyhez csatlakozni szeretnél</string>
+    <string name="mb_stream_looking">Keresünk egy telefont, amelyen «Játékközvetítés» közben fut a játék</string>
+    <string name="mb_stream_manual_note">Ha a játék nem található automatikusan</string>
+    <string name="mb_stream_addr_note">A játékot futtató telefon címe, pl. %1$s</string>
+    <string name="mb_stream_next">Tovább</string>
+    <string name="mb_stream_connect">Csatlakozás</string>
+</resources>

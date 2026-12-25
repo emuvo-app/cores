@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_fp_locked_title">ᱥᱞᱚᱴ %1$d ᱠᱟᱞᱟᱵ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="mb_fp_locked_note">ᱱᱚᱶᱟ ᱥᱟᱸᱪᱟᱣ ᱩᱯᱨᱩᱢ ᱠᱷᱚᱱ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱢᱮᱱᱟᱜᱼᱟ ᱾ ᱮᱴᱟᱜ ᱥᱞᱚᱴ ᱵᱟᱪᱷᱟᱣ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱥᱟᱹᱨᱤ ᱜᱮ ᱵᱚᱫᱚᱞ ᱠᱷᱟᱱ ᱠᱟᱞᱟᱵ ᱡᱷᱤᱡᱽ ᱢᱮ ᱾</string>
+    <string name="mb_fp_unlock_save">ᱠᱟᱞᱟᱵ ᱡᱷᱤᱡᱽ ᱠᱟᱛᱮ ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_fp_other_slot">ᱮᱴᱟᱜ ᱥᱞᱚᱴ</string>
+    <string name="mb_fp_locked_short">ᱱᱚᱶᱟ ᱥᱞᱚᱴ ᱠᱟᱞᱟᱵ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="mb_fp_no_copy_title">ᱱᱚᱶᱟ ᱥᱞᱚᱴ ᱨᱤᱱ ᱵᱮᱠᱟᱯ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+    <string name="mb_fp_no_copy_space">Undo ᱞᱟᱹᱜᱤᱫ ᱥᱞᱚᱴ ᱨᱤᱱ ᱱᱤᱛᱚᱜᱟᱜ ᱥᱟᱸᱪᱟᱣ ᱫᱚᱦᱚ ᱞᱟᱹᱜᱤᱫ ᱡᱟᱭᱜᱟ ᱵᱟᱝ ᱥᱮᱴᱮᱨᱚᱜᱼᱟ ᱾ ᱵᱤᱱᱟᱹ ᱱᱚᱶᱟ ᱛᱮ ᱥᱟᱸᱪᱟᱣ ᱟᱢ ᱥᱮ? ᱱᱤᱛᱚᱜᱟᱜ ᱥᱟᱸᱪᱟᱣ ᱥᱟᱵᱟᱫ ᱞᱟᱹᱜᱤᱫ ᱵᱚᱫᱚᱞᱚᱜᱼᱟ ᱾</string>
+    <string name="mb_fp_no_copy_error">Undo ᱞᱟᱹᱜᱤᱫ ᱥᱞᱚᱴ ᱨᱤᱱ ᱱᱤᱛᱚᱜᱟᱜ ᱥᱟᱸᱪᱟᱣ ᱵᱟᱝ ᱱᱚᱠᱚᱞ ᱜᱟᱱ ᱞᱮᱱᱟ ᱾ ᱵᱤᱱᱟᱹ ᱱᱚᱶᱟ ᱛᱮ ᱥᱟᱸᱪᱟᱣ ᱟᱢ ᱥᱮ? ᱱᱤᱛᱚᱜᱟᱜ ᱥᱟᱸᱪᱟᱣ ᱥᱟᱵᱟᱫ ᱞᱟᱹᱜᱤᱫ ᱵᱚᱫᱚᱞᱚᱜᱼᱟ ᱾</string>
+    <string name="mb_fp_save_anyway">ᱚᱱᱟ ᱦᱚᱸ ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_fp_undo_save">ᱥᱟᱸᱪᱟᱣ ᱨᱩᱣᱟᱹᱲ (ᱥᱞᱚᱴ %1$d)</string>
+    <string name="mb_fp_undo_save_done">ᱥᱞᱚᱴ %1$d: ᱢᱟᱲᱟᱝᱟᱜ ᱥᱟᱸᱪᱟᱣ ᱨᱩᱣᱟᱹᱲ ᱮᱱᱟ</string>
+    <string name="mb_fp_undo_load">ᱞᱟᱫᱮ ᱨᱩᱣᱟᱹᱲ (ᱢᱟᱲᱟᱝ ᱡᱟᱭᱜᱟ ᱛᱮ)</string>
+    <string name="mb_fp_undo_load_done">ᱜᱮᱢ ᱞᱟᱫᱮ ᱞᱟᱦᱟ ᱡᱟᱭᱜᱟ ᱛᱮ ᱨᱩᱣᱟᱹᱲ ᱮᱱᱟ</string>
+    <string name="mb_fp_undo_failed">ᱵᱟᱝ ᱨᱩᱣᱟᱹᱲ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <string name="mb_fp_other_engine">ᱱᱚᱶᱟ ᱥᱞᱚᱴ ᱮᱴᱟᱜ ᱤᱢᱩᱞᱮᱴᱚᱨ (%1$s) ᱛᱮ ᱥᱟᱸᱪᱟᱣ ᱞᱮᱱᱟ: ᱱᱚᱸᱰᱮ ᱵᱟᱝ ᱞᱟᱫᱮᱜᱼᱟ</string>
+    <string name="mb_fp_loaded_no_undo">ᱞᱟᱫᱮ ᱮᱱᱟ (ᱨᱩᱣᱟᱹᱲ ᱦᱚᱨᱟ ᱵᱟᱹᱱᱩᱜ: ᱫᱚᱦᱲᱟ ᱟᱹᱜᱩ ᱴᱩᱯᱩᱞ ᱵᱟᱝ ᱫᱚᱦᱚ ᱜᱟᱱ ᱞᱮᱱᱟ)</string>
+    <string name="mb_fp_no_restore_point">ᱞᱟᱫᱮ ᱨᱩᱣᱟᱹᱲ ᱵᱟᱝ ᱦᱩᱭᱩᱜ-ᱟ: ᱫᱚᱦᱲᱟ ᱟᱹᱜᱩ ᱴᱩᱯᱩᱞ ᱵᱟᱝ ᱫᱚᱦᱚ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <string name="mb_fp_safe_on">ᱨᱩᱠᱷᱤᱭᱟᱹ ᱢᱳᱰ: ᱱᱚᱶᱟ ᱫᱷᱟᱣ ᱜᱮᱢ ᱨᱤᱱ ᱥᱟᱡᱟᱣ ᱵᱟᱝ ᱵᱮᱵᱷᱟᱨᱚᱜᱼᱟ</string>
+    <string name="mb_fp_slots_title">ᱥᱞᱚᱴ ᱨᱮ ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_fp_slot_resume">ᱞᱟᱦᱟ ᱛᱮ ᱴᱩᱯᱩᱞ</string>
+    <string name="mb_fp_slots_none">ᱱᱤᱛ ᱫᱷᱟᱹᱵᱤᱡ ᱥᱞᱚᱴ ᱨᱮ ᱥᱟᱸᱪᱟᱣ ᱵᱟᱹᱱᱩᱜᱼᱟ</string>
+    <string name="mb_fp_slots_java">Java ᱜᱮᱢ ᱟᱡᱟᱜ ᱨᱮᱠᱚᱨᱰ ᱫᱚᱦᱚᱭᱟ (ᱥᱟᱸᱪᱟᱣ ᱥᱞᱚᱴ ᱵᱟᱹᱱᱩᱜᱼᱟ)</string>
+    <string name="mb_fp_act_rename">ᱫᱚᱦᱲᱟ ᱧᱩᱛᱩᱢ</string>
+    <string name="mb_fp_act_lock">ᱠᱟᱞᱟᱵ</string>
+    <string name="mb_fp_act_unlock">ᱠᱟᱞᱟᱵ ᱡᱷᱤᱡᱽ</string>
+    <string name="mb_fp_act_previous">ᱢᱟᱲᱟᱝ ᱵᱷᱟᱨᱥᱚᱱ ᱫᱚᱦᱲᱟ ᱟᱹᱜᱩ</string>
+    <string name="mb_fp_act_delete">ᱜᱮᱫ ᱜᱤᱰᱤ (ᱫᱚᱦᱲᱟ ᱟᱹᱜᱩ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ)</string>
+    <string name="mb_fp_trash_title">ᱜᱮᱫ ᱜᱤᱰᱤ ᱥᱟᱸᱪᱟᱣ ᱠᱚ</string>
+    <string name="mb_fp_trash_restore">ᱫᱚᱦᱲᱟ ᱟᱹᱜᱩ</string>
+    <string name="mb_fp_done">ᱦᱩᱭ ᱮᱱᱟ</string>
+    <string name="mb_fp_locked_cannot_delete">ᱥᱞᱚᱴ ᱠᱟᱞᱟᱵ ᱢᱮᱱᱟᱜᱼᱟ: ᱢᱟᱲᱟᱝ ᱛᱮ ᱠᱟᱞᱟᱵ ᱡᱷᱤᱡᱽ ᱢᱮ</string>
+    <string name="mb_fp_restore_occupied">ᱥᱞᱚᱴ ᱫᱚᱦᱲᱟ ᱵᱮᱵᱷᱟᱨᱚᱜ ᱠᱟᱱᱟ: ᱢᱟᱲᱟᱝ ᱛᱮ ᱚᱱᱟ ᱥᱟᱸᱪᱟᱣ ᱜᱮᱫ ᱜᱤᱰᱤ ᱢᱮ</string>
+    <string name="mb_fp_no_space">ᱠᱷᱟᱹᱞᱤ ᱡᱟᱭᱜᱟ ᱵᱟᱝ ᱥᱮᱴᱮᱨᱚᱜᱼᱟ: ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱞᱮᱱᱟ</string>
+    <string name="mb_fp_failed">ᱵᱟᱝ ᱦᱩᱭ ᱜᱟᱱ ᱞᱮᱱᱟ: ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱞᱮᱱᱟ</string>
+    <string name="mb_fp_label_hint">ᱥᱟᱸᱪᱟᱣ ᱧᱩᱛᱩᱢ</string>
+    <string name="mb_fp_slot_locked_note">ᱠᱟᱞᱟᱵ: ᱞᱟᱫᱮ ᱟᱨ ᱮᱠᱥᱯᱚᱨᱴ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ, ᱩᱯᱨᱩᱢ ᱟᱨᱵᱟᱝ ᱜᱮᱫ ᱜᱤᱰᱤ ᱫᱚ ᱵᱟᱝ</string>
+    <string name="mb_fp_import_locked">ᱠᱟᱞᱟᱵ ᱥᱟᱸᱪᱟᱣ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱞᱮᱱᱟ: %1$d</string>
+    <string name="mb_fp_delete_locked">ᱱᱚᱶᱟ ᱜᱮᱢ ᱨᱮ ᱠᱟᱞᱟᱵ ᱥᱟᱸᱪᱟᱣ ᱢᱮᱱᱟᱜᱼᱟ: ᱫᱚᱦᱚᱜᱼᱟ ᱾ ᱜᱮᱫ ᱜᱤᱰᱤ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱸᱪᱟᱣ ᱠᱚ ᱨᱮ ᱠᱟᱞᱟᱵ ᱡᱷᱤᱡᱽ ᱢᱮ ᱾</string>
+    <string name="mb_fp_safe_failed_title">ᱢᱩᱪᱟᱹᱫ ᱫᱷᱟᱣ ᱜᱮᱢ ᱵᱟᱝ ᱮᱦᱚᱵ ᱞᱮᱱᱟ</string>
+    <string name="mb_fp_safe_failed_note">ᱮᱦᱚᱵ ᱚᱠᱛᱚ ᱵᱚᱸᱫᱽ ᱮᱱᱟ ᱾ ᱢᱤᱫ ᱫᱷᱟᱣ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱡᱟᱣ ᱛᱮ ᱮᱦᱚᱵ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ: ᱟᱢᱟᱜ ᱥᱟᱡᱟᱣ, ᱥᱟᱸᱪᱟᱣ, BIOS ᱟᱨ ᱜᱮᱢ ᱵᱟᱝ ᱵᱚᱫᱚᱞᱚᱜᱼᱟ ᱾</string>
+    <string name="mb_fp_safe_failed_again">ᱨᱩᱠᱷᱤᱭᱟᱹ ᱮᱦᱚᱵ ᱦᱚᱸ ᱵᱟᱝ ᱦᱩᱭ ᱞᱮᱱᱟ: ᱠᱟᱨᱚᱱ ᱥᱟᱡᱟᱣ ᱨᱮ ᱫᱚ ᱵᱟᱝ ᱾ ᱡᱟᱺᱪ ᱞᱟᱹᱜᱤᱫ ᱮᱴᱠᱮᱴᱚᱬᱮ ᱨᱤᱯᱚᱨᱴ ᱢᱮ ᱾</string>
+    <string name="mb_fp_safe_start">ᱨᱩᱠᱷᱤᱭᱟᱹ ᱮᱦᱚᱵ</string>
+    <string name="mb_fp_normal_start">ᱥᱟᱫᱷᱟᱨᱚᱱ ᱮᱦᱚᱵ</string>
+    <string name="mb_fp_safe_row_note">ᱢᱤᱫ ᱫᱷᱟᱣ, ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱡᱟᱣ ᱛᱮ: ᱟᱢᱟᱜ ᱥᱟᱡᱟᱣ ᱟᱨ ᱥᱟᱸᱪᱟᱣ ᱚᱱᱠᱟ ᱜᱮ ᱛᱟᱦᱮᱸ-ᱟ</string>
+    <string name="mb_fp_safe_keep">ᱱᱚᱶᱟ ᱜᱮᱢ ᱞᱟᱹᱜᱤᱫ ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱡᱟᱣ ᱵᱮᱵᱷᱟᱨ</string>
+    <string name="mb_fp_safe_keep_note">ᱱᱚᱶᱟ ᱜᱮᱢ ᱨᱤᱱ ᱟᱡᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱟᱡᱟᱣ ᱟᱨ ᱤᱢᱩᱞᱮᱴᱚᱨ ᱚᱯᱥᱚᱱ ᱨᱤᱥᱮᱴᱚᱜᱼᱟ (ᱢᱤᱫ ᱱᱚᱠᱚᱞ ᱫᱚᱦᱚᱜᱼᱟ)</string>
+    <string name="mb_fp_safe_keep_confirm">ᱱᱚᱶᱟ ᱜᱮᱢ ᱨᱤᱱ ᱟᱡᱟᱜ ᱪᱤᱛᱟᱹᱨ ᱥᱟᱡᱟᱣ ᱟᱨ ᱤᱢᱩᱞᱮᱴᱚᱨ ᱚᱯᱥᱚᱱ ᱨᱤᱥᱮᱴ ᱟᱢ ᱥᱮ?</string>
+    <string name="mb_fp_safe_keep_done">ᱨᱩᱠᱷᱤᱭᱟᱹ ᱥᱟᱡᱟᱣ ᱱᱤᱛ ᱱᱚᱶᱟ ᱜᱮᱢ ᱨᱤᱱ ᱥᱟᱡᱟᱣ ᱠᱟᱱᱟ</string>
+    <string name="mb_fp_reset">ᱨᱤᱥᱮᱴ</string>
+    <string name="mb_fp_import_slots_full">ᱯᱮᱭᱟ ᱥᱞᱚᱴ ᱵᱮᱵᱷᱟᱨ ᱢᱮᱱᱟᱜᱼᱟ: ᱢᱟᱲᱟᱝ ᱛᱮ ᱥᱟᱸᱪᱟᱣ ᱠᱚ ᱨᱮ ᱢᱤᱫ ᱜᱮᱫ ᱜᱤᱰᱤ ᱢᱮ (ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱵᱚᱫᱚᱞ ᱞᱮᱱᱟ)</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">Auswählen</string>
+    <string name="mb_nav_back">Zurück</string>
+    <string name="mb_nav_tabs">Tabs</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">খেলোয়াড়ের গেমপ্যাড বা ফোন বেছে নিতে তাঁর উপর ট্যাপ করুন</string>
+    <string name="mb_pl2_pad_note">Bluetooth বা USB</string>
+    <string name="mb_pl2_qr_s1">দ্বিতীয় ফোনটি একই Wi-Fi-তে যুক্ত করুন</string>
+    <string name="mb_pl2_qr_s1n">বা এই ফোনের হটস্পটে — ইন্টারনেট লাগবে না</string>
+    <string name="mb_pl2_qr_s2">তার ক্যামেরা দিয়ে QR কোড স্ক্যান করুন</string>
+    <string name="mb_pl2_qr_s3">আড়াআড়ি ধরুন — সেটি পরের খেলোয়াড় হবে</string>
+    <string name="mb_pl2_qr_browser">বা ঠিকানাটি ব্রাউজারে খুলুন</string>
+    <string name="mb_pl2_room">খালি জায়গা: %2$d-এর মধ্যে %1$d · আরও %3$d মিনিট খোলা</string>
+    <string name="mb_pl2_wifi">Wi-Fi সেটিংস</string>
+    <string name="mb_pl2_pin_for_other">দ্বিতীয় ফোনের জন্য PIN</string>
+    <string name="mb_pl2_h_other">অন্য ফোনে</string>
+    <string name="mb_pl2_net_o1">একই গেম খুলুন</string>
+    <string name="mb_pl2_net_o2">⋮ → খেলোয়াড় → নেটওয়ার্ক গেম → যোগ দিন</string>
+    <string name="mb_pl2_net_o3">এই ফোনটি বেছে নিন বা PIN দিন</string>
+    <string name="mb_pl2_net_host_n">আপনি খেলোয়াড় 1</string>
+    <string name="mb_pl2_net_join_n">আপনি খেলোয়াড় 2</string>
+    <string name="mb_pl2_h_need">যা লাগবে</string>
+    <string name="mb_pl2_need_wifi">দুটি ফোন একই Wi-Fi-তে</string>
+    <string name="mb_pl2_need_wifi_n">বা একটি হটস্পট শেয়ার করে</string>
+    <string name="mb_pl2_need_file">দুই ফোনেই একই গেম ফাইল</string>
+    <string name="mb_pl2_need_roles">একটি গেম তৈরি করে, অন্যটি যোগ দেয়</string>
+    <string name="mb_pl2_need_roles_n">দুটি ফোনেই গেম আবার শুরু হবে</string>
+    <string name="mb_pl2_stream_o1">Emuvo → + → «গেমে যোগ দিন» খুলুন</string>
+    <string name="mb_pl2_stream_o2">এই গেমটি বেছে নিন এবং PIN দিন</string>
+    <string name="mb_pl2_pad_how">কীভাবে যুক্ত করবেন</string>
+    <string name="mb_pl2_pad_s1">আলো জ্বলা-নেভা না করা পর্যন্ত পেয়ারিং বোতাম চেপে ধরে রাখুন</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — উপরের কিনারার বোতাম · অন্যগুলো — নির্দেশিকা দেখুন</string>
+    <string name="mb_pl2_pad_s2">তালিকায় সেটিতে ট্যাপ করুন</string>
+    <string name="mb_pl2_pad_s3">হয়ে গেছে — গেমপ্যাড পরের খেলোয়াড় হবে</string>
+    <string name="mb_pl2_pad_usb">USB গেমপ্যাড নিজে থেকেই যুক্ত হয়</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">画面フォーマット</string>
+    <string name="mb_sf_original">オリジナル</string>
+    <string name="mb_sf_full">全画面</string>
+    <string name="mb_sf_original_note">本体やゲーム本来の比率で、引き伸ばしもトリミングもしません。端に黒い帯が出ることがあります。</string>
+    <string name="mb_sf_16_9_note">16:9 の画像を中央に表示します。形の違う画面では黒い帯が出ます。</string>
+    <string name="mb_sf_full_note">ゲーム領域全体を画像で埋めます。ワイドビューなしでは引き伸ばされます。</string>
+    <string name="mb_wide">ワイドビュー</string>
+    <string name="mb_wide_note">画像を引き伸ばさずに視野を広げます</string>
+    <string name="mb_wide_unsupported">非対応</string>
+    <string name="mb_wide_original">「オリジナル」では使えません</string>
+</resources>

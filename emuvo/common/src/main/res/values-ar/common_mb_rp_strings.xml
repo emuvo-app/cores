@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ar: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">اللاعبون في هذه اللعبة: %1$d</string>
+    <string name="mb_rp_tap_on">يعمل %1$s تلقائيًا</string>
+    <string name="mb_rp_tap_off">%1$s غير مطلوب</string>
+    <string name="mb_rp_tap_two">اثنان × %1$s</string>
+    <string name="mb_rp_auto">تلقائي، حسب قائمة الألعاب</string>
+    <string name="mb_rp_phone_note">صفحة في المتصفح، عبر رمز QR</string>
+    <string name="mb_rp_stream_note">الصورة والصوت إلى هواتف أخرى</string>
+    <string name="mb_rp_watching">يشاهدون: %1$d · لكل واحد لاعبه، مع الصوت</string>
+    <string name="mb_rp_stream_only">يشاهدون: %1$d · الصورة والصوت فقط</string>
+    <string name="mb_rp_net_on">جارٍ · %1$d هواتف · مباشرةً</string>
+    <string name="mb_rp_net_off">حتى %1$d هواتف · رمز PIN واحد للجميع</string>
+    <string name="mb_rp_more">%1$s · لاعب آخر هناك</string>
+    <string name="mb_rp_link_gba">كابل Link</string>
+    <string name="mb_rp_link_nds">اتصال DS اللاسلكي</string>
+    <string name="mb_rp_link_on">جارٍ · الأجهزة متصلة</string>
+    <string name="mb_rp_link_off">حتى %1$d هواتف على شبكة Wi-Fi واحدة</string>
+    <string name="mb_rp_one_each">%1$s: لاعب واحد لكل جهاز</string>
+</resources>

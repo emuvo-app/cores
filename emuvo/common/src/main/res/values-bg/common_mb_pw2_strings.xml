@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Кой играе · %1$d от %2$d</string>
+    <string name="mb_pw_waiting">Чакат място · %1$d</string>
+    <string name="mb_pw_waits">Чака · места в играта: %1$d</string>
+    <string name="mb_pw_src_list">Места в играта: %1$d — по списъка с игри</string>
+    <string name="mb_pw_src_most">Места в играта: %1$d — няма я в списъка, максимум на конзолата</string>
+    <string name="mb_pw_give">Играч %1$d · %2$s — отстъпи мястото</string>
+    <string name="mb_pw_becomes">ще бъде играч %1$d</string>
+    <string name="mb_pw_take">%1$s — заеми място</string>
+    <string name="mb_pw_instead">Вместо играч %1$d</string>
+    <string name="mb_pw_will_wait">%1$s ще чака</string>
+</resources>

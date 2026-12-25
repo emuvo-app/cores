@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hu: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Együtt: %1$d telefon (te vagy az 1. játékos). Több telefon: PIN %2$s</string>
+    <string name="mb_net_on_player">Együtt (te vagy a(z) %1$d. játékos)</string>
+</resources>

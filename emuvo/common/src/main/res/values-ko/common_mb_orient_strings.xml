@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ko: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">자동 회전</string>
+    <string name="mb_orient_landscape">가로</string>
+    <string name="mb_orient_portrait">세로</string>
+</resources>

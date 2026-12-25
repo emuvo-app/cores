@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">หันกล้องของโทรศัพท์อีกเครื่องมาที่นี่</string>
+    <string name="mb_ph_nowifi">ไม่มี Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">เชื่อมต่อ Wi-Fi หรือเปิดฮอตสปอต — QR โค้ดจะปรากฏเอง</string>
+    <string name="mb_ph_open_wifi">เปิด Wi-Fi</string>
+    <string name="mb_ph_wifi">Wi-Fi เดียวกัน</string>
+    <string name="mb_ph_wifi_n">มี Wi-Fi · ไม่ต้องใช้อินเทอร์เน็ต</string>
+    <string name="mb_ph_wifi_no">หรือฮอตสปอตของโทรศัพท์เครื่องนี้</string>
+    <string name="mb_ph_scan">สแกน QR โค้ด</string>
+    <string name="mb_ph_scan_n">จะเปิดหน้าปุ่ม — ไม่ต้องใช้แอป</string>
+    <string name="mb_ph_hold">ถือโทรศัพท์แนวนอน</string>
+    <string name="mb_ph_hold_n">แต่ละเครื่อง — ที่ว่างถัดไป</string>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">플레이 중 · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">자리 대기 · %1$d</string>
+    <string name="mb_pw_waits">대기 중 · 게임 자리: %1$d</string>
+    <string name="mb_pw_src_list">게임 자리: %1$d — 게임 목록 기준</string>
+    <string name="mb_pw_src_most">게임 자리: %1$d — 목록에 없음, 콘솔 최대</string>
+    <string name="mb_pw_give">플레이어 %1$d · %2$s — 자리 양보</string>
+    <string name="mb_pw_becomes">플레이어 %1$d이(가) 됨</string>
+    <string name="mb_pw_take">%1$s — 자리 차지</string>
+    <string name="mb_pw_instead">플레이어 %1$d 대신</string>
+    <string name="mb_pw_will_wait">%1$s은(는) 대기</string>
+</resources>

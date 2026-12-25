@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">Ускоряване</string>
+    <string name="mb_speed_slow">Забавяне</string>
+    <string name="mb_speed_fast_value">Степен на ускоряване</string>
+    <string name="mb_speed_slow_value">Степен на забавяне</string>
+    <string name="mb_speed_mode">Режим на натискане</string>
+    <string name="mb_speed_hold">Задържане</string>
+    <string name="mb_speed_toggle">Превключване</string>
+</resources>

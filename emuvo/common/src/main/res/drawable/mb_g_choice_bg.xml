@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI-57: a row of a graphite choice window: light fill when pressed; the gamepad's focus is one
+     thin white frame (#F0F1F5) here, as GamepadNav draws it on the screens -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="10dp" />
+            <solid android:color="@color/mb_g_card_pressed" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <corners android:radius="10dp" />
+            <stroke android:width="1.5dp" android:color="@color/mb_g_focus" />
+        </shape>
+    </item>
+    <item android:drawable="@android:color/transparent" />
+</selector>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Мындан ары артка болбойт</string>
+    <string name="mb_tune_how">Бул кантип иштейт</string>
+    <string name="mb_tune_inverse">Тескери</string>
+    <string name="mb_tune_lr">⇄ Сол-оң</string>
+    <string name="mb_tune_ud">⇅ Өйдө-ылдый</string>
+    <string name="mb_tune_left">Сол стик</string>
+    <string name="mb_tune_right">Оң стик</string>
+    <string name="mb_tune_trigger_label">Курок</string>
+    <string name="mb_tune_pressed">Басылган</string>
+    <string name="mb_tune_not_pressed">Басылган эмес</string>
+    <string name="mb_pad_setup_standard">↺ Стандарттуу</string>
+    <string name="mb_gpx_title">ГЕЙМПАД</string>
+    <string name="mb_gp_hint_off">Геймпадды күйгүзүп, Bluetooth же кабель менен туташтырыңыз — Emuvo аны өзү табат</string>
+    <string name="mb_gp_hint_on">Туташты · %1$s баскычтары коюлуп калган</string>
+    <string name="mb_gp_setup_sub">Геймпаддын кайсы баскычы — %1$s кайсы баскычы</string>
+    <string name="mb_gp_tune_off">Геймпад туташканда жеткиликтүү</string>
+    <string name="mb_pe_hidden_keys">Жашырылган баскычтар</string>
+    <string name="mb_nav_sections">Бөлүмдөр</string>
+    <string name="mb_stream_pin_busy">Оюн телефонунда туура эмес PIN өтө көп. %1$d секунддан кийин кайталаңыз.</string>
+    <string name="mb_save_no_space_progress">Орун аз: оюндагы жетишкендик сакталган жок. Түзмөктө орун бошотуңуз.</string>
+    <string name="mb_stream_pin_locked">Оюн телефонунда туура эмес PIN өтө көп. Кайталоо: %1$s кийин</string>
+    <string name="mb_stream_q_res">Чечилиш</string>
+    <string name="mb_stream_q_done">Даяр</string>
+    <string name="mb_stream_q_fast_note">кечигүү азыраак</string>
+    <string name="mb_stream_q_high_note">сүрөт жакшыраак</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Мбит/с · кечигүү ≈ %3$d мс</string>
+    <string name="mb_stream_weak">Тармак начар: азырынча %1$s</string>
+    <string name="mb_stream_weak30">Тармак начар: азырынча %1$s · 30 fps</string>
+    <string name="mb_stream_split">Оюн экранды кантип бөлөт</string>
+    <string name="mb_stream_show">Көрсөтүү</string>
+    <string name="mb_stream_fill">Толтуруу</string>
+    <string name="mb_stream_fit">Батыруу</string>
+    <string name="mb_stream_part_n">%1$d-бөлүк</string>
+    <string name="mb_stream_split_found">Оюн экранды ушинтип бөлөт окшойт — текшериңиз</string>
+    <string name="mb_ss_on_tv">Оюн телевизордо</string>
+    <string name="mb_ss_title">Экинчи экран (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Оюн телевизордун толук экранында</string>
+    <string name="mb_ss_full_note">Оюн телевизордо кара тилкелерсиз, телефон — геймпад.</string>
+    <string name="mb_ss_mirror">Телефон экранын кайталоо</string>
+    <string name="mb_ss_mirror_note">Мурдагыдай: телевизор телефондогуну көрсөтөт.</string>
+    <string name="mb_ss_ask">Туташканда суроо</string>
+    <string name="mb_ss_connected">Телевизор туташты</string>
+    <string name="mb_ss_play_full">Толук экранда ойноо</string>
+    <string name="mb_ss_no">Жок</string>
+    <string name="mb_eng_missing">%1$s: бул версияда оюн экраны жок.</string>
+    <string name="mb_eng_no_picture">Оюн сүрөт көрсөтпөй жатат. Меню → Көйгөй жөнүндө билдирүү.</string>
+    <string name="mb_eng_no_states">Бул эмулятор оюндун абалын сактай албайт: оюндун өзүндө сактаңыз.</string>
+</resources>

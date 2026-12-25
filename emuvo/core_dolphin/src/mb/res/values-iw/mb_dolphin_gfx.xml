@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">שגיאת גרפיקה</string>
+    <string name="mb_dolphin_gfx_text">האמולטור איבד את הסנכרון בין המעבד לגרפיקה. המשחק עלול לקפוא. בדרך כלל עוזר לכבות את «Dual Core» למשחק הזה — הוא יפעל מעט לאט יותר, אבל בלי השגיאה.</string>
+    <string name="mb_dolphin_gfx_again">האמולטור שוב איבד את סנכרון הגרפיקה, אף ש־«Dual Core» כבר כבוי. נראה שהמשחק עדיין לא פועל טוב באמולטור. ספרו לנו ונבדוק.</string>
+    <string name="mb_dolphin_gfx_continue">להמשיך בכל זאת</string>
+    <string name="mb_dolphin_gfx_fix">לכבות Dual Core ולהפעיל מחדש</string>
+    <string name="mb_dolphin_gfx_off">«Dual Core» כבוי למשחק הזה</string>
+    <string name="mb_dolphin_gfx_off_note">המשחק מתחיל מחדש. השמירות של המשחק והחריצים שלך נשארים.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» כבוי עבור %1$s · אפשר להפעיל ב«הגדרות המשחק»</string>
+</resources>

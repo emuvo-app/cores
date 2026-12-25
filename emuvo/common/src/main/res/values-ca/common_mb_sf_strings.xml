@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sf_title">Format de pantalla</string>
+    <string name="mb_sf_full">Pantalla completa</string>
+    <string name="mb_sf_original_note">Les proporcions pròpies de la consola o del joc, sense estirar ni retallar; poden aparèixer franges negres a les vores.</string>
+    <string name="mb_sf_16_9_note">La imatge en 16:9, centrada; franges negres en pantalles d\'una altra forma.</string>
+    <string name="mb_sf_full_note">La imatge omple tota l\'àrea del joc; sense vista ampla queda estirada.</string>
+    <string name="mb_wide">Vista ampla</string>
+    <string name="mb_wide_note">Amplia el camp de visió sense estirar la imatge</string>
+    <string name="mb_wide_unsupported">No compatible</string>
+    <string name="mb_wide_original">No disponible amb «Original»</string>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sf_original">Original</string>
+</resources>

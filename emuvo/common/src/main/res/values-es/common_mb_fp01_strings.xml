@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">La ranura %1$d está bloqueada</string>
+    <string name="mb_fp_locked_note">Esta partida está protegida contra sobrescritura. Elige otra ranura o desbloquéala si de verdad quieres reemplazarla.</string>
+    <string name="mb_fp_unlock_save">Desbloquear y guardar</string>
+    <string name="mb_fp_other_slot">Otra ranura</string>
+    <string name="mb_fp_locked_short">Esta ranura está bloqueada</string>
+    <string name="mb_fp_no_copy_title">No hay copia de esta ranura</string>
+    <string name="mb_fp_no_copy_space">No hay espacio libre suficiente para conservar la partida actual para deshacer. ¿Guardar igualmente? La partida actual se reemplazará para siempre.</string>
+    <string name="mb_fp_no_copy_error">No se pudo copiar la partida actual para deshacer. ¿Guardar igualmente? La partida actual se reemplazará para siempre.</string>
+    <string name="mb_fp_save_anyway">Guardar igualmente</string>
+    <string name="mb_fp_undo_save">Deshacer guardado (ranura %1$d)</string>
+    <string name="mb_fp_undo_save_done">Ranura %1$d: ha vuelto la partida anterior</string>
+    <string name="mb_fp_undo_load">Deshacer carga (volver a donde estabas)</string>
+    <string name="mb_fp_undo_load_done">El juego ha vuelto al momento anterior a la carga</string>
+    <string name="mb_fp_undo_failed">No se pudo deshacer</string>
+    <string name="mb_fp_other_engine">Esta ranura la guardó otro emulador (%1$s): no se puede cargar aquí</string>
+    <string name="mb_fp_loaded_no_undo">Cargado (sin vuelta atrás: no se pudo guardar el punto de restauración)</string>
+    <string name="mb_fp_no_restore_point">No se podrá deshacer la carga: no se pudo guardar el punto de restauración</string>
+    <string name="mb_fp_safe_on">Modo seguro: esta vez no se usan los ajustes de este juego</string>
+    <string name="mb_fp_slots_title">Partidas en ranuras</string>
+    <string name="mb_fp_slot_resume">Punto de continuación</string>
+    <string name="mb_fp_slots_none">Aún no hay partidas en ranuras</string>
+    <string name="mb_fp_slots_java">Los juegos Java guardan sus propios datos (sin ranuras)</string>
+    <string name="mb_fp_act_rename">Renombrar</string>
+    <string name="mb_fp_act_lock">Bloquear</string>
+    <string name="mb_fp_act_unlock">Desbloquear</string>
+    <string name="mb_fp_act_previous">Restaurar la versión anterior</string>
+    <string name="mb_fp_act_delete">Eliminar (se puede recuperar)</string>
+    <string name="mb_fp_trash_title">Partidas eliminadas</string>
+    <string name="mb_fp_trash_restore">Restaurar</string>
+    <string name="mb_fp_done">Hecho</string>
+    <string name="mb_fp_locked_cannot_delete">La ranura está bloqueada: desbloquéala primero</string>
+    <string name="mb_fp_restore_occupied">La ranura vuelve a estar ocupada: elimina antes esa partida</string>
+    <string name="mb_fp_no_space">No hay espacio libre suficiente: no se cambió nada</string>
+    <string name="mb_fp_failed">No se pudo: no se cambió nada</string>
+    <string name="mb_fp_label_hint">Nombre de la partida</string>
+    <string name="mb_fp_slot_locked_note">Bloqueada: se puede cargar y exportar, no sobrescribir ni eliminar</string>
+    <string name="mb_fp_import_locked">Partidas bloqueadas no reemplazadas: %1$d</string>
+    <string name="mb_fp_delete_locked">Este juego tiene partidas bloqueadas: se conservan. Desbloquéalas en Partidas para eliminarlas.</string>
+    <string name="mb_fp_safe_failed_title">El juego no arrancó la última vez</string>
+    <string name="mb_fp_safe_failed_note">Se cerró al arrancar. Puedes iniciarlo una vez con ajustes seguros: tus ajustes, partidas, BIOS y el juego no cambian.</string>
+    <string name="mb_fp_safe_failed_again">El inicio seguro también falló: probablemente la causa no está en los ajustes. Informa del problema para que se revise.</string>
+    <string name="mb_fp_safe_start">Inicio seguro</string>
+    <string name="mb_fp_normal_start">Inicio normal</string>
+    <string name="mb_fp_safe_row_note">Una vez, con ajustes seguros: tus ajustes y partidas se quedan como están</string>
+    <string name="mb_fp_safe_keep">Mantener ajustes seguros para este juego</string>
+    <string name="mb_fp_safe_keep_note">Se restablecen los ajustes de imagen y emulador propios de este juego (se guarda una copia)</string>
+    <string name="mb_fp_safe_keep_confirm">¿Restablecer los ajustes de imagen y emulador propios de este juego?</string>
+    <string name="mb_fp_safe_keep_done">Los ajustes seguros son ahora los de este juego</string>
+    <string name="mb_fp_reset">Restablecer</string>
+    <string name="mb_fp_import_slots_full">Las tres ranuras están ocupadas: elimina una en Partidas (no se reemplazó nada)</string>
+</resources>

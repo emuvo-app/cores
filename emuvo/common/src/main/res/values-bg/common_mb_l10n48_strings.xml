@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">По-назад не може</string>
+    <string name="mb_tune_how">Как работи</string>
+    <string name="mb_tune_inverse">Обратно</string>
+    <string name="mb_tune_lr">⇄ Ляво-дясно</string>
+    <string name="mb_tune_ud">⇅ Горе-долу</string>
+    <string name="mb_tune_left">Ляв стик</string>
+    <string name="mb_tune_right">Десен стик</string>
+    <string name="mb_tune_trigger_label">Спусък</string>
+    <string name="mb_tune_pressed">Натиснат</string>
+    <string name="mb_tune_not_pressed">Не е натиснат</string>
+    <string name="mb_pad_setup_standard">↺ По подразбиране</string>
+    <string name="mb_gpx_title">ГЕЙМПАД</string>
+    <string name="mb_gp_hint_off">Включете геймпада и го свържете с Bluetooth или кабел — Emuvo сам ще го намери</string>
+    <string name="mb_gp_hint_on">Свързан · бутоните за %1$s вече са зададени</string>
+    <string name="mb_gp_setup_sub">Кой бутон на геймпада кой бутон на %1$s е</string>
+    <string name="mb_gp_tune_off">Достъпно, когато е свързан геймпад</string>
+    <string name="mb_pe_hidden_keys">Скрити бутони</string>
+    <string name="mb_nav_sections">Раздели</string>
+    <string name="mb_stream_pin_busy">Твърде много грешни PIN на телефона с играта. Опитайте пак след %1$d с.</string>
+    <string name="mb_save_no_space_progress">Няма достатъчно място: напредъкът в играта не е запазен. Освободете място на устройството.</string>
+    <string name="mb_stream_pin_locked">Твърде много грешни PIN на телефона с играта. Опитайте пак след %1$s</string>
+    <string name="mb_stream_q_res">Резолюция</string>
+    <string name="mb_stream_q_done">Готово</string>
+    <string name="mb_stream_q_fast_note">по-малко забавяне</string>
+    <string name="mb_stream_q_high_note">по-добра картина</string>
+    <string name="mb_stream_q_sum">%1$s · 60 к/с · %2$d Mbit/s · забавяне ≈ %3$d мс</string>
+    <string name="mb_stream_weak">Слаба мрежа: засега %1$s</string>
+    <string name="mb_stream_weak30">Слаба мрежа: засега %1$s · 30 к/с</string>
+    <string name="mb_stream_split">Как играта дели екрана</string>
+    <string name="mb_stream_show">Покажи</string>
+    <string name="mb_stream_fill">Запълни</string>
+    <string name="mb_stream_fit">Побери</string>
+    <string name="mb_stream_part_n">Част %1$d</string>
+    <string name="mb_stream_split_found">Изглежда играта дели екрана така — проверете</string>
+    <string name="mb_ss_on_tv">Игра на телевизора</string>
+    <string name="mb_ss_title">Втори екран (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Игра на цял екран на телевизора</string>
+    <string name="mb_ss_full_note">Играта е на телевизора без черни ленти, а телефонът е геймпад.</string>
+    <string name="mb_ss_mirror">Огледално показване на екрана</string>
+    <string name="mb_ss_mirror_note">Както досега: телевизорът показва същото като телефона.</string>
+    <string name="mb_ss_ask">Питай при свързване</string>
+    <string name="mb_ss_connected">Телевизорът е свързан</string>
+    <string name="mb_ss_play_full">Играй на цял екран</string>
+    <string name="mb_ss_no">Не</string>
+    <string name="mb_eng_missing">%1$s: в тази версия липсва екранът на играта.</string>
+    <string name="mb_eng_no_picture">Играта не показва картина. Меню → Съобщи за проблем.</string>
+    <string name="mb_eng_no_states">Този емулатор не може да запази състоянието: запазвайте в самата игра.</string>
+</resources>

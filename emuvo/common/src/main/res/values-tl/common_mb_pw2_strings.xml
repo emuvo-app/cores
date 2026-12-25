@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Naglalaro · %1$d/%2$d</string>
+    <string name="mb_pw_waiting">Naghihintay ng puwesto · %1$d</string>
+    <string name="mb_pw_waits">Naghihintay · puwesto sa laro: %1$d</string>
+    <string name="mb_pw_src_list">Puwesto sa laro: %1$d — mula sa listahan ng laro</string>
+    <string name="mb_pw_src_most">Puwesto sa laro: %1$d — wala sa listahan, pinakamarami ng console</string>
+    <string name="mb_pw_give">Player %1$d · %2$s — ibigay ang puwesto</string>
+    <string name="mb_pw_becomes">magiging player %1$d</string>
+    <string name="mb_pw_take">%1$s — kumuha ng puwesto</string>
+    <string name="mb_pw_instead">Kapalit ni player %1$d</string>
+    <string name="mb_pw_will_wait">Maghihintay si %1$s</string>
+</resources>

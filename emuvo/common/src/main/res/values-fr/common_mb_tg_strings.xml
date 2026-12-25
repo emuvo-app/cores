@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Choisir le Wi-Fi</string>
+    <string name="mb_tg_hotspot">Point d\'accès</string>
+    <string name="mb_tg_hotspot_hint">Activez le point d\'accès et appuyez sur «Retour» — vous revenez au jeu</string>
+    <string name="mb_tg_help_title">Comment jouer à deux</string>
+    <string name="mb_tg_h1">1. Un même Wi-Fi pour les deux</string>
+    <string name="mb_tg_h1n">En général le Wi-Fi de la maison : les deux y sont connectés. Pas de Wi-Fi — l\'un touche «Point d\'accès», l\'autre le choisit dans «Choisir le Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Les deux ouvrent le jeu</string>
+    <string name="mb_tg_h2n">Le même jeu. Dans son menu — multijoueur («Bluetooth», «Ad Hoc», «Wireless» selon le jeu).</string>
+    <string name="mb_tg_h3">3. L\'un — «Créer», l\'autre — «Trouver»</string>
+    <string name="mb_tg_h3n">Dans le menu du jeu lui-même («Serveur» / «Client», «Host» / «Join» selon le jeu). L\'ami apparaît à gauche dans «Joueurs».</string>
+    <string name="mb_tg_ok">Compris</string>
+    <string name="mb_tg_you">vous</string>
+    <string name="mb_tg_friend">ami</string>
+    <string name="mb_tg_pic_multi">Multijoueur</string>
+    <string name="mb_tg_pic_create">Créer</string>
+    <string name="mb_tg_pic_find">Trouver</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth par Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc par Wi-Fi</string>
+    <string name="mb_tg_same_file">Le même fichier de jeu sur les deux téléphones.</string>
+    <string name="mb_tg_here">En ligne · le même jeu</string>
+    <string name="mb_tg_appear">Ils apparaîtront ici tout seuls</string>
+    <string name="mb_tg_s2">L\'autre ouvre ce même jeu</string>
+    <string name="mb_tg_s2n">Il apparaîtra à gauche tout seul</string>
+    <string name="mb_tg_s2_done">%1$s est là</string>
+    <string name="mb_tg_s3">Dans le menu du jeu — multijoueur</string>
+    <string name="mb_tg_s3n_java">L\'un — «Créer», l\'autre — «Trouver»</string>
+</resources>

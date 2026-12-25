@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Valitse pelaajan peliohjain tai puhelin napauttamalla pelaajaa</string>
+    <string name="mb_pl2_pad_note">Bluetooth tai USB</string>
+    <string name="mb_pl2_qr_s1">Yhdistä toinen puhelin samaan Wi-Fi-verkkoon</string>
+    <string name="mb_pl2_qr_s1n">tai tämän puhelimen hotspotiin — internetiä ei tarvita</string>
+    <string name="mb_pl2_qr_s2">Skannaa QR-koodi sen kameralla</string>
+    <string name="mb_pl2_qr_s3">Pidä sitä vaakasuunnassa — siitä tulee seuraava pelaaja</string>
+    <string name="mb_pl2_qr_browser">tai avaa osoite selaimessa</string>
+    <string name="mb_pl2_room">Vapaita paikkoja: %1$d / %2$d · auki vielä %3$d min</string>
+    <string name="mb_pl2_wifi">Wi-Fi-asetukset</string>
+    <string name="mb_pl2_pin_for_other">PIN toiselle puhelimelle</string>
+    <string name="mb_pl2_h_other">Toisessa puhelimessa</string>
+    <string name="mb_pl2_net_o1">Avaa sama peli</string>
+    <string name="mb_pl2_net_o2">⋮ → Pelaajat → Verkkopeli → Liity</string>
+    <string name="mb_pl2_net_o3">Valitse tämä puhelin tai anna PIN</string>
+    <string name="mb_pl2_net_host_n">Olet pelaaja 1</string>
+    <string name="mb_pl2_net_join_n">Olet pelaaja 2</string>
+    <string name="mb_pl2_h_need">Mitä tarvitaan</string>
+    <string name="mb_pl2_need_wifi">Molemmat puhelimet samassa Wi-Fi-verkossa</string>
+    <string name="mb_pl2_need_wifi_n">tai toinen jakaa hotspotin</string>
+    <string name="mb_pl2_need_file">Sama pelitiedosto molemmissa puhelimissa</string>
+    <string name="mb_pl2_need_roles">Toinen luo pelin, toinen liittyy</string>
+    <string name="mb_pl2_need_roles_n">Peli alkaa alusta molemmissa puhelimissa</string>
+    <string name="mb_pl2_stream_o1">Avaa Emuvo → + → ”Liity peliin”</string>
+    <string name="mb_pl2_stream_o2">Valitse tämä peli ja anna PIN</string>
+    <string name="mb_pl2_pad_how">Näin yhdistät</string>
+    <string name="mb_pl2_pad_s1">Pidä pariliitospainiketta painettuna, kunnes merkkivalo vilkkuu</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — yläreunan painike · muut — katso ohjeet</string>
+    <string name="mb_pl2_pad_s2">Napauta sitä luettelossa</string>
+    <string name="mb_pl2_pad_s3">Valmis — peliohjaimesta tulee seuraava pelaaja</string>
+    <string name="mb_pl2_pad_usb">USB-peliohjain yhdistyy automaattisesti</string>
+</resources>

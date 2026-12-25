@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ko: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">이 게임의 플레이어 수: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s이(가) 자동으로 켜집니다</string>
+    <string name="mb_rp_tap_off">%1$s 필요 없음</string>
+    <string name="mb_rp_tap_two">2 × %1$s</string>
+    <string name="mb_rp_auto">자동, 게임 목록 기준</string>
+    <string name="mb_rp_phone_note">브라우저 페이지, QR 코드로</string>
+    <string name="mb_rp_stream_note">다른 휴대폰에 화면과 소리</string>
+    <string name="mb_rp_watching">관전: %1$d · 각자 자기 플레이어, 소리 포함</string>
+    <string name="mb_rp_stream_only">관전: %1$d · 화면과 소리만</string>
+    <string name="mb_rp_net_on">진행 중 · 휴대폰 %1$d대 · 직접</string>
+    <string name="mb_rp_net_off">최대 %1$d대 · 모두 하나의 PIN</string>
+    <string name="mb_rp_more">%1$s · 거기에 한 명 더</string>
+    <string name="mb_rp_link_gba">통신 케이블</string>
+    <string name="mb_rp_link_nds">DS 무선</string>
+    <string name="mb_rp_link_on">진행 중 · 기기 연결됨</string>
+    <string name="mb_rp_link_off">Wi-Fi 하나에 최대 %1$d대</string>
+    <string name="mb_rp_one_each">%1$s: 기기당 플레이어 1명</string>
+</resources>

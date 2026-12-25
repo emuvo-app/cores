@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Σφάλμα γραφικών</string>
+    <string name="mb_dolphin_gfx_text">Ο εξομοιωτής έχασε τον συγχρονισμό επεξεργαστή και γραφικών. Το παιχνίδι μπορεί να κολλήσει. Συνήθως βοηθά να απενεργοποιήσετε το «Dual Core» για αυτό το παιχνίδι — θα είναι λίγο πιο αργό, αλλά χωρίς αυτό το σφάλμα.</string>
+    <string name="mb_dolphin_gfx_again">Ο εξομοιωτής έχασε ξανά τον συγχρονισμό γραφικών, αν και το «Dual Core» είναι ήδη απενεργοποιημένο. Φαίνεται ότι αυτό το παιχνίδι δεν τρέχει ακόμα καλά στον εξομοιωτή. Ενημερώστε μας — θα το εξετάσουμε.</string>
+    <string name="mb_dolphin_gfx_continue">Συνέχεια έτσι</string>
+    <string name="mb_dolphin_gfx_fix">Απενεργοποίηση Dual Core και επανεκκίνηση</string>
+    <string name="mb_dolphin_gfx_off">Το «Dual Core» απενεργοποιήθηκε για αυτό το παιχνίδι</string>
+    <string name="mb_dolphin_gfx_off_note">Το παιχνίδι ξεκινά ξανά. Οι αποθηκεύσεις και οι θέσεις σας παραμένουν.</string>
+    <string name="mb_dolphin_gfx_done">Το «Dual Core» είναι ανενεργό για %1$s · ενεργοποίηση στις «Ρυθμίσεις παιχνιδιού»</string>
+</resources>

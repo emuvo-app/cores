@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack iw: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">סיבוב אוטומטי</string>
+    <string name="mb_orient_landscape">לרוחב</string>
+    <string name="mb_orient_portrait">לאורך</string>
+</resources>

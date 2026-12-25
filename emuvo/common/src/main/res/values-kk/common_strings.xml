@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-kk/strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="pref_orientation_land">Көлденең</string>
+    <string name="pref_orientation_port">Тік</string>
+    <string name="pref_orientation_auto">Автоматты</string>
+</resources>

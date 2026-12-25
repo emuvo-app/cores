@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">এই স্লটে কোনো সেভ নেই</string>
+    <string name="mb_dolphin_menu">মেনু</string>
+    <string name="mb_dolphin_game_missing">গেম ফাইল পাওয়া যায়নি</string>
+    <string name="mb_dolphin_alert_title">গেম চালু করা যাচ্ছে না</string>
+    <string name="mb_dolphin_bad_disc">এই ফাইলটি GameCube বা Wii ডিস্ক নয়, অথবা ক্ষতিগ্রস্ত। আপনার নিজের ডিস্ক থেকে গেমটি আবার কপি করুন।</string>
+    <string name="mb_dolphin_stereo_vulkan">এই ফোনের গ্রাফিক্স চিপে OpenGL-এর সাথে স্টেরিওস্কোপি কাজ নাও করতে পারে। Vulkan ব্যবহারের পরামর্শ দেওয়া হচ্ছে (ভিডিও ব্যাকএন্ড)।</string>
+</resources>

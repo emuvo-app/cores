@@ -1,0 +1,8 @@
+component: mupen64plus_next_gles3
+kind: lock
+upstream: https://github.com/libretro/mupen64plus-libretro-nx.git
+commit: 15bada85906593376e8fd697f1b0b3af3a20f512
+cores.lock: 15bada85906593376e8fd697f1b0b3af3a20f512  GPL-2.0 (GLideN64: GPL-2.0 only) (build 6: GLideN64 only; no ParaLLEl-RDP, no xBRZ, no ParaLLEl-RSP/Lightning, no Angrylion; tools/cores/mupen64/mb)
+licences (archive): GPL-2.0
+note: N64; GLideN64 is GPL-2.0-only; Emuvo replaces TextureFilters_xbrz.h and inserts into Android.mk; frontend libmbn64.so (tools/ps2front, MIT)
+upstream tree: MISSING (not in this repository; not downloaded)

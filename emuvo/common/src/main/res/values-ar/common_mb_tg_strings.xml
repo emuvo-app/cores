@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">اختيار Wi-Fi</string>
+    <string name="mb_tg_hotspot">نقطة اتصال</string>
+    <string name="mb_tg_hotspot_hint">شغّل نقطة الاتصال واضغط «رجوع» — ستعود إلى اللعبة</string>
+    <string name="mb_tg_help_title">كيف تلعبان معًا</string>
+    <string name="mb_tg_h1">1. شبكة Wi-Fi واحدة للاثنين</string>
+    <string name="mb_tg_h1n">عادةً Wi-Fi المنزل: الاثنان متصلان بها. لا توجد Wi-Fi — أحدهما يضغط «نقطة اتصال» والآخر يختارها في «اختيار Wi-Fi».</string>
+    <string name="mb_tg_h2">2. كلاهما يفتح اللعبة</string>
+    <string name="mb_tg_h2n">اللعبة نفسها. في قائمتها — اللعب الجماعي (قد يكون «Bluetooth» أو «Ad Hoc» أو «Wireless»).</string>
+    <string name="mb_tg_h3">3. أحدهما «إنشاء» والآخر «بحث»</string>
+    <string name="mb_tg_h3n">في قائمة اللعبة نفسها (قد يكون «خادم» / «عميل» أو «Host» / «Join»). سيظهر صديقك يسارًا في «اللاعبون».</string>
+    <string name="mb_tg_ok">فهمت</string>
+    <string name="mb_tg_you">أنت</string>
+    <string name="mb_tg_friend">صديق</string>
+    <string name="mb_tg_pic_multi">لعب جماعي</string>
+    <string name="mb_tg_pic_create">إنشاء</string>
+    <string name="mb_tg_pic_find">بحث</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth عبر Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc عبر Wi-Fi</string>
+    <string name="mb_tg_same_file">ملف اللعبة نفسه على الهاتفين.</string>
+    <string name="mb_tg_here">على الشبكة · اللعبة نفسها</string>
+    <string name="mb_tg_appear">سيظهرون هنا تلقائيًا</string>
+    <string name="mb_tg_s2">الآخر يفتح اللعبة نفسها</string>
+    <string name="mb_tg_s2n">سيظهر يسارًا تلقائيًا</string>
+    <string name="mb_tg_s2_done">%1$s هنا</string>
+    <string name="mb_tg_s3">في قائمة اللعبة — اللعب الجماعي</string>
+    <string name="mb_tg_s3n_java">أحدهما «إنشاء» والآخر «بحث»</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Вібрація</string>
+    <string name="mb_hap_master">Вібрація</string>
+    <string name="mb_hap_master_note">Вимкнено: ніщо не вібрує — кнопки, ігри, геймпади</string>
+    <string name="mb_hap_buttons">Кнопки на екрані</string>
+    <string name="mb_hap_button_strength">Сила вібрації кнопок</string>
+    <string name="mb_hap_light">Слабка</string>
+    <string name="mb_hap_medium">Середня</string>
+    <string name="mb_hap_strong">Сильна</string>
+    <string name="mb_hap_no_strength">Цей телефон не може змінювати силу</string>
+    <string name="mb_hap_rumble">Сила вібрації в іграх</string>
+    <string name="mb_hap_rumble_note">Мотори телефона й геймпада, для кожної консолі з вібрацією</string>
+    <string name="mb_hap_rumble_note_pad">Мотори геймпада; мотор цього телефона має одну силу</string>
+</resources>

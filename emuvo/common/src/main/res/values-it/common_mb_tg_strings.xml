@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Scegli Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Attiva l\'hotspot e premi «Indietro»: tornerai al gioco</string>
+    <string name="mb_tg_help_title">Come giocare in due</string>
+    <string name="mb_tg_h1">1. Una sola Wi-Fi per entrambi</string>
+    <string name="mb_tg_h1n">Di solito la Wi-Fi di casa: entrambi connessi. Niente Wi-Fi — uno tocca «Hotspot», l\'altro lo sceglie in «Scegli Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Entrambi aprono il gioco</string>
+    <string name="mb_tg_h2n">Lo stesso gioco. Nel suo menu — multigiocatore (può chiamarsi «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Uno — «Crea», l\'altro — «Trova»</string>
+    <string name="mb_tg_h3n">Nel menu del gioco stesso (può essere «Server» / «Client», «Host» / «Join»). L\'amico apparirà a sinistra in «Giocatori».</string>
+    <string name="mb_tg_ok">Capito</string>
+    <string name="mb_tg_you">tu</string>
+    <string name="mb_tg_friend">amico</string>
+    <string name="mb_tg_pic_multi">Multigiocatore</string>
+    <string name="mb_tg_pic_create">Crea</string>
+    <string name="mb_tg_pic_find">Trova</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth via Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc via Wi-Fi</string>
+    <string name="mb_tg_same_file">Lo stesso file del gioco su entrambi i telefoni.</string>
+    <string name="mb_tg_here">In rete · lo stesso gioco</string>
+    <string name="mb_tg_appear">Appariranno qui da soli</string>
+    <string name="mb_tg_s2">L\'altro apre questo stesso gioco</string>
+    <string name="mb_tg_s2n">Apparirà a sinistra da solo</string>
+    <string name="mb_tg_s2_done">%1$s è qui</string>
+    <string name="mb_tg_s3">Nel menu del gioco — multigiocatore</string>
+    <string name="mb_tg_s3n_java">Uno — «Crea», l\'altro — «Trova»</string>
+</resources>

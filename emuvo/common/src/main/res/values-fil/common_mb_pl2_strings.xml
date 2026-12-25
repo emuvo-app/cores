@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">I-tap ang player para piliin ang gamepad o telepono niya</string>
+    <string name="mb_pl2_pad_note">Bluetooth o USB</string>
+    <string name="mb_pl2_qr_s1">Ikonekta ang pangalawang telepono sa parehong Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">o sa hotspot ng teleponong ito — hindi kailangan ng internet</string>
+    <string name="mb_pl2_qr_s2">I-scan ang QR code gamit ang camera nito</string>
+    <string name="mb_pl2_qr_s3">Hawakan nang pahiga — ito ang susunod na player</string>
+    <string name="mb_pl2_qr_browser">o buksan ang address sa browser</string>
+    <string name="mb_pl2_room">Bakanteng puwesto: %1$d sa %2$d · bukas pa nang %3$d min</string>
+    <string name="mb_pl2_wifi">Mga setting ng Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">PIN para sa pangalawang telepono</string>
+    <string name="mb_pl2_h_other">Sa kabilang telepono</string>
+    <string name="mb_pl2_net_o1">Buksan ang parehong laro</string>
+    <string name="mb_pl2_net_o2">⋮ → Mga Player → Laro sa network → Sumali</string>
+    <string name="mb_pl2_net_o3">Piliin ang teleponong ito o ilagay ang PIN</string>
+    <string name="mb_pl2_net_host_n">Ikaw ang player 1</string>
+    <string name="mb_pl2_net_join_n">Ikaw ang player 2</string>
+    <string name="mb_pl2_h_need">Ang kailangan</string>
+    <string name="mb_pl2_need_wifi">Parehong telepono sa iisang Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">o nagbabahagi ng hotspot ang isa</string>
+    <string name="mb_pl2_need_file">Parehong file ng laro sa dalawang phone</string>
+    <string name="mb_pl2_need_roles">Gumagawa ng laro ang isa, sumasali ang isa</string>
+    <string name="mb_pl2_need_roles_n">Magsisimula ulit ang laro sa dalawang telepono</string>
+    <string name="mb_pl2_stream_o1">Buksan ang Emuvo → + → «Sumali sa laro»</string>
+    <string name="mb_pl2_stream_o2">Piliin ang larong ito at ilagay ang PIN</string>
+    <string name="mb_pl2_pad_how">Paano ikonekta</string>
+    <string name="mb_pl2_pad_s1">Pindutin nang matagal ang pairing button hanggang kumislap ang ilaw</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — ang button sa itaas na gilid · iba pa — tingnan ang manwal</string>
+    <string name="mb_pl2_pad_s2">I-tap ito sa listahan</string>
+    <string name="mb_pl2_pad_s3">Tapos — ang gamepad ang susunod na player</string>
+    <string name="mb_pl2_pad_usb">Kusang kumokonekta ang USB gamepad</string>
+</resources>

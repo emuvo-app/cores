@@ -1,0 +1,8 @@
+component: melondsds
+kind: lock
+upstream: https://github.com/JesseTG/melonds-ds.git
+commit: f394adbacb5722ee97c1b37c8064da9a25818310
+cores.lock: https://github.com/JesseTG/melonds-ds.git              f394adbacb5722ee97c1b37c8064da9a25818310  GPL-3.0 [API 24: Android 7+, the app says so on Android 6]
+licences (archive): GPL-3.0
+note: NDS; no Emuvo patch; CMake fetches further dependencies at configure time (see MISSING)
+upstream tree: MISSING (not in this repository; not downloaded)

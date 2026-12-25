@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Вибрација</string>
+    <string name="mb_hap_master">Вибрација</string>
+    <string name="mb_hap_master_note">Искључено: ништа не вибрира — дугмад, игре, контролери</string>
+    <string name="mb_hap_buttons">Дугмад на екрану</string>
+    <string name="mb_hap_button_strength">Јачина вибрације дугмади</string>
+    <string name="mb_hap_light">Слаба</string>
+    <string name="mb_hap_medium">Средња</string>
+    <string name="mb_hap_strong">Јака</string>
+    <string name="mb_hap_no_strength">Овај телефон не може да мења јачину</string>
+    <string name="mb_hap_rumble">Јачина вибрације у играма</string>
+    <string name="mb_hap_rumble_note">Мотори телефона и контролера, за сваку конзолу са вибрацијом</string>
+    <string name="mb_hap_rumble_note_pad">Мотори контролера; мотор овог телефона има једну јачину</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">کھلاڑی پر تھپتھپائیں تاکہ اس کا گیم پیڈ یا فون منتخب کریں</string>
+    <string name="mb_pl2_pad_note">Bluetooth یا USB</string>
+    <string name="mb_pl2_qr_s1">دوسرا فون اسی Wi-Fi سے جوڑیں</string>
+    <string name="mb_pl2_qr_s1n">یا اس فون کے ہاٹ اسپاٹ سے — انٹرنیٹ ضروری نہیں</string>
+    <string name="mb_pl2_qr_s2">اس کے کیمرے سے QR کوڈ اسکین کریں</string>
+    <string name="mb_pl2_qr_s3">اسے افقی پکڑیں — وہ اگلا کھلاڑی بن جائے گا</string>
+    <string name="mb_pl2_qr_browser">یا پتہ براؤزر میں کھولیں</string>
+    <string name="mb_pl2_room">خالی جگہیں: %2$d میں سے %1$d · مزید %3$d منٹ کھلا</string>
+    <string name="mb_pl2_wifi">Wi-Fi ترتیبات</string>
+    <string name="mb_pl2_pin_for_other">دوسرے فون کے لیے PIN</string>
+    <string name="mb_pl2_h_other">دوسرے فون پر</string>
+    <string name="mb_pl2_net_o1">یہی گیم کھولیں</string>
+    <string name="mb_pl2_net_o2">⋮ ← کھلاڑی ← نیٹ ورک گیم ← شامل ہوں</string>
+    <string name="mb_pl2_net_o3">یہ فون منتخب کریں یا PIN درج کریں</string>
+    <string name="mb_pl2_net_host_n">آپ کھلاڑی 1 ہیں</string>
+    <string name="mb_pl2_net_join_n">آپ کھلاڑی 2 ہیں</string>
+    <string name="mb_pl2_h_need">کیا ضروری ہے</string>
+    <string name="mb_pl2_need_wifi">دونوں فون ایک ہی Wi-Fi پر</string>
+    <string name="mb_pl2_need_wifi_n">یا ایک ہاٹ اسپاٹ شیئر کرے</string>
+    <string name="mb_pl2_need_file">دونوں فونز پر ایک ہی گیم فائل</string>
+    <string name="mb_pl2_need_roles">ایک گیم بناتا ہے، دوسرا شامل ہوتا ہے</string>
+    <string name="mb_pl2_need_roles_n">گیم دونوں فونز پر دوبارہ شروع ہوگا</string>
+    <string name="mb_pl2_stream_o1">Emuvo ← + ← «گیم میں شامل ہوں» کھولیں</string>
+    <string name="mb_pl2_stream_o2">یہ گیم منتخب کریں اور PIN درج کریں</string>
+    <string name="mb_pl2_pad_how">کیسے جوڑیں</string>
+    <string name="mb_pl2_pad_s1">روشنی ٹمٹمانے تک پیئرنگ بٹن دبائے رکھیں</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — اوپری کنارے والا بٹن · دیگر — ہدایت نامہ دیکھیں</string>
+    <string name="mb_pl2_pad_s2">فہرست میں اس پر تھپتھپائیں</string>
+    <string name="mb_pl2_pad_s3">ہو گیا — گیم پیڈ اگلا کھلاڑی بن جائے گا</string>
+    <string name="mb_pl2_pad_usb">USB گیم پیڈ خود بخود جڑ جاتا ہے</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">要做什么</string>
+    <string name="mb_pw_net_how">怎么运作</string>
+    <string name="mb_pw_net_create_note">你是玩家 1，对方加入</string>
+    <string name="mb_pw_net_join_note">加入创建游戏的手机</string>
+    <string name="mb_pw_net_s1">连接到同一个 Wi-Fi 网络</string>
+    <string name="mb_pw_net_s1n">两部手机在同一网络或热点</string>
+    <string name="mb_pw_net_s2">两部手机上是同一个游戏文件</string>
+    <string name="mb_pw_net_s2n">否则无法连接</string>
+    <string name="mb_pw_net_s3">一部创建，另一部加入</string>
+    <string name="mb_pw_net_s3n_restart">两部手机上游戏都从头开始</string>
+    <string name="mb_pw_net_s3n">各自在自己的屏幕上玩</string>
+    <string name="mb_pw_net_foot">创建游戏的是玩家 1。各自在自己的屏幕上玩。</string>
+    <string name="mb_pw_net_now">进行中</string>
+    <string name="mb_pw_near">可用的手柄</string>
+    <string name="mb_pw_bt">蓝牙</string>
+    <string name="mb_pw_bt_on">已开启</string>
+    <string name="mb_pw_bt_off">已关闭</string>
+    <string name="mb_pw_appears_left">会自动出现在左侧</string>
+    <string name="mb_pw_none_yet">还没有设备</string>
+    <string name="mb_pw_tap_to_connect">点按即可连接</string>
+    <string name="mb_pw_qr">二维码</string>
+    <string name="mb_pw_connected_n">已连接 · %1$d</string>
+    <string name="mb_pad_pair_failed_short">连接失败。请让手柄进入配对模式后重试。</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Joueurs dans ce jeu : %1$d</string>
+    <string name="mb_rp_tap_on">%1$s s’active tout seul</string>
+    <string name="mb_rp_tap_off">%1$s inutile</string>
+    <string name="mb_rp_tap_two">deux × %1$s</string>
+    <string name="mb_rp_auto">Automatique, selon la liste des jeux</string>
+    <string name="mb_rp_phone_note">Une page dans le navigateur, par code QR</string>
+    <string name="mb_rp_stream_note">Image et son sur d’autres téléphones</string>
+    <string name="mb_rp_watching">Spectateurs : %1$d · chacun son joueur, avec le son</string>
+    <string name="mb_rp_stream_only">Spectateurs : %1$d · image et son seulement</string>
+    <string name="mb_rp_net_on">En cours · %1$d téléphones · en direct</string>
+    <string name="mb_rp_net_off">Jusqu’à %1$d téléphones · un PIN pour tous</string>
+    <string name="mb_rp_more">%1$s · un autre joueur là-bas</string>
+    <string name="mb_rp_link_gba">Câble Link</string>
+    <string name="mb_rp_link_nds">Sans fil DS</string>
+    <string name="mb_rp_link_on">En cours · consoles reliées</string>
+    <string name="mb_rp_link_off">Jusqu’à %1$d téléphones sur un Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s : un joueur par console</string>
+</resources>

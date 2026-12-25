@@ -1,0 +1,8 @@
+component: armsx2
+kind: lock
+upstream: https://github.com/ARMSX2/ARMSX2.git
+commit: 378e6bce00345886eb3f42851f8d8c8e7c29a99f
+cores.lock: https://github.com/ARMSX2/ARMSX2.git                   378e6bce00345886eb3f42851f8d8c8e7c29a99f  GPL-3.0-or-later (libretro core, Vulkan, patch tools/cores/armsx2/armsx2-libretro-mb.patch, PGO, build 9: presents to the window itself, no canvas resize then; mb_armsx2_set_speed)
+licences (archive): GPL-3.0 LGPL-2.1
+note: PS2 libretro core + PGO profile from upstream; frontend libmbps2.so (MIT) with SoundTouch (LGPL-2.1, vendored in tools/ps2front/soundtouch); dependencies built by upstream's build-dependencies.sh (downloads)
+upstream tree: MISSING (not in this repository; not downloaded)

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-bn/strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="pref_orientation_land">অনুভূমিক</string>
+    <string name="pref_orientation_port">উলম্ব</string>
+    <string name="pref_orientation_auto">স্বয়ংক্রিয়</string>
+</resources>

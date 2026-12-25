@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_psp_no_state">Encara no hi ha cap desada ràpida</string>
+    <string name="mb_psp_state_loaded">Carregat</string>
+    <string name="mb_psp_state_save_failed">No s\'ha pogut desar</string>
+    <string name="mb_psp_game_missing">No s\'ha trobat el fitxer del joc</string>
+</resources>

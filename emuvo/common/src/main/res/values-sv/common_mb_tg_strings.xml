@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Välj wifi</string>
+    <string name="mb_tg_hotspot">Surfzon</string>
+    <string name="mb_tg_hotspot_hint">Slå på surfzonen och tryck «Tillbaka» — så är du tillbaka i spelet</string>
+    <string name="mb_tg_help_title">Så spelar ni två</string>
+    <string name="mb_tg_h1">1. Samma wifi för båda</string>
+    <string name="mb_tg_h1n">Oftast wifi hemma: båda är anslutna till det. Inget wifi — den ena trycker «Surfzon», den andra väljer den i «Välj wifi».</string>
+    <string name="mb_tg_h2">2. Båda öppnar spelet</string>
+    <string name="mb_tg_h2n">Samma spel. I dess meny — flerspelare (kan heta «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Den ena — «Skapa», den andra — «Sök»</string>
+    <string name="mb_tg_h3n">I spelets egen meny (kan heta «Server» / «Klient», «Host» / «Join»). Kompisen dyker upp till vänster i «Spelare».</string>
+    <string name="mb_tg_ok">Uppfattat</string>
+    <string name="mb_tg_you">du</string>
+    <string name="mb_tg_friend">kompis</string>
+    <string name="mb_tg_pic_multi">Flerspelare</string>
+    <string name="mb_tg_pic_create">Skapa</string>
+    <string name="mb_tg_pic_find">Sök</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth via wifi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc via wifi</string>
+    <string name="mb_tg_same_file">Samma spelfil på båda telefonerna.</string>
+    <string name="mb_tg_here">I nätverket · samma spel</string>
+    <string name="mb_tg_appear">Dyker upp här av sig själva</string>
+    <string name="mb_tg_s2">Den andra öppnar samma spel</string>
+    <string name="mb_tg_s2n">Han dyker upp till vänster av sig själv</string>
+    <string name="mb_tg_s2_done">%1$s är här</string>
+    <string name="mb_tg_s3">I spelets egen meny — flerspelare</string>
+    <string name="mb_tg_s3n_java">Den ena — «Skapa», den andra — «Sök»</string>
+</resources>

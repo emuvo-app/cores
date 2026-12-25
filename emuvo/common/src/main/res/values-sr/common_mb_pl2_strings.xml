@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Додирните играча да изаберете његов контролер или телефон</string>
+    <string name="mb_pl2_pad_note">Bluetooth или USB</string>
+    <string name="mb_pl2_qr_s1">Повежите други телефон на исти Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">или на хотспот овог телефона — интернет није потребан</string>
+    <string name="mb_pl2_qr_s2">Скенирајте QR код његовом камером</string>
+    <string name="mb_pl2_qr_s3">Држите га водоравно — постаје следећи играч</string>
+    <string name="mb_pl2_qr_browser">или отворите адресу у прегледачу</string>
+    <string name="mb_pl2_room">Слободних места: %1$d од %2$d · отворено још %3$d мин</string>
+    <string name="mb_pl2_wifi">Wi-Fi подешавања</string>
+    <string name="mb_pl2_pin_for_other">PIN за други телефон</string>
+    <string name="mb_pl2_h_other">На другом телефону</string>
+    <string name="mb_pl2_net_o1">Отворите исту игру</string>
+    <string name="mb_pl2_net_o2">⋮ → Играчи → Мрежна игра → Придружи се</string>
+    <string name="mb_pl2_net_o3">Изаберите овај телефон или унесите PIN</string>
+    <string name="mb_pl2_net_host_n">Ви сте играч 1</string>
+    <string name="mb_pl2_net_join_n">Ви сте играч 2</string>
+    <string name="mb_pl2_h_need">Шта је потребно</string>
+    <string name="mb_pl2_need_wifi">Оба телефона на истој Wi-Fi мрежи</string>
+    <string name="mb_pl2_need_wifi_n">или један дели хотспот</string>
+    <string name="mb_pl2_need_file">Иста датотека игре на оба телефона</string>
+    <string name="mb_pl2_need_roles">Један прави игру, други се придружује</string>
+    <string name="mb_pl2_need_roles_n">Игра почиње изнова на оба телефона</string>
+    <string name="mb_pl2_stream_o1">Отворите Emuvo → + → „Придружи се игри“</string>
+    <string name="mb_pl2_stream_o2">Изаберите ову игру и унесите PIN</string>
+    <string name="mb_pl2_pad_how">Како повезати</string>
+    <string name="mb_pl2_pad_s1">Држите дугме за упаривање док лампица не почне да трепери</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — дугме на горњој ивици · остали — према упутству</string>
+    <string name="mb_pl2_pad_s2">Додирните га на листи</string>
+    <string name="mb_pl2_pad_s3">Готово — контролер постаје следећи играч</string>
+    <string name="mb_pl2_pad_usb">USB контролер се повезује аутоматски</string>
+</resources>

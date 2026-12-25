@@ -1,0 +1,11 @@
+ID=bsnes
+KIND=lock
+NAME=bsnes
+REPO=https://github.com/libretro/bsnes.git
+COMMIT=63ee22f7af8f5d1ada295c2c98fd7bf261fa62a7
+TAG=
+ARTIFACT=
+LICENCES=GPL-3.0
+SKIP_SUBMODULES=
+NOTE=SNES; Emuvo patch inline in build-cores.sh (Python: RGB565, frameskip, SuperFX option)
+MIRROR_ARCHIVE=

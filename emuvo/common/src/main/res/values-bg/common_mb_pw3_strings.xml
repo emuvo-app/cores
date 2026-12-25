@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Свободно · докоснете</string>
+    <string name="mb_pw_pick_hint">Докоснете място вляво, за да изберете кой го играе</string>
+    <string name="mb_pw_slot_how">Играч %1$d · как да се свърже</string>
+    <string name="mb_pw_slot_one">Играч 1 · с какво да играе</string>
+    <string name="mb_pw_touch_way">Бутони на екрана</string>
+    <string name="mb_pw_touch_note">Игра на екрана на този телефон</string>
+    <string name="mb_pw_pad_way">Геймпад</string>
+    <string name="mb_pw_pad_note">Натиснете бутон на желания геймпад</string>
+    <string name="mb_pw_phone_note">QR код за това място</string>
+    <string name="mb_pw_net_note">Друг телефон с тази игра</string>
+    <string name="mb_pw_press_any">Натиснете който и да е бутон на геймпада</string>
+    <string name="mb_pw_will_be">Ще стане играч %1$d</string>
+    <string name="mb_pw_new_pad">Нов Bluetooth геймпад</string>
+    <string name="mb_pw_new_pad_note">Ако още не е свързан с телефона</string>
+    <string name="mb_pw_give_head">Отстъпи мястото</string>
+    <string name="mb_pw_give_row">Става играч %1$d, %2$s ще чака</string>
+    <string name="mb_pw_free_place">Освободи мястото</string>
+    <string name="mb_pw_free_note">Който го играе, ще чака</string>
+    <string name="mb_pw_src_chosen">Избрани места: %1$d · Авто — %2$d</string>
+    <string name="mb_pw_auto">Авто</string>
+    <string name="mb_pw_cancel">Отказ</string>
+</resources>

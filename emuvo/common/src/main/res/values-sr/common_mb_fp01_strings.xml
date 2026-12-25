@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Слот %1$d је закључан</string>
+    <string name="mb_fp_locked_note">Ово чување је заштићено од преписивања. Изаберите други слот или га откључајте ако заиста желите да га замените.</string>
+    <string name="mb_fp_unlock_save">Откључај и сачувај</string>
+    <string name="mb_fp_other_slot">Други слот</string>
+    <string name="mb_fp_locked_short">Слот је закључан</string>
+    <string name="mb_fp_no_copy_title">Нема копије слота</string>
+    <string name="mb_fp_no_copy_space">Нема довољно слободног простора да се задржи тренутно чување за опозив. Ипак сачувати? Тренутно чување биће трајно замењено.</string>
+    <string name="mb_fp_no_copy_error">Тренутно чување није могло да се копира за опозив. Ипак сачувати? Тренутно чување биће трајно замењено.</string>
+    <string name="mb_fp_save_anyway">Ипак сачувај</string>
+    <string name="mb_fp_undo_save">Опозови чување (слот %1$d)</string>
+    <string name="mb_fp_undo_save_done">Слот %1$d: претходно чување је враћено</string>
+    <string name="mb_fp_undo_load">Опозови учитавање (назад где сте били)</string>
+    <string name="mb_fp_undo_load_done">Игра је враћена на тренутак пре учитавања</string>
+    <string name="mb_fp_undo_failed">Опозив није успео</string>
+    <string name="mb_fp_other_engine">Овај слот је сачувао други емулатор (%1$s): овде не може да се учита</string>
+    <string name="mb_fp_loaded_no_undo">Учитано (без повратка: тачка враћања није могла да се сачува)</string>
+    <string name="mb_fp_no_restore_point">Опозив учитавања неће бити могућ: тачка враћања није могла да се сачува</string>
+    <string name="mb_fp_safe_on">Безбедни режим: подешавања ове игре овај пут се не користе</string>
+    <string name="mb_fp_slots_title">Чувања у слотовима</string>
+    <string name="mb_fp_slot_resume">Тачка наставка</string>
+    <string name="mb_fp_slots_none">Још нема чувања у слотовима</string>
+    <string name="mb_fp_slots_java">Java игре саме чувају своје податке (без слотова)</string>
+    <string name="mb_fp_act_rename">Преименуј</string>
+    <string name="mb_fp_act_lock">Закључај</string>
+    <string name="mb_fp_act_unlock">Откључај</string>
+    <string name="mb_fp_act_previous">Врати претходну верзију</string>
+    <string name="mb_fp_act_delete">Избриши (може се вратити)</string>
+    <string name="mb_fp_trash_title">Избрисана чувања</string>
+    <string name="mb_fp_trash_restore">Врати</string>
+    <string name="mb_fp_done">Готово</string>
+    <string name="mb_fp_locked_cannot_delete">Слот је закључан: прво га откључајте</string>
+    <string name="mb_fp_restore_occupied">Слот је поново заузет: прво избришите то чување</string>
+    <string name="mb_fp_no_space">Нема довољно слободног простора: ништа није промењено</string>
+    <string name="mb_fp_failed">Није успело: ништа није промењено</string>
+    <string name="mb_fp_label_hint">Назив чувања</string>
+    <string name="mb_fp_slot_locked_note">Закључано: може се учитати и извести, не и преписати или избрисати</string>
+    <string name="mb_fp_import_locked">Закључана чувања нису замењена: %1$d</string>
+    <string name="mb_fp_delete_locked">Ова игра има закључана чувања: задржана су. Откључајте их у „Чувањима“ да бисте их избрисали.</string>
+    <string name="mb_fp_safe_failed_title">Игра се прошли пут није покренула</string>
+    <string name="mb_fp_safe_failed_note">Затворила се при покретању. Можете је једном покренути са безбедним подешавањима: ваша подешавања, чувања, BIOS и игра се не мењају.</string>
+    <string name="mb_fp_safe_failed_again">Ни безбедно покретање није успело: узрок вероватно није у подешавањима. Пријавите проблем да се провери.</string>
+    <string name="mb_fp_safe_start">Безбедно покретање</string>
+    <string name="mb_fp_normal_start">Уобичајено покретање</string>
+    <string name="mb_fp_safe_row_note">Једном, са безбедним подешавањима: ваша подешавања и чувања остају каква јесу</string>
+    <string name="mb_fp_safe_keep">Задржи безбедна подешавања за ову игру</string>
+    <string name="mb_fp_safe_keep_note">Сопствена подешавања слике и емулатора ове игре враћају се на подразумевано (копија се чува)</string>
+    <string name="mb_fp_safe_keep_confirm">Вратити сопствена подешавања слике и емулатора ове игре на подразумевано?</string>
+    <string name="mb_fp_safe_keep_done">Безбедна подешавања су сада подешавања ове игре</string>
+    <string name="mb_fp_reset">Врати на подразумевано</string>
+    <string name="mb_fp_import_slots_full">Сва три слота су заузета: прво избришите једно у „Чувањима“ (ништа није замењено)</string>
+</resources>

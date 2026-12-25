@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Pag-vibrate</string>
+    <string name="mb_hap_master">Pag-vibrate</string>
+    <string name="mb_hap_master_note">Naka-off: walang magba-vibrate — mga button, laro, gamepad</string>
+    <string name="mb_hap_buttons">Mga button sa screen</string>
+    <string name="mb_hap_button_strength">Lakas ng vibration ng mga button</string>
+    <string name="mb_hap_light">Mahina</string>
+    <string name="mb_hap_medium">Katamtaman</string>
+    <string name="mb_hap_strong">Malakas</string>
+    <string name="mb_hap_no_strength">Hindi mababago ng teleponong ito ang lakas</string>
+    <string name="mb_hap_rumble">Lakas ng vibration sa mga laro</string>
+    <string name="mb_hap_rumble_note">Mga motor ng telepono at gamepad, para sa bawat console na may vibration</string>
+    <string name="mb_hap_rumble_note_pad">Mga motor ng gamepad; iisa ang lakas ng motor ng teleponong ito</string>
+</resources>

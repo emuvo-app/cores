@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">ଥିମ୍</string>
+    <string name="mb_skin_title">କଣ୍ଟ୍ରୋଲର ଥିମ୍ · %1$s</string>
+    <string name="mb_skin_default">ଡିଫଲ୍ଟ (Emuvo)</string>
+    <string name="mb_skin_classic">କ୍ଲାସିକ୍</string>
+    <string name="mb_skin_retro">ରେଟ୍ରୋ</string>
+    <string name="mb_skin_modern">ଆଧୁନିକ</string>
+    <string name="mb_skin_transparent">ସ୍ୱଚ୍ଛ</string>
+    <string name="mb_skin_for_portrait">ପୋର୍ଟ୍ରେଟ୍ ସ୍କ୍ରିନ୍ ପାଇଁ</string>
+    <string name="mb_skin_for_landscape">ଲ୍ୟାଣ୍ଡସ୍କେପ୍ ସ୍କ୍ରିନ୍ ପାଇଁ</string>
+    <string name="mb_skin_this_game">କେବଳ ଏହି ଗେମ୍ ପାଇଁ</string>
+    <string name="mb_skin_both">ଦୁଇ ଦିଗ</string>
+    <string name="mb_skin_hide_pad">ଗେମପ୍ୟାଡ ସଂଯୁକ୍ତ ଥିଲେ ସ୍କ୍ରିନ୍ କଣ୍ଟ୍ରୋଲର ଲୁଚାନ୍ତୁ</string>
+    <string name="mb_skin_apply">ପ୍ରୟୋଗ କରନ୍ତୁ</string>
+    <string name="mb_skin_reset">ମାନକ</string>
+    <string name="mb_skin_applied">ଥିମ୍: %1$s</string>
+</resources>

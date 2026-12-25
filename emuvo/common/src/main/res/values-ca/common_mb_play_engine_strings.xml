@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_playeng_load_failed">No s\'ha pogut carregar: encara no hi ha desada ràpida, o és d\'un altre joc</string>
+    <string name="mb_playeng_loaded">Carregat</string>
+    <string name="mb_playeng_not_started">El joc encara s\'està iniciant</string>
+    <string name="mb_playeng_boot_failed">L\'emulador de PS2 no ha pogut iniciar aquest joc: %1$s</string>
+    <string name="mb_playeng_save_failed">No s\'ha pogut desar. Comprova l\'espai lliure i torna-ho a provar.</string>
+    <string name="mb_playeng_game_missing">No es pot obrir el fitxer del joc.</string>
+</resources>

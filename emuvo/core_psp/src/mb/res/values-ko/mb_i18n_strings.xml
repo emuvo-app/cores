@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_psp_no_state">아직 빠른 저장이 없습니다</string>
+    <string name="mb_psp_state_loaded">불러옴</string>
+    <string name="mb_psp_state_save_failed">저장할 수 없습니다</string>
+    <string name="mb_psp_game_missing">게임 파일을 찾을 수 없습니다</string>
+</resources>

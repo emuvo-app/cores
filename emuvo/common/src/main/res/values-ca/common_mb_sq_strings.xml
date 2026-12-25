@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_title">Pantalla</string>
+    <string name="mb_sq_close">Tanca</string>
+    <string name="mb_sq_restart">S\'aplica després de reiniciar el joc</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">Gira la imatge</string>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi seç</string>
+    <string name="mb_tg_hotspot">Mobil erişim noktası</string>
+    <string name="mb_tg_hotspot_hint">Erişim noktasını açın ve «Geri»ye basın — oyuna dönersiniz</string>
+    <string name="mb_tg_help_title">İki kişi nasıl oynanır</string>
+    <string name="mb_tg_h1">1. İkisi için bir Wi-Fi</string>
+    <string name="mb_tg_h1n">Genelde evdeki Wi-Fi: ikisi de ona bağlı. Wi-Fi yoksa — biri «Mobil erişim noktası»na dokunur, diğeri onu «Wi-Fi seç»ten seçer.</string>
+    <string name="mb_tg_h2">2. İkisi de oyunu açar</string>
+    <string name="mb_tg_h2n">Aynı oyunu. Menüsünde — çok oyunculu («Bluetooth», «Ad Hoc», «Wireless» olabilir).</string>
+    <string name="mb_tg_h3">3. Biri — «Oluştur», diğeri — «Bul»</string>
+    <string name="mb_tg_h3n">Oyunun kendi menüsünde («Sunucu» / «İstemci», «Host» / «Join» olabilir). Arkadaşınız «Oyuncular»da solda görünür.</string>
+    <string name="mb_tg_ok">Anladım</string>
+    <string name="mb_tg_you">siz</string>
+    <string name="mb_tg_friend">arkadaş</string>
+    <string name="mb_tg_pic_multi">Çok oyunculu</string>
+    <string name="mb_tg_pic_create">Oluştur</string>
+    <string name="mb_tg_pic_find">Bul</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi üzerinden Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi üzerinden Ad Hoc</string>
+    <string name="mb_tg_same_file">İki telefonda da aynı oyun dosyası.</string>
+    <string name="mb_tg_here">Ağda · aynı oyun</string>
+    <string name="mb_tg_appear">Burada kendiliğinden görünürler</string>
+    <string name="mb_tg_s2">Diğeri aynı oyunu açar</string>
+    <string name="mb_tg_s2n">Solda kendiliğinden görünür</string>
+    <string name="mb_tg_s2_done">%1$s burada</string>
+    <string name="mb_tg_s3">Oyunun kendi menüsünde — çok oyunculu</string>
+    <string name="mb_tg_s3n_java">Biri — «Oluştur», diğeri — «Bul»</string>
+</resources>

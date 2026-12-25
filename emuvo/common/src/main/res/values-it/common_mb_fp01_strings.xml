@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Lo slot %1$d è bloccato</string>
+    <string name="mb_fp_locked_note">Questo salvataggio è protetto dalla sovrascrittura. Scegli un altro slot o sbloccalo se vuoi davvero sostituirlo.</string>
+    <string name="mb_fp_unlock_save">Sblocca e salva</string>
+    <string name="mb_fp_other_slot">Altro slot</string>
+    <string name="mb_fp_locked_short">Questo slot è bloccato</string>
+    <string name="mb_fp_no_copy_title">Nessuna copia di questo slot</string>
+    <string name="mb_fp_no_copy_space">Spazio libero insufficiente per conservare il salvataggio attuale per l’annullamento. Salvare comunque? Il salvataggio attuale sarà sostituito per sempre.</string>
+    <string name="mb_fp_no_copy_error">Impossibile copiare il salvataggio attuale per l’annullamento. Salvare comunque? Il salvataggio attuale sarà sostituito per sempre.</string>
+    <string name="mb_fp_save_anyway">Salva comunque</string>
+    <string name="mb_fp_undo_save">Annulla salvataggio (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: è tornato il salvataggio precedente</string>
+    <string name="mb_fp_undo_load">Annulla caricamento (torna dov’eri)</string>
+    <string name="mb_fp_undo_load_done">Il gioco è tornato al momento prima del caricamento</string>
+    <string name="mb_fp_undo_failed">Impossibile annullare</string>
+    <string name="mb_fp_other_engine">Questo slot è stato salvato da un altro emulatore (%1$s): non può essere caricato qui</string>
+    <string name="mb_fp_loaded_no_undo">Caricato (senza ritorno: il punto di ripristino non è stato conservato)</string>
+    <string name="mb_fp_no_restore_point">Non sarà possibile annullare il caricamento: il punto di ripristino non è stato conservato</string>
+    <string name="mb_fp_safe_on">Modalità sicura: questa volta le impostazioni del gioco non sono usate</string>
+    <string name="mb_fp_slots_title">Salvataggi negli slot</string>
+    <string name="mb_fp_slot_resume">Punto di ripresa</string>
+    <string name="mb_fp_slots_none">Ancora nessun salvataggio negli slot</string>
+    <string name="mb_fp_slots_java">I giochi Java conservano i propri dati (senza slot)</string>
+    <string name="mb_fp_act_rename">Rinomina</string>
+    <string name="mb_fp_act_lock">Blocca</string>
+    <string name="mb_fp_act_unlock">Sblocca</string>
+    <string name="mb_fp_act_previous">Ripristina la versione precedente</string>
+    <string name="mb_fp_act_delete">Elimina (recuperabile)</string>
+    <string name="mb_fp_trash_title">Salvataggi eliminati</string>
+    <string name="mb_fp_trash_restore">Ripristina</string>
+    <string name="mb_fp_done">Fatto</string>
+    <string name="mb_fp_locked_cannot_delete">Lo slot è bloccato: sbloccalo prima</string>
+    <string name="mb_fp_restore_occupied">Lo slot è di nuovo occupato: elimina prima quel salvataggio</string>
+    <string name="mb_fp_no_space">Spazio libero insufficiente: nulla è stato cambiato</string>
+    <string name="mb_fp_failed">Impossibile: nulla è stato cambiato</string>
+    <string name="mb_fp_label_hint">Nome del salvataggio</string>
+    <string name="mb_fp_slot_locked_note">Bloccato: si può caricare ed esportare, non sovrascrivere né eliminare</string>
+    <string name="mb_fp_import_locked">Salvataggi bloccati non sostituiti: %1$d</string>
+    <string name="mb_fp_delete_locked">Questo gioco ha salvataggi bloccati: vengono mantenuti. Sbloccali in Salvataggi per eliminarli.</string>
+    <string name="mb_fp_safe_failed_title">Il gioco non si è avviato l’ultima volta</string>
+    <string name="mb_fp_safe_failed_note">Si è chiuso all’avvio. Puoi avviarlo una volta con impostazioni sicure: le tue impostazioni, i salvataggi, il BIOS e il gioco non cambiano.</string>
+    <string name="mb_fp_safe_failed_again">Anche l’avvio sicuro non è riuscito: probabilmente la causa non è nelle impostazioni. Segnala il problema perché venga verificato.</string>
+    <string name="mb_fp_safe_start">Avvio sicuro</string>
+    <string name="mb_fp_normal_start">Avvio normale</string>
+    <string name="mb_fp_safe_row_note">Una volta, con impostazioni sicure: le tue impostazioni e i salvataggi restano come sono</string>
+    <string name="mb_fp_safe_keep">Mantieni le impostazioni sicure per questo gioco</string>
+    <string name="mb_fp_safe_keep_note">Le impostazioni di immagine ed emulatore proprie di questo gioco vengono azzerate (resta una copia)</string>
+    <string name="mb_fp_safe_keep_confirm">Azzerare le impostazioni di immagine ed emulatore proprie di questo gioco?</string>
+    <string name="mb_fp_safe_keep_done">Le impostazioni sicure ora sono quelle di questo gioco</string>
+    <string name="mb_fp_reset">Azzera</string>
+    <string name="mb_fp_import_slots_full">Tutti e tre gli slot sono occupati: eliminane uno in Salvataggi (nulla è stato sostituito)</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sf_original">ᱢᱩᱞ</string>
+    <string name="mb_sf_full">ᱯᱩᱨᱟᱹ ᱥᱠᱨᱤᱱ</string>
+    <string name="mb_sf_original_note">ᱠᱚᱱᱥᱚᱞ ᱟᱨᱵᱟᱝ ᱜᱮᱢ ᱨᱤᱱ ᱟᱡᱟᱜ ᱦᱟᱹᱴᱤᱧ, ᱚᱥᱟᱨ ᱟᱨᱵᱟᱝ ᱠᱟᱴᱟᱣ ᱵᱟᱝ; ᱫᱷᱟᱨᱮ ᱨᱮ ᱦᱮᱸᱫᱮ ᱫᱟᱜ ᱧᱮᱞᱚᱜ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾</string>
+    <string name="mb_sf_16_9_note">16:9 ᱨᱮ ᱪᱤᱛᱟᱹᱨ, ᱛᱟᱞᱟ ᱨᱮ; ᱮᱴᱟᱜ ᱦᱩᱞᱤᱭᱟ ᱥᱠᱨᱤᱱ ᱨᱮ ᱦᱮᱸᱫᱮ ᱫᱟᱜ ᱾</string>
+    <string name="mb_sf_full_note">ᱪᱤᱛᱟᱹᱨ ᱥᱟᱱᱟᱢ ᱜᱮᱢ ᱡᱟᱭᱜᱟ ᱯᱮᱨᱮᱡᱟ; ᱚᱥᱟᱨ ᱧᱮᱞ ᱵᱤᱱᱟᱹ ᱚᱥᱟᱨᱚᱜᱼᱟ ᱾</string>
+    <string name="mb_wide_note">ᱪᱤᱛᱟᱹᱨ ᱚᱥᱟᱨ ᱵᱟᱝ ᱠᱟᱛᱮ ᱧᱮᱞ ᱡᱟᱭᱜᱟ ᱚᱥᱟᱨᱟᱭ</string>
+</resources>

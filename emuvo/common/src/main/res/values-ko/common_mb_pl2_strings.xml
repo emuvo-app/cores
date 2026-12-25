@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">플레이어를 눌러 게임패드나 휴대폰을 선택하세요</string>
+    <string name="mb_pl2_pad_note">Bluetooth 또는 USB</string>
+    <string name="mb_pl2_qr_s1">두 번째 휴대폰을 같은 Wi-Fi에 연결</string>
+    <string name="mb_pl2_qr_s1n">또는 이 휴대폰의 핫스팟에 연결 — 인터넷 불필요</string>
+    <string name="mb_pl2_qr_s2">그 휴대폰 카메라로 QR 코드를 스캔</string>
+    <string name="mb_pl2_qr_s3">가로로 들면 다음 플레이어가 됩니다</string>
+    <string name="mb_pl2_qr_browser">또는 브라우저에서 주소 열기</string>
+    <string name="mb_pl2_room">빈자리: %2$d명 중 %1$d · %3$d분 더 열림</string>
+    <string name="mb_pl2_wifi">Wi-Fi 설정</string>
+    <string name="mb_pl2_pin_for_other">두 번째 휴대폰용 PIN</string>
+    <string name="mb_pl2_h_other">다른 휴대폰에서</string>
+    <string name="mb_pl2_net_o1">같은 게임 열기</string>
+    <string name="mb_pl2_net_o2">⋮ → 플레이어 → 네트워크 플레이 → 참여</string>
+    <string name="mb_pl2_net_o3">이 휴대폰을 선택하거나 PIN 입력</string>
+    <string name="mb_pl2_net_host_n">나는 플레이어 1</string>
+    <string name="mb_pl2_net_join_n">나는 플레이어 2</string>
+    <string name="mb_pl2_h_need">필요한 것</string>
+    <string name="mb_pl2_need_wifi">두 휴대폰이 같은 Wi-Fi에 연결</string>
+    <string name="mb_pl2_need_wifi_n">또는 한 대가 핫스팟 공유</string>
+    <string name="mb_pl2_need_file">두 휴대폰에 같은 게임 파일</string>
+    <string name="mb_pl2_need_roles">한 대가 게임을 만들고 다른 한 대가 참여</string>
+    <string name="mb_pl2_need_roles_n">두 휴대폰에서 게임이 처음부터 시작됩니다</string>
+    <string name="mb_pl2_stream_o1">Emuvo → + → \'게임 참여\' 열기</string>
+    <string name="mb_pl2_stream_o2">이 게임을 선택하고 PIN 입력</string>
+    <string name="mb_pl2_pad_how">연결 방법</string>
+    <string name="mb_pl2_pad_s1">표시등이 깜박일 때까지 페어링 버튼을 길게 누르세요</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — 위쪽 가장자리 버튼 · 기타 — 설명서 참고</string>
+    <string name="mb_pl2_pad_s2">목록에서 눌러 선택</string>
+    <string name="mb_pl2_pad_s3">완료 — 게임패드가 다음 플레이어가 됩니다</string>
+    <string name="mb_pl2_pad_usb">USB 게임패드는 자동으로 연결됩니다</string>
+</resources>

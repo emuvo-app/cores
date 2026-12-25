@@ -1,0 +1,83 @@
+// Emuvo common (GPL-2.0-or-later): what the game modules need from the host, so that they build and run
+// with Emuvo or with the open host (open-host) alike: pause menu, gamepad, settings keys and
+// the files of a library game, the engines' session files, the host's screens by name. No
+// Emuvo closed code, no Google Play library (docs/licences.md).
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'app.emuvo.common'
+    compileSdk COMPILE_SDK
+
+    defaultConfig {
+        minSdk MIN_SDK
+        consumerProguardFiles 'proguard-common.pro'
+        // Release 1.0 (owner, 2026-12-07/08): the edition's platforms from editions.json (one list for
+        // the whole build); Platform.isEnabledInThisBuild() allows only those. "*" = every platform.
+        def mbEd = new groovy.json.JsonSlurper().parse(rootProject.file('editions.json'))[gradle.ext.mbEdition]
+        buildConfigField 'String', 'EDITION', "\"${gradle.ext.mbEdition}\""
+        // the systems a 32-bit (armeabi-v7a) device shows: those whose engines the build has for it (pipeline ABI32 block)
+        buildConfigField 'String', 'ABI32_PLATFORMS', "\"${project.findProperty('mbAbi32Platforms') ?: 'java,gba,psx,md,snes'}\""
+        // FEATURE-37 Safe Mode: Development only until it is complete (editions.json features.safe_mode; owner 2026-12-08:
+        // an unfinished feature stays off in Production)
+        buildConfigField 'boolean', 'SAFE_MODE', (mbEd.features?.safe_mode == true) ? 'true' : 'false'
+        // FEATURE-02 Rewind (libretro): offered where editions.json features.rewind is true (Production after CI check)
+        buildConfigField 'boolean', 'REWIND', (mbEd.features?.rewind == true) ? 'true' : 'false'
+        // FEATURE-09/10/40 on every engine (Development); Production: the engines checked on CI (libretro) until the others are
+        // FEATURE-03 skins: Retro / Modern / Transparent besides Default and Classic (Development until finished)
+        // FEATURE-03 Console Skins as a whole: Development only (owner, FP06 §4); Production: Emuvo's standard controls
+        buildConfigField 'boolean', 'SKINS', (mbEd.features?.skins == true) ? 'true' : 'false'
+        buildConfigField 'boolean', 'SKINS_EXTRA', (mbEd.features?.skins_extra == true) ? 'true' : 'false'
+        // FEATURE-28/32: the engines' adapters not yet checked with games (SNES Super Multitap: 3–4 players);
+        // Development until checked
+        buildConfigField 'boolean', 'PLAYERS_EXTENDED', (mbEd.features?.players_extended == true) ? 'true' : 'false'
+        // FEATURE-23 Game Collections: Development only (owner, FP06 PRE-FIX §07); false = every entry point compiled out
+        buildConfigField 'boolean', 'COLLECTIONS', (mbEd.features?.collections == true) ? 'true' : 'false'
+        // FEATURE-02 pack «Турбо, макросы, горячие клавиши»: Development only (owner 2026-12-15 «Бұларды dev ке апар»)
+        buildConfigField 'boolean', 'INPUT_PLUS', (mbEd.features?.input_plus == true) ? 'true' : 'false'
+        buildConfigField 'boolean', 'INPUT_PLUS_ALL', (mbEd.features?.input_plus_all_engines == true) ? 'true' : 'false'
+        // A-014 (R03): Development-only behaviours named here instead of "dev".equals(EDITION) in the code (one
+        // place says what an edition has; R8 drops the Production branch of a constant false)
+        // Triforce segaboot.gcm copy (Dolphin)
+        buildConfigField 'boolean', 'TRIFORCE', (mbEd.features?.triforce == true) ? 'true' : 'false'
+        // FP09: Java pause menu «finish the layout's editing» line
+        buildConfigField 'boolean', 'JAVA_LAYOUT_FINISH', (mbEd.features?.java_layout_finish == true) ? 'true' : 'false'
+        // w735: a game added again replaces its lost library file
+        buildConfigField 'boolean', 'READD_LOST_FILE', (mbEd.features?.readd_lost_file == true) ? 'true' : 'false'
+        // FEATURE-05 / FP09 №1: game menu «move» (app ↔ Emuvo folder)
+        buildConfigField 'boolean', 'MOVE_GAMES', (mbEd.features?.move_games == true) ? 'true' : 'false'
+        // FP09: the two Undo save / Undo load lines of the pause menu
+        buildConfigField 'boolean', 'UNDO_LINES', (mbEd.features?.undo_lines == true) ? 'true' : 'false'
+        // owner 2026-12-23 14:09: background colours other than «Космический синий»
+        buildConfigField 'boolean', 'BG_COLOURS', (mbEd.features?.bg_colours == true) ? 'true' : 'false'
+        // (owner 2026-12-24) the interface's own sounds: Development only, files and settings row included
+        buildConfigField 'boolean', 'UI_SOUNDS', (mbEd.features?.ui_sounds == true) ? 'true' : 'false'
+        buildConfigField 'String', 'PLATFORMS', "\"${mbEd.platforms.join(',')}\""
+        buildConfigField 'boolean', 'DOS_ENABLED', (mbEd.platforms.contains('*') || mbEd.platforms.contains('dos')) ? 'true' : 'false'
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    // the app's versions (a library in the base and a feature runs from the base)
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'androidx.preference:preference:1.2.1'
+    // (№19 2026-12-16: gson removed — nothing in common uses it; the app keeps its own)
+    // plain-Java unit tests (StateSlotProbe, QA-002-A)
+    testImplementation 'junit:junit:4.13.2'
+    // org.json as on Android for the settings-file tests (night 4 §8.2): the android.jar of unit tests only has stubs
+    testImplementation 'org.json:json:20240303'
+}

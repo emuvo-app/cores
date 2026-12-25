@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack az: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Kim oynayır · %1$d</string>
+    <string name="mb_pw_you">Oyunçu 1 · siz</string>
+    <string name="mb_pw_touch">Ekran düymələri</string>
+    <string name="mb_pw_src_pad">%1$s · geympad</string>
+    <string name="mb_pw_src_stream">%1$s · yayım</string>
+    <string name="mb_pw_src_phone">%1$s · geympad kimi telefon</string>
+    <string name="mb_pw_src_net">%1$s · şəbəkə oyunu</string>
+    <string name="mb_pw_src_via">%1$s vasitəsilə</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Boş yer</string>
+    <string name="mb_pw_free_n">%2$d yerdən daha %1$d</string>
+    <string name="mb_pw_over">Yersiz baxanlar: %1$d</string>
+    <string name="mb_pw_over_n">Bütün %1$d yer doludur</string>
+    <string name="mb_pw_ways">Birlikdə oynamaq</string>
+    <string name="mb_pw_pads_n">Qoşulub: %1$d</string>
+    <string name="mb_pw_watching">Baxır: %1$d · hər kəsin öz oyunçusu</string>
+    <string name="mb_pw_watching_some">Baxır: %1$d · oynayır: %2$d</string>
+    <string name="mb_pw_net_on">Gedir · %1$d telefon</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Тема</string>
+    <string name="mb_skin_title">Тема контролера · %1$s</string>
+    <string name="mb_skin_default">Типова (Emuvo)</string>
+    <string name="mb_skin_classic">Класична</string>
+    <string name="mb_skin_retro">Ретро</string>
+    <string name="mb_skin_modern">Сучасна</string>
+    <string name="mb_skin_transparent">Прозора</string>
+    <string name="mb_skin_for_portrait">Для вертикального екрана</string>
+    <string name="mb_skin_for_landscape">Для горизонтального екрана</string>
+    <string name="mb_skin_this_game">Лише для цієї гри</string>
+    <string name="mb_skin_both">Обидві орієнтації</string>
+    <string name="mb_skin_hide_pad">Ховати екранний контролер, коли під\'єднано геймпад</string>
+    <string name="mb_skin_apply">Застосувати</string>
+    <string name="mb_skin_reset">Стандартна</string>
+    <string name="mb_skin_applied">Тема: %1$s</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pause menu «Сохранение» (owner 2026-12-15 «Енгіз», EMUVO_PAUSE_MENU.html) -->
+<resources>
+    <string name="mb_pause_saves">Mentések</string>
+    <string name="mb_pause_restart">Újraindítás</string>
+    <string name="mb_slot_save">Mentés</string>
+    <string name="mb_slot_load">Betöltés</string>
+    <string name="mb_slot_today">Ma, %1$s</string>
+    <string name="mb_slot_yesterday">Tegnap, %1$s</string>
+</resources>

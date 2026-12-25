@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack in: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Bersama: %1$d ponsel (Anda pemain 1). Ponsel lain: PIN %2$s</string>
+    <string name="mb_net_on_player">Bersama (Anda pemain %1$d)</string>
+</resources>

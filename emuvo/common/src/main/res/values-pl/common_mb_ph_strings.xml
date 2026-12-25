@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Skieruj aparat drugiego telefonu</string>
+    <string name="mb_ph_nowifi">Brak Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Połącz się z Wi-Fi lub włącz hotspot — kod QR pojawi się sam</string>
+    <string name="mb_ph_open_wifi">Otwórz Wi-Fi</string>
+    <string name="mb_ph_wifi">To samo Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi jest · internet niepotrzebny</string>
+    <string name="mb_ph_wifi_no">lub hotspot tego telefonu</string>
+    <string name="mb_ph_scan">Zeskanuj kod QR</string>
+    <string name="mb_ph_scan_n">Otworzy się strona z przyciskami — aplikacja niepotrzebna</string>
+    <string name="mb_ph_hold">Trzymaj telefon poziomo</string>
+    <string name="mb_ph_hold_n">Każdy telefon — następne wolne miejsce</string>
+</resources>

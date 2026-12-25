@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">اس سے پیچھے نہیں جا سکتے</string>
+    <string name="mb_tune_how">یہ کیسے کام کرتا ہے</string>
+    <string name="mb_tune_inverse">الٹا</string>
+    <string name="mb_tune_lr">⇄ بائیں-دائیں</string>
+    <string name="mb_tune_ud">⇅ اوپر-نیچے</string>
+    <string name="mb_tune_left">بائیں اسٹک</string>
+    <string name="mb_tune_right">دائیں اسٹک</string>
+    <string name="mb_tune_trigger_label">ٹریگر</string>
+    <string name="mb_tune_pressed">دبا ہوا</string>
+    <string name="mb_tune_not_pressed">دبا ہوا نہیں</string>
+    <string name="mb_pad_setup_standard">↺ ڈیفالٹ</string>
+    <string name="mb_gpx_title">گیم پیڈ</string>
+    <string name="mb_gp_hint_off">گیم پیڈ آن کریں اور Bluetooth یا کیبل سے جوڑیں — Emuvo اسے خود ڈھونڈ لیتا ہے</string>
+    <string name="mb_gp_hint_on">منسلک · %1$s کے بٹن پہلے سے مقرر ہیں</string>
+    <string name="mb_gp_setup_sub">گیم پیڈ کا کون سا بٹن %1$s کا کون سا بٹن ہے</string>
+    <string name="mb_gp_tune_off">گیم پیڈ منسلک ہونے پر دستیاب</string>
+    <string name="mb_pe_hidden_keys">چھپے ہوئے بٹن</string>
+    <string name="mb_nav_sections">حصے</string>
+    <string name="mb_stream_pin_busy">گیم والے فون پر بہت زیادہ غلط PIN۔ %1$d سیکنڈ بعد دوبارہ کوشش کریں۔</string>
+    <string name="mb_save_no_space_progress">جگہ کافی نہیں: گیم کی پیش رفت محفوظ نہیں ہوئی۔ ڈیوائس پر جگہ خالی کریں۔</string>
+    <string name="mb_stream_pin_locked">گیم والے فون پر بہت زیادہ غلط PIN۔ دوبارہ کوشش: %1$s بعد</string>
+    <string name="mb_stream_q_res">ریزولوشن</string>
+    <string name="mb_stream_q_done">مکمل</string>
+    <string name="mb_stream_q_fast_note">کم تاخیر</string>
+    <string name="mb_stream_q_high_note">بہتر تصویر</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · تاخیر ≈ %3$d ms</string>
+    <string name="mb_stream_weak">کمزور نیٹ ورک: فی الحال %1$s</string>
+    <string name="mb_stream_weak30">کمزور نیٹ ورک: فی الحال %1$s · 30 fps</string>
+    <string name="mb_stream_split">گیم اسکرین کو کیسے تقسیم کرتی ہے</string>
+    <string name="mb_stream_show">دکھائیں</string>
+    <string name="mb_stream_fill">بھریں</string>
+    <string name="mb_stream_fit">فٹ کریں</string>
+    <string name="mb_stream_part_n">حصہ %1$d</string>
+    <string name="mb_stream_split_found">لگتا ہے گیم اسکرین کو یوں تقسیم کرتی ہے — جانچ لیں</string>
+    <string name="mb_ss_on_tv">ٹی وی پر گیم</string>
+    <string name="mb_ss_title">دوسری اسکرین (HDMI، Miracast)</string>
+    <string name="mb_ss_full">ٹی وی پر پوری اسکرین گیم</string>
+    <string name="mb_ss_full_note">گیم سیاہ پٹیوں کے بغیر ٹی وی پر ہے اور فون گیم پیڈ ہے۔</string>
+    <string name="mb_ss_mirror">فون کی اسکرین کا عکس</string>
+    <string name="mb_ss_mirror_note">پہلے کی طرح: ٹی وی وہی دکھاتا ہے جو فون دکھاتا ہے۔</string>
+    <string name="mb_ss_ask">جڑنے پر پوچھیں</string>
+    <string name="mb_ss_connected">ٹی وی منسلک ہے</string>
+    <string name="mb_ss_play_full">پوری اسکرین پر کھیلیں</string>
+    <string name="mb_ss_no">نہیں</string>
+    <string name="mb_eng_missing">%1$s: اس ورژن میں گیم کی اسکرین نہیں ہے۔</string>
+    <string name="mb_eng_no_picture">گیم تصویر نہیں دکھا رہی۔ مینو ← مسئلے کی اطلاع دیں۔</string>
+    <string name="mb_eng_no_states">یہ ایمولیٹر گیم کی حالت محفوظ نہیں کر سکتا: گیم کے اندر محفوظ کریں۔</string>
+</resources>

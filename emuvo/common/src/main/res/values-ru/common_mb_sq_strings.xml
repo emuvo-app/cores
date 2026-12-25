@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Экран</string>
+    <string name="mb_sq_close">Закрыть</string>
+    <string name="mb_sq_restart">Применится после перезапуска игры</string>
+    <string name="mb_sq_turn">Повернуть картинку</string>
+</resources>

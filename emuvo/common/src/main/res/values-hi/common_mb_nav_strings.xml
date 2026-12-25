@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">चुनें</string>
+    <string name="mb_nav_back">वापस</string>
+    <string name="mb_nav_tabs">टैब</string>
+</resources>

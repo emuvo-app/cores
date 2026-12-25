@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack nb: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Spillere i dette spillet: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s slås på av seg selv</string>
+    <string name="mb_rp_tap_off">%1$s trengs ikke</string>
+    <string name="mb_rp_tap_two">to × %1$s</string>
+    <string name="mb_rp_auto">Automatisk, etter spillisten</string>
+    <string name="mb_rp_phone_note">En side i nettleseren, via QR-kode</string>
+    <string name="mb_rp_stream_note">Bilde og lyd på andre telefoner</string>
+    <string name="mb_rp_watching">Ser på: %1$d · hver sin spiller, med lyd</string>
+    <string name="mb_rp_stream_only">Ser på: %1$d · bare bilde og lyd</string>
+    <string name="mb_rp_net_on">Pågår · %1$d telefoner · direkte</string>
+    <string name="mb_rp_net_off">Opptil %1$d telefoner · én PIN for alle</string>
+    <string name="mb_rp_more">%1$s · én spiller til der</string>
+    <string name="mb_rp_link_gba">Link-kabel</string>
+    <string name="mb_rp_link_nds">DS trådløst</string>
+    <string name="mb_rp_link_on">Pågår · konsoller koblet sammen</string>
+    <string name="mb_rp_link_off">Opptil %1$d telefoner på ett wifi</string>
+    <string name="mb_rp_one_each">%1$s: én spiller per konsoll</string>
+</resources>

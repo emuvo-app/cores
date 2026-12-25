@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">欄位 %1$d 已鎖定</string>
+    <string name="mb_fp_locked_note">此存檔受到保護，不會被覆寫。請選擇其他欄位，或在確定要取代時解除鎖定。</string>
+    <string name="mb_fp_unlock_save">解除鎖定並儲存</string>
+    <string name="mb_fp_other_slot">其他欄位</string>
+    <string name="mb_fp_locked_short">此欄位已鎖定</string>
+    <string name="mb_fp_no_copy_title">此欄位沒有備份</string>
+    <string name="mb_fp_no_copy_space">可用空間不足，無法保留目前的存檔以供復原。仍要儲存嗎？目前的存檔將被永久取代。</string>
+    <string name="mb_fp_no_copy_error">無法複製目前的存檔以供復原。仍要儲存嗎？目前的存檔將被永久取代。</string>
+    <string name="mb_fp_save_anyway">仍要儲存</string>
+    <string name="mb_fp_undo_save">復原儲存（欄位 %1$d）</string>
+    <string name="mb_fp_undo_save_done">欄位 %1$d：已回復先前的存檔</string>
+    <string name="mb_fp_undo_load">復原讀取（回到原本的位置）</string>
+    <string name="mb_fp_undo_load_done">遊戲已回到讀取前的時刻</string>
+    <string name="mb_fp_undo_failed">無法復原</string>
+    <string name="mb_fp_other_engine">此欄位由其他模擬器（%1$s）儲存，無法在此讀取</string>
+    <string name="mb_fp_loaded_no_undo">已讀取（無法復原：未能保留還原點）</string>
+    <string name="mb_fp_no_restore_point">將無法復原讀取：未能保留還原點</string>
+    <string name="mb_fp_safe_on">安全模式：本次不使用此遊戲的設定</string>
+    <string name="mb_fp_slots_title">欄位中的存檔</string>
+    <string name="mb_fp_slot_resume">繼續點</string>
+    <string name="mb_fp_slots_none">欄位中還沒有存檔</string>
+    <string name="mb_fp_slots_java">Java 遊戲自行保存資料（沒有欄位）</string>
+    <string name="mb_fp_act_rename">重新命名</string>
+    <string name="mb_fp_act_lock">鎖定</string>
+    <string name="mb_fp_act_unlock">解除鎖定</string>
+    <string name="mb_fp_act_previous">還原上一個版本</string>
+    <string name="mb_fp_act_delete">刪除（可還原）</string>
+    <string name="mb_fp_trash_title">已刪除的存檔</string>
+    <string name="mb_fp_trash_restore">還原</string>
+    <string name="mb_fp_done">完成</string>
+    <string name="mb_fp_locked_cannot_delete">欄位已鎖定：請先解除鎖定</string>
+    <string name="mb_fp_restore_occupied">欄位又被佔用：請先刪除該存檔</string>
+    <string name="mb_fp_no_space">可用空間不足：未做任何變更</string>
+    <string name="mb_fp_failed">無法完成：未做任何變更</string>
+    <string name="mb_fp_label_hint">存檔名稱</string>
+    <string name="mb_fp_slot_locked_note">已鎖定：可以讀取和匯出，不能覆寫或刪除</string>
+    <string name="mb_fp_import_locked">未取代已鎖定的存檔：%1$d</string>
+    <string name="mb_fp_delete_locked">此遊戲有已鎖定的存檔，已保留。如需刪除，請在「存檔」中解除鎖定。</string>
+    <string name="mb_fp_safe_failed_title">遊戲上次未能啟動</string>
+    <string name="mb_fp_safe_failed_note">它在啟動時關閉了。你可以用安全設定啟動一次：你的設定、存檔、BIOS 和遊戲都不會改變。</string>
+    <string name="mb_fp_safe_failed_again">安全啟動也失敗了：原因可能不在設定。請回報問題以便檢查。</string>
+    <string name="mb_fp_safe_start">安全啟動</string>
+    <string name="mb_fp_normal_start">一般啟動</string>
+    <string name="mb_fp_safe_row_note">一次，使用安全設定：你的設定和存檔維持不變</string>
+    <string name="mb_fp_safe_keep">為此遊戲保留安全設定</string>
+    <string name="mb_fp_safe_keep_note">此遊戲自己的畫面和模擬器設定將被重設（保留一份副本）</string>
+    <string name="mb_fp_safe_keep_confirm">要重設此遊戲自己的畫面和模擬器設定嗎？</string>
+    <string name="mb_fp_safe_keep_done">此遊戲現在使用安全設定</string>
+    <string name="mb_fp_reset">重設</string>
+    <string name="mb_fp_import_slots_full">三個欄位都已佔用：請先在「存檔」中刪除一個（未取代任何內容）</string>
+</resources>

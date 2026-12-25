@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">අනෙක් දුරකථනයේ කැමරාව මෙහි යොමු කරන්න</string>
+    <string name="mb_ph_nowifi">Wi-Fi නැත</string>
+    <string name="mb_ph_nowifi_n">Wi-Fi වෙත සම්බන්ධ වන්න හෝ හොට්ස්පොට් සක්‍රිය කරන්න — QR කේතය ඉබේ පෙනේ</string>
+    <string name="mb_ph_open_wifi">Wi-Fi විවෘත කරන්න</string>
+    <string name="mb_ph_wifi">එකම Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi ඇත · අන්තර්ජාලය අවශ්‍ය නැත</string>
+    <string name="mb_ph_wifi_no">හෝ මෙම දුරකථනයේ හොට්ස්පොට්</string>
+    <string name="mb_ph_scan">QR කේතය ස්කෑන් කරන්න</string>
+    <string name="mb_ph_scan_n">බොත්තම් සහිත පිටුවක් විවෘත වේ — යෙදුමක් අවශ්‍ය නැත</string>
+    <string name="mb_ph_hold">දුරකථනය තිරස්ව අල්ලන්න</string>
+    <string name="mb_ph_hold_n">සෑම දුරකථනයක්ම — ඊළඟ හිස් ස්ථානය</string>
+</resources>

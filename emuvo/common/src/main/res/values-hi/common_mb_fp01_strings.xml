@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">स्लॉट %1$d लॉक है</string>
+    <string name="mb_fp_locked_note">यह सेव ओवरराइट होने से सुरक्षित है। कोई दूसरा स्लॉट चुनें या अगर सच में बदलना है तो लॉक हटाएँ।</string>
+    <string name="mb_fp_unlock_save">लॉक हटाएँ और सेव करें</string>
+    <string name="mb_fp_other_slot">दूसरा स्लॉट</string>
+    <string name="mb_fp_locked_short">यह स्लॉट लॉक है</string>
+    <string name="mb_fp_no_copy_title">इस स्लॉट की कोई कॉपी नहीं</string>
+    <string name="mb_fp_no_copy_space">पूर्ववत करने के लिए मौजूदा सेव रखने की जगह नहीं है। फिर भी सेव करें? मौजूदा सेव हमेशा के लिए बदल जाएगा।</string>
+    <string name="mb_fp_no_copy_error">पूर्ववत करने के लिए मौजूदा सेव की कॉपी नहीं बन सकी। फिर भी सेव करें? मौजूदा सेव हमेशा के लिए बदल जाएगा।</string>
+    <string name="mb_fp_save_anyway">फिर भी सेव करें</string>
+    <string name="mb_fp_undo_save">सेव पूर्ववत करें (स्लॉट %1$d)</string>
+    <string name="mb_fp_undo_save_done">स्लॉट %1$d: पिछला सेव वापस आ गया</string>
+    <string name="mb_fp_undo_load">लोड पूर्ववत करें (जहाँ थे वहीं लौटें)</string>
+    <string name="mb_fp_undo_load_done">गेम लोड से पहले के पल पर लौट आया</string>
+    <string name="mb_fp_undo_failed">पूर्ववत नहीं हो सका</string>
+    <string name="mb_fp_other_engine">यह स्लॉट किसी दूसरे एमुलेटर (%1$s) से सेव हुआ है: इसे यहाँ लोड नहीं किया जा सकता</string>
+    <string name="mb_fp_loaded_no_undo">लोड हो गया (वापसी नहीं: रिस्टोर पॉइंट नहीं रखा जा सका)</string>
+    <string name="mb_fp_no_restore_point">लोड पूर्ववत नहीं हो सकेगा: रिस्टोर पॉइंट नहीं रखा जा सका</string>
+    <string name="mb_fp_safe_on">सेफ़ मोड: इस बार इस गेम की सेटिंग्स इस्तेमाल नहीं हो रहीं</string>
+    <string name="mb_fp_slots_title">स्लॉट में सेव</string>
+    <string name="mb_fp_slot_resume">जारी रखने का पॉइंट</string>
+    <string name="mb_fp_slots_none">स्लॉट में अभी कोई सेव नहीं</string>
+    <string name="mb_fp_slots_java">Java गेम अपना डेटा खुद रखते हैं (स्लॉट नहीं)</string>
+    <string name="mb_fp_act_rename">नाम बदलें</string>
+    <string name="mb_fp_act_lock">लॉक करें</string>
+    <string name="mb_fp_act_unlock">लॉक हटाएँ</string>
+    <string name="mb_fp_act_previous">पिछला वर्शन वापस लाएँ</string>
+    <string name="mb_fp_act_delete">हटाएँ (वापस लाया जा सकता है)</string>
+    <string name="mb_fp_trash_title">हटाए गए सेव</string>
+    <string name="mb_fp_trash_restore">वापस लाएँ</string>
+    <string name="mb_fp_done">हो गया</string>
+    <string name="mb_fp_locked_cannot_delete">स्लॉट लॉक है: पहले लॉक हटाएँ</string>
+    <string name="mb_fp_restore_occupied">स्लॉट फिर से भरा है: पहले वह सेव हटाएँ</string>
+    <string name="mb_fp_no_space">पर्याप्त जगह नहीं: कुछ नहीं बदला</string>
+    <string name="mb_fp_failed">नहीं हो सका: कुछ नहीं बदला</string>
+    <string name="mb_fp_label_hint">सेव का नाम</string>
+    <string name="mb_fp_slot_locked_note">लॉक: लोड और एक्सपोर्ट हो सकता है, ओवरराइट या हटाया नहीं जा सकता</string>
+    <string name="mb_fp_import_locked">लॉक सेव नहीं बदले गए: %1$d</string>
+    <string name="mb_fp_delete_locked">इस गेम के कुछ सेव लॉक हैं: वे रखे गए। हटाने के लिए सेव में लॉक हटाएँ।</string>
+    <string name="mb_fp_safe_failed_title">पिछली बार गेम शुरू नहीं हुआ</string>
+    <string name="mb_fp_safe_failed_note">यह शुरू होते समय बंद हो गया। आप इसे एक बार सुरक्षित सेटिंग्स से शुरू कर सकते हैं: आपकी सेटिंग्स, सेव, BIOS और गेम नहीं बदलेंगे।</string>
+    <string name="mb_fp_safe_failed_again">सुरक्षित शुरुआत भी विफल रही: कारण शायद सेटिंग्स में नहीं है। जाँच के लिए समस्या रिपोर्ट करें।</string>
+    <string name="mb_fp_safe_start">सुरक्षित शुरुआत</string>
+    <string name="mb_fp_normal_start">सामान्य शुरुआत</string>
+    <string name="mb_fp_safe_row_note">एक बार, सुरक्षित सेटिंग्स के साथ: आपकी सेटिंग्स और सेव जैसे हैं वैसे रहेंगे</string>
+    <string name="mb_fp_safe_keep">इस गेम के लिए सुरक्षित सेटिंग्स रखें</string>
+    <string name="mb_fp_safe_keep_note">इस गेम की अपनी तस्वीर और एमुलेटर सेटिंग्स रीसेट होंगी (एक कॉपी रखी जाएगी)</string>
+    <string name="mb_fp_safe_keep_confirm">इस गेम की अपनी तस्वीर और एमुलेटर सेटिंग्स रीसेट करें?</string>
+    <string name="mb_fp_safe_keep_done">अब इस गेम के लिए सुरक्षित सेटिंग्स लागू हैं</string>
+    <string name="mb_fp_reset">रीसेट करें</string>
+    <string name="mb_fp_import_slots_full">तीनों स्लॉट भरे हैं: पहले सेव में से एक हटाएँ (कुछ नहीं बदला)</string>
+</resources>

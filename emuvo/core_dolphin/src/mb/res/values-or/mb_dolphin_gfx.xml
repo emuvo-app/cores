@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">ଗ୍ରାଫିକ୍ସ ତ୍ରୁଟି</string>
+    <string name="mb_dolphin_gfx_text">ଏମୁଲେଟର ପ୍ରୋସେସର ଓ ଗ୍ରାଫିକ୍ସର ସମନ୍ୱୟ ହରାଇଲା। ଗେମ ଅଟକିପାରେ। ସାଧାରଣତଃ ଏହି ଗେମ ପାଇଁ «Dual Core» ବନ୍ଦ କଲେ ସାହାଯ୍ୟ ହୁଏ — ଟିକେ ଧୀରେ ଚାଲିବ, କିନ୍ତୁ ଏହି ତ୍ରୁଟି ବିନା।</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» ବନ୍ଦ ଥିଲେ ମଧ୍ୟ ଏମୁଲେଟର ପୁଣି ଗ୍ରାଫିକ୍ସ ସମନ୍ୱୟ ହରାଇଲା। ଏହି ଗେମ ଏମୁଲେଟରରେ ଏବେ ଭଲ ଚାଲୁନାହିଁ ଭଳି ଲାଗୁଛି। ଆମକୁ ଜଣାନ୍ତୁ — ଆମେ ଦେଖିବୁ।</string>
+    <string name="mb_dolphin_gfx_continue">ଏହିପରି ଜାରି ରଖନ୍ତୁ</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core ବନ୍ଦ କରି ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ</string>
+    <string name="mb_dolphin_gfx_off">ଏହି ଗେମ ପାଇଁ «Dual Core» ବନ୍ଦ</string>
+    <string name="mb_dolphin_gfx_off_note">ଗେମ ପୁଣି ଆରମ୍ଭ ହେଉଛି। ଗେମ ସେଭ ଓ ଆପଣଙ୍କ ସ୍ଲଟ ରହିଛି।</string>
+    <string name="mb_dolphin_gfx_done">%1$s ପାଇଁ «Dual Core» ବନ୍ଦ · «ଗେମ ସେଟିଂସ»ରେ ଚାଲୁ କରିପାରିବେ</string>
+</resources>

@@ -1,0 +1,11 @@
+ID=emuvo-game_retro
+KIND=emuvo
+NAME=
+REPO=
+COMMIT=
+TAG=
+ARTIFACT=
+LICENCES=GPL-3.0 MIT
+SKIP_SUBMODULES=
+NOTE=Emuvo's libretro screen (:retro / :probe), libmbgl.so (tools/glshim), libmbcoreprobe.so
+MIRROR_ARCHIVE=

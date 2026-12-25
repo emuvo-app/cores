@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Atinge un jucător ca să-i alegi gamepadul sau telefonul</string>
+    <string name="mb_pl2_pad_note">Bluetooth sau USB</string>
+    <string name="mb_pl2_qr_s1">Conectează al doilea telefon la același Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">sau la hotspotul acestui telefon — nu e nevoie de internet</string>
+    <string name="mb_pl2_qr_s2">Scanează codul QR cu camera lui</string>
+    <string name="mb_pl2_qr_s3">Ține-l orizontal — devine următorul jucător</string>
+    <string name="mb_pl2_qr_browser">sau deschide adresa în browser</string>
+    <string name="mb_pl2_room">Locuri libere: %1$d din %2$d · deschis încă %3$d min</string>
+    <string name="mb_pl2_wifi">Setări Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">PIN pentru al doilea telefon</string>
+    <string name="mb_pl2_h_other">Pe celălalt telefon</string>
+    <string name="mb_pl2_net_o1">Deschide același joc</string>
+    <string name="mb_pl2_net_o2">⋮ → Jucători → Joc în rețea → Alătură-te</string>
+    <string name="mb_pl2_net_o3">Alege acest telefon sau introdu PIN-ul</string>
+    <string name="mb_pl2_net_host_n">Ești jucătorul 1</string>
+    <string name="mb_pl2_net_join_n">Ești jucătorul 2</string>
+    <string name="mb_pl2_h_need">Ce e nevoie</string>
+    <string name="mb_pl2_need_wifi">Ambele telefoane în aceeași rețea Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">sau unul partajează un hotspot</string>
+    <string name="mb_pl2_need_file">Același fișier de joc pe ambele telefoane</string>
+    <string name="mb_pl2_need_roles">Unul creează jocul, celălalt se alătură</string>
+    <string name="mb_pl2_need_roles_n">Jocul reîncepe pe ambele telefoane</string>
+    <string name="mb_pl2_stream_o1">Deschide Emuvo → + → „Alătură-te unui joc”</string>
+    <string name="mb_pl2_stream_o2">Alege acest joc și introdu PIN-ul</string>
+    <string name="mb_pl2_pad_how">Cum conectezi</string>
+    <string name="mb_pl2_pad_s1">Țineți apăsat butonul de asociere până când indicatorul clipește</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — butonul de pe marginea de sus · altele — vedeți manualul</string>
+    <string name="mb_pl2_pad_s2">Atinge-l în listă</string>
+    <string name="mb_pl2_pad_s3">Gata — gamepadul devine următorul jucător</string>
+    <string name="mb_pl2_pad_usb">Un gamepad USB se conectează automat</string>
+</resources>

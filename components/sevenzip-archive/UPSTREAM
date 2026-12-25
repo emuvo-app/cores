@@ -1,0 +1,11 @@
+ID=sevenzip-archive
+KIND=pinned
+NAME=7zip
+REPO=https://github.com/ip7z/7zip.git
+COMMIT=5e96a8279489832924056b1fa82f29d5837c9469
+TAG=25.01
+ARTIFACT=
+LICENCES=LGPL-2.1
+SKIP_SUBMODULES=
+NOTE=libmbarchive.so: 7-Zip 25.01 (+ unRAR restriction for Rar*) linked STATICALLY with Emuvo's closed wrappers; sz_compat.h (closed) is force-included into every 7-Zip C++ file (owner decision)
+MIRROR_ARCHIVE=

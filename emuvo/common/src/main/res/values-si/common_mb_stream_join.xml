@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">දුරකථන දෙකම එකම Wi-Fi ජාලයක හෝ හොට්ස්පොට් එකක තිබිය යුතුය.</string>
+    <string name="mb_stream_pick_note">ඔබට එක්වීමට අවශ්‍ය ක්‍රීඩාව තෝරන්න</string>
+    <string name="mb_stream_looking">«ක්‍රීඩා විකාශය» සහිත ක්‍රීඩාවක් ධාවනය වන දුරකථනය සොයමින්</string>
+    <string name="mb_stream_manual_note">ක්‍රීඩාව ස්වයංක්‍රීයව හමු නොවූයේ නම්</string>
+    <string name="mb_stream_addr_note">ක්‍රීඩා දුරකථනයේ ලිපිනය, උදා. %1$s</string>
+    <string name="mb_stream_next">ඊළඟ</string>
+    <string name="mb_stream_connect">සම්බන්ධ වන්න</string>
+</resources>

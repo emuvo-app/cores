@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · sa link</string>
+    <string name="mb_rp_link_places">Puwesto: %1$d · isang player bawat phone</string>
+    <string name="mb_rp_link_peer_note">Naglalaro sa sariling phone</string>
+    <string name="mb_rp_link_one">Ibang phone lang sa link ang puwedeng maglaro sa puwestong ito. Panonood lang ang stream.</string>
+    <string name="mb_rp_link_next">Magiging susunod na player ang ibang phone na may larong ito</string>
+    <string name="mb_rp_watch_only">Nanonood lang ang phone — larawan at tunog, walang player</string>
+</resources>

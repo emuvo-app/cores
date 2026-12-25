@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Избор на Wi-Fi</string>
+    <string name="mb_tg_hotspot">Точка за достъп</string>
+    <string name="mb_tg_hotspot_hint">Включете точката за достъп и натиснете «Назад» — ще се върнете в играта</string>
+    <string name="mb_tg_help_title">Как се играе двама</string>
+    <string name="mb_tg_h1">1. Една Wi-Fi за двамата</string>
+    <string name="mb_tg_h1n">Обикновено домашната Wi-Fi: и двамата са свързани с нея. Няма Wi-Fi — единият натиска «Точка за достъп», другият я избира в «Избор на Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Двамата отварят играта</string>
+    <string name="mb_tg_h2n">Същата игра. В менюто ѝ — мултиплейър (може да е «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Единият — «Създай», другият — «Намери»</string>
+    <string name="mb_tg_h3n">В менюто на самата игра (може да е «Сървър» / «Клиент», «Host» / «Join»). Приятелят ще се появи вляво в «Играчи».</string>
+    <string name="mb_tg_ok">Разбрах</string>
+    <string name="mb_tg_you">вие</string>
+    <string name="mb_tg_friend">приятел</string>
+    <string name="mb_tg_pic_multi">Мултиплейър</string>
+    <string name="mb_tg_pic_create">Създай</string>
+    <string name="mb_tg_pic_find">Намери</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth през Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc през Wi-Fi</string>
+    <string name="mb_tg_same_file">Еднакъв файл на играта на двата телефона.</string>
+    <string name="mb_tg_here">В мрежата · същата игра</string>
+    <string name="mb_tg_appear">Ще се появят тук сами</string>
+    <string name="mb_tg_s2">Другият отваря същата игра</string>
+    <string name="mb_tg_s2n">Ще се появи вляво сам</string>
+    <string name="mb_tg_s2_done">%1$s е тук</string>
+    <string name="mb_tg_s3">В менюто на самата игра — мултиплейър</string>
+    <string name="mb_tg_s3n_java">Единият — «Създай», другият — «Намери»</string>
+</resources>

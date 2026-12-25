@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Temă</string>
+    <string name="mb_skin_title">Tema controllerului · %1$s</string>
+    <string name="mb_skin_default">Implicită (Emuvo)</string>
+    <string name="mb_skin_classic">Clasică</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Modernă</string>
+    <string name="mb_skin_transparent">Transparentă</string>
+    <string name="mb_skin_for_portrait">Pentru ecranul vertical</string>
+    <string name="mb_skin_for_landscape">Pentru ecranul orizontal</string>
+    <string name="mb_skin_this_game">Doar pentru acest joc</string>
+    <string name="mb_skin_both">Ambele orientări</string>
+    <string name="mb_skin_hide_pad">Ascunde controllerul de pe ecran când e conectat un gamepad</string>
+    <string name="mb_skin_apply">Aplică</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Temă: %1$s</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN của game này</string>
+    <string name="mb_sw_waiting">Đang chờ kết nối…</string>
+    <string name="mb_sw_watching">Đang xem · %1$d</string>
+    <string name="mb_sw_plays">Người chơi %1$d · đang chơi</string>
+    <string name="mb_sw_watch">Đang xem</string>
+    <string name="mb_sw_watch_only">Hình và tiếng · không chơi</string>
+    <string name="mb_sw_note_play">Mỗi điện thoại đang xem chơi ở chỗ trống tiếp theo.</string>
+    <string name="mb_sw_note_watch">Ở đây mỗi máy một người: ai xem thì không chơi. Người chơi khác chơi qua kết nối máy.</string>
+    <string name="mb_sw_s3n">Hình ảnh và âm thanh sẽ được truyền sang điện thoại thứ hai</string>
+</resources>

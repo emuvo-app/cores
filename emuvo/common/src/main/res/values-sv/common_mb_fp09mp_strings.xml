@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Den blir nästa lediga spelare</string>
+    <string name="mb_net_search_title">Söker efter nätverksspel…</string>
+    <string name="mb_net_searching">Söker…</string>
+    <string name="mb_net_manual_note">Om telefonen inte finns i listan</string>
+    <string name="mb_net_none_h">Om ingen är där</string>
+    <string name="mb_net_none_s1">Tryck på ”%1$s” på den andra telefonen</string>
+    <string name="mb_net_none_s2n">Eller till surfzonen på en av telefonerna</string>
+    <string name="mb_net_cancel_game">Avbryt spelet</string>
+    <string name="mb_net_back_to_game">Tillbaka till spelet</string>
+</resources>

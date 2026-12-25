@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Kesalahan grafis</string>
+    <string name="mb_dolphin_gfx_text">Emulator kehilangan sinkronisasi antara prosesor dan grafis. Game bisa macet. Biasanya mematikan «Dual Core» untuk game ini membantu — sedikit lebih lambat, tetapi tanpa kesalahan ini.</string>
+    <string name="mb_dolphin_gfx_again">Emulator kembali kehilangan sinkronisasi grafis, padahal «Dual Core» sudah mati. Tampaknya game ini belum berjalan baik di emulator. Beri tahu kami — kami akan memeriksanya.</string>
+    <string name="mb_dolphin_gfx_continue">Tetap lanjutkan</string>
+    <string name="mb_dolphin_gfx_fix">Matikan Dual Core dan mulai ulang</string>
+    <string name="mb_dolphin_gfx_off">«Dual Core» dimatikan untuk game ini</string>
+    <string name="mb_dolphin_gfx_off_note">Game dimulai ulang. Simpanan game dan slot Anda tetap ada.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» mati untuk %1$s · bisa dinyalakan di «Pengaturan game»</string>
+</resources>

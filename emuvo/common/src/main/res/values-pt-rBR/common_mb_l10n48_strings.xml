@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Não dá para voltar mais</string>
+    <string name="mb_tune_how">Como funciona</string>
+    <string name="mb_tune_inverse">Invertido</string>
+    <string name="mb_tune_lr">⇄ Esquerda-direita</string>
+    <string name="mb_tune_ud">⇅ Cima-baixo</string>
+    <string name="mb_tune_left">Analógico esquerdo</string>
+    <string name="mb_tune_right">Analógico direito</string>
+    <string name="mb_tune_trigger_label">Gatilho</string>
+    <string name="mb_tune_pressed">Pressionado</string>
+    <string name="mb_tune_not_pressed">Não pressionado</string>
+    <string name="mb_pad_setup_standard">↺ Padrão</string>
+    <string name="mb_gpx_title">CONTROLE</string>
+    <string name="mb_gp_hint_off">Ligue o controle e conecte por Bluetooth ou cabo — o Emuvo o encontra sozinho</string>
+    <string name="mb_gp_hint_on">Conectado · os botões de %1$s já estão definidos</string>
+    <string name="mb_gp_setup_sub">Qual botão do controle é cada botão de %1$s</string>
+    <string name="mb_gp_tune_off">Disponível quando há um controle conectado</string>
+    <string name="mb_pe_hidden_keys">Botões ocultos</string>
+    <string name="mb_nav_sections">Seções</string>
+    <string name="mb_stream_pin_busy">Muitos PINs errados no celular do jogo. Tente de novo em %1$d s.</string>
+    <string name="mb_save_no_space_progress">Espaço insuficiente: o progresso do jogo não foi salvo. Libere espaço no aparelho.</string>
+    <string name="mb_stream_pin_locked">Muitos PINs errados no celular do jogo. Tente de novo em %1$s</string>
+    <string name="mb_stream_q_res">Resolução</string>
+    <string name="mb_stream_q_done">Concluído</string>
+    <string name="mb_stream_q_fast_note">menos atraso</string>
+    <string name="mb_stream_q_high_note">imagem melhor</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · atraso ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Rede fraca: por enquanto %1$s</string>
+    <string name="mb_stream_weak30">Rede fraca: por enquanto %1$s · 30 fps</string>
+    <string name="mb_stream_split">Como o jogo divide a tela</string>
+    <string name="mb_stream_show">Mostrar</string>
+    <string name="mb_stream_fill">Preencher</string>
+    <string name="mb_stream_fit">Ajustar</string>
+    <string name="mb_stream_part_n">Parte %1$d</string>
+    <string name="mb_stream_split_found">Parece que o jogo divide a tela assim — confira</string>
+    <string name="mb_ss_on_tv">Jogo na TV</string>
+    <string name="mb_ss_title">Segunda tela (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Jogo em tela cheia na TV</string>
+    <string name="mb_ss_full_note">O jogo está na TV sem barras pretas e o celular é o controle.</string>
+    <string name="mb_ss_mirror">Espelhar a tela do celular</string>
+    <string name="mb_ss_mirror_note">Como antes: a TV mostra o que o celular mostra.</string>
+    <string name="mb_ss_ask">Perguntar ao conectar</string>
+    <string name="mb_ss_connected">TV conectada</string>
+    <string name="mb_ss_play_full">Jogar em tela cheia</string>
+    <string name="mb_ss_no">Não</string>
+    <string name="mb_eng_missing">%1$s: falta a tela do jogo nesta versão.</string>
+    <string name="mb_eng_no_picture">O jogo não mostra imagem. Menu → Relatar um problema.</string>
+    <string name="mb_eng_no_states">Este emulador não consegue salvar o estado: salve dentro do jogo.</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Walang save sa slot na ito</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">Hindi nahanap ang game file</string>
+    <string name="mb_dolphin_alert_title">Hindi masimulan ang laro</string>
+    <string name="mb_dolphin_bad_disc">Hindi GameCube o Wii disc ang file na ito, o sira ito. Kopyahin muli ang laro mula sa sarili mong disc.</string>
+    <string name="mb_dolphin_stereo_vulkan">Maaaring hindi gumana ang stereoscopy gamit ang OpenGL sa graphics chip ng teleponong ito. Inirerekomenda ang Vulkan (Video Backend).</string>
+</resources>

@@ -1,0 +1,11 @@
+ID=swanstation
+KIND=lock
+NAME=swanstation
+REPO=https://github.com/libretro/swanstation.git
+COMMIT=631f0fb31b809e0f889d7c551fe695788e39c1d3
+TAG=
+ARTIFACT=
+LICENCES=GPL-3.0
+SKIP_SUBMODULES=
+NOTE=PS1 second engine; Emuvo patch inline in build-cores.sh (sed, OpenGL ES 3)
+MIRROR_ARCHIVE=

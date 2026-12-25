@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Bundan ortiga qaytib bo‘lmaydi</string>
+    <string name="mb_tune_how">Bu qanday ishlaydi</string>
+    <string name="mb_tune_inverse">Teskari</string>
+    <string name="mb_tune_lr">⇄ Chap-o‘ng</string>
+    <string name="mb_tune_ud">⇅ Tepa-past</string>
+    <string name="mb_tune_left">Chap stik</string>
+    <string name="mb_tune_right">O‘ng stik</string>
+    <string name="mb_tune_trigger_label">Tepki</string>
+    <string name="mb_tune_pressed">Bosilgan</string>
+    <string name="mb_tune_not_pressed">Bosilmagan</string>
+    <string name="mb_pad_setup_standard">↺ Standart</string>
+    <string name="mb_gpx_title">GEYMPAD</string>
+    <string name="mb_gp_hint_off">Geympadni yoqing va Bluetooth yoki kabel orqali ulang — Emuvo uni o‘zi topadi</string>
+    <string name="mb_gp_hint_on">Ulangan · %1$s tugmalari allaqachon sozlangan</string>
+    <string name="mb_gp_setup_sub">Geympadning qaysi tugmasi — %1$s ning qaysi tugmasi</string>
+    <string name="mb_gp_tune_off">Geympad ulanganda ishlaydi</string>
+    <string name="mb_pe_hidden_keys">Yashirin tugmalar</string>
+    <string name="mb_nav_sections">Bo‘limlar</string>
+    <string name="mb_stream_pin_busy">O‘yin telefonida noto‘g‘ri PIN juda ko‘p kiritildi. %1$d soniyadan keyin urinib ko‘ring.</string>
+    <string name="mb_save_no_space_progress">Joy yetarli emas: o‘yindagi natija saqlanmadi. Qurilmada joy bo‘shating.</string>
+    <string name="mb_stream_pin_locked">O‘yin telefonida noto‘g‘ri PIN juda ko‘p kiritildi. Qayta urinish: %1$s dan keyin</string>
+    <string name="mb_stream_q_res">Ruxsat</string>
+    <string name="mb_stream_q_done">Tayyor</string>
+    <string name="mb_stream_q_fast_note">kechikish kamroq</string>
+    <string name="mb_stream_q_high_note">tasvir yaxshiroq</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · kechikish ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Tarmoq zaif: hozircha %1$s</string>
+    <string name="mb_stream_weak30">Tarmoq zaif: hozircha %1$s · 30 fps</string>
+    <string name="mb_stream_split">O‘yin ekranni qanday bo‘ladi</string>
+    <string name="mb_stream_show">Ko‘rsatish</string>
+    <string name="mb_stream_fill">To‘ldirish</string>
+    <string name="mb_stream_fit">Sig‘dirish</string>
+    <string name="mb_stream_part_n">%1$d-qism</string>
+    <string name="mb_stream_split_found">O‘yin ekranni shunday bo‘layotganga o‘xshaydi — tekshiring</string>
+    <string name="mb_ss_on_tv">O‘yin TV’da</string>
+    <string name="mb_ss_title">Ikkinchi ekran (HDMI, Miracast)</string>
+    <string name="mb_ss_full">O‘yin TV’da to‘liq ekranda</string>
+    <string name="mb_ss_full_note">O‘yin TV’da qora chiziqlarsiz, telefon esa geympad.</string>
+    <string name="mb_ss_mirror">Telefon ekranini takrorlash</string>
+    <string name="mb_ss_mirror_note">Avvalgidek: TV telefondagini ko‘rsatadi.</string>
+    <string name="mb_ss_ask">Ulanganda so‘rash</string>
+    <string name="mb_ss_connected">TV ulandi</string>
+    <string name="mb_ss_play_full">To‘liq ekranda o‘ynash</string>
+    <string name="mb_ss_no">Yo‘q</string>
+    <string name="mb_eng_missing">%1$s: bu versiyada o‘yin ekrani yo‘q.</string>
+    <string name="mb_eng_no_picture">O‘yin tasvir ko‘rsatmayapti. Menyu → Muammo haqida xabar berish.</string>
+    <string name="mb_eng_no_states">Bu emulyator o‘yin holatini saqlay olmaydi: o‘yinning o‘zida saqlang.</string>
+</resources>

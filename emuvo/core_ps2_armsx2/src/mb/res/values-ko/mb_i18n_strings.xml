@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">이 빌드에는 PS2 엔진 ARMSX2가 없습니다.</string>
+    <string name="mb_armsx2_game_missing">게임 파일을 찾을 수 없습니다.</string>
+    <string name="mb_armsx2_boot_failed">게임을 시작할 수 없습니다: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">저장할 수 없습니다</string>
+    <string name="mb_armsx2_state_loaded">불러옴</string>
+    <string name="mb_armsx2_no_state">이 슬롯에 저장된 것이 없습니다</string>
+    <string name="mb_armsx2_no_picture">게임 화면이 표시되지 않습니다: 코어가 디스크나 BIOS를 시작할 수 없습니다. 다른 게임 파일이나 BIOS를 사용하거나, 메뉴 → 문제 신고를 이용하세요.</string>
+</resources>

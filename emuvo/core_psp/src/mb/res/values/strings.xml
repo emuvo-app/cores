@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo's PSP game screen around the PPSSPP engine (MbPspActivity) -->
+<resources>
+    <string name="mb_psp_no_state">No quick save yet</string>
+    <string name="mb_psp_state_loaded">Loaded</string>
+    <string name="mb_psp_state_save_failed">Could not save</string>
+    <string name="mb_psp_game_missing">The game file was not found</string>
+</resources>

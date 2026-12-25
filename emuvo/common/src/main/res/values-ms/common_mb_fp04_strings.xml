@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema pengawal · %1$s</string>
+    <string name="mb_skin_default">Lalai (Emuvo)</string>
+    <string name="mb_skin_classic">Klasik</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moden</string>
+    <string name="mb_skin_transparent">Lutsinar</string>
+    <string name="mb_skin_for_portrait">Untuk skrin potret</string>
+    <string name="mb_skin_for_landscape">Untuk skrin landskap</string>
+    <string name="mb_skin_this_game">Untuk permainan ini sahaja</string>
+    <string name="mb_skin_both">Kedua-dua orientasi</string>
+    <string name="mb_skin_hide_pad">Sembunyikan pengawal skrin apabila gamepad disambungkan</string>
+    <string name="mb_skin_apply">Gunakan</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

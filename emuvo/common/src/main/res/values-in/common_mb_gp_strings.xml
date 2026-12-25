@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack in: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Hanya sebanyak ini tempat yang dibuka untuk pemain lain</string>
+    <string name="mb_gp_auto_list">Otomatis, dari daftar game (%1$d)</string>
+    <string name="mb_gp_line">Pemain dalam game ini: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="other">%d pemain</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Otomatis (%1$d)</string>
+    <string name="mb_gp_players_title">Pemain dalam game ini</string>
+</resources>

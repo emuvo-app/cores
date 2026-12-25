@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_armsx2_no_engine">En aquesta versió falta el motor de PS2 ARMSX2.</string>
+    <string name="mb_armsx2_game_missing">No es troba el fitxer del joc.</string>
+    <string name="mb_armsx2_boot_failed">No s\'ha pogut iniciar el joc: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">No s\'ha pogut desar</string>
+    <string name="mb_armsx2_state_loaded">Carregat</string>
+    <string name="mb_armsx2_no_state">No hi ha res desat en aquesta ranura</string>
+    <string name="mb_armsx2_no_picture">El joc no mostra imatge: el nucli no ha pogut iniciar el disc o la BIOS. Prova un altre fitxer de joc o BIOS, o Menú → Informa d\'un problema.</string>
+</resources>

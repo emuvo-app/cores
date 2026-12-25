@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">ස්වයංක්‍රීය භ්‍රමණය</string>
+    <string name="mb_orient_landscape">තිරස්</string>
+    <string name="mb_orient_portrait">සිරස්</string>
+</resources>

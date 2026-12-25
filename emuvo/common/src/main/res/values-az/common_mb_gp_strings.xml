@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack az: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Digər oyunçular üçün yalnız bu qədər yer açıqdır</string>
+    <string name="mb_gp_auto_list">Avtomatik, oyun siyahısından (%1$d)</string>
+    <string name="mb_gp_line">Bu oyunda oyunçular: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d oyunçu</item>
+        <item quantity="other">%d oyunçu</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Avtomatik (%1$d)</string>
+    <string name="mb_gp_players_title">Bu oyunda oyunçular</string>
+</resources>

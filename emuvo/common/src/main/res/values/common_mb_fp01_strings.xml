@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode): ru/kk checked by hand; other languages: English until translated -->
+<resources>
+    <string name="mb_fp_locked_title">Slot %1$d is locked</string>
+    <string name="mb_fp_locked_note">This save is protected from being overwritten. Choose another slot, or unlock it if you really want to replace it.</string>
+    <string name="mb_fp_unlock_save">Unlock and save</string>
+    <string name="mb_fp_other_slot">Another slot</string>
+    <string name="mb_fp_locked_short">This slot is locked</string>
+    <string name="mb_fp_no_copy_title">No backup of this slot</string>
+    <string name="mb_fp_no_copy_space">There is not enough free space to keep the slot\'s current save for Undo. Save anyway? The current save will be replaced for good.</string>
+    <string name="mb_fp_no_copy_error">The slot\'s current save could not be copied for Undo. Save anyway? The current save will be replaced for good.</string>
+    <string name="mb_fp_save_anyway">Save anyway</string>
+    <string name="mb_fp_undo_save">Undo save (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: the previous save is back</string>
+    <string name="mb_fp_undo_load">Undo load (back to where you were)</string>
+    <string name="mb_fp_undo_load_done">The game is back to where it was before the load</string>
+    <string name="mb_fp_undo_failed">Could not undo</string>
+    <string name="mb_fp_other_engine">This slot was saved by another emulator (%1$s): it cannot be loaded here</string>
+    <string name="mb_fp_loaded_no_undo">Loaded (no way back: the restore point could not be kept)</string>
+    <string name="mb_fp_no_restore_point">Undo load will not be possible: the restore point could not be kept</string>
+    <string name="mb_fp_safe_on">Safe mode: this game\'s settings are not used this time</string>
+    <string name="mb_fp_slots_title">Saves in slots</string>
+    <string name="mb_fp_slot_resume">Resume point</string>
+    <string name="mb_fp_slots_none">No saves in slots yet</string>
+    <string name="mb_fp_slots_java">Java games keep their own records (no save slots)</string>
+    <string name="mb_fp_act_rename">Rename</string>
+    <string name="mb_fp_act_lock">Lock</string>
+    <string name="mb_fp_act_unlock">Unlock</string>
+    <string name="mb_fp_act_previous">Restore the previous version</string>
+    <string name="mb_fp_act_delete">Delete (can be restored)</string>
+    <string name="mb_fp_trash_title">Deleted saves</string>
+    <string name="mb_fp_trash_restore">Restore</string>
+    <string name="mb_fp_done">Done</string>
+    <string name="mb_fp_locked_cannot_delete">The slot is locked: unlock it first</string>
+    <string name="mb_fp_restore_occupied">The slot is used again: delete that save first</string>
+    <string name="mb_fp_no_space">Not enough free space: nothing was changed</string>
+    <string name="mb_fp_failed">Could not do it: nothing was changed</string>
+    <string name="mb_fp_label_hint">Name of the save</string>
+    <string name="mb_fp_slot_locked_note">Locked: can be loaded and exported, not overwritten or deleted</string>
+    <string name="mb_fp_import_locked">Locked saves were not replaced: %1$d</string>
+    <string name="mb_fp_delete_locked">This game has locked saves: they are kept. Unlock them in Saves to delete them.</string>
+    <string name="mb_fp_safe_failed_title">The game did not start last time</string>
+    <string name="mb_fp_safe_failed_note">It closed while starting. You can start it once with safe settings: your settings, saves, BIOS and the game are not changed.</string>
+    <string name="mb_fp_safe_failed_again">The safe start failed too: the reason is probably not in the settings. Please report the problem so it can be checked.</string>
+    <string name="mb_fp_safe_start">Safe start</string>
+    <string name="mb_fp_normal_start">Normal start</string>
+    <string name="mb_fp_safe_row_note">Once, with safe settings: your settings and saves stay as they are</string>
+    <string name="mb_fp_safe_keep">Use safe settings for this game</string>
+    <string name="mb_fp_safe_keep_note">This game\'s own picture settings and emulator options are reset (a copy is kept)</string>
+    <string name="mb_fp_safe_keep_confirm">Reset this game\'s own picture settings and emulator options?</string>
+    <string name="mb_fp_safe_keep_done">Safe settings are now this game\'s settings</string>
+    <string name="mb_fp_reset">Reset</string>
+    <string name="mb_fp_import_slots_full">All three slots are used: delete one in Saves first (nothing was replaced)</string>
+</resources>

@@ -1,0 +1,8 @@
+component: swanstation
+kind: lock
+upstream: https://github.com/libretro/swanstation.git
+commit: 631f0fb31b809e0f889d7c551fe695788e39c1d3
+cores.lock: https://github.com/libretro/swanstation.git          631f0fb31b809e0f889d7c551fe695788e39c1d3  GPL-3.0 (patched: OpenGL ES on LibretroDroid, see build-cores.sh) [API 24: Android 7+]
+licences (archive): GPL-3.0
+note: PS1 second engine; Emuvo patch inline in build-cores.sh (sed, OpenGL ES 3)
+upstream tree: MISSING (not in this repository; not downloaded)

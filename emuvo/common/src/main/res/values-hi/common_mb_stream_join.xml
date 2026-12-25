@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">दोनों फ़ोन एक ही Wi-Fi नेटवर्क या हॉटस्पॉट पर होने चाहिए।</string>
+    <string name="mb_stream_pick_note">वह गेम चुनें जिसमें शामिल होना है</string>
+    <string name="mb_stream_looking">«गेम प्रसारण» चालू गेम वाला फ़ोन खोजा जा रहा है</string>
+    <string name="mb_stream_manual_note">अगर गेम अपने आप नहीं मिला</string>
+    <string name="mb_stream_addr_note">गेम वाले फ़ोन का पता, जैसे %1$s</string>
+    <string name="mb_stream_next">आगे</string>
+    <string name="mb_stream_connect">कनेक्ट करें</string>
+</resources>

@@ -1,0 +1,71 @@
+// Emuvo game module for the libretro cores (GPL-3.0-or-later): the game screen
+// RetroGameActivity with LibretroDroid in its own process (":retro"), the option-list probe
+// (":probe"), libmbgl and the cores. It uses only :common (MIT) and its libraries; :app is only
+// its base for Play Feature Delivery (install-time). See docs/licences.md.
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+android {
+    namespace 'app.emuvo.game.retro'
+    compileSdk COMPILE_SDK
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        minSdk MIN_SDK
+        ndk {
+            // (owner 2026-12-15) -PmbAbi32=true: 32-bit ARM too (pipeline.sh ABI32=1)
+            abiFilters(*(project.findProperty('mbAbi32') == 'true' ? ['arm64-v8a', 'armeabi-v7a'] : ['arm64-v8a']))
+        }
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+            proguardFiles 'proguard-retro.pro'
+        }
+        debug {
+            // CI's minified debug build (MB_MINIFY_DEBUG=true): the same R8 rules as a release
+            if (System.getenv('MB_MINIFY_DEBUG') == 'true') { proguardFiles 'proguard-retro.pro' }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    externalNativeBuild {
+        ndkBuild {
+            path 'src/main/cpp/Android.mk'
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    implementation project(':common')
+    // libretro frontend (GPL-3.0-or-later)
+    implementation 'com.github.Swordfish90:LibretroDroid:0.14.0'
+    // LibretroDroid's Kotlin Flows (core errors, frame events) collected from Java
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.11.0'
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    // (№19 2026-12-16: androidx.preference removed — nothing here uses it; plain SharedPreferences only)
+    implementation 'androidx.core:core-ktx:1.19.0'
+    // (№19 2026-12-16: com.google.zxing:core removed — its only user, RetroGameActivity.qrBitmap, was never called;
+    //  the phone-as-controller QR is drawn by common/PhonePads)
+}

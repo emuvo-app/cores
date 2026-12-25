@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_rp_src_auto">游戏位置：%1$d — 不在游戏列表中</string>
+</resources>

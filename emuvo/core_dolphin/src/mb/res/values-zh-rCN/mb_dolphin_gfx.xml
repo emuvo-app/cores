@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">图形错误</string>
+    <string name="mb_dolphin_gfx_text">模拟器的处理器与图形失去同步，游戏可能卡死。通常为此游戏关闭“Dual Core”即可解决——会稍慢一些，但不会再出现此错误。</string>
+    <string name="mb_dolphin_gfx_again">虽然“Dual Core”已关闭，模拟器仍再次失去图形同步。此游戏目前似乎在模拟器中运行不佳。请告诉我们，我们会查看。</string>
+    <string name="mb_dolphin_gfx_continue">仍然继续</string>
+    <string name="mb_dolphin_gfx_fix">关闭 Dual Core 并重新启动</string>
+    <string name="mb_dolphin_gfx_off">已为此游戏关闭“Dual Core”</string>
+    <string name="mb_dolphin_gfx_off_note">游戏正在重新启动。游戏存档和你的存档位都在。</string>
+    <string name="mb_dolphin_gfx_done">已为%1$s关闭“Dual Core” · 可在“游戏设置”中开启</string>
+</resources>

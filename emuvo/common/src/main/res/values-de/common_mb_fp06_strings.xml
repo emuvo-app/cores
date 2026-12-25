@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Vibration</string>
+    <string name="mb_hap_master">Vibration</string>
+    <string name="mb_hap_master_note">Aus: nichts vibriert — Tasten, Spiele, Gamepads</string>
+    <string name="mb_hap_buttons">Tasten auf dem Bildschirm</string>
+    <string name="mb_hap_button_strength">Vibrationsstärke der Tasten</string>
+    <string name="mb_hap_light">Leicht</string>
+    <string name="mb_hap_medium">Mittel</string>
+    <string name="mb_hap_strong">Stark</string>
+    <string name="mb_hap_no_strength">Dieses Telefon kann die Stärke nicht ändern</string>
+    <string name="mb_hap_rumble">Vibrationsstärke in Spielen</string>
+    <string name="mb_hap_rumble_note">Motoren von Telefon und Gamepad, für jede Konsole mit Vibration</string>
+    <string name="mb_hap_rumble_note_pad">Gamepad-Motoren; der Motor dieses Telefons hat nur eine Stärke</string>
+</resources>

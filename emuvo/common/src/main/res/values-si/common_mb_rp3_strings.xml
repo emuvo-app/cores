@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · සම්බන්ධතාවයෙන්</string>
+    <string name="mb_rp_link_places">ස්ථාන: %1$d · එක් දුරකථනයකට එක් ක්‍රීඩකයෙක්</string>
+    <string name="mb_rp_link_peer_note">තම දුරකථනයෙන් ක්‍රීඩා කරයි</string>
+    <string name="mb_rp_link_one">මෙම ස්ථානයේ ක්‍රීඩා කළ හැක්කේ සම්බන්ධතාවයෙන් වෙනත් දුරකථනයකට පමණි. විකාශය බැලීමට පමණි.</string>
+    <string name="mb_rp_link_next">මෙම ක්‍රීඩාව ඇති වෙනත් දුරකථනයක් ඊළඟ ක්‍රීඩකයා වේ</string>
+    <string name="mb_rp_watch_only">දුරකථනය බලයි පමණි — රූපය සහ ශබ්දය, ක්‍රීඩකයෙක් නැත</string>
+</resources>

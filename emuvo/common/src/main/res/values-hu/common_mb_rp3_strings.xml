@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · a kapcsolaton át</string>
+    <string name="mb_rp_link_places">Helyek: %1$d · telefononként egy játékos</string>
+    <string name="mb_rp_link_peer_note">A saját telefonján játszik</string>
+    <string name="mb_rp_link_one">Ezen a helyen csak egy másik telefon játszhat a kapcsolaton át. Az adás csak nézésre való.</string>
+    <string name="mb_rp_link_next">Egy másik telefon ezzel a játékkal lesz a következő játékos</string>
+    <string name="mb_rp_watch_only">A telefon csak néz — kép és hang, játékos nélkül</string>
+</resources>

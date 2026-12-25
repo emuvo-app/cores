@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Ô %1$d đã bị khóa</string>
+    <string name="mb_fp_locked_note">Bản lưu này được bảo vệ khỏi bị ghi đè. Hãy chọn ô khác hoặc mở khóa nếu bạn thật sự muốn thay thế.</string>
+    <string name="mb_fp_unlock_save">Mở khóa và lưu</string>
+    <string name="mb_fp_other_slot">Ô khác</string>
+    <string name="mb_fp_locked_short">Ô này đã bị khóa</string>
+    <string name="mb_fp_no_copy_title">Không có bản sao của ô này</string>
+    <string name="mb_fp_no_copy_space">Không đủ dung lượng trống để giữ bản lưu hiện tại cho thao tác hoàn tác. Vẫn lưu? Bản lưu hiện tại sẽ bị thay thế vĩnh viễn.</string>
+    <string name="mb_fp_no_copy_error">Không thể sao chép bản lưu hiện tại để hoàn tác. Vẫn lưu? Bản lưu hiện tại sẽ bị thay thế vĩnh viễn.</string>
+    <string name="mb_fp_save_anyway">Vẫn lưu</string>
+    <string name="mb_fp_undo_save">Hoàn tác lưu (ô %1$d)</string>
+    <string name="mb_fp_undo_save_done">Ô %1$d: bản lưu trước đã được khôi phục</string>
+    <string name="mb_fp_undo_load">Hoàn tác tải (quay lại chỗ cũ)</string>
+    <string name="mb_fp_undo_load_done">Trò chơi đã quay lại thời điểm trước khi tải</string>
+    <string name="mb_fp_undo_failed">Không thể hoàn tác</string>
+    <string name="mb_fp_other_engine">Ô này được lưu bởi trình giả lập khác (%1$s): không thể tải ở đây</string>
+    <string name="mb_fp_loaded_no_undo">Đã tải (không thể quay lại: không giữ được điểm khôi phục)</string>
+    <string name="mb_fp_no_restore_point">Sẽ không thể hoàn tác tải: không giữ được điểm khôi phục</string>
+    <string name="mb_fp_safe_on">Chế độ an toàn: lần này không dùng cài đặt của trò chơi</string>
+    <string name="mb_fp_slots_title">Bản lưu trong các ô</string>
+    <string name="mb_fp_slot_resume">Điểm tiếp tục</string>
+    <string name="mb_fp_slots_none">Chưa có bản lưu nào trong các ô</string>
+    <string name="mb_fp_slots_java">Trò chơi Java tự lưu dữ liệu (không có ô)</string>
+    <string name="mb_fp_act_rename">Đổi tên</string>
+    <string name="mb_fp_act_lock">Khóa</string>
+    <string name="mb_fp_act_unlock">Mở khóa</string>
+    <string name="mb_fp_act_previous">Khôi phục phiên bản trước</string>
+    <string name="mb_fp_act_delete">Xóa (có thể khôi phục)</string>
+    <string name="mb_fp_trash_title">Bản lưu đã xóa</string>
+    <string name="mb_fp_trash_restore">Khôi phục</string>
+    <string name="mb_fp_done">Xong</string>
+    <string name="mb_fp_locked_cannot_delete">Ô đã bị khóa: hãy mở khóa trước</string>
+    <string name="mb_fp_restore_occupied">Ô lại đang được dùng: hãy xóa bản lưu đó trước</string>
+    <string name="mb_fp_no_space">Không đủ dung lượng trống: không có gì thay đổi</string>
+    <string name="mb_fp_failed">Không thực hiện được: không có gì thay đổi</string>
+    <string name="mb_fp_label_hint">Tên bản lưu</string>
+    <string name="mb_fp_slot_locked_note">Đã khóa: có thể tải và xuất, không thể ghi đè hoặc xóa</string>
+    <string name="mb_fp_import_locked">Không thay thế các bản lưu đã khóa: %1$d</string>
+    <string name="mb_fp_delete_locked">Trò chơi có bản lưu đã khóa: chúng được giữ lại. Mở khóa trong Bản lưu để xóa.</string>
+    <string name="mb_fp_safe_failed_title">Lần trước trò chơi không khởi động được</string>
+    <string name="mb_fp_safe_failed_note">Nó đã đóng khi khởi động. Bạn có thể khởi động một lần với cài đặt an toàn: cài đặt, bản lưu, BIOS và trò chơi không thay đổi.</string>
+    <string name="mb_fp_safe_failed_again">Khởi động an toàn cũng thất bại: nguyên nhân có lẽ không nằm ở cài đặt. Hãy báo cáo sự cố để được kiểm tra.</string>
+    <string name="mb_fp_safe_start">Khởi động an toàn</string>
+    <string name="mb_fp_normal_start">Khởi động bình thường</string>
+    <string name="mb_fp_safe_row_note">Một lần, với cài đặt an toàn: cài đặt và bản lưu của bạn giữ nguyên</string>
+    <string name="mb_fp_safe_keep">Giữ cài đặt an toàn cho trò chơi này</string>
+    <string name="mb_fp_safe_keep_note">Cài đặt hình ảnh và trình giả lập riêng của trò chơi được đặt lại (giữ một bản sao)</string>
+    <string name="mb_fp_safe_keep_confirm">Đặt lại cài đặt hình ảnh và trình giả lập riêng của trò chơi này?</string>
+    <string name="mb_fp_safe_keep_done">Trò chơi này giờ dùng cài đặt an toàn</string>
+    <string name="mb_fp_reset">Đặt lại</string>
+    <string name="mb_fp_import_slots_full">Cả ba ô đều đã dùng: hãy xóa một ô trong Bản lưu trước (không thay thế gì)</string>
+</resources>

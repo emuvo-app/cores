@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_psp_no_state">Азырынча тез сактоо жок</string>
+    <string name="mb_psp_state_loaded">Жүктөлдү</string>
+    <string name="mb_psp_state_save_failed">Сактоо мүмкүн болгон жок</string>
+    <string name="mb_psp_game_missing">Оюн файлы табылган жок</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Chi gioca</string>
+    <string name="mb_psp_this_phone">Questo telefono · %1$s</string>
+    <string name="mb_psp_off_line">Il gioco in rete è disattivato</string>
+    <string name="mb_psp_need_wifi">Serve il Wi-Fi</string>
+    <string name="mb_psp_off">Disattivato</string>
+    <string name="mb_psp_no_wifi">Nessun Wi-Fi</string>
+    <string name="mb_psp_created_by">Creata da %1$s</string>
+    <string name="mb_psp_connected">Collegato</string>
+    <string name="mb_psp_waiting_at">In attesa · indirizzo %1$s</string>
+    <string name="mb_psp_joined_to">Collegato a %1$s</string>
+    <string name="mb_psp_others">Altri telefoni</string>
+    <string name="mb_psp_hint">Quanti giocatori lo decide il gioco (PSP: fino a 16).</string>
+    <string name="mb_psp_created_at">Creata · indirizzo %1$s</string>
+    <string name="mb_psp_way">Gioco in rete (Ad Hoc)</string>
+    <string name="mb_psp_s2">Uno crea la partita</string>
+    <string name="mb_psp_s2_me">Creata da te · il gioco è ripreso dallo stesso punto</string>
+    <string name="mb_psp_s2n">Il gioco si riavvia, i progressi restano</string>
+    <string name="mb_psp_create">Crea</string>
+    <string name="mb_psp_s3">Gli altri si uniscono</string>
+    <string name="mb_psp_s3_host">Sugli altri telefoni: Giocatori → Unisciti</string>
+    <string name="mb_psp_s3n">L’elenco dei telefoni con il gioco compare da solo</string>
+    <string name="mb_psp_s4">Multigiocatore nel menu del gioco</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Multigiocatore» — ogni gioco lo chiama a modo suo</string>
+</resources>

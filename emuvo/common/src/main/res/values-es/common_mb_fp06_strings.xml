@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Vibración</string>
+    <string name="mb_hap_master">Vibración</string>
+    <string name="mb_hap_master_note">Desactivada: nada vibra — botones, juegos, mandos</string>
+    <string name="mb_hap_buttons">Botones en pantalla</string>
+    <string name="mb_hap_button_strength">Intensidad de vibración de los botones</string>
+    <string name="mb_hap_light">Suave</string>
+    <string name="mb_hap_medium">Media</string>
+    <string name="mb_hap_strong">Fuerte</string>
+    <string name="mb_hap_no_strength">Este teléfono no puede cambiar la intensidad</string>
+    <string name="mb_hap_rumble">Intensidad de vibración en los juegos</string>
+    <string name="mb_hap_rumble_note">Motores del teléfono y del mando, para cada consola con vibración</string>
+    <string name="mb_hap_rumble_note_pad">Motores del mando; el motor de este teléfono tiene una sola intensidad</string>
+</resources>

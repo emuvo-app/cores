@@ -1,0 +1,3 @@
+tools/cores/clownmdemu/lp64-state.py
+tools/cores/clownmdemu/resume-palette.py
+tools/cores/clownmdemu/team-player-8.py

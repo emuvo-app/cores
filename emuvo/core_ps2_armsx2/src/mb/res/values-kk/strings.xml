@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_armsx2_no_engine">Бұл жинақта ARMSX2 PS2 ядросы жоқ.</string>
+    <string name="mb_armsx2_game_missing">Ойын файлы табылмады.</string>
+    <string name="mb_armsx2_boot_failed">Ойын іске қосылмады: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Сақтау мүмкін болмады</string>
+    <string name="mb_armsx2_state_loaded">Жүктелді</string>
+    <string name="mb_armsx2_no_state">Бұл ұяшықта ештеңе сақталмаған</string>
+    <string name="mb_armsx2_no_picture">Ойында сурет жоқ: ядро дискіні не BIOS-ты іске қоса алмады. Басқа ойын файлын не BIOS-ты қолданып көріңіз, не Мәзір → Мәселе туралы хабарлау.</string>
+</resources>

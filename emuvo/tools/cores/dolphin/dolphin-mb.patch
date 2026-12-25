@@ -1,0 +1,1238 @@
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt
+index 6b7596f..e9d0129 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt
+@@ -18,7 +18,7 @@ class DolphinApplication : Application() {
+         super.onCreate()
+         instance = this
+         registerActivityLifecycleCallbacks(activityTracker)
+-        System.loadLibrary("main")
++        System.loadLibrary("dolphinmain")
+ 
+         val usbManager = getSystemService(USB_SERVICE) as UsbManager
+         GCAdapter.manager = usbManager
+@@ -34,10 +34,41 @@ class DolphinApplication : Application() {
+         lateinit var instance: DolphinApplication
+             private set
+ 
++        // Emuvo: Dolphin embedded in another app, whose Application is not this class
++        private var mbContext: Context? = null
++        private var mbTracker: ActivityTracker? = null
++
++        @JvmStatic
++        fun getAppContext(): Context = mbContext ?: instance.applicationContext
++
+         @JvmStatic
+-        fun getAppContext(): Context = instance.applicationContext
++        fun getAppActivity(): Activity? {
++            val tracker = mbTracker
++            return if (tracker != null) tracker.currentActivity else instance.activityTracker.currentActivity
++        }
+ 
++        /**
++         * Emuvo: what onCreate does, for a process whose Application is the host app's.
++         * Call on the main thread before the first Dolphin activity's super.onCreate.
++         */
+         @JvmStatic
+-        fun getAppActivity(): Activity? = instance.activityTracker.currentActivity
++        @Synchronized
++        fun mbAttach(app: Application) {
++            if (mbContext != null) return
++            val context = app.applicationContext
++            mbContext = context
++            val tracker = ActivityTracker()
++            mbTracker = tracker
++            app.registerActivityLifecycleCallbacks(tracker)
++            System.loadLibrary("dolphinmain")
++
++            val usbManager = context.getSystemService(Context.USB_SERVICE) as UsbManager
++            GCAdapter.manager = usbManager
++            WiimoteAdapter.manager = usbManager
++
++            if (DirectoryInitialization.shouldStart(context)) {
++                DirectoryInitialization.start(context)
++            }
++        }
+     }
+ }
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt
+index b52b7b4..323d0ac 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt
+@@ -369,6 +369,48 @@ object NativeLibrary {
+     @JvmStatic
+     external fun StopEmulation()
+ 
++    /**
++     * Emuvo's 2× button (held): 200 % speed, sound muted; off: both as they were.
++     */
++    @JvmStatic
++    external fun MbSetFastForward(on: Boolean)
++
++    /**
++     * Emuvo's performance line: frames per second as Dolphin counts them.
++     */
++    @JvmStatic
++    external fun MbGetFps(): Float
++
++    /** Emuvo: the game's sound for the second phone (a copy of the mix while on). */
++    @JvmStatic
++    external fun MbAudioTap(on: Boolean)
++
++    @JvmStatic
++    external fun MbAudioRate(): Int
++
++    @JvmStatic
++    external fun MbAudioRead(stereo: ShortArray): Int
++
++    /**
++     * Emuvo (owner, 2026-12-12: Xenoblade slower than in Dolphin's own app): the CPU and video threads on the
++     * phone's fastest cores; the number of threads placed (0: nothing to do, e.g. all cores alike).
++     */
++    @JvmStatic
++    external fun MbPinGameThreads(): Int
++
++    /**
++     * Emuvo's second phone with the screen: GameCube port 2 / Wii Remote 2 on for this run.
++     */
++    @JvmStatic
++    external fun MbSetPlayer2(wii: Boolean)
++
++    /**
++     * Emuvo: GameCube port {@code port + 1} (or Wii Remote {@code port + 1}) plugged in as an emulated controller for
++     * this run, for players 2-4 (each gamepad of its own, the second phone with the screen).
++     */
++    @JvmStatic
++    external fun MbSetPlayer(port: Int, wii: Boolean)
++
+   /**
+    * Ensures that IsRunning will return true from now on until emulation exits.
+    * (If this is not called, IsRunning will start returning true at some point
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt
+index 23ffe96..3895831 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt
+@@ -68,7 +68,7 @@ import org.dolphinemu.dolphinemu.utils.RateLimiter
+ import org.dolphinemu.dolphinemu.utils.ThemeHelper
+ import kotlin.math.roundToInt
+ 
+-class EmulationActivity : AppCompatActivity(), ThemeProvider {
++open class EmulationActivity : AppCompatActivity(), ThemeProvider {
+     private var emulationFragment: EmulationFragment? = null
+ 
+     private lateinit var settings: Settings
+@@ -326,7 +326,7 @@ class EmulationActivity : AppCompatActivity(), ThemeProvider {
+         settings.saveSettings()
+     }
+ 
+-    fun onTitleChanged() {
++    open fun onTitleChanged() {
+         if (!menuToastShown) {
+             // The reason why this doesn't run earlier is because we want to be sure the boot succeeded.
+             Toast.makeText(this, R.string.emulation_menu_help, Toast.LENGTH_LONG).show()
+@@ -403,7 +403,7 @@ class EmulationActivity : AppCompatActivity(), ThemeProvider {
+         )
+     }
+ 
+-    private fun toggleMenu() {
++    fun toggleMenu() {
+         if (!closeMenu()) {
+             // Removing the menu failed, so that means it wasn't visible. Add it.
+             val fragment: Fragment = MenuFragment.newInstance()
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt
+index c5b7697..037bb38 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt
+@@ -44,7 +44,7 @@ class CheatListFragment : Fragment() {
+ 
+         @ColorInt val color =
+             ElevationOverlayProvider(binding.cheatsWarning.context).compositeOverlay(
+-                MaterialColors.getColor(binding.cheatsWarning, R.attr.colorSurface),
++                MaterialColors.getColor(binding.cheatsWarning, com.google.android.material.R.attr.colorSurface),
+                 resources.getDimensionPixelSize(R.dimen.elevated_app_bar).toFloat()
+             )
+         binding.cheatsWarning.setBackgroundColor(color)
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt
+index 4feaa25..006709c 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt
+@@ -96,7 +96,7 @@ class CheatsActivity : AppCompatActivity(), PanelSlideListener {
+ 
+         @ColorInt val color =
+             ElevationOverlayProvider(binding.toolbarCheats.context).compositeOverlay(
+-                MaterialColors.getColor(binding.toolbarCheats, R.attr.colorSurface),
++                MaterialColors.getColor(binding.toolbarCheats, com.google.android.material.R.attr.colorSurface),
+                 resources.getDimensionPixelSize(R.dimen.elevated_app_bar).toFloat()
+             )
+         binding.toolbarCheats.setBackgroundColor(color)
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt
+index 6839d6f..d6211ea 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt
+@@ -88,7 +88,7 @@ class FigureSlotAdapter(
+             val figureNames: ArrayList<String> = ArrayList(figureListKeys)
+             binding.infinityDropdown.setAdapter(
+                 ArrayAdapter(
+-                    activity, R.layout.support_simple_spinner_dropdown_item,
++                    activity, androidx.appcompat.R.layout.support_simple_spinner_dropdown_item,
+                     figureNames
+                 )
+             )
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt
+index 32742c7..ab0139c 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt
+@@ -17,7 +17,7 @@ object NetplayManager {
+     var activeSession: NetplaySession? = null
+         private set
+ 
+-    suspend fun createSession(): NetplaySession = mutex.withLock {
++    suspend fun createSession(gameFiles: Array<org.dolphinemu.dolphinemu.model.GameFile>? = null): NetplaySession = mutex.withLock {
+         closeComplete?.await()
+ 
+         // Sessions should be closed by UI navigation, but just in case.
+@@ -29,7 +29,8 @@ object NetplayManager {
+             onClosed = {
+                 activeSession = null
+                 closeComplete?.complete(Unit)
+-            }
++            },
++            gameFiles = gameFiles,
+         ).also {
+             activeSession = it
+         }
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt
+index d44e70b..b3a6d24 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt
+@@ -35,11 +35,14 @@ import org.dolphinemu.dolphinemu.services.GameFileCacheManager
+ 
+ class NetplaySession(
+     private val onClosed: (NetplaySession) -> Unit,
++    // Emuvo: the games this phone has for the session (its game screen's game; Dolphin's own
++    // game list is not used in Emuvo)
++    gameFiles: Array<GameFile>? = null,
+ ) {
+ 
+     @Keep
+     private var netPlayUICallbacksPointer: Long =
+-        nativeCreateUICallbacks(GameFileCacheManager.getGameFiles().value ?: emptyArray())
++        nativeCreateUICallbacks(gameFiles ?: GameFileCacheManager.getGameFiles().value ?: emptyArray())
+ 
+     @Keep
+     private var netPlayClientPointer: Long = 0
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt
+index 8406fac..95e1173 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt
+@@ -29,7 +29,7 @@ class RiivolutionViewHolder(itemView: View, private val binding: ListItemRiivolu
+             binding.layoutChoice.hint = text
+         } else if (item.mSectionIndex != -1) {
+             // TODO: Use supported version of setTextAppearance when min requirement is API 23
+-            binding.textName.setTextAppearance(context, R.style.TextAppearance_AppCompat_Medium)
++            binding.textName.setTextAppearance(context, androidx.appcompat.R.style.TextAppearance_AppCompat_Medium)
+             binding.layoutChoice.visibility = View.GONE
+             text = patches.getSectionName(item.mDiscIndex, item.mSectionIndex)
+         } else {
+@@ -43,7 +43,7 @@ class RiivolutionViewHolder(itemView: View, private val binding: ListItemRiivolu
+             this.item = item
+             val adapter = ArrayAdapter<String>(
+                 context,
+-                R.layout.support_simple_spinner_dropdown_item
++                androidx.appcompat.R.layout.support_simple_spinner_dropdown_item
+             )
+             val choiceCount = patches.getChoiceCount(
+                 item.mDiscIndex,
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt
+index 19c08b9..e2c149c 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt
+@@ -25,7 +25,7 @@ import com.google.android.material.appbar.CollapsingToolbarLayout
+ import com.google.android.material.dialog.MaterialAlertDialogBuilder
+ import org.dolphinemu.dolphinemu.NativeLibrary
+ import org.dolphinemu.dolphinemu.R
+-import org.dolphinemu.dolphinemu.databinding.ActivitySettingsBinding
++import org.dolphinemu.dolphinemu.databinding.DolphinActivitySettingsBinding
+ import org.dolphinemu.dolphinemu.features.input.model.ControllerInterface
+ import org.dolphinemu.dolphinemu.features.settings.model.Settings
+ import org.dolphinemu.dolphinemu.features.settings.ui.SettingsFragment.Companion.newInstance
+@@ -41,7 +41,7 @@ class SettingsActivity : AppCompatActivity(), SettingsActivityView, ThemeProvide
+     private var presenter: SettingsActivityPresenter? = null
+     private var dialog: AlertDialog? = null
+     private var toolbarLayout: CollapsingToolbarLayout? = null
+-    private var binding: ActivitySettingsBinding? = null
++    private var binding: DolphinActivitySettingsBinding? = null
+     private lateinit var searchView: SearchView
+     private var expandedToolbarHeight = 0
+     private var toolbarStateGeneration = 0
+@@ -77,7 +77,7 @@ class SettingsActivity : AppCompatActivity(), SettingsActivityView, ThemeProvide
+             isMappingAllDevices = savedInstanceState.getBoolean(KEY_MAPPING_ALL_DEVICES)
+         }
+ 
+-        binding = ActivitySettingsBinding.inflate(layoutInflater)
++        binding = DolphinActivitySettingsBinding.inflate(layoutInflater)
+         setContentView(binding!!.root)
+ 
+         val launcher = intent
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt
+index 6252350..f99d7a2 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt
+@@ -307,7 +307,7 @@ class SettingsAdapter(
+ 
+         val background = ContextCompat.getDrawable(context, R.drawable.dialog_round)
+         @ColorInt val color = ElevationOverlayProvider(dialog.context).compositeOverlay(
+-            MaterialColors.getColor(dialog.window!!.decorView, R.attr.colorSurface),
++            MaterialColors.getColor(dialog.window!!.decorView, com.google.android.material.R.attr.colorSurface),
+             dialog.window!!.decorView.elevation
+         )
+         background!!.setColorFilter(color, PorterDuff.Mode.SRC_ATOP)
+@@ -340,7 +340,7 @@ class SettingsAdapter(
+ 
+         val background = ContextCompat.getDrawable(context, R.drawable.dialog_round)
+         @ColorInt val color = ElevationOverlayProvider(dialog.context).compositeOverlay(
+-            MaterialColors.getColor(dialog.window!!.decorView, R.attr.colorSurface),
++            MaterialColors.getColor(dialog.window!!.decorView, com.google.android.material.R.attr.colorSurface),
+             dialog.window!!.decorView.elevation
+         )
+         background!!.setColorFilter(color, PorterDuff.Mode.SRC_ATOP)
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt
+index 571fc00..b71eb1f 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt
+@@ -45,7 +45,7 @@ class SettingsDividerItemDecoration(context: Context) : ItemDecoration() {
+     private val tempRect = Rect()
+ 
+     init {
+-        val attrs = context.obtainStyledAttributes(intArrayOf(R.attr.colorSurfaceVariant))
++        val attrs = context.obtainStyledAttributes(intArrayOf(com.google.android.material.R.attr.colorSurfaceVariant))
+         val dividerColor =
+             attrs.getColor(0, ContextCompat.getColor(context, R.color.dolphin_surfaceVariant))
+         attrs.recycle()
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt
+index ab1caaf..1e4764b 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt
+@@ -21,7 +21,7 @@ class HeaderHyperLinkViewHolder(
+         super.bind(item)
+         binding.textHeaderName.movementMethod = LinkMovementMethod.getInstance()
+         binding.textHeaderName.setLinkTextColor(
+-            MaterialColors.getColor(itemView, R.attr.colorTertiary)
++            MaterialColors.getColor(itemView, com.google.android.material.R.attr.colorTertiary)
+         )
+     }
+ }
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt
+index 4c23eb4..13acac7 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt
+@@ -59,7 +59,7 @@ class SkylanderSlotAdapter(
+ 
+         binding.skylanderDropdown.setAdapter(
+             ArrayAdapter(
+-                activity, R.layout.support_simple_spinner_dropdown_item,
++                activity, androidx.appcompat.R.layout.support_simple_spinner_dropdown_item,
+                 skylanderNames
+             )
+         )
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt
+index b476326..d348b85 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt
+@@ -10,13 +10,13 @@ import androidx.fragment.app.DialogFragment
+ import androidx.lifecycle.ViewModelProvider
+ import com.google.android.material.dialog.MaterialAlertDialogBuilder
+ import org.dolphinemu.dolphinemu.R
+-import org.dolphinemu.dolphinemu.databinding.DialogProgressBinding
++import org.dolphinemu.dolphinemu.databinding.DolphinDialogProgressBinding
+ import org.dolphinemu.dolphinemu.databinding.DialogProgressTvBinding
+ 
+ class SystemUpdateProgressBarDialogFragment : DialogFragment() {
+     private lateinit var viewModel: SystemUpdateViewModel
+ 
+-    private lateinit var binding: DialogProgressBinding
++    private lateinit var binding: DolphinDialogProgressBinding
+     private lateinit var bindingTv: DialogProgressTvBinding
+ 
+     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+@@ -32,7 +32,7 @@ class SystemUpdateProgressBarDialogFragment : DialogFragment() {
+ 
+         // TODO: Remove dialog_progress_tv if we switch to an AppCompatActivity for leanback
+         if (activity is AppCompatActivity) {
+-            binding = DialogProgressBinding.inflate(layoutInflater)
++            binding = DolphinDialogProgressBinding.inflate(layoutInflater)
+             progressDialogBuilder.setView(binding.root)
+ 
+             viewModel.progressData.observe(
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt
+index a8ef454..81c79ad 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt
+@@ -60,7 +60,7 @@ class AboutDialogFragment : BottomSheetDialogFragment() {
+             bindingMobile.githubText.movementMethod = LinkMovementMethod.getInstance()
+             bindingMobile.supportText.movementMethod = LinkMovementMethod.getInstance()
+ 
+-            bindingMobile.versionText.text = BuildConfig.VERSION_NAME
++            bindingMobile.versionText.text = BuildConfig.DOLPHIN_VERSION
+             bindingMobile.branchText.text = branch
+             bindingMobile.revisionText.text = revision
+         } else {
+@@ -73,7 +73,7 @@ class AboutDialogFragment : BottomSheetDialogFragment() {
+             bindingTv.githubText.movementMethod = LinkMovementMethod.getInstance()
+             bindingTv.supportText.movementMethod = LinkMovementMethod.getInstance()
+ 
+-            bindingTv.versionText.text = BuildConfig.VERSION_NAME
++            bindingTv.versionText.text = BuildConfig.DOLPHIN_VERSION
+             bindingTv.branchText.text = branch
+             bindingTv.revisionText.text = revision
+ 
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt
+index 5f171a8..6a1b01e 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt
+@@ -24,7 +24,7 @@ import com.google.android.material.textfield.MaterialAutoCompleteTextView
+ import com.google.android.material.textfield.TextInputLayout
+ import org.dolphinemu.dolphinemu.NativeLibrary
+ import org.dolphinemu.dolphinemu.R
+-import org.dolphinemu.dolphinemu.databinding.DialogProgressBinding
++import org.dolphinemu.dolphinemu.databinding.DolphinDialogProgressBinding
+ import org.dolphinemu.dolphinemu.databinding.FragmentConvertBinding
+ import org.dolphinemu.dolphinemu.model.GameFile
+ import org.dolphinemu.dolphinemu.services.GameFileCacheManager
+@@ -189,7 +189,7 @@ class ConvertFragment : Fragment(), View.OnClickListener {
+         val adapter = ArrayAdapter.createFromResource(
+             requireContext(),
+             entriesId,
+-            R.layout.support_simple_spinner_dropdown_item
++            androidx.appcompat.R.layout.support_simple_spinner_dropdown_item
+         )
+         dropdown.setAdapter(adapter)
+ 
+@@ -450,7 +450,7 @@ class ConvertFragment : Fragment(), View.OnClickListener {
+ 
+         canceled = false
+ 
+-        val dialogProgressBinding = DialogProgressBinding.inflate(layoutInflater, null, false)
++        val dialogProgressBinding = DolphinDialogProgressBinding.inflate(layoutInflater, null, false)
+         dialogProgressBinding.updateProgress.max = PROGRESS_RESOLUTION
+ 
+         val progressDialog = MaterialAlertDialogBuilder(context)
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt
+index 16059d5..44702bc 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt
+@@ -38,10 +38,10 @@ class CustomFilePickerFragment : FilePickerFragment() {
+         extensions = requireArguments().serializable(KEY_EXTENSIONS) as HashSet<String>?
+ 
+         if (mode == MODE_DIR) {
+-            val ok = requireActivity().findViewById<TextView>(R.id.nnf_button_ok)
++            val ok = requireActivity().findViewById<TextView>(com.nononsenseapps.filepicker.R.id.nnf_button_ok)
+             ok.setText(R.string.select_dir)
+ 
+-            val cancel = requireActivity().findViewById<TextView>(R.id.nnf_button_cancel)
++            val cancel = requireActivity().findViewById<TextView>(com.nononsenseapps.filepicker.R.id.nnf_button_cancel)
+             cancel.visibility = View.GONE
+         }
+     }
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt
+index 6bf9c7c..ba756a3 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt
+@@ -43,7 +43,7 @@ class MenuFragment : Fragment(), View.OnClickListener {
+     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+         if (IntSetting.MAIN_INTERFACE_THEME.int != ThemeHelper.DEFAULT) {
+             @ColorInt val color = ElevationOverlayProvider(view.context).compositeOverlay(
+-                MaterialColors.getColor(view, R.attr.colorSurface),
++                MaterialColors.getColor(view, com.google.android.material.R.attr.colorSurface),
+                 view.elevation
+             )
+             view.setBackgroundColor(color)
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt
+index 3d991fe..f8a0654 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt
+@@ -2,6 +2,7 @@
+ 
+ package org.dolphinemu.dolphinemu.overlay
+ 
++import org.dolphinemu.dolphinemu.MbBridge
+ import android.app.Activity
+ import android.content.Context
+ import android.content.SharedPreferences
+@@ -60,7 +61,7 @@ class InputOverlay(context: Context?, attrs: AttributeSet?) : SurfaceView(contex
+ 
+     private val preferences: SharedPreferences
+         get() =
+-            PreferenceManager.getDefaultSharedPreferences(DolphinApplication.getAppContext())
++            MbBridge.prefs(DolphinApplication.getAppContext())
+ 
+     init {
+         if (!preferences.getBoolean("OverlayInitV3", false))
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt
+index 761c6db..bce92a7 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt
+@@ -18,7 +18,7 @@ import com.google.android.material.appbar.AppBarLayout
+ import com.google.android.material.tabs.TabLayout
+ import org.dolphinemu.dolphinemu.R
+ import org.dolphinemu.dolphinemu.adapters.PlatformPagerAdapter
+-import org.dolphinemu.dolphinemu.databinding.ActivityMainBinding
++import org.dolphinemu.dolphinemu.databinding.DolphinActivityMainBinding
+ import org.dolphinemu.dolphinemu.features.settings.model.IntSetting
+ import org.dolphinemu.dolphinemu.features.settings.model.NativeConfig
+ import org.dolphinemu.dolphinemu.features.settings.ui.MenuTag
+@@ -40,7 +40,7 @@ class MainActivity : AppCompatActivity(), MainView, OnRefreshListener, ThemeProv
+ 
+     private val presenter = MainPresenter(this, this)
+ 
+-    private lateinit var binding: ActivityMainBinding
++    private lateinit var binding: DolphinActivityMainBinding
+ 
+     private lateinit var menu: Menu
+ 
+@@ -52,7 +52,7 @@ class MainActivity : AppCompatActivity(), MainView, OnRefreshListener, ThemeProv
+ 
+         super.onCreate(savedInstanceState)
+ 
+-        binding = ActivityMainBinding.inflate(layoutInflater)
++        binding = DolphinActivityMainBinding.inflate(layoutInflater)
+         setContentView(binding.root)
+ 
+         setInsets()
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt
+index 1e1d55d..b94300e 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt
+@@ -109,7 +109,7 @@ class MainPresenter(private val mainView: MainView, private val activity: Fragme
+             PermissionsHandler.requestWritePermission(activity)
+         }
+ 
+-        val versionName = BuildConfig.VERSION_NAME
++        val versionName = BuildConfig.DOLPHIN_VERSION
+         mainView.setVersionString(versionName)
+ 
+         GameFileCacheManager.getGameFiles().observe(activity) { mainView.showGames() }
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt
+index d1f8ad1..2bc98b8 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt
+@@ -52,9 +52,9 @@ class PlatformGamesFragment : Fragment(), PlatformGamesView {
+         // Set theme color to the refresh animation's background
+         binding.swipeRefresh.apply {
+             setProgressBackgroundColorSchemeColor(
+-                MaterialColors.getColor(swipeRefresh!!, R.attr.colorPrimary)
++                MaterialColors.getColor(swipeRefresh!!, androidx.appcompat.R.attr.colorPrimary)
+             )
+-            setColorSchemeColors(MaterialColors.getColor(swipeRefresh!!, R.attr.colorOnPrimary))
++            setColorSchemeColors(MaterialColors.getColor(swipeRefresh!!, com.google.android.material.R.attr.colorOnPrimary))
+             setOnRefreshListener(onRefreshListener)
+         }
+ 
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt
+index 6d83254..e14c7a6 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt
+@@ -5,6 +5,7 @@
+ 
+ package org.dolphinemu.dolphinemu.utils
+ 
++import org.dolphinemu.dolphinemu.MbBridge
+ import android.content.Context
+ import android.os.Build
+ import android.os.Environment
+@@ -96,6 +97,14 @@ object DirectoryInitialization {
+             return null
+         }
+ 
++        // Emuvo: its own folder for Dolphin's user directory
++        MbBridge.userDirectory?.let {
++            usingLegacyUserDirectory = false
++            val dir = File(it)
++            dir.mkdirs()
++            return dir
++        }
++
+         if (Environment.getExternalStorageState() != Environment.MEDIA_MOUNTED) {
+             return null
+         }
+@@ -118,7 +127,8 @@ object DirectoryInitialization {
+         Log.debug("[DirectoryInitialization] User Dir: $userPath")
+         NativeLibrary.SetUserDirectory(userPath)
+ 
+-        var cacheDir = context.externalCacheDir
++        var cacheDir = MbBridge.cacheDirectory?.let { File(it).apply { mkdirs() } }
++            ?: context.externalCacheDir
+         if (cacheDir == null) {
+             // In some custom ROMs getExternalCacheDir might return null for some reason. If that
+             // is the case, fallback to getCacheDir which seems to work just fine.
+@@ -134,9 +144,9 @@ object DirectoryInitialization {
+     private fun extractSysDirectory(context: Context) {
+         val sysDirectory = File(context.filesDir, "Sys")
+ 
+-        val preferences = PreferenceManager.getDefaultSharedPreferences(context)
++        val preferences = MbBridge.prefs(context)
+         val revision = NativeLibrary.GetGitRevision()
+-        if (preferences.getString("sysDirectoryVersion", "") != revision) {
++        if (preferences.getString("sysDirectoryVersion", "") != revision || !File(sysDirectory, "GC/font_japanese.bin").exists()) {
+             // There is no extracted Sys directory, or there is a Sys directory from another
+             // version of Dolphin that might contain outdated files. Let's (re-)extract Sys.
+             deleteDirectoryRecursively(sysDirectory)
+@@ -318,6 +328,7 @@ object DirectoryInitialization {
+     }
+ 
+     private fun preferLegacyUserDirectory(context: Context): Boolean {
++        if (MbBridge.userDirectory != null) return false
+         return PermissionsHandler.isExternalStorageLegacy() && !PermissionsHandler.isWritePermissionDenied() && isExternalFilesDirEmpty(
+             context
+         ) && legacyUserDirectoryExists()
+@@ -339,7 +350,7 @@ object DirectoryInitialization {
+     }
+ 
+     private fun checkThemeSettings(context: Context) {
+-        val preferences = PreferenceManager.getDefaultSharedPreferences(context)
++        val preferences = MbBridge.prefs(context)
+         if (IntSetting.MAIN_INTERFACE_THEME.int != preferences.getInt(
+                 ThemeHelper.CURRENT_THEME, ThemeHelper.DEFAULT
+             )
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt
+index a123810..f653ae2 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt
+@@ -34,7 +34,7 @@ object GCAdapter {
+     private var usbOut: UsbEndpoint? = null
+ 
+     private val ACTION_GC_ADAPTER_PERMISSION_GRANTED =
+-        BuildConfig.APPLICATION_ID + ".GC_ADAPTER_PERMISSION_GRANTED"
++        DolphinApplication.getAppContext().packageName + ".GC_ADAPTER_PERMISSION_GRANTED"
+ 
+     private val hotplugCallbackLock = Any()
+     private var hotplugCallbackEnabled = false
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt
+index a7eaccb..5fc7ce3 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt
+@@ -2,6 +2,7 @@
+ 
+ package org.dolphinemu.dolphinemu.utils
+ 
++import org.dolphinemu.dolphinemu.MbBridge
+ import android.content.ClipData
+ import android.content.Context
+ import android.content.Intent
+@@ -81,7 +82,7 @@ object StartupHandler {
+     }
+ 
+     private fun getSessionTimestamp(context: Context): Instant {
+-        val preferences = PreferenceManager.getDefaultSharedPreferences(context)
++        val preferences = MbBridge.prefs(context)
+         val timestamp = preferences.getLong(SESSION_TIMESTAMP, 0)
+         return Instant.ofEpochMilli(timestamp)
+     }
+@@ -91,7 +92,7 @@ object StartupHandler {
+      */
+     @JvmStatic
+     fun updateSessionTimestamp(context: Context) {
+-        val preferences = PreferenceManager.getDefaultSharedPreferences(context)
++        val preferences = MbBridge.prefs(context)
+         val prefsEditor = preferences.edit()
+         prefsEditor.putLong(SESSION_TIMESTAMP, Instant.now().toEpochMilli())
+         prefsEditor.apply()
+diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt
+index 8b41fc6..153866d 100644
+--- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt
++++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt
+@@ -1,5 +1,6 @@
+ package org.dolphinemu.dolphinemu.utils
+ 
++import org.dolphinemu.dolphinemu.MbBridge
+ import android.content.res.Configuration
+ import android.os.Build
+ import androidx.annotation.ColorInt
+@@ -32,7 +33,7 @@ object ThemeHelper {
+     fun setTheme(activity: AppCompatActivity) {
+         // We have to use shared preferences in addition to Dolphin's settings to guarantee that the
+         // requested theme id is ready before the onCreate method of any given Activity.
+-        val preferences = PreferenceManager.getDefaultSharedPreferences(activity.applicationContext)
++        val preferences = MbBridge.prefs(activity.applicationContext)
+         setThemeMode(activity)
+         when (preferences.getInt(CURRENT_THEME, DEFAULT)) {
+             DEFAULT -> activity.setTheme(R.style.Theme_Dolphin_Main)
+@@ -48,7 +49,7 @@ object ThemeHelper {
+     }
+ 
+     private fun setThemeMode(activity: AppCompatActivity) {
+-        val themeMode = PreferenceManager.getDefaultSharedPreferences(activity.applicationContext)
++        val themeMode = MbBridge.prefs(activity.applicationContext)
+             .getInt(CURRENT_THEME_MODE, AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM)
+         activity.delegate.localNightMode = themeMode
+         val windowController = WindowCompat.getInsetsController(
+@@ -83,49 +84,49 @@ object ThemeHelper {
+ 
+     @JvmStatic
+     fun saveTheme(activity: AppCompatActivity, themeValue: Int) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .putInt(CURRENT_THEME, themeValue).apply()
+         activity.recreate()
+     }
+ 
+     @JvmStatic
+     fun deleteThemeKey(activity: AppCompatActivity) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .remove(CURRENT_THEME).apply()
+         activity.recreate()
+     }
+ 
+     @JvmStatic
+     fun saveThemeMode(activity: AppCompatActivity, themeModeValue: Int) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .putInt(CURRENT_THEME_MODE, themeModeValue).apply()
+         setThemeMode(activity)
+     }
+ 
+     @JvmStatic
+     fun deleteThemeModeKey(activity: AppCompatActivity) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .remove(CURRENT_THEME_MODE).apply()
+         setThemeMode(activity)
+     }
+ 
+     @JvmStatic
+     fun saveBackgroundSetting(activity: AppCompatActivity, backgroundValue: Boolean) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .putBoolean(USE_BLACK_BACKGROUNDS, backgroundValue).apply()
+         activity.recreate()
+     }
+ 
+     @JvmStatic
+     fun deleteBackgroundSetting(activity: AppCompatActivity) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .remove(USE_BLACK_BACKGROUNDS).apply()
+         activity.recreate()
+     }
+ 
+     @JvmStatic
+     fun resetThemePreferences(activity: AppCompatActivity, applyImmediately: Boolean = false) {
+-        PreferenceManager.getDefaultSharedPreferences(activity.applicationContext).edit()
++        MbBridge.prefs(activity.applicationContext).edit()
+             .remove(CURRENT_THEME).remove(CURRENT_THEME_MODE).remove(USE_BLACK_BACKGROUNDS).apply()
+         activity.delegate.localNightMode = AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
+         activity.delegate.applyDayNight()
+@@ -157,7 +158,7 @@ object ThemeHelper {
+             if (layout.totalScrollRange > 0 && -verticalOffset >= layout.totalScrollRange / 2) {
+                 @ColorInt val color =
+                     ElevationOverlayProvider(appBarLayout.context).compositeOverlay(
+-                        MaterialColors.getColor(appBarLayout, R.attr.colorSurface),
++                        MaterialColors.getColor(appBarLayout, com.google.android.material.R.attr.colorSurface),
+                         activity.resources.getDimensionPixelSize(R.dimen.elevated_app_bar).toFloat()
+                     )
+                 toolbar.setBackgroundColor(color)
+@@ -166,7 +167,7 @@ object ThemeHelper {
+                 @ColorInt val statusBarColor = ContextCompat.getColor(
+                     activity.applicationContext, android.R.color.transparent
+                 )
+-                @ColorInt val appBarColor = MaterialColors.getColor(toolbar, R.attr.colorSurface)
++                @ColorInt val appBarColor = MaterialColors.getColor(toolbar, com.google.android.material.R.attr.colorSurface)
+                 toolbar.setBackgroundColor(appBarColor)
+                 setStatusBarColor(activity, statusBarColor)
+             }
+@@ -177,7 +178,7 @@ object ThemeHelper {
+     fun enableStatusBarScrollTint(activity: AppCompatActivity, appBarLayout: AppBarLayout) {
+         appBarLayout.addOnOffsetChangedListener { _: AppBarLayout, verticalOffset: Int ->
+             if (-verticalOffset > 0) {
+-                @ColorInt val color = MaterialColors.getColor(appBarLayout, R.attr.colorSurface)
++                @ColorInt val color = MaterialColors.getColor(appBarLayout, com.google.android.material.R.attr.colorSurface)
+                 setStatusBarColor(activity, color)
+             } else {
+                 @ColorInt val statusBarColor = ContextCompat.getColor(
+diff --git a/Source/Android/app/src/main/res/drawable/ic_add.xml b/Source/Android/app/src/main/res/drawable/dolphin_ic_add.xml
+similarity index 100%
+rename from Source/Android/app/src/main/res/drawable/ic_add.xml
+rename to Source/Android/app/src/main/res/drawable/dolphin_ic_add.xml
+diff --git a/Source/Android/app/src/main/res/drawable/ic_delete.xml b/Source/Android/app/src/main/res/drawable/dolphin_ic_delete.xml
+similarity index 100%
+rename from Source/Android/app/src/main/res/drawable/ic_delete.xml
+rename to Source/Android/app/src/main/res/drawable/dolphin_ic_delete.xml
+diff --git a/Source/Android/app/src/main/res/drawable/ic_list.xml b/Source/Android/app/src/main/res/drawable/dolphin_ic_list.xml
+similarity index 100%
+rename from Source/Android/app/src/main/res/drawable/ic_list.xml
+rename to Source/Android/app/src/main/res/drawable/dolphin_ic_list.xml
+diff --git a/Source/Android/app/src/main/res/drawable/ic_more.xml b/Source/Android/app/src/main/res/drawable/dolphin_ic_more.xml
+similarity index 100%
+rename from Source/Android/app/src/main/res/drawable/ic_more.xml
+rename to Source/Android/app/src/main/res/drawable/dolphin_ic_more.xml
+diff --git a/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml b/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml
+index e1a2118..e5f5d17 100644
+--- a/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml
++++ b/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml
+@@ -57,7 +57,7 @@
+         android:layout_centerVertical="true"
+         android:layout_marginEnd="@dimen/spacing_small"
+         android:nextFocusRight="@id/root"
+-        app:icon="@drawable/ic_more"
++        app:icon="@drawable/dolphin_ic_more"
+         app:iconTint="?attr/colorOnPrimaryContainer" />
+ 
+ </RelativeLayout>
+diff --git a/Source/Android/app/src/main/res/layout/activity_main.xml b/Source/Android/app/src/main/res/layout/dolphin_activity_main.xml
+similarity index 98%
+rename from Source/Android/app/src/main/res/layout/activity_main.xml
+rename to Source/Android/app/src/main/res/layout/dolphin_activity_main.xml
+index 130e39d..bea57e8 100644
+--- a/Source/Android/app/src/main/res/layout/activity_main.xml
++++ b/Source/Android/app/src/main/res/layout/dolphin_activity_main.xml
+@@ -55,7 +55,7 @@
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="@string/add_games"
+-        app:icon="@drawable/ic_add"
++        app:icon="@drawable/dolphin_ic_add"
+         app:layout_anchor="@+id/pager_platforms"
+         app:layout_anchorGravity="bottom|right|end" />
+ 
+diff --git a/Source/Android/app/src/main/res/layout/activity_settings.xml b/Source/Android/app/src/main/res/layout/dolphin_activity_settings.xml
+similarity index 100%
+rename from Source/Android/app/src/main/res/layout/activity_settings.xml
+rename to Source/Android/app/src/main/res/layout/dolphin_activity_settings.xml
+diff --git a/Source/Android/app/src/main/res/layout/dialog_progress.xml b/Source/Android/app/src/main/res/layout/dolphin_dialog_progress.xml
+similarity index 100%
+rename from Source/Android/app/src/main/res/layout/dialog_progress.xml
+rename to Source/Android/app/src/main/res/layout/dolphin_dialog_progress.xml
+diff --git a/Source/Android/app/src/main/res/layout/list_item_mapping.xml b/Source/Android/app/src/main/res/layout/list_item_mapping.xml
+index 30b9e56..db97cc0 100644
+--- a/Source/Android/app/src/main/res/layout/list_item_mapping.xml
++++ b/Source/Android/app/src/main/res/layout/list_item_mapping.xml
+@@ -57,7 +57,7 @@
+         android:layout_centerVertical="true"
+         android:layout_marginEnd="@dimen/spacing_small"
+         android:nextFocusLeft="@id/root"
+-        app:icon="@drawable/ic_more"
++        app:icon="@drawable/dolphin_ic_more"
+         app:iconTint="?attr/colorOnPrimaryContainer" />
+ 
+ </RelativeLayout>
+diff --git a/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml b/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml
+index fa74bf0..ca6add6 100644
+--- a/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml
++++ b/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml
+@@ -17,7 +17,7 @@
+         android:layout_toStartOf="@id/button_load_figure"
+         android:contentDescription="@string/create_figure"
+         android:tooltipText="@string/create_figure"
+-        app:icon="@drawable/ic_add" />
++        app:icon="@drawable/dolphin_ic_add" />
+ 
+     <Button
+         android:id="@+id/button_load_figure"
+diff --git a/Source/Android/app/src/main/res/layout/list_item_profile.xml b/Source/Android/app/src/main/res/layout/list_item_profile.xml
+index 343f3d7..bccb43d 100644
+--- a/Source/Android/app/src/main/res/layout/list_item_profile.xml
++++ b/Source/Android/app/src/main/res/layout/list_item_profile.xml
+@@ -32,7 +32,7 @@
+         android:layout_marginEnd="@dimen/spacing_small"
+         android:contentDescription="@string/input_profile_delete"
+         android:tooltipText="@string/input_profile_delete"
+-        app:icon="@drawable/ic_delete"
++        app:icon="@drawable/dolphin_ic_delete"
+         app:layout_constraintBottom_toBottomOf="parent"
+         app:layout_constraintEnd_toStartOf="@id/button_load"
+         app:layout_constraintStart_toEndOf="@id/text_name"
+diff --git a/Source/Android/app/src/main/res/menu/menu_game_grid.xml b/Source/Android/app/src/main/res/menu/menu_game_grid.xml
+index c52c574..1b2c578 100644
+--- a/Source/Android/app/src/main/res/menu/menu_game_grid.xml
++++ b/Source/Android/app/src/main/res/menu/menu_game_grid.xml
+@@ -11,7 +11,7 @@
+     <item
+         android:id="@+id/menu_grid_options"
+         android:title="@string/grid_menu_grid_options"
+-        android:icon="@drawable/ic_list"
++        android:icon="@drawable/dolphin_ic_list"
+         app:showAsAction="ifRoom"/>
+ 
+     <item
+diff --git a/Source/Android/jni/CMakeLists.txt b/Source/Android/jni/CMakeLists.txt
+index a3a741a..830422f 100644
+--- a/Source/Android/jni/CMakeLists.txt
++++ b/Source/Android/jni/CMakeLists.txt
+@@ -39,6 +39,9 @@ add_library(main SHARED
+   WiiUtils.cpp
+ )
+ 
++# Emuvo: Dolphin's engine is one of several in the app: a name of its own (libdolphinmain.so)
++set_target_properties(main PROPERTIES OUTPUT_NAME dolphinmain)
++
+ target_link_libraries(main
+ PRIVATE
+   androidcommon
+diff --git a/Source/Android/jni/MainAndroid.cpp b/Source/Android/jni/MainAndroid.cpp
+index bbf6523..91d2217 100644
+--- a/Source/Android/jni/MainAndroid.cpp
++++ b/Source/Android/jni/MainAndroid.cpp
+@@ -22,6 +22,13 @@
+ #include "Common/CPUDetect.h"
+ #include "Common/CommonPaths.h"
+ #include "Common/CommonTypes.h"
++#include "AudioCommon/AudioCommon.h"
++#include "Common/Config/Config.h"
++#include <dirent.h>
++#include <sched.h>
++#include <cstdio>
++#include <cstdlib>
++#include <cstring>
+ #include "Common/Event.h"
+ #include "Common/FileUtil.h"
+ #include "Common/Flag.h"
+@@ -38,6 +45,9 @@
+ #include "Core/BootManager.h"
+ #include "Core/CommonTitles.h"
+ #include "Core/ConfigLoaders/GameConfigLoader.h"
++#include "Core/Config/MainSettings.h"
++#include "Core/Config/WiimoteSettings.h"
++#include "Core/HW/SI/SI_Device.h"
+ #include "Core/ConfigManager.h"
+ #include "Core/Core.h"
+ #include "Core/DolphinAnalytics.h"
+@@ -60,6 +70,7 @@
+ #include "UICommon/GameFile.h"
+ #include "UICommon/UICommon.h"
+ 
++#include "VideoCommon/PerformanceMetrics.h"
+ #include "VideoCommon/OnScreenDisplay.h"
+ #include "VideoCommon/Present.h"
+ #include "VideoCommon/VideoBackendBase.h"
+@@ -83,6 +94,25 @@ std::condition_variable s_surface_cv;
+ bool s_need_nonblocking_alert_msg;
+ 
+ Common::Flag s_is_booting;
++
++// Emuvo: the boot holds s_surface_lock until the game runs. A surface change that comes
++// meanwhile (a layout change, the loading screen going) is kept here and handed over when
++// the boot ends, so the Android main thread never waits for the boot.
++std::mutex s_pending_surf_lock;
++ANativeWindow* s_pending_surf;
++bool s_has_pending_surf;
++
++// Call with s_surface_lock held. Gives the kept surface (which may be null) and true, or false.
++bool TakePendingSurface(ANativeWindow** window)
++{
++  std::lock_guard<std::mutex> pending_guard(s_pending_surf_lock);
++  if (!s_has_pending_surf)
++    return false;
++  *window = s_pending_surf;
++  s_pending_surf = nullptr;
++  s_has_pending_surf = false;
++  return true;
++}
+ bool s_game_metadata_is_valid = false;
+ }  // Anonymous namespace
+ 
+@@ -251,6 +281,158 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_PauseEmulati
+                  override_achievement_restrictions);
+ }
+ 
++// Emuvo: the 2× button of its game screen (held): 200 % speed with the sound muted, as
++// Dolphin's own turbo hotkey does (Qt's HotkeyScheduler); this run's layer only
++JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbSetFastForward(JNIEnv*, jclass,
++                                                                                    jboolean on)
++{
++  if (on)
++  {
++    Config::SetCurrent(Config::MAIN_EMULATION_SPEED, 2.0f);
++    Config::SetCurrent(Config::MAIN_AUDIO_MUTED, true);
++  }
++  else
++  {
++    Config::DeleteKey(Config::LayerType::CurrentRun, Config::MAIN_EMULATION_SPEED);
++    Config::DeleteKey(Config::LayerType::CurrentRun, Config::MAIN_AUDIO_MUTED);
++  }
++  AudioCommon::UpdateSoundStream(Core::System::GetInstance());
++}
++
++// Emuvo: the game's sound for the second phone (StreamHost): Mixer.cpp keeps a copy of the mix
++extern "C" void MbAudioTap(bool on);
++extern "C" unsigned MbAudioRate();
++extern "C" unsigned MbAudioRead(s16* out, unsigned cap);
++
++JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbAudioTap(JNIEnv*, jclass,
++                                                                              jboolean on)
++{
++  MbAudioTap(on);
++}
++
++JNIEXPORT jint JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbAudioRate(JNIEnv*, jclass)
++{
++  return static_cast<jint>(MbAudioRate());
++}
++
++JNIEXPORT jint JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbAudioRead(JNIEnv* env, jclass,
++                                                                               jshortArray out)
++{
++  if (!out)
++    return 0;
++  const unsigned cap = static_cast<unsigned>(env->GetArrayLength(out) / 2);
++  jshort* dst = env->GetShortArrayElements(out, nullptr);
++  if (!dst)
++    return 0;
++  const unsigned n = MbAudioRead(reinterpret_cast<s16*>(dst), cap);
++  env->ReleaseShortArrayElements(out, dst, 0);
++  return static_cast<jint>(n);
++}
++
++// Emuvo (owner, 2026-12-12, Poco X3: Xenoblade slower than in Dolphin's own app, whose CPU and video threads the
++// system kept on the two big cores while Emuvo's ran on the small ones): the two threads that carry the game go on
++// the fastest cores: those within 3/4 of the highest maximum clock (3/5 when that is a single core); nothing when
++// every core is alike. Called again after a while: a thread made later (the video thread) is placed too.
++JNIEXPORT jint JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbPinGameThreads(JNIEnv*, jclass)
++{
++  long maxf[32] = {};
++  long top = 0;
++  int cores = 0;
++  for (int c = 0; c < 32; c++)
++  {
++    char path[96];
++    snprintf(path, sizeof(path), "/sys/devices/system/cpu/cpu%d/cpufreq/cpuinfo_max_freq", c);
++    FILE* f = fopen(path, "r");
++    if (!f)
++      continue;
++    long v = 0;
++    if (fscanf(f, "%ld", &v) != 1)
++      v = 0;
++    fclose(f);
++    maxf[c] = v;
++    if (v > top)
++      top = v;
++    cores = c + 1;
++  }
++  if (top <= 0)
++    return 0;
++  cpu_set_t set;
++  int fast = 0, known = 0;
++  for (int tier = 0; tier < 2 && fast < 2; tier++)
++  {
++    CPU_ZERO(&set);
++    fast = known = 0;
++    const long limit = tier == 0 ? top * 3 / 4 : top * 3 / 5;
++    for (int c = 0; c < cores; c++)
++    {
++      if (maxf[c] <= 0)
++        continue;
++      known++;
++      if (maxf[c] >= limit)
++      {
++        CPU_SET(c, &set);
++        fast++;
++      }
++    }
++  }
++  if (fast < 2 || fast >= known)
++    return 0;
++  int placed = 0;
++  DIR* dir = opendir("/proc/self/task");
++  if (!dir)
++    return 0;
++  while (dirent* e = readdir(dir))
++  {
++    const int tid = atoi(e->d_name);
++    if (tid <= 0)
++      continue;
++    char path[64];
++    char name[32] = {};
++    snprintf(path, sizeof(path), "/proc/self/task/%d/comm", tid);
++    FILE* f = fopen(path, "r");
++    if (!f)
++      continue;
++    if (!fgets(name, sizeof(name), f))
++      name[0] = 0;
++    fclose(f);
++    if (strncmp(name, "CPU thread", 10) != 0 && strncmp(name, "Video thread", 12) != 0)
++      continue;
++    if (sched_setaffinity(tid, sizeof(set), &set) == 0)
++      placed++;
++  }
++  closedir(dir);
++  return placed;
++}
++
++// Emuvo: frames per second for its own performance line (Dolphin's on-screen FPS is off then)
++JNIEXPORT jfloat JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbGetFps(JNIEnv*, jclass)
++{
++  return static_cast<jfloat>(Core::System::GetInstance().GetPerfMetrics().GetFPS());
++}
++
++// Emuvo: player 2 for the second phone with the screen, this run's layer only: GameCube port 2
++// as a standard controller (the serial interface takes it at the next field) and Wii Remote 2
++// emulated (Wiimote's config callback connects it)
++JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbSetPlayer2(JNIEnv*, jclass,
++                                                                                jboolean wii)
++{
++  if (wii)
++    Config::SetCurrent(Config::GetInfoForWiimoteSource(1), WiimoteSource::Emulated);
++  else
++    Config::SetCurrent(Config::GetInfoForSIDevice(1), SerialInterface::SIDEVICE_GC_CONTROLLER);
++}
++
++JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbSetPlayer(JNIEnv*, jclass,
++                                                                               jint port, jboolean wii)
++{
++  if (port < 1 || port > 3)
++    return;
++  if (wii)
++    Config::SetCurrent(Config::GetInfoForWiimoteSource(port), WiimoteSource::Emulated);
++  else
++    Config::SetCurrent(Config::GetInfoForSIDevice(port), SerialInterface::SIDEVICE_GC_CONTROLLER);
++}
++
+ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_StopEmulation(JNIEnv*, jclass)
+ {
+   Core::Stop(Core::System::GetInstance());
+@@ -441,9 +623,29 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_SurfaceChang
+                                                                                    jclass,
+                                                                                    jobject surf)
+ {
+-  std::lock_guard<std::mutex> guard(s_surface_lock);
++  ANativeWindow* window = ANativeWindow_fromSurface(env, surf);
++  std::unique_lock<std::mutex> guard(s_surface_lock, std::defer_lock);
++  if (s_is_booting.IsSet() && !guard.try_lock())
++  {
++    {
++      std::lock_guard<std::mutex> pending_guard(s_pending_surf_lock);
++      if (s_has_pending_surf && s_pending_surf && s_pending_surf != window)
++        ANativeWindow_release(s_pending_surf);
++      s_pending_surf = window;
++      s_has_pending_surf = true;
++    }
++    __android_log_print(ANDROID_LOG_INFO, DOLPHIN_TAG, "Surface change kept until the boot ends");
++    // The boot hands the kept surface over when it ends; if it has just ended, do it here.
++    if (s_is_booting.IsSet())
++      return;
++  }
++  if (!guard.owns_lock())
++    guard.lock();
++  ANativeWindow* kept = nullptr;
++  if (TakePendingSurface(&kept) && kept && kept != window)
++    ANativeWindow_release(kept);
+ 
+-  s_surf = ANativeWindow_fromSurface(env, surf);
++  s_surf = window;
+   if (s_surf == nullptr)
+     __android_log_print(ANDROID_LOG_ERROR, DOLPHIN_TAG, "Error: Surface is null.");
+ 
+@@ -470,6 +672,10 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_SurfaceDestr
+ 
+   std::lock_guard surface_guard(s_surface_lock);
+ 
++  ANativeWindow* kept = nullptr;
++  if (TakePendingSurface(&kept) && kept && kept != s_surf)
++    ANativeWindow_release(kept);
++
+   if (g_presenter)
+     g_presenter->ChangeSurface(nullptr);
+ 
+@@ -576,6 +782,17 @@ static void Run(JNIEnv* env, std::unique_ptr<BootParameters>&& boot, bool riivol
+ 
+   s_is_booting.Clear();
+   s_need_nonblocking_alert_msg = false;
++  {
++    ANativeWindow* kept = nullptr;
++    if (TakePendingSurface(&kept))
++    {
++      __android_log_print(ANDROID_LOG_INFO, DOLPHIN_TAG, "Kept surface handed over after boot");
++      s_surf = kept;
++      if (g_presenter)
++        g_presenter->ChangeSurface(s_surf);
++      s_surface_cv.notify_all();
++    }
++  }
+   surface_guard.unlock();
+ 
+   while (Core::IsRunning(Core::System::GetInstance()))
+diff --git a/Source/Core/AudioCommon/Mixer.cpp b/Source/Core/AudioCommon/Mixer.cpp
+index a57b602..e160416 100644
+--- a/Source/Core/AudioCommon/Mixer.cpp
++++ b/Source/Core/AudioCommon/Mixer.cpp
+@@ -4,6 +4,7 @@
+ #include "AudioCommon/Mixer.h"
+ 
+ #include <algorithm>
++#include <atomic>
+ #include <cmath>
+ #include <cstring>
+ #include <span>
+@@ -161,6 +162,52 @@ void Mixer::MixerFifo::Mix(s16* samples, std::size_t num_samples)
+   }
+ }
+ 
++// Emuvo: the game's sound for the second phone (its stream), copied from the mix as the speaker
++// gets it, only while a viewer listens (no Android screen-sound capture, no permission). One
++// writer (the audio backend's thread), one reader (the stream).
++namespace
++{
++constexpr unsigned MB_TAP_FRAMES = 16384;  // stereo frames, about 0.35 s at 48 kHz (a power of 2)
++s16 s_mb_tap[MB_TAP_FRAMES * 2];
++std::atomic<unsigned> s_mb_tap_w{0};
++unsigned s_mb_tap_r = 0;
++std::atomic<bool> s_mb_tap_on{false};
++std::atomic<unsigned> s_mb_tap_rate{0};
++}  // namespace
++
++extern "C" void MbAudioTap(bool on)
++{
++  if (on)
++    s_mb_tap_r = s_mb_tap_w.load(std::memory_order_acquire);
++  s_mb_tap_on.store(on, std::memory_order_release);
++}
++
++extern "C" unsigned MbAudioRate()
++{
++  return s_mb_tap_rate.load(std::memory_order_relaxed);
++}
++
++extern "C" unsigned MbAudioRead(s16* out, unsigned cap)
++{
++  unsigned w = s_mb_tap_w.load(std::memory_order_acquire), r = s_mb_tap_r;
++  unsigned n = w - r;
++  if (n > MB_TAP_FRAMES / 2)
++  {
++    r = w - MB_TAP_FRAMES / 2;
++    n = MB_TAP_FRAMES / 2;
++  }
++  if (n > cap)
++    n = cap;
++  for (unsigned k = 0; k < n; k++)
++  {
++    const unsigned i = (r + k) & (MB_TAP_FRAMES - 1);
++    out[k * 2] = s_mb_tap[i * 2];
++    out[k * 2 + 1] = s_mb_tap[i * 2 + 1];
++  }
++  s_mb_tap_r = r + n;
++  return n;
++}
++
+ std::size_t Mixer::Mix(s16* samples, std::size_t num_samples)
+ {
+   if (!samples)
+@@ -179,6 +226,19 @@ std::size_t Mixer::Mix(s16* samples, std::size_t num_samples)
+   for (auto& mixer : m_gba_mixers)
+     mixer.Mix(samples, num_samples);
+ 
++  s_mb_tap_rate.store(m_output_sample_rate, std::memory_order_relaxed);
++  if (s_mb_tap_on.load(std::memory_order_relaxed))
++  {
++    const unsigned w = s_mb_tap_w.load(std::memory_order_relaxed);
++    for (std::size_t k = 0; k < num_samples; k++)
++    {
++      const unsigned i = (w + static_cast<unsigned>(k)) & (MB_TAP_FRAMES - 1);
++      s_mb_tap[i * 2] = samples[k * 2];
++      s_mb_tap[i * 2 + 1] = samples[k * 2 + 1];
++    }
++    s_mb_tap_w.store(w + static_cast<unsigned>(num_samples), std::memory_order_release);
++  }
++
+   return num_samples;
+ }
+ 

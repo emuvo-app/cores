@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_yes">ඔව්</string>
+    <string name="mb_notice_no">නැත</string>
+    <string name="mb_notice_saved_slot">ස්ලොට් %1$d වෙත සුරැකුවා</string>
+    <string name="mb_notice_loaded_slot">ස්ලොට් %1$d පූරණය කළා</string>
+    <string name="mb_notice_save_failed">ස්ලොට් %1$d වෙත සුරැකිය නොහැකි විය</string>
+    <string name="mb_ff_off">අක්‍රීය</string>
+    <string name="mb_ff_on">වේගයෙන් ඉදිරියට %1$s</string>
+    <string name="mb_state_confirm_save">ස්ලොට් %1$d උඩින් ලියන්නද?</string>
+    <string name="mb_state_confirm_save_note">මෙම ස්ලොට් එකේ සුරැකීම ප්‍රතිස්ථාපනය වේ.</string>
+    <string name="mb_state_confirm_save_yes">උඩින් ලියන්න</string>
+    <string name="mb_state_confirm_load">ස්ලොට් %1$d පූරණය කරන්නද?</string>
+    <string name="mb_state_confirm_load_note">එම සුරැකීමෙන් පසු ඔබ ක්‍රීඩා කළ දේ නැති වේ.</string>
+    <string name="mb_state_confirm_load_yes">පූරණය කරන්න</string>
+    <string name="mb_state_confirm_never">නැවත අසන්න එපා</string>
+    <string name="mb_state_confirm_never_note">සුරැකීම සහ පූරණය තවදුරටත් අසන්නේ නැත. ප්‍රශ්නය නැවත සක්‍රිය කිරීමට: සැකසුම් → සුරැකීම් සහ ගොනු → සුරැකීම් උඩින් ලිවීම සහ පූරණය තහවුරු කරන්න.</string>
+    <string name="mb_shot_saved">තිර රුව සුරැකුවා: %1$s</string>
+    <string name="mb_shot_failed">තිර රුවක් ගත නොහැකි විය</string>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_title">Emuvo</string>
+</resources>

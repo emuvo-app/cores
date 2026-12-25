@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Velg Wi-Fi</string>
+    <string name="mb_tg_hotspot">Wi-Fi-sone</string>
+    <string name="mb_tg_hotspot_hint">Slå på Wi-Fi-sonen og trykk «Tilbake» — så er du tilbake i spillet</string>
+    <string name="mb_tg_help_title">Slik spiller dere to</string>
+    <string name="mb_tg_h1">1. Samme Wi-Fi for begge</string>
+    <string name="mb_tg_h1n">Vanligvis Wi-Fi hjemme: begge er koblet til det. Ingen Wi-Fi — den ene trykker «Wi-Fi-sone», den andre velger den i «Velg Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Begge åpner spillet</string>
+    <string name="mb_tg_h2n">Det samme spillet. I menyen — flerspiller (kan hete «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Den ene — «Opprett», den andre — «Finn»</string>
+    <string name="mb_tg_h3n">I spillets egen meny (kan hete «Server» / «Klient», «Host» / «Join»). Vennen dukker opp til venstre i «Spillere».</string>
+    <string name="mb_tg_ok">Skjønner</string>
+    <string name="mb_tg_you">deg</string>
+    <string name="mb_tg_friend">venn</string>
+    <string name="mb_tg_pic_multi">Flerspiller</string>
+    <string name="mb_tg_pic_create">Opprett</string>
+    <string name="mb_tg_pic_find">Finn</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth via Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc via Wi-Fi</string>
+    <string name="mb_tg_same_file">Den samme spillfilen på begge telefonene.</string>
+    <string name="mb_tg_here">På nettet · samme spill</string>
+    <string name="mb_tg_appear">Dukker opp her av seg selv</string>
+    <string name="mb_tg_s2">Den andre åpner det samme spillet</string>
+    <string name="mb_tg_s2n">Han dukker opp til venstre av seg selv</string>
+    <string name="mb_tg_s2_done">%1$s er her</string>
+    <string name="mb_tg_s3">I spillets egen meny — flerspiller</string>
+    <string name="mb_tg_s3n_java">Den ene — «Opprett», den andre — «Finn»</string>
+</resources>

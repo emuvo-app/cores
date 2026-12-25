@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ur: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">کون کھیل رہا ہے · %1$d</string>
+    <string name="mb_pw_you">کھلاڑی 1 · آپ</string>
+    <string name="mb_pw_touch">اسکرین کے بٹن</string>
+    <string name="mb_pw_src_pad">%1$s · گیم پیڈ</string>
+    <string name="mb_pw_src_stream">%1$s · اسٹریمنگ</string>
+    <string name="mb_pw_src_phone">%1$s · فون بطور گیم پیڈ</string>
+    <string name="mb_pw_src_net">%1$s · نیٹ ورک گیم</string>
+    <string name="mb_pw_src_via">%1$s کے ذریعے</string>
+    <string name="mb_pw_phone_n">فون %1$d</string>
+    <string name="mb_pw_free">خالی جگہ</string>
+    <string name="mb_pw_free_n">%2$d میں سے مزید %1$d</string>
+    <string name="mb_pw_over">بغیر جگہ دیکھ رہے: %1$d</string>
+    <string name="mb_pw_over_n">تمام %1$d جگہیں بھری ہوئی</string>
+    <string name="mb_pw_ways">مل کر کھیلیں</string>
+    <string name="mb_pw_pads_n">منسلک: %1$d</string>
+    <string name="mb_pw_watching">دیکھ رہے: %1$d · ہر ایک کا اپنا کھلاڑی</string>
+    <string name="mb_pw_watching_some">دیکھ رہے: %1$d · کھیل رہے: %2$d</string>
+    <string name="mb_pw_net_on">جاری · %1$d فون</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · per l’enllaç</string>
+    <string name="mb_rp_link_places">Llocs: %1$d · un jugador per telèfon</string>
+    <string name="mb_rp_link_peer_note">Juga al seu telèfon</string>
+    <string name="mb_rp_link_one">Aquest lloc només el pot jugar un altre telèfon per l’enllaç. La transmissió és només per mirar.</string>
+    <string name="mb_rp_link_next">Un altre telèfon amb aquest joc serà el jugador següent</string>
+    <string name="mb_rp_watch_only">El telèfon només mira — imatge i so, sense jugador</string>
+</resources>

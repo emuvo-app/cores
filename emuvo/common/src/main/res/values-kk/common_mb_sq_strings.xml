@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Экран</string>
+    <string name="mb_sq_close">Жабу</string>
+    <string name="mb_sq_restart">Ойын қайта іске қосылғанда қолданылады</string>
+    <string name="mb_sq_turn">Суретті бұру</string>
+</resources>

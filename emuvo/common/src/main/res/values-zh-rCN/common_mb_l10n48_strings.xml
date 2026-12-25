@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">无法再往回倒了</string>
+    <string name="mb_tune_how">工作原理</string>
+    <string name="mb_tune_inverse">反向</string>
+    <string name="mb_tune_lr">⇄ 左右</string>
+    <string name="mb_tune_ud">⇅ 上下</string>
+    <string name="mb_tune_left">左摇杆</string>
+    <string name="mb_tune_right">右摇杆</string>
+    <string name="mb_tune_trigger_label">扳机</string>
+    <string name="mb_tune_pressed">已按下</string>
+    <string name="mb_tune_not_pressed">未按下</string>
+    <string name="mb_pad_setup_standard">↺ 默认</string>
+    <string name="mb_gpx_title">手柄</string>
+    <string name="mb_gp_hint_off">打开手柄并通过蓝牙或数据线连接，Emuvo 会自动找到它</string>
+    <string name="mb_gp_hint_on">已连接 · %1$s 的按键已设置好</string>
+    <string name="mb_gp_setup_sub">手柄的哪个按键对应 %1$s 的哪个按键</string>
+    <string name="mb_gp_tune_off">连接手柄后可用</string>
+    <string name="mb_pe_hidden_keys">隐藏的按键</string>
+    <string name="mb_nav_sections">分区</string>
+    <string name="mb_stream_pin_busy">游戏手机上的 PIN 错误次数过多。请在 %1$d 秒后重试。</string>
+    <string name="mb_save_no_space_progress">空间不足：游戏进度未保存。请释放设备空间。</string>
+    <string name="mb_stream_pin_locked">游戏手机上的 PIN 错误次数过多。请在 %1$s 后重试</string>
+    <string name="mb_stream_q_res">分辨率</string>
+    <string name="mb_stream_q_done">完成</string>
+    <string name="mb_stream_q_fast_note">延迟更低</string>
+    <string name="mb_stream_q_high_note">画质更好</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · 延迟 ≈ %3$d ms</string>
+    <string name="mb_stream_weak">网络较弱：暂时为 %1$s</string>
+    <string name="mb_stream_weak30">网络较弱：暂时为 %1$s · 30 fps</string>
+    <string name="mb_stream_split">游戏如何分屏</string>
+    <string name="mb_stream_show">显示</string>
+    <string name="mb_stream_fill">填满</string>
+    <string name="mb_stream_fit">适应</string>
+    <string name="mb_stream_part_n">第 %1$d 部分</string>
+    <string name="mb_stream_split_found">游戏似乎是这样分屏的，请检查</string>
+    <string name="mb_ss_on_tv">电视上的游戏</string>
+    <string name="mb_ss_title">第二屏幕（HDMI、Miracast）</string>
+    <string name="mb_ss_full">在电视上全屏游戏</string>
+    <string name="mb_ss_full_note">游戏在电视上无黑边显示，手机作为手柄。</string>
+    <string name="mb_ss_mirror">镜像手机屏幕</string>
+    <string name="mb_ss_mirror_note">和以前一样：电视显示手机上的内容。</string>
+    <string name="mb_ss_ask">连接时询问</string>
+    <string name="mb_ss_connected">电视已连接</string>
+    <string name="mb_ss_play_full">全屏游戏</string>
+    <string name="mb_ss_no">否</string>
+    <string name="mb_eng_missing">%1$s：此版本缺少游戏画面。</string>
+    <string name="mb_eng_no_picture">游戏没有画面。菜单 → 报告问题。</string>
+    <string name="mb_eng_no_states">此模拟器无法保存状态：请在游戏内存档。</string>
+</resources>

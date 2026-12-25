@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fil: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Magkasama: %1$d telepono (ikaw ang manlalaro 1). Iba pang telepono: PIN %2$s</string>
+    <string name="mb_net_on_player">Magkasama (ikaw ang manlalaro %1$d)</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack da: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Kun så mange pladser er åbne for andre spillere</string>
+    <string name="mb_gp_auto_list">Automatisk, fra spillisten (%1$d)</string>
+    <string name="mb_gp_line">Spillere i dette spil: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d spiller</item>
+        <item quantity="other">%d spillere</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automatisk (%1$d)</string>
+    <string name="mb_gp_players_title">Spillere i dette spil</string>
+</resources>

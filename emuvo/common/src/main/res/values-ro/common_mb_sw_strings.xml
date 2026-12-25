@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN-ul acestui joc</string>
+    <string name="mb_sw_waiting">Se așteaptă conexiunea…</string>
+    <string name="mb_sw_watching">Privesc · %1$d</string>
+    <string name="mb_sw_plays">Jucătorul %1$d · joacă</string>
+    <string name="mb_sw_watch">Privește</string>
+    <string name="mb_sw_watch_only">Imagine și sunet · nu joacă</string>
+    <string name="mb_sw_note_play">Fiecare telefon care privește joacă drept următorul jucător liber.</string>
+    <string name="mb_sw_note_watch">Aici un jucător pe consolă: cine privește nu joacă. Alt jucător joacă prin legătura consolelor.</string>
+    <string name="mb_sw_s3n">Imaginea și sunetul vor fi transmise pe al doilea telefon</string>
+</resources>

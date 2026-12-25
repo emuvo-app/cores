@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Paikka %1$d on lukittu</string>
+    <string name="mb_fp_locked_note">Tämä tallennus on suojattu ylikirjoitukselta. Valitse toinen paikka tai avaa lukitus, jos todella haluat korvata sen.</string>
+    <string name="mb_fp_unlock_save">Avaa lukitus ja tallenna</string>
+    <string name="mb_fp_other_slot">Toinen paikka</string>
+    <string name="mb_fp_locked_short">Paikka on lukittu</string>
+    <string name="mb_fp_no_copy_title">Paikasta ei ole kopiota</string>
+    <string name="mb_fp_no_copy_space">Vapaata tilaa ei ole tarpeeksi nykyisen tallennuksen säilyttämiseen kumoamista varten. Tallennetaanko silti? Nykyinen tallennus korvataan lopullisesti.</string>
+    <string name="mb_fp_no_copy_error">Nykyistä tallennusta ei voitu kopioida kumoamista varten. Tallennetaanko silti? Nykyinen tallennus korvataan lopullisesti.</string>
+    <string name="mb_fp_save_anyway">Tallenna silti</string>
+    <string name="mb_fp_undo_save">Kumoa tallennus (paikka %1$d)</string>
+    <string name="mb_fp_undo_save_done">Paikka %1$d: edellinen tallennus on palautettu</string>
+    <string name="mb_fp_undo_load">Kumoa lataus (takaisin siihen, missä olit)</string>
+    <string name="mb_fp_undo_load_done">Peli on palannut latausta edeltävään hetkeen</string>
+    <string name="mb_fp_undo_failed">Kumoaminen ei onnistunut</string>
+    <string name="mb_fp_other_engine">Tämän paikan tallensi toinen emulaattori (%1$s): sitä ei voi ladata täällä</string>
+    <string name="mb_fp_loaded_no_undo">Ladattu (ei paluuta: palautuspistettä ei voitu säilyttää)</string>
+    <string name="mb_fp_no_restore_point">Latauksen kumoaminen ei ole mahdollista: palautuspistettä ei voitu säilyttää</string>
+    <string name="mb_fp_safe_on">Vikasietotila: pelin asetuksia ei käytetä tällä kertaa</string>
+    <string name="mb_fp_slots_title">Tallennukset paikoissa</string>
+    <string name="mb_fp_slot_resume">Jatkamiskohta</string>
+    <string name="mb_fp_slots_none">Paikoissa ei ole vielä tallennuksia</string>
+    <string name="mb_fp_slots_java">Java-pelit säilyttävät omat tietonsa (ei paikkoja)</string>
+    <string name="mb_fp_act_rename">Nimeä uudelleen</string>
+    <string name="mb_fp_act_lock">Lukitse</string>
+    <string name="mb_fp_act_unlock">Avaa lukitus</string>
+    <string name="mb_fp_act_previous">Palauta edellinen versio</string>
+    <string name="mb_fp_act_delete">Poista (palautettavissa)</string>
+    <string name="mb_fp_trash_title">Poistetut tallennukset</string>
+    <string name="mb_fp_trash_restore">Palauta</string>
+    <string name="mb_fp_done">Valmis</string>
+    <string name="mb_fp_locked_cannot_delete">Paikka on lukittu: avaa lukitus ensin</string>
+    <string name="mb_fp_restore_occupied">Paikka on taas varattu: poista ensin se tallennus</string>
+    <string name="mb_fp_no_space">Vapaata tilaa ei ole tarpeeksi: mitään ei muutettu</string>
+    <string name="mb_fp_failed">Ei onnistunut: mitään ei muutettu</string>
+    <string name="mb_fp_label_hint">Tallennuksen nimi</string>
+    <string name="mb_fp_slot_locked_note">Lukittu: voi ladata ja viedä, ei ylikirjoittaa eikä poistaa</string>
+    <string name="mb_fp_import_locked">Lukittuja tallennuksia ei korvattu: %1$d</string>
+    <string name="mb_fp_delete_locked">Pelillä on lukittuja tallennuksia: ne säilytetään. Avaa niiden lukitus Tallennuksissa poistaaksesi ne.</string>
+    <string name="mb_fp_safe_failed_title">Peli ei käynnistynyt viime kerralla</string>
+    <string name="mb_fp_safe_failed_note">Se sulkeutui käynnistyessä. Voit käynnistää sen kerran turvallisilla asetuksilla: asetuksesi, tallennuksesi, BIOS ja peli eivät muutu.</string>
+    <string name="mb_fp_safe_failed_again">Myös turvallinen käynnistys epäonnistui: syy ei luultavasti ole asetuksissa. Ilmoita ongelmasta, jotta se voidaan tarkistaa.</string>
+    <string name="mb_fp_safe_start">Turvallinen käynnistys</string>
+    <string name="mb_fp_normal_start">Tavallinen käynnistys</string>
+    <string name="mb_fp_safe_row_note">Kerran, turvallisilla asetuksilla: asetuksesi ja tallennuksesi pysyvät ennallaan</string>
+    <string name="mb_fp_safe_keep">Pidä turvalliset asetukset tälle pelille</string>
+    <string name="mb_fp_safe_keep_note">Tämän pelin omat kuva- ja emulaattoriasetukset palautetaan (kopio säilyy)</string>
+    <string name="mb_fp_safe_keep_confirm">Palautetaanko tämän pelin omat kuva- ja emulaattoriasetukset?</string>
+    <string name="mb_fp_safe_keep_done">Turvalliset asetukset ovat nyt tämän pelin asetukset</string>
+    <string name="mb_fp_reset">Palauta</string>
+    <string name="mb_fp_import_slots_full">Kaikki kolme paikkaa ovat varattuja: poista ensin yksi Tallennuksissa (mitään ei korvattu)</string>
+</resources>

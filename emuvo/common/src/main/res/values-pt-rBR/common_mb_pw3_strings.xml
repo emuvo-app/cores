@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Livre · toque</string>
+    <string name="mb_pw_pick_hint">Toque em uma vaga à esquerda para escolher quem joga</string>
+    <string name="mb_pw_slot_how">Jogador %1$d · como conectar</string>
+    <string name="mb_pw_slot_one">Jogador 1 · com o que jogar</string>
+    <string name="mb_pw_touch_way">Botões na tela</string>
+    <string name="mb_pw_touch_note">Jogar na tela deste celular</string>
+    <string name="mb_pw_pad_way">Controle</string>
+    <string name="mb_pw_pad_note">Aperte um botão no controle que quiser</string>
+    <string name="mb_pw_phone_note">QR code para esta vaga</string>
+    <string name="mb_pw_net_note">Outro celular com este jogo</string>
+    <string name="mb_pw_press_any">Aperte qualquer botão do controle</string>
+    <string name="mb_pw_will_be">Será o jogador %1$d</string>
+    <string name="mb_pw_new_pad">Novo controle Bluetooth</string>
+    <string name="mb_pw_new_pad_note">Se ainda não estiver conectado ao celular</string>
+    <string name="mb_pw_give_head">Ceder a vaga</string>
+    <string name="mb_pw_give_row">Será o jogador %1$d, %2$s vai esperar</string>
+    <string name="mb_pw_free_place">Liberar a vaga</string>
+    <string name="mb_pw_free_note">Quem joga vai esperar</string>
+    <string name="mb_pw_src_chosen">Vagas escolhidas: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Cancelar</string>
+</resources>

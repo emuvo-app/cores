@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">මෙම ක්‍රීඩාවේ PIN</string>
+    <string name="mb_sw_waiting">සම්බන්ධතාවය සඳහා රැඳී සිටිමින්…</string>
+    <string name="mb_sw_watching">බලයි · %1$d</string>
+    <string name="mb_sw_plays">ක්‍රීඩක %1$d · ක්‍රීඩා කරයි</string>
+    <string name="mb_sw_watch">බලයි</string>
+    <string name="mb_sw_watch_only">රූපය සහ ශබ්දය · ක්‍රීඩා නොකරයි</string>
+    <string name="mb_sw_note_play">බලන සෑම දුරකථනයක්ම ඊළඟ හිස් ක්‍රීඩකයා ලෙස ක්‍රීඩා කරයි.</string>
+    <string name="mb_sw_note_watch">මෙහි කොන්සෝලයකට එක් ක්‍රීඩකයෙක්: බලන අය ක්‍රීඩා නොකරයි. වෙනත් ක්‍රීඩකයෙක් කොන්සෝල සම්බන්ධතාවයෙන් ක්‍රීඩා කරයි.</string>
+    <string name="mb_sw_s3n">රූපය සහ ශබ්දය දෙවන දුරකථනයට යැවේ</string>
+</resources>

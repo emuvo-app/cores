@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of a PSP game (owner, 2026-12-13 18:44 «Енгіз») -->
+<resources>
+    <string name="mb_psp_who">Kim oʻynayapti</string>
+    <string name="mb_psp_this_phone">Bu telefon · %1$s</string>
+    <string name="mb_psp_off_line">Tarmoq orqali oʻyin oʻchirilgan</string>
+    <string name="mb_psp_need_wifi">Wi-Fi kerak</string>
+    <string name="mb_psp_off">Oʻchirilgan</string>
+    <string name="mb_psp_no_wifi">Wi-Fi yoʻq</string>
+    <string name="mb_psp_created_by">%1$s yaratdi</string>
+    <string name="mb_psp_connected">Ulangan</string>
+    <string name="mb_psp_waiting_at">Kutyapmiz · manzil %1$s</string>
+    <string name="mb_psp_joined_to">%1$s ga ulangan</string>
+    <string name="mb_psp_others">Boshqa telefonlar</string>
+    <string name="mb_psp_hint">Oʻyinchilar sonini oʻyinning oʻzi belgilaydi (PSP: 16 tagacha).</string>
+    <string name="mb_psp_created_at">Yaratildi · manzil %1$s</string>
+    <string name="mb_psp_way">Tarmoq oʻyini (Ad Hoc)</string>
+    <string name="mb_psp_s2">Biri oʻyin yaratadi</string>
+    <string name="mb_psp_s2_me">Siz yaratdingiz · oʻyin oʻsha joydan davom etdi</string>
+    <string name="mb_psp_s2n">Oʻyin qayta ishga tushadi, jarayon saqlanadi</string>
+    <string name="mb_psp_create">Yaratish</string>
+    <string name="mb_psp_s3">Boshqalar qoʻshiladi</string>
+    <string name="mb_psp_s3_host">Boshqa telefonlarda: Oʻyinchilar → Qoʻshilish</string>
+    <string name="mb_psp_s3n">Oʻyini bor telefonlar roʻyxati oʻzi chiqadi</string>
+    <string name="mb_psp_s4">Oʻyinning oʻz menyusida koʻp oʻyinchili rejim</string>
+    <string name="mb_psp_s4n">Ad Hoc / «Multiplayer» — har bir oʻyin oʻzicha ataydi</string>
+</resources>

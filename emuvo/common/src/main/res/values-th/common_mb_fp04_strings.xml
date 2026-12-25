@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">ธีม</string>
+    <string name="mb_skin_title">ธีมจอย · %1$s</string>
+    <string name="mb_skin_default">ค่าเริ่มต้น (Emuvo)</string>
+    <string name="mb_skin_classic">คลาสสิก</string>
+    <string name="mb_skin_retro">เรโทร</string>
+    <string name="mb_skin_modern">โมเดิร์น</string>
+    <string name="mb_skin_transparent">โปร่งใส</string>
+    <string name="mb_skin_for_portrait">สำหรับหน้าจอแนวตั้ง</string>
+    <string name="mb_skin_for_landscape">สำหรับหน้าจอแนวนอน</string>
+    <string name="mb_skin_this_game">เฉพาะเกมนี้</string>
+    <string name="mb_skin_both">ทั้งสองแนว</string>
+    <string name="mb_skin_hide_pad">ซ่อนจอยบนหน้าจอเมื่อเชื่อมต่อจอยเกม</string>
+    <string name="mb_skin_apply">ใช้</string>
+    <string name="mb_skin_reset">มาตรฐาน</string>
+    <string name="mb_skin_applied">ธีม: %1$s</string>
+</resources>

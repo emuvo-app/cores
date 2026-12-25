@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">هر دو گوشی باید در یک شبکه Wi-Fi یا هات‌اسپات باشند.</string>
+    <string name="mb_stream_pick_note">بازی‌ای را که می‌خواهید به آن بپیوندید انتخاب کنید</string>
+    <string name="mb_stream_looking">در حال جستجوی گوشی‌ای که بازی با «پخش بازی» روی آن اجرا است</string>
+    <string name="mb_stream_manual_note">اگر بازی خودکار پیدا نشد</string>
+    <string name="mb_stream_addr_note">نشانی گوشی بازی، برای مثال %1$s</string>
+    <string name="mb_stream_next">بعدی</string>
+    <string name="mb_stream_connect">اتصال</string>
+</resources>

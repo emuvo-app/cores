@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">O motor de PS2 ARMSX2 não está nesta versão.</string>
+    <string name="mb_armsx2_game_missing">O arquivo do jogo não foi encontrado.</string>
+    <string name="mb_armsx2_boot_failed">Não foi possível iniciar o jogo: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Não foi possível salvar</string>
+    <string name="mb_armsx2_state_loaded">Carregado</string>
+    <string name="mb_armsx2_no_state">Não há nada salvo neste slot</string>
+    <string name="mb_armsx2_no_picture">O jogo não mostra imagem: o núcleo não conseguiu iniciar o disco ou a BIOS. Tente outro arquivo de jogo ou outra BIOS, ou Menu → Relatar um problema.</string>
+</resources>

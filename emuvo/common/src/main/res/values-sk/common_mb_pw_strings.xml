@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Kto hrá · %1$d</string>
+    <string name="mb_pw_you">Hráč 1 · vy</string>
+    <string name="mb_pw_touch">Tlačidlá na obrazovke</string>
+    <string name="mb_pw_src_pad">%1$s · gamepad</string>
+    <string name="mb_pw_src_stream">%1$s · prenos</string>
+    <string name="mb_pw_src_phone">%1$s · telefón ako gamepad</string>
+    <string name="mb_pw_src_net">%1$s · sieťová hra</string>
+    <string name="mb_pw_src_via">Cez %1$s</string>
+    <string name="mb_pw_phone_n">Telefón %1$d</string>
+    <string name="mb_pw_free">Voľné miesto</string>
+    <string name="mb_pw_free_n">Ešte %1$d z %2$d</string>
+    <string name="mb_pw_over">Pozerajú bez miesta: %1$d</string>
+    <string name="mb_pw_over_n">Všetky miesta obsadené: %1$d</string>
+    <string name="mb_pw_ways">Hrať spolu</string>
+    <string name="mb_pw_pads_n">Pripojené: %1$d</string>
+    <string name="mb_pw_watching">Pozerajú: %1$d · každý má svojho hráča</string>
+    <string name="mb_pw_watching_some">Pozerajú: %1$d · hrajú: %2$d</string>
+    <string name="mb_pw_net_on">Prebieha · telefónov: %1$d</string>
+</resources>

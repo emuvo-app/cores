@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">لا يمكن الرجوع أكثر</string>
+    <string name="mb_tune_how">كيف يعمل</string>
+    <string name="mb_tune_inverse">معكوس</string>
+    <string name="mb_tune_lr">⇄ يسار-يمين</string>
+    <string name="mb_tune_ud">⇅ أعلى-أسفل</string>
+    <string name="mb_tune_left">العصا اليسرى</string>
+    <string name="mb_tune_right">العصا اليمنى</string>
+    <string name="mb_tune_trigger_label">الزناد</string>
+    <string name="mb_tune_pressed">مضغوط</string>
+    <string name="mb_tune_not_pressed">غير مضغوط</string>
+    <string name="mb_pad_setup_standard">↺ الافتراضي</string>
+    <string name="mb_gpx_title">يد التحكم</string>
+    <string name="mb_gp_hint_off">شغّل يد التحكم وصِلها عبر Bluetooth أو بكابل — يعثر عليها Emuvo تلقائيًا</string>
+    <string name="mb_gp_hint_on">متصلة · أزرار %1$s معيّنة مسبقًا</string>
+    <string name="mb_gp_setup_sub">أي زر في يد التحكم يقابل أي زر في %1$s</string>
+    <string name="mb_gp_tune_off">متاح عند توصيل يد تحكم</string>
+    <string name="mb_pe_hidden_keys">أزرار مخفية</string>
+    <string name="mb_nav_sections">الأقسام</string>
+    <string name="mb_stream_pin_busy">محاولات كثيرة خاطئة لرمز PIN على هاتف اللعبة. حاول مجددًا بعد %1$d ث.</string>
+    <string name="mb_save_no_space_progress">لا توجد مساحة كافية: لم يُحفظ تقدم اللعبة. أفرغ مساحة على الجهاز.</string>
+    <string name="mb_stream_pin_locked">محاولات كثيرة خاطئة لرمز PIN على هاتف اللعبة. حاول مجددًا بعد %1$s</string>
+    <string name="mb_stream_q_res">الدقة</string>
+    <string name="mb_stream_q_done">تم</string>
+    <string name="mb_stream_q_fast_note">تأخير أقل</string>
+    <string name="mb_stream_q_high_note">صورة أفضل</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · التأخير ≈ %3$d ms</string>
+    <string name="mb_stream_weak">الشبكة ضعيفة: %1$s مؤقتًا</string>
+    <string name="mb_stream_weak30">الشبكة ضعيفة: %1$s · 30 fps مؤقتًا</string>
+    <string name="mb_stream_split">كيف تقسّم اللعبة الشاشة</string>
+    <string name="mb_stream_show">عرض</string>
+    <string name="mb_stream_fill">ملء</string>
+    <string name="mb_stream_fit">ملاءمة</string>
+    <string name="mb_stream_part_n">الجزء %1$d</string>
+    <string name="mb_stream_split_found">يبدو أن اللعبة تقسّم الشاشة هكذا — تحقّق</string>
+    <string name="mb_ss_on_tv">اللعبة على التلفاز</string>
+    <string name="mb_ss_title">الشاشة الثانية (HDMI، Miracast)</string>
+    <string name="mb_ss_full">اللعبة بملء شاشة التلفاز</string>
+    <string name="mb_ss_full_note">اللعبة على التلفاز بلا أشرطة سوداء، والهاتف هو يد التحكم.</string>
+    <string name="mb_ss_mirror">عكس شاشة الهاتف</string>
+    <string name="mb_ss_mirror_note">كما في السابق: يعرض التلفاز ما يعرضه الهاتف.</string>
+    <string name="mb_ss_ask">السؤال عند الاتصال</string>
+    <string name="mb_ss_connected">التلفاز متصل</string>
+    <string name="mb_ss_play_full">اللعب بملء الشاشة</string>
+    <string name="mb_ss_no">لا</string>
+    <string name="mb_eng_missing">%1$s: شاشة اللعبة غير موجودة في هذا الإصدار.</string>
+    <string name="mb_eng_no_picture">لا تعرض اللعبة صورة. القائمة ← الإبلاغ عن مشكلة.</string>
+    <string name="mb_eng_no_states">لا يستطيع هذا المحاكي حفظ حالة اللعبة: احفظ داخل اللعبة نفسها.</string>
+</resources>

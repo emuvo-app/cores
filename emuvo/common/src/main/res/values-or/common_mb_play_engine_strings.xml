@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_playeng_load_failed">ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ: ଏପର୍ଯ୍ୟନ୍ତ କୌଣସି କ୍ୱିକ୍ ସେଭ୍ ନାହିଁ, କିମ୍ବା ଏହା ଅନ୍ୟ ଗେମର</string>
+    <string name="mb_playeng_loaded">ଲୋଡ୍ ହେଲା</string>
+    <string name="mb_playeng_not_started">ଗେମ୍ ଏବେ ବି ଆରମ୍ଭ ହେଉଛି</string>
+    <string name="mb_playeng_boot_failed">PS2 ଏମୁଲେଟର ଏହି ଗେମ ଆରମ୍ଭ କରିପାରିଲା ନାହିଁ: %1$s</string>
+    <string name="mb_playeng_save_failed">ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ଖାଲି ସ୍ଥାନ ଯାଞ୍ଚ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="mb_playeng_game_missing">ଗେମ୍ ଫାଇଲ୍ ଖୋଲିହେଉନାହିଁ।</string>
+</resources>

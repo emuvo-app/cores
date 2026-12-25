@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Seulement ce nombre de places est ouvert aux autres joueurs</string>
+    <string name="mb_gp_auto_list">Automatique, selon la liste des jeux (%1$d)</string>
+    <string name="mb_gp_line">Joueurs dans ce jeu : %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d joueur</item>
+        <item quantity="other">%d joueurs</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automatique (%1$d)</string>
+    <string name="mb_gp_players_title">Joueurs dans ce jeu</string>
+</resources>

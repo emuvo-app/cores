@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Slot %1$d dikunci</string>
+    <string name="mb_fp_locked_note">Simpanan ini dilindungi daripada ditulis ganti. Pilih slot lain atau buka kuncinya jika anda benar-benar mahu menggantikannya.</string>
+    <string name="mb_fp_unlock_save">Buka kunci dan simpan</string>
+    <string name="mb_fp_other_slot">Slot lain</string>
+    <string name="mb_fp_locked_short">Slot ini dikunci</string>
+    <string name="mb_fp_no_copy_title">Tiada salinan slot ini</string>
+    <string name="mb_fp_no_copy_space">Ruang kosong tidak mencukupi untuk menyimpan simpanan semasa bagi buat asal. Simpan juga? Simpanan semasa akan diganti selama-lamanya.</string>
+    <string name="mb_fp_no_copy_error">Simpanan semasa tidak dapat disalin untuk buat asal. Simpan juga? Simpanan semasa akan diganti selama-lamanya.</string>
+    <string name="mb_fp_save_anyway">Simpan juga</string>
+    <string name="mb_fp_undo_save">Buat asal simpanan (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: simpanan sebelumnya telah kembali</string>
+    <string name="mb_fp_undo_load">Buat asal muatan (kembali ke tempat tadi)</string>
+    <string name="mb_fp_undo_load_done">Permainan kembali ke saat sebelum dimuatkan</string>
+    <string name="mb_fp_undo_failed">Tidak dapat dibuat asal</string>
+    <string name="mb_fp_other_engine">Slot ini disimpan oleh emulator lain (%1$s): tidak dapat dimuatkan di sini</string>
+    <string name="mb_fp_loaded_no_undo">Dimuatkan (tiada jalan kembali: titik pemulihan tidak dapat disimpan)</string>
+    <string name="mb_fp_no_restore_point">Buat asal muatan tidak akan dapat dilakukan: titik pemulihan tidak dapat disimpan</string>
+    <string name="mb_fp_safe_on">Mod selamat: tetapan permainan ini tidak digunakan kali ini</string>
+    <string name="mb_fp_slots_title">Simpanan dalam slot</string>
+    <string name="mb_fp_slot_resume">Titik sambung</string>
+    <string name="mb_fp_slots_none">Belum ada simpanan dalam slot</string>
+    <string name="mb_fp_slots_java">Permainan Java menyimpan datanya sendiri (tiada slot)</string>
+    <string name="mb_fp_act_rename">Namakan semula</string>
+    <string name="mb_fp_act_lock">Kunci</string>
+    <string name="mb_fp_act_unlock">Buka kunci</string>
+    <string name="mb_fp_act_previous">Pulihkan versi sebelumnya</string>
+    <string name="mb_fp_act_delete">Padam (boleh dipulihkan)</string>
+    <string name="mb_fp_trash_title">Simpanan yang dipadam</string>
+    <string name="mb_fp_trash_restore">Pulihkan</string>
+    <string name="mb_fp_done">Selesai</string>
+    <string name="mb_fp_locked_cannot_delete">Slot dikunci: buka kuncinya dahulu</string>
+    <string name="mb_fp_restore_occupied">Slot digunakan semula: padam simpanan itu dahulu</string>
+    <string name="mb_fp_no_space">Ruang kosong tidak mencukupi: tiada apa diubah</string>
+    <string name="mb_fp_failed">Tidak berjaya: tiada apa diubah</string>
+    <string name="mb_fp_label_hint">Nama simpanan</string>
+    <string name="mb_fp_slot_locked_note">Dikunci: boleh dimuatkan dan dieksport, tidak boleh ditulis ganti atau dipadam</string>
+    <string name="mb_fp_import_locked">Simpanan yang dikunci tidak diganti: %1$d</string>
+    <string name="mb_fp_delete_locked">Permainan ini mempunyai simpanan yang dikunci: ia dikekalkan. Buka kuncinya dalam Simpanan untuk memadamnya.</string>
+    <string name="mb_fp_safe_failed_title">Permainan tidak bermula kali lepas</string>
+    <string name="mb_fp_safe_failed_note">Ia tertutup semasa bermula. Anda boleh memulakannya sekali dengan tetapan selamat: tetapan, simpanan, BIOS dan permainan tidak berubah.</string>
+    <string name="mb_fp_safe_failed_again">Mula selamat juga gagal: puncanya mungkin bukan tetapan. Laporkan masalah supaya diperiksa.</string>
+    <string name="mb_fp_safe_start">Mula selamat</string>
+    <string name="mb_fp_normal_start">Mula biasa</string>
+    <string name="mb_fp_safe_row_note">Sekali, dengan tetapan selamat: tetapan dan simpanan anda kekal seperti sedia ada</string>
+    <string name="mb_fp_safe_keep">Kekalkan tetapan selamat untuk permainan ini</string>
+    <string name="mb_fp_safe_keep_note">Tetapan gambar dan emulator milik permainan ini ditetapkan semula (salinan disimpan)</string>
+    <string name="mb_fp_safe_keep_confirm">Tetapkan semula tetapan gambar dan emulator milik permainan ini?</string>
+    <string name="mb_fp_safe_keep_done">Permainan ini kini menggunakan tetapan selamat</string>
+    <string name="mb_fp_reset">Tetapkan semula</string>
+    <string name="mb_fp_import_slots_full">Ketiga-tiga slot digunakan: padam satu dalam Simpanan dahulu (tiada apa diganti)</string>
+</resources>

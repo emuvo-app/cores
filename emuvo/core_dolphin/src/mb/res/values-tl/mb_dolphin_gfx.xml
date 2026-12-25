@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Error sa graphics</string>
+    <string name="mb_dolphin_gfx_text">Nawala ng emulator ang sync ng processor at graphics. Puwedeng mag-freeze ang laro. Kadalasang nakakatulong ang pag-off ng «Dual Core» para sa larong ito — medyo babagal, pero wala na ang error na ito.</string>
+    <string name="mb_dolphin_gfx_again">Nawala ulit ng emulator ang sync ng graphics kahit naka-off na ang «Dual Core». Mukhang hindi pa maayos tumatakbo ang larong ito sa emulator. Sabihan kami — titingnan namin.</string>
+    <string name="mb_dolphin_gfx_continue">Ituloy pa rin</string>
+    <string name="mb_dolphin_gfx_fix">I-off ang Dual Core at i-restart</string>
+    <string name="mb_dolphin_gfx_off">Naka-off ang «Dual Core» para sa larong ito</string>
+    <string name="mb_dolphin_gfx_off_note">Nagsisimula ulit ang laro. Nandiyan pa rin ang mga save ng laro at ang iyong mga slot.</string>
+    <string name="mb_dolphin_gfx_done">Naka-off ang «Dual Core» para sa %1$s · mabubuksan sa «Mga setting ng laro»</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UI-68: the pause menu's line icon (continue) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- FP09 №3: one optical size of the menu icons (~74 % of the box), the line still 1.7 -->
+    <group android:pivotX="12" android:pivotY="12" android:scaleX="1.08" android:scaleY="1.08">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M8,5.5V18.5L18.5,12Z"
+        android:strokeWidth="1.57"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    </group>
+</vector>

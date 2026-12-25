@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">もう1台のスマホのカメラを向けてください</string>
+    <string name="mb_ph_nowifi">Wi-Fiなし</string>
+    <string name="mb_ph_nowifi_n">Wi-Fiにつなぐかテザリングをオンに：QRコードが自動で出ます</string>
+    <string name="mb_ph_open_wifi">Wi-Fiを開く</string>
+    <string name="mb_ph_wifi">同じWi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fiあり · インターネット不要</string>
+    <string name="mb_ph_wifi_no">またはこのスマホのテザリング</string>
+    <string name="mb_ph_scan">QRコードを読み取る</string>
+    <string name="mb_ph_scan_n">ボタンのページが開きます：アプリ不要</string>
+    <string name="mb_ph_hold">スマホを横向きに持つ</string>
+    <string name="mb_ph_hold_n">スマホごとに次の空き席</string>
+</resources>

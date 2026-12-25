@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- package C+D completion (2026-12-07): Apple II firmware, ScummVM folders, Arcade screen. -->
+<resources>
+    <string name="mb_arcade_no_engine">В этой сборке нет игрового экрана Arcade.</string>
+    <string name="mb_arcade_no_picture">Игра не показывает изображение. Её набор ROM может быть неполным или не поддерживаться этим MAME. Меню → Сообщить о проблеме.</string>
+</resources>

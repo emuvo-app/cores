@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Teema</string>
+    <string name="mb_skin_title">Ohjaimen teema · %1$s</string>
+    <string name="mb_skin_default">Oletus (Emuvo)</string>
+    <string name="mb_skin_classic">Klassinen</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderni</string>
+    <string name="mb_skin_transparent">Läpinäkyvä</string>
+    <string name="mb_skin_for_portrait">Pystynäytölle</string>
+    <string name="mb_skin_for_landscape">Vaakanäytölle</string>
+    <string name="mb_skin_this_game">Vain tälle pelille</string>
+    <string name="mb_skin_both">Molemmat suunnat</string>
+    <string name="mb_skin_hide_pad">Piilota näytön ohjain, kun peliohjain on yhdistetty</string>
+    <string name="mb_skin_apply">Ota käyttöön</string>
+    <string name="mb_skin_reset">Vakio</string>
+    <string name="mb_skin_applied">Teema: %1$s</string>
+</resources>

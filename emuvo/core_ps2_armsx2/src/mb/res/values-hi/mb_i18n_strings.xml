@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">इस बिल्ड में PS2 इंजन ARMSX2 नहीं है।</string>
+    <string name="mb_armsx2_game_missing">गेम फ़ाइल नहीं मिल रही।</string>
+    <string name="mb_armsx2_boot_failed">गेम शुरू नहीं हो सका: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">सेव नहीं हो सका</string>
+    <string name="mb_armsx2_state_loaded">लोड हुआ</string>
+    <string name="mb_armsx2_no_state">इस स्लॉट में कुछ सेव नहीं है</string>
+    <string name="mb_armsx2_no_picture">गेम कोई तस्वीर नहीं दिखा रहा: कोर डिस्क या BIOS शुरू नहीं कर सका। कोई दूसरी गेम फ़ाइल या BIOS आज़माएँ, या मेन्यू → समस्या की रिपोर्ट करें।</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_armsx2_no_engine">ᱱᱚᱶᱟ ᱵᱤᱞᱰ ᱨᱮ PS2 ᱤᱧᱡᱤᱱ ARMSX2 ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾</string>
+    <string name="mb_armsx2_game_missing">ᱜᱮᱢ ᱨᱮᱫ ᱵᱟᱝ ᱧᱟᱢ ᱞᱮᱱᱟ ᱾</string>
+    <string name="mb_armsx2_boot_failed">ᱜᱮᱢ ᱵᱟᱝ ᱮᱦᱚᱵ ᱜᱟᱱ ᱞᱮᱱᱟ: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">ᱵᱟᱝ ᱥᱟᱸᱪᱟᱣ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <string name="mb_armsx2_state_loaded">ᱞᱟᱫᱮ ᱮᱱᱟ</string>
+    <string name="mb_armsx2_no_state">ᱱᱚᱶᱟ ᱥᱞᱚᱴ ᱨᱮ ᱪᱮᱫ ᱦᱚᱸ ᱵᱟᱝ ᱥᱟᱸᱪᱟᱣ ᱟᱠᱟᱱᱟ</string>
+    <string name="mb_armsx2_no_picture">ᱜᱮᱢ ᱨᱮ ᱪᱤᱛᱟᱹᱨ ᱵᱟᱝ ᱧᱮᱞᱚᱜ ᱠᱟᱱᱟ: ᱠᱳᱨ ᱰᱤᱥᱠ ᱟᱨᱵᱟᱝ BIOS ᱵᱟᱝ ᱮᱦᱚᱵ ᱜᱟᱱ ᱞᱮᱫᱟ ᱾ ᱮᱴᱟᱜ ᱜᱮᱢ ᱨᱮᱫ ᱟᱨᱵᱟᱝ BIOS ᱵᱮᱵᱷᱟᱨ ᱢᱮ, ᱟᱨᱵᱟᱝ ᱢᱮᱱᱩ → ᱮᱴᱠᱮᱴᱚᱬᱮ ᱨᱤᱯᱚᱨᱴ ᱾</string>
+</resources>

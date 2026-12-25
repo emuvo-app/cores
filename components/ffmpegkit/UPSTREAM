@@ -1,0 +1,11 @@
+ID=ffmpegkit
+KIND=maven
+NAME=ffmpeg-kit
+REPO=https://github.com/nikita36078/ffmpeg-kit.git
+COMMIT=526cfb8df404a81ace3839bb0b346fd1ec707ec9
+TAG=6.0.LTS
+ARTIFACT=io.github.nikita36078:ffmpeg-kit:6.0.LTS
+LICENCES=LGPL-3.0 GPL-3.0
+SKIP_SUBMODULES=
+NOTE=prebuilt AAR (app/build.gradle), 9 shared libraries, dynamically linked, used by the closed app
+MIRROR_ARCHIVE=

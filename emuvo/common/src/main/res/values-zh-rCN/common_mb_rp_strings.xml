@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack zh-rCN: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">本游戏玩家数：%1$d</string>
+    <string name="mb_rp_tap_on">%1$s 会自动开启</string>
+    <string name="mb_rp_tap_off">不需要 %1$s</string>
+    <string name="mb_rp_tap_two">两个 × %1$s</string>
+    <string name="mb_rp_auto">自动，按游戏列表</string>
+    <string name="mb_rp_phone_note">浏览器中的页面，扫二维码</string>
+    <string name="mb_rp_stream_note">画面和声音传到其他手机</string>
+    <string name="mb_rp_watching">观看：%1$d · 每人有自己的玩家，有声音</string>
+    <string name="mb_rp_stream_only">观看：%1$d · 仅画面和声音</string>
+    <string name="mb_rp_net_on">进行中 · %1$d 部手机 · 直连</string>
+    <string name="mb_rp_net_off">最多 %1$d 部手机 · 所有人一个 PIN</string>
+    <string name="mb_rp_more">%1$s · 那里还有一位玩家</string>
+    <string name="mb_rp_link_gba">连接线</string>
+    <string name="mb_rp_link_nds">DS 无线</string>
+    <string name="mb_rp_link_on">进行中 · 主机已连接</string>
+    <string name="mb_rp_link_off">同一 Wi-Fi 最多 %1$d 部手机</string>
+    <string name="mb_rp_one_each">%1$s：每台主机一位玩家</string>
+</resources>

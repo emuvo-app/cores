@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Bu yuvada kayıt yok</string>
+    <string name="mb_dolphin_menu">Menü</string>
+    <string name="mb_dolphin_game_missing">Oyun dosyası bulunamadı</string>
+    <string name="mb_dolphin_alert_title">Oyun başlatılamıyor</string>
+    <string name="mb_dolphin_bad_disc">Bu dosya bir GameCube veya Wii diski değil ya da bozuk. Oyunu kendi diskinizden yeniden kopyalayın.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopi, bu telefonun grafik yongasında OpenGL ile çalışmayabilir. Vulkan önerilir (Video arka ucu).</string>
+</resources>

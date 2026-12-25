@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<!-- (owner 2026-12-22) a 32-bit device: the PC category opens the built-in engines' games only -->
+	<string name="mb_pc_needs_64_title">Windows programs</string>
+	<string name="mb_pc_needs_64">Windows programs do not run on this device: they need a 64-bit processor. Here the PC section opens games of the built-in engines (Doom, Quake, Heroes and others).</string>
+	<!-- (2026-12-22) the Dev engines' game screens in the common standard -->
+	<string name="mb_eng_missing">%1$s: the game screen is missing from this build.</string>
+	<string name="mb_eng_no_picture">The game shows no picture. Menu → Report a problem.</string>
+	<string name="mb_eng_no_states">This emulator cannot save the game\'s state: save inside the game.</string>
+	<!-- REPAIR-05 (F-001): a build without the PC emulator module -->
+	<string name="mb_pc_no_emulator">Windows programs are not part of this build of Emuvo. Here the PC section opens games of the built-in engines (Doom, Quake, Heroes and others).</string>
+</resources>

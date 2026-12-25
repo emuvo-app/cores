@@ -1,0 +1,11 @@
+ID=libretrodroid
+KIND=maven
+NAME=LibretroDroid
+REPO=https://github.com/Swordfish90/LibretroDroid.git
+COMMIT=8835c3098514390a271e36983957f7bb5f40abf1
+TAG=0.14.0
+ARTIFACT=com.github.Swordfish90:LibretroDroid:0.14.0
+LICENCES=GPL-3.0
+SKIP_SUBMODULES=
+NOTE=prebuilt AAR from JitPack (game_retro/build.gradle); liblibretrodroid.so + Kotlin in :retro
+MIRROR_ARCHIVE=

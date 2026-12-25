@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Формат на екрана</string>
+    <string name="mb_sf_original">Оригинал</string>
+    <string name="mb_sf_full">Цял екран</string>
+    <string name="mb_sf_original_note">Собствените пропорции на конзолата или играта, без разтягане и изрязване; по краищата може да има черни ленти.</string>
+    <string name="mb_sf_16_9_note">Картината във формат 16:9, центрирана; черни ленти на екрани с друга форма.</string>
+    <string name="mb_sf_full_note">Картината запълва цялата игрова област; без широк изглед се разтяга.</string>
+    <string name="mb_wide">Широк изглед</string>
+    <string name="mb_wide_note">Разширява полезрението, без да разтяга картината</string>
+    <string name="mb_wide_unsupported">Не се поддържа</string>
+    <string name="mb_wide_original">Недостъпно при «Оригинал»</string>
+</resources>

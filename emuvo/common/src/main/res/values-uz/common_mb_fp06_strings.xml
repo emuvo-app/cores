@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Tebranish</string>
+    <string name="mb_hap_master">Tebranish</string>
+    <string name="mb_hap_master_note">Oʻchiq: hech narsa tebranmaydi — tugmalar, oʻyinlar, geympadlar</string>
+    <string name="mb_hap_buttons">Ekrandagi tugmalar</string>
+    <string name="mb_hap_button_strength">Tugmalar tebranish kuchi</string>
+    <string name="mb_hap_light">Yengil</string>
+    <string name="mb_hap_medium">Oʻrtacha</string>
+    <string name="mb_hap_strong">Kuchli</string>
+    <string name="mb_hap_no_strength">Bu telefon kuchni oʻzgartira olmaydi</string>
+    <string name="mb_hap_rumble">Oʻyinlarda tebranish kuchi</string>
+    <string name="mb_hap_rumble_note">Telefon va geympad motorlari, tebranishli har bir konsol uchun</string>
+    <string name="mb_hap_rumble_note_pad">Geympad motorlari; bu telefon motorining bitta kuchi bor</string>
+</resources>

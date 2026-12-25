@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sf_title">තිර ආකෘතිය</string>
+    <string name="mb_sf_original">මුල්</string>
+    <string name="mb_sf_full">පූර්ණ තිරය</string>
+    <string name="mb_sf_original_note">කොන්සෝලයේ හෝ ක්‍රීඩාවේම අනුපාත, දිගු නොකළ හෝ කපා නොදැමූ; දාරවල කළු තීරු පෙනිය හැක.</string>
+    <string name="mb_sf_16_9_note">16:9 රූපය, මැදට; වෙනත් හැඩයේ තිරවල කළු තීරු.</string>
+    <string name="mb_sf_full_note">රූපය මුළු ක්‍රීඩා ප්‍රදේශයම පුරවයි; පුළුල් දසුන නොමැතිව එය දිගු වේ.</string>
+    <string name="mb_wide">පුළුල් දසුන</string>
+    <string name="mb_wide_note">රූපය දිගු නොකර දර්ශන ක්ෂේත්‍රය පුළුල් කරයි</string>
+    <string name="mb_wide_unsupported">සහාය නොදක්වයි</string>
+    <string name="mb_wide_original">«මුල්» සමඟ ලබා ගත නොහැක</string>
+</resources>

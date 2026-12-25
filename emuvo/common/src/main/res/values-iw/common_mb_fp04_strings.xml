@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">ערכת נושא</string>
+    <string name="mb_skin_title">ערכת נושא לבקר · %1$s</string>
+    <string name="mb_skin_default">ברירת מחדל (Emuvo)</string>
+    <string name="mb_skin_classic">קלאסית</string>
+    <string name="mb_skin_retro">רטרו</string>
+    <string name="mb_skin_modern">מודרנית</string>
+    <string name="mb_skin_transparent">שקופה</string>
+    <string name="mb_skin_for_portrait">למסך לאורך</string>
+    <string name="mb_skin_for_landscape">למסך לרוחב</string>
+    <string name="mb_skin_this_game">רק למשחק הזה</string>
+    <string name="mb_skin_both">שני הכיוונים</string>
+    <string name="mb_skin_hide_pad">הסתרת הבקר שבמסך כשבקר משחק מחובר</string>
+    <string name="mb_skin_apply">החלה</string>
+    <string name="mb_skin_reset">רגילה</string>
+    <string name="mb_skin_applied">ערכת נושא: %1$s</string>
+</resources>

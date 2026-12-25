@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">क्या करें</string>
+    <string name="mb_pw_net_how">यह कैसे काम करता है</string>
+    <string name="mb_pw_net_create_note">आप खिलाड़ी 1, दूसरा जुड़ेगा</string>
+    <string name="mb_pw_net_join_note">गेम बनाने वाले फ़ोन से</string>
+    <string name="mb_pw_net_s1">एक ही Wi-Fi नेटवर्क से जुड़ें</string>
+    <string name="mb_pw_net_s1n">दोनों फ़ोन एक नेटवर्क या हॉटस्पॉट पर</string>
+    <string name="mb_pw_net_s2">दोनों फ़ोन पर एक ही गेम फ़ाइल</string>
+    <string name="mb_pw_net_s2n">वरना जुड़ नहीं पाएँगे</string>
+    <string name="mb_pw_net_s3">एक बनाता है, दूसरा जुड़ता है</string>
+    <string name="mb_pw_net_s3n_restart">दोनों पर गेम फिर से शुरू होगा</string>
+    <string name="mb_pw_net_s3n">हर कोई अपनी स्क्रीन पर खेलता है</string>
+    <string name="mb_pw_net_foot">गेम बनाने वाला खिलाड़ी 1 है। हर कोई अपनी स्क्रीन पर खेलता है।</string>
+    <string name="mb_pw_net_now">चल रहा है</string>
+    <string name="mb_pw_near">उपलब्ध गेमपैड</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">चालू</string>
+    <string name="mb_pw_bt_off">बंद</string>
+    <string name="mb_pw_appears_left">बाईं ओर अपने आप दिखेगा</string>
+    <string name="mb_pw_none_yet">अभी कोई नहीं</string>
+    <string name="mb_pw_tap_to_connect">जोड़ने के लिए टैप करें</string>
+    <string name="mb_pw_qr">QR कोड</string>
+    <string name="mb_pw_connected_n">जुड़े · %1$d</string>
+    <string name="mb_pad_pair_failed_short">जुड़ नहीं सका। गेमपैड को पेयरिंग मोड में रखें और फिर कोशिश करें।</string>
+</resources>

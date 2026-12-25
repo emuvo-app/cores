@@ -1,0 +1,18 @@
+/* SPDX-License-Identifier: MIT
+ * Copyright (C) 2026 Emuvo
+ *
+ * Exports of libmbffmpeg.so: FFmpeg's whole public API of libavcodec + libavutil (the same name
+ * patterns FFmpeg's own shared build exports), nothing internal (ff_*, avpriv_* stay local).
+ * The version node makes libmbatrac.so's references bind only to this library's definitions:
+ * another FFmpeg in the same process (FFmpegKit's libavcodec.so: LIBAVCODEC_60) never answers them.
+ * A replacement library must be built with this file (build-mbffmpeg.sh does that).
+ */
+MBFFMPEG_7.1 {
+  global:
+    av_*;
+    avcodec_*;
+    avutil_*;
+    avsubtitle_*;   /* avsubtitle_free; a pattern, so lld never fails on a name this build lacks */
+  local:
+    *;
+};

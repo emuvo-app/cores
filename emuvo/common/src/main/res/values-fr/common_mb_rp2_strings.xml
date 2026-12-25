@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_rp_src_auto">Places dans le jeu : %1$d — absent de la liste des jeux</string>
+</resources>

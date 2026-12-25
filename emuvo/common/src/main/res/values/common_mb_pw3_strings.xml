@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Free · tap</string>
+    <string name="mb_pw_pick_hint">Tap a place on the left to choose who plays it</string>
+    <string name="mb_pw_slot_how">Player %1$d · how to connect</string>
+    <string name="mb_pw_slot_one">Player 1 · what to play with</string>
+    <string name="mb_pw_touch_way">On-screen buttons</string>
+    <string name="mb_pw_touch_note">Play on this phone\'s screen</string>
+    <string name="mb_pw_pad_way">Gamepad</string>
+    <string name="mb_pw_pad_note">Press a button on the gamepad you want</string>
+    <string name="mb_pw_phone_note">A QR code for this place</string>
+    <string name="mb_pw_net_note">Another phone with this game</string>
+    <string name="mb_pw_press_any">Press any button on the gamepad</string>
+    <string name="mb_pw_will_be">It will be player %1$d</string>
+    <string name="mb_pw_new_pad">New Bluetooth gamepad</string>
+    <string name="mb_pw_new_pad_note">If it is not connected to the phone yet</string>
+    <string name="mb_pw_give_head">Give the place</string>
+    <string name="mb_pw_give_row">Becomes player %1$d, %2$s will wait</string>
+    <string name="mb_pw_free_place">Free the place</string>
+    <string name="mb_pw_free_note">Who plays it will wait</string>
+    <string name="mb_pw_src_chosen">Places chosen: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Cancel</string>
+</resources>

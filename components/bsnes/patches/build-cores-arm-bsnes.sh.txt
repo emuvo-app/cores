@@ -1,0 +1,63 @@
+    bsnes)
+      # bsnes gives frames in 0RGB1555 and never sets a pixel format; LibretroDroid then reads
+      # them as RGB565, which turns the colours wrong (red -> olive, white -> light cyan).
+      # Convert each frame to RGB565 and tell the frontend so.
+      git -C "$src" checkout -q -- .   # the cached checkout may hold earlier edits: upstream first
+      python3 - "$src/bsnes/target-libretro" <<'PY' || { echo "!! bsnes: RGB565 patch did not apply" >&2; return 1; }
+import sys, os
+d = sys.argv[1]
+lib = os.path.join(d, "libretro.cpp")
+s = open(lib).read()
+old = "\t/*retro_pixel_format fmt = RETRO_PIXEL_FORMAT_0RGB1555;"
+assert old in s, "libretro.cpp"
+s = s.replace(old, "\tretro_pixel_format mbFmt = RETRO_PIXEL_FORMAT_RGB565; // Emuvo\n"
+              "\tif (!environ_cb(RETRO_ENVIRONMENT_SET_PIXEL_FORMAT, &mbFmt))\n\t\treturn false;\n" + old, 1)
+open(lib, "w").write(s)
+prog = os.path.join(d, "program.cpp")
+s = open(prog).read()
+old = "\tvideo_cb(data, width, height, pitch);\n}"
+assert old in s, "program.cpp"
+s = s.replace(old, """\t// Emuvo: 0RGB1555 -> RGB565 (the format set in retro_load_game)
+\tstatic std::vector<uint16_t> mbRgb565;
+\tif (mbRgb565.size() < (size_t)width * height) mbRgb565.resize((size_t)width * height);
+\tconst uint16* mbSrc = data;
+\tuint16_t* mbDst = mbRgb565.data();
+\tfor (uint y = 0; y < height; y++) {
+\t\tfor (uint x = 0; x < width; x++) {
+\t\t\tuint16_t c = mbSrc[x];
+\t\t\tmbDst[x] = ((c & 0x7FE0) << 1) | ((c >> 4) & 0x20) | (c & 0x1F);
+\t\t}
+\t\tmbSrc += pitch >> 1;
+\t\tmbDst += width;
+\t}
+\tvideo_cb(mbRgb565.data(), width, height, width * sizeof(uint16_t));
+}""", 1)
+if "#include <vector>" not in s:
+    s = "#include <vector>\n" + s
+open(prog, "w").write(s)
+# (owner 2026-12-17 00:40: SNES 35 FPS on the 32-bit TV) bsnes' own frame skip (fast PPU: the skipped frames' lines are
+# not drawn, the game and its sound run whole) as a core option, «bsnes_frameskip» 0–3; Emuvo sets it on weak devices
+s = open(lib).read()
+old = '\tvariable = { "bsnes_ppu_deinterlace", nullptr };'
+assert old in s, "libretro.cpp frameskip"
+s = s.replace(old, '\tvariable = { "bsnes_frameskip", nullptr }; // Emuvo\n'
+              '\tif (environ_cb(RETRO_ENVIRONMENT_GET_VARIABLE, &variable) && variable.value)\n'
+              '\t\temulator->setFrameSkip(atoi(variable.value));\n\n' + old, 1)
+old = '\t\t{ "bsnes_dsp_fast", "DSP Fast mode; ON|OFF" },'
+assert old in s, "libretro.cpp frameskip def"
+s = s.replace(old, '\t\t{ "bsnes_frameskip", "Frameskip; 0|1|2|3" },\n' + old, 1)
+# upstream reads «bsnes_cpu_sfx_overclock» but defines «bsnes_sfx_overclock»: the SuperFX clock option never took
+# effect (found 2026-12-17 for the owner's Yoshi's Island on the 32-bit TV)
+old = 'variable = { "bsnes_cpu_sfx_overclock", nullptr };'
+assert old in s, "libretro.cpp sfx name"
+s = s.replace(old, 'variable = { "bsnes_sfx_overclock", nullptr }; // Emuvo: the defined name', 1)
+open(lib, "w").write(s)
+PY
+      # 32-bit ARM (owner's MiTV 2026-12-16: SIGSEGV at the first frame): libco's arm.c context switch is ARM-mode
+      # machine code kept as data, and clang called it with a direct Thumb-mode branch (its first word ran as Thumb:
+      # "ldr r0,[r6,#124]" with r6=1 -> fault at 0x7d). The whole core in ARM mode: the call stays in ARM mode.
+      # (libco's setjmp switch is no way out on Android: bionic aborts on its changed jmp_buf, "setjmp checksum")
+      local armmode=""; [ "$ABI" = armeabi-v7a ] && armmode="LOCAL_ARM_MODE=arm -B"
+      # 32-bit: -O3 (ndk-build's release default is -O2) — every frame counts on the weak boxes
+      local opt=""; [ "$ABI" = armeabi-v7a ] && opt=" -O3 -fomit-frame-pointer"
+      so=$(ndk_core "$src/bsnes/target-libretro/jni" "libretro.so" "APP_CPPFLAGS=-Wno-invalid-specialization$opt" $armmode) ;;

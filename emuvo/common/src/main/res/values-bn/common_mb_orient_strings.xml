@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack bn: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">স্বয়ংক্রিয় ঘোরানো</string>
+    <string name="mb_orient_landscape">ল্যান্ডস্কেপ</string>
+    <string name="mb_orient_portrait">পোর্ট্রেট</string>
+</resources>

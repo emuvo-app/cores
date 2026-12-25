@@ -1,0 +1,178 @@
+// Emuvo on-demand module for GameCube/Wii (Play Feature Delivery).
+// With Dolphin's own Android engine placed by CI in src/dolphin (tools/cores/build-cores.sh
+// dolphin_engine + place-cores.sh): libdolphinmain.so, Dolphin's Kotlin code (release 2609,
+// patched by tools/cores/dolphin/dolphin-mb.patch), its resources and Sys files, and Emuvo's
+// game screen MbDolphinActivity (src/mb, extends Dolphin's EmulationActivity). See
+// docs/dolphin-engine.md. Without it the module holds the Dolphin libretro core (Emuvo's own
+// game screen RetroGameActivity), as before.
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+def engine = file('src/dolphin/java').isDirectory()
+// the module manifest, with tools:overrideLibrary filled in (see the end of this file)
+def mbManifest = { Collection<String> packages ->
+    def out = layout.buildDirectory.file('mb/AndroidManifest.xml').get().asFile
+    out.parentFile.mkdirs()
+    def text = file('src/dolphin-manifest/AndroidManifest.xml').text.replace('<!--USES_SDK-->',
+            '<uses-sdk tools:overrideLibrary="' + packages.join(',') + '" />')
+    if (!out.exists() || out.text != text) out.text = text
+}
+// libraries of Dolphin's code that declare a minSdk above the app's (wildcards for the rest; the
+// exact list is read from the resolved libraries below)
+def knownPackages = ['androidx.compose.material3.adaptive', 'androidx.compose.material3',
+                     'androidx.compose.ui', 'androidx.compose.foundation', 'androidx.compose.runtime',
+                     'androidx.*', 'com.google.android.material.*', 'coil.*', 'kotlinx.*']
+if (engine) {
+    mbManifest(knownPackages)
+    // Dolphin's code is Kotlin (built-in Kotlin of AGP 9) with Compose and kotlinx.serialization
+    apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+    apply plugin: 'org.jetbrains.kotlin.plugin.serialization'
+}
+
+android {
+    // Dolphin's code uses R, BuildConfig and view bindings of its own package
+    namespace engine ? 'org.dolphinemu.dolphinemu' : 'app.emuvo.core.dolphin'
+    compileSdk COMPILE_SDK
+    // night 3 §17: with the NDK known, AGP strips the placed core libraries' symbol tables
+    // (.symtab/.strtab, not used at run time) as it already did for app and game_retro
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        // Dolphin needs Android 8 here (DolphinEngine starts it only there; older devices keep
+        // the libretro core if the module has it)
+        minSdk MIN_SDK
+        if (engine) {
+            buildConfigField 'String', 'GIT_HASH', '"f84df02055ab9610feec48e65648cac5a3c098fa"'
+            buildConfigField 'String', 'BRANCH', '"2609"'
+            buildConfigField 'String', 'DOLPHIN_VERSION', '"2609"'
+            resValue 'string', 'app_name_suffixed', 'Dolphin'
+        }
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+            // Dolphin's native code finds its Java classes, methods and fields by name
+            if (engine) proguardFiles 'proguard-dolphin.pro'
+        }
+        debug {
+            // CI's minified debug build (MB_MINIFY_DEBUG=true): the same R8 rules as a release
+            if (System.getenv('MB_MINIFY_DEBUG') == 'true') { if (engine) proguardFiles 'proguard-dolphin.pro' }
+        }
+    }
+
+    buildFeatures {
+        buildConfig engine
+        resValues engine
+        compose engine
+        viewBinding engine
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            if (engine) {
+                manifest.srcFile layout.buildDirectory.file('mb/AndroidManifest.xml').get().asFile
+                // src/mb (MbDolphinActivity, MbBridge) is compiled only with the engine
+                java.srcDirs += ['src/dolphin/java', 'src/mb/java']
+                // AGP's built-in Kotlin reads only kotlin source dirs (java.srcDirs gave
+                // compilePlayDebugKotlin NO-SOURCE); Dolphin's .kt files live in src/dolphin/java
+                kotlin.srcDirs += ['src/dolphin/java', 'src/mb/java']
+                res.srcDirs += ['src/dolphin/res', 'src/mb/res']
+                assets.srcDirs += 'src/dolphin/assets'
+            }
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    // library version markers: a library both here and in the base keeps the base's copy
+    packaging {
+        resources { excludes += 'META-INF/*.version' }
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    // the only Emuvo code the module uses (MIT; app is only its base for Play Feature Delivery)
+    implementation project(':common')
+    if (engine) {
+        // as in Dolphin's Source/Android/gradle/libs.versions.toml (release 2609)
+        implementation 'androidx.core:core-ktx:1.19.0'
+        implementation 'androidx.appcompat:appcompat:1.8.0'
+        implementation 'androidx.cardview:cardview:1.0.0'
+        implementation 'androidx.recyclerview:recyclerview:1.4.0'
+        implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
+        implementation 'androidx.fragment:fragment-ktx:1.8.9'
+        implementation 'androidx.slidingpanelayout:slidingpanelayout:1.2.0'
+        implementation 'com.google.android.material:material:1.13.0' // the app's version (runs from the base)
+        implementation 'androidx.core:core-splashscreen:1.2.0'
+        implementation 'androidx.preference:preference-ktx:1.2.1'
+        implementation 'androidx.profileinstaller:profileinstaller:1.4.1'
+        implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.11.0'
+        implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0'
+        implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.11.0'
+        implementation 'androidx.leanback:leanback:1.2.0'
+        implementation 'androidx.tvprovider:tvprovider:1.1.0'
+        implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.2.0'
+        implementation 'io.coil-kt:coil:2.7.0'
+        implementation 'io.coil-kt:coil-compose:2.7.0'
+        implementation 'org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0'
+        implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0'
+        // Dolphin uses com.nononsenseapps:filepicker 4.2.1 (support libraries, needs Jetifier);
+        // the app already has the AndroidX fork of it with the same classes
+        implementation 'com.github.nikita36078:filepicker:4.3.0'
+        implementation platform('androidx.compose:compose-bom:2026.06.01')
+        implementation 'androidx.activity:activity-compose'
+        implementation 'androidx.compose.material:material-icons-extended'
+        implementation 'androidx.compose.material3:material3'
+        implementation 'androidx.compose.material3.adaptive:adaptive'
+        implementation 'androidx.compose.runtime:runtime-livedata'
+        implementation 'androidx.compose.ui:ui'
+        // MASTER-15 §16.3: the Compose preview tooling only in debug builds (as upstream Dolphin): it adds
+        // an exported androidx.compose.ui.tooling.PreviewActivity that any app could start in release
+        debugImplementation 'androidx.compose.ui:ui-tooling'
+        implementation 'androidx.compose.ui:ui-tooling-preview'
+    }
+}
+
+// Several of Dolphin's libraries declare minSdk 23/24 while the module must keep the app's minSdk,
+// so the module manifest lists them all in tools:overrideLibrary (read from the resolved
+// libraries' manifests). Emuvo starts Dolphin only on Android 8+ (DolphinEngine).
+if (engine) {
+    afterEvaluate {
+        def packages = new TreeSet<String>(knownPackages)
+        try {
+            def cfg = configurations.getByName('playDebugRuntimeClasspath')
+            def manifests = cfg.incoming.artifactView {
+                attributes { attribute(Attribute.of('artifactType', String), 'android-manifest') }
+                lenient true
+            }.files
+            manifests.each { f ->
+                def m = (f.text =~ /package="([^"]+)"/)
+                if (m.find()) packages << m.group(1)
+            }
+        } catch (Exception e) {
+            logger.warn("core_dolphin: library list not read: " + e)
+        }
+        mbManifest(packages)
+        logger.lifecycle("core_dolphin: overrideLibrary for " + packages.size() + " libraries")
+    }
+}

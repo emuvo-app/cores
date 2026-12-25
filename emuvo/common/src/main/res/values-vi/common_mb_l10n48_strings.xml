@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Không thể lùi thêm nữa</string>
+    <string name="mb_tune_how">Cách hoạt động</string>
+    <string name="mb_tune_inverse">Đảo ngược</string>
+    <string name="mb_tune_lr">⇄ Trái-phải</string>
+    <string name="mb_tune_ud">⇅ Lên-xuống</string>
+    <string name="mb_tune_left">Cần trái</string>
+    <string name="mb_tune_right">Cần phải</string>
+    <string name="mb_tune_trigger_label">Cò</string>
+    <string name="mb_tune_pressed">Đang nhấn</string>
+    <string name="mb_tune_not_pressed">Chưa nhấn</string>
+    <string name="mb_pad_setup_standard">↺ Mặc định</string>
+    <string name="mb_gpx_title">TAY CẦM</string>
+    <string name="mb_gp_hint_off">Bật tay cầm rồi kết nối bằng Bluetooth hoặc cáp — Emuvo tự tìm thấy</string>
+    <string name="mb_gp_hint_on">Đã kết nối · các nút của %1$s đã được gán</string>
+    <string name="mb_gp_setup_sub">Nút nào trên tay cầm là nút nào của %1$s</string>
+    <string name="mb_gp_tune_off">Dùng được khi có tay cầm kết nối</string>
+    <string name="mb_pe_hidden_keys">Nút đang ẩn</string>
+    <string name="mb_nav_sections">Các mục</string>
+    <string name="mb_stream_pin_busy">Quá nhiều mã PIN sai trên điện thoại có trò chơi. Thử lại sau %1$d giây.</string>
+    <string name="mb_save_no_space_progress">Không đủ dung lượng: tiến trình trò chơi chưa được lưu. Hãy giải phóng dung lượng.</string>
+    <string name="mb_stream_pin_locked">Quá nhiều mã PIN sai trên điện thoại có trò chơi. Thử lại sau %1$s</string>
+    <string name="mb_stream_q_res">Độ phân giải</string>
+    <string name="mb_stream_q_done">Xong</string>
+    <string name="mb_stream_q_fast_note">ít trễ hơn</string>
+    <string name="mb_stream_q_high_note">hình đẹp hơn</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · trễ ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Mạng yếu: tạm thời %1$s</string>
+    <string name="mb_stream_weak30">Mạng yếu: tạm thời %1$s · 30 fps</string>
+    <string name="mb_stream_split">Cách trò chơi chia màn hình</string>
+    <string name="mb_stream_show">Hiển thị</string>
+    <string name="mb_stream_fill">Lấp đầy</string>
+    <string name="mb_stream_fit">Vừa khung</string>
+    <string name="mb_stream_part_n">Phần %1$d</string>
+    <string name="mb_stream_split_found">Có vẻ trò chơi chia màn hình như thế này — hãy kiểm tra</string>
+    <string name="mb_ss_on_tv">Trò chơi trên TV</string>
+    <string name="mb_ss_title">Màn hình thứ hai (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Trò chơi toàn màn hình trên TV</string>
+    <string name="mb_ss_full_note">Trò chơi hiện trên TV không có viền đen, điện thoại là tay cầm.</string>
+    <string name="mb_ss_mirror">Phản chiếu màn hình điện thoại</string>
+    <string name="mb_ss_mirror_note">Như trước: TV hiện đúng những gì điện thoại hiện.</string>
+    <string name="mb_ss_ask">Hỏi khi kết nối</string>
+    <string name="mb_ss_connected">Đã kết nối TV</string>
+    <string name="mb_ss_play_full">Chơi toàn màn hình</string>
+    <string name="mb_ss_no">Không</string>
+    <string name="mb_eng_missing">%1$s: bản này thiếu màn hình trò chơi.</string>
+    <string name="mb_eng_no_picture">Trò chơi không hiện hình. Menu → Báo lỗi.</string>
+    <string name="mb_eng_no_states">Trình giả lập này không lưu được trạng thái: hãy lưu ngay trong trò chơi.</string>
+</resources>

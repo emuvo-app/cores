@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Хто грає · %1$d</string>
+    <string name="mb_pw_you">Гравець 1 · ви</string>
+    <string name="mb_pw_touch">Екранні кнопки</string>
+    <string name="mb_pw_src_pad">%1$s · геймпад</string>
+    <string name="mb_pw_src_stream">%1$s · трансляція</string>
+    <string name="mb_pw_src_phone">%1$s · телефон як геймпад</string>
+    <string name="mb_pw_src_net">%1$s · мережева гра</string>
+    <string name="mb_pw_src_via">Через %1$s</string>
+    <string name="mb_pw_phone_n">Телефон %1$d</string>
+    <string name="mb_pw_free">Вільне місце</string>
+    <string name="mb_pw_free_n">Ще %1$d з %2$d</string>
+    <string name="mb_pw_over">Дивляться без місця: %1$d</string>
+    <string name="mb_pw_over_n">Усі місця зайняті: %1$d</string>
+    <string name="mb_pw_ways">Як грати разом</string>
+    <string name="mb_pw_pads_n">Підключено: %1$d</string>
+    <string name="mb_pw_watching">Дивляться: %1$d · у кожного свій гравець</string>
+    <string name="mb_pw_watching_some">Дивляться: %1$d · грають: %2$d</string>
+    <string name="mb_pw_net_on">Триває · телефонів: %1$d</string>
+</resources>

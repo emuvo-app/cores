@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the three screen orientations of every list (UI-36, app.emuvo.common.Orientation) -->
+<resources>
+    <string name="mb_orient_auto">Auto-rotate</string>
+    <string name="mb_orient_landscape">Landscape</string>
+    <string name="mb_orient_portrait">Portrait</string>
+</resources>

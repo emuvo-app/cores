@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Бул версияда «BIOS менен» PS2 кыймылдаткычы жок.</string>
+    <string name="mb_armsx2_game_missing">Оюн файлы табылбай жатат.</string>
+    <string name="mb_armsx2_boot_failed">Оюнду иштетүү мүмкүн болгон жок: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Сактоо мүмкүн болгон жок</string>
+    <string name="mb_armsx2_state_loaded">Жүктөлдү</string>
+    <string name="mb_armsx2_no_state">Бул уячада эч нерсе сакталган эмес</string>
+    <string name="mb_armsx2_no_picture">Оюн сүрөт көрсөтпөй жатат: ядро дискти же BIOS\'ту иштете алган жок. Башка оюн файлын же BIOS\'ту колдонуп көрүңүз же Меню → Көйгөй тууралуу билдирүү.</string>
+</resources>

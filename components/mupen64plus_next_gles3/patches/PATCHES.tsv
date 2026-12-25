@@ -1,0 +1,3 @@
+replacement/added file(s)	tools/cores/mupen64/mb/TextureFilters_xbrz.h	yes
+replacement/added file(s)	tools/cores/mupen64/mb/android-mk.patch.txt	yes
+inline awk edit	awk -v ins="$MB/android-mk.patch.txt" '{ print } /^include \$\(ROOT_DIR\)\/Makefile.common/ { while ((getline l < ins) > 0) print l }' \	yes

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- package C+D completion (2026-12-07): Apple II firmware, ScummVM folders, Arcade screen. MASTER-04: machine-prepared, needs review by a native speaker -->
+<resources>
+    <string name="mb_arcade_no_engine">Ebből a buildből hiányzik az Arcade játékképernyő.</string>
+    <string name="mb_arcade_no_picture">A játék nem mutat képet. A ROM-készlete hiányos lehet, vagy ez a MAME nem támogatja. Menü → Probléma jelentése.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Passa a ser o próximo jogador livre</string>
+    <string name="mb_net_search_title">A procurar jogo em rede…</string>
+    <string name="mb_net_searching">A procurar…</string>
+    <string name="mb_net_manual_note">Se o telemóvel não estiver na lista</string>
+    <string name="mb_net_none_h">Se não estiver ninguém</string>
+    <string name="mb_net_none_s1">No outro telemóvel, toque em «%1$s»</string>
+    <string name="mb_net_none_s2n">Ou ao hotspot de um dos telemóveis</string>
+    <string name="mb_net_cancel_game">Cancelar jogo</string>
+    <string name="mb_net_back_to_game">Voltar ao jogo</string>
+</resources>

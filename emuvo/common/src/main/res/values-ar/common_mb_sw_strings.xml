@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">رمز PIN لهذه اللعبة</string>
+    <string name="mb_sw_waiting">في انتظار الاتصال…</string>
+    <string name="mb_sw_watching">يشاهدون · %1$d</string>
+    <string name="mb_sw_plays">اللاعب %1$d · يلعب</string>
+    <string name="mb_sw_watch">يشاهد</string>
+    <string name="mb_sw_watch_only">صورة وصوت · لا يلعب</string>
+    <string name="mb_sw_note_play">كل هاتف يشاهد يلعب كاللاعب الشاغر التالي.</string>
+    <string name="mb_sw_note_watch">هنا لاعب واحد لكل جهاز: من يشاهد لا يلعب. لاعب آخر يلعب عبر ربط الأجهزة.</string>
+    <string name="mb_sw_s3n">ستنتقل الصورة والصوت إلى الهاتف الثاني</string>
+</resources>

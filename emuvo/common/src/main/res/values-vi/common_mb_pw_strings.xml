@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack vi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Ai đang chơi · %1$d</string>
+    <string name="mb_pw_you">Người chơi 1 · bạn</string>
+    <string name="mb_pw_touch">Nút trên màn hình</string>
+    <string name="mb_pw_src_pad">%1$s · tay cầm</string>
+    <string name="mb_pw_src_stream">%1$s · phát trò chơi</string>
+    <string name="mb_pw_src_phone">%1$s · điện thoại làm tay cầm</string>
+    <string name="mb_pw_src_net">%1$s · chơi qua mạng</string>
+    <string name="mb_pw_src_via">Qua %1$s</string>
+    <string name="mb_pw_phone_n">Điện thoại %1$d</string>
+    <string name="mb_pw_free">Chỗ trống</string>
+    <string name="mb_pw_free_n">Còn %1$d trên %2$d</string>
+    <string name="mb_pw_over">Xem không có chỗ: %1$d</string>
+    <string name="mb_pw_over_n">Cả %1$d chỗ đã đầy</string>
+    <string name="mb_pw_ways">Chơi cùng nhau</string>
+    <string name="mb_pw_pads_n">Đã kết nối: %1$d</string>
+    <string name="mb_pw_watching">Đang xem: %1$d · mỗi người một nhân vật</string>
+    <string name="mb_pw_watching_some">Đang xem: %1$d · đang chơi: %2$d</string>
+    <string name="mb_pw_net_on">Đang chạy · %1$d điện thoại</string>
+</resources>

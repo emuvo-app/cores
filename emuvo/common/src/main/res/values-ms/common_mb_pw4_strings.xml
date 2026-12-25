@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Apa perlu dibuat</string>
+    <string name="mb_pw_net_how">Cara ia berfungsi</string>
+    <string name="mb_pw_net_create_note">Anda pemain 1, yang lain menyertai</string>
+    <string name="mb_pw_net_join_note">Ke telefon yang mencipta permainan</string>
+    <string name="mb_pw_net_s1">Sambung ke rangkaian Wi-Fi yang sama</string>
+    <string name="mb_pw_net_s1n">Kedua-dua telefon pada satu rangkaian atau tempat liputan</string>
+    <string name="mb_pw_net_s2">Fail permainan yang sama pada kedua-dua telefon</string>
+    <string name="mb_pw_net_s2n">Jika tidak, tak boleh bersambung</string>
+    <string name="mb_pw_net_s3">Satu mencipta, yang lain menyertai</string>
+    <string name="mb_pw_net_s3n_restart">Permainan bermula semula pada kedua-duanya</string>
+    <string name="mb_pw_net_s3n">Masing-masing bermain pada skrin sendiri</string>
+    <string name="mb_pw_net_foot">Pencipta permainan ialah pemain 1. Masing-masing bermain pada skrin sendiri.</string>
+    <string name="mb_pw_net_now">Sedang berjalan</string>
+    <string name="mb_pw_near">Gamepad yang tersedia</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Hidup</string>
+    <string name="mb_pw_bt_off">Mati</string>
+    <string name="mb_pw_appears_left">Akan muncul di kiri sendiri</string>
+    <string name="mb_pw_none_yet">Belum ada sesiapa</string>
+    <string name="mb_pw_tap_to_connect">Ketik untuk menyambung</string>
+    <string name="mb_pw_qr">Kod QR</string>
+    <string name="mb_pw_connected_n">Disambungkan · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Gagal menyambung. Letakkan gamepad dalam mod perpasangan dan cuba lagi.</string>
+</resources>

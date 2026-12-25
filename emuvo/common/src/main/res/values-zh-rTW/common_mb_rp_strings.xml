@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack zh-rTW: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">本遊戲玩家數：%1$d</string>
+    <string name="mb_rp_tap_on">%1$s 會自動開啟</string>
+    <string name="mb_rp_tap_off">不需要 %1$s</string>
+    <string name="mb_rp_tap_two">兩個 × %1$s</string>
+    <string name="mb_rp_auto">自動，依遊戲清單</string>
+    <string name="mb_rp_phone_note">瀏覽器中的頁面，掃 QR 碼</string>
+    <string name="mb_rp_stream_note">畫面和聲音傳到其他手機</string>
+    <string name="mb_rp_watching">觀看：%1$d · 每人有自己的玩家，有聲音</string>
+    <string name="mb_rp_stream_only">觀看：%1$d · 只有畫面和聲音</string>
+    <string name="mb_rp_net_on">進行中 · %1$d 支手機 · 直連</string>
+    <string name="mb_rp_net_off">最多 %1$d 支手機 · 所有人一個 PIN</string>
+    <string name="mb_rp_more">%1$s · 那裡還有一位玩家</string>
+    <string name="mb_rp_link_gba">連接線</string>
+    <string name="mb_rp_link_nds">DS 無線</string>
+    <string name="mb_rp_link_on">進行中 · 主機已連接</string>
+    <string name="mb_rp_link_off">同一 Wi-Fi 最多 %1$d 支手機</string>
+    <string name="mb_rp_one_each">%1$s：每台主機一位玩家</string>
+</resources>

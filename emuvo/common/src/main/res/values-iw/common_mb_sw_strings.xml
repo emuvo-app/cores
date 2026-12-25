@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN של המשחק</string>
+    <string name="mb_sw_waiting">ממתין לחיבור…</string>
+    <string name="mb_sw_watching">צופים · %1$d</string>
+    <string name="mb_sw_plays">שחקן %1$d · משחק</string>
+    <string name="mb_sw_watch">צופה</string>
+    <string name="mb_sw_watch_only">תמונה וקול · לא משחק</string>
+    <string name="mb_sw_note_play">כל טלפון שצופה משחק כשחקן הפנוי הבא.</string>
+    <string name="mb_sw_note_watch">כאן שחקן אחד לכל קונסולה: מי שצופה לא משחק. שחקן אחר משחק דרך חיבור הקונסולות.</string>
+    <string name="mb_sw_s3n">התמונה והקול יועברו לטלפון השני</string>
+</resources>

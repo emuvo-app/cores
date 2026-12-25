@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uz: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Bu oʻyindagi oʻyinchilar: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s oʻzi yoqiladi</string>
+    <string name="mb_rp_tap_off">%1$s kerak emas</string>
+    <string name="mb_rp_tap_two">ikki × %1$s</string>
+    <string name="mb_rp_auto">Avtomatik, oʻyinlar roʻyxatiga koʻra</string>
+    <string name="mb_rp_phone_note">Brauzerdagi sahifa, QR-kod orqali</string>
+    <string name="mb_rp_stream_note">Tasvir va ovoz boshqa telefonlarga</string>
+    <string name="mb_rp_watching">Tomosha: %1$d · har kimning oʻz oʻyinchisi, ovoz bilan</string>
+    <string name="mb_rp_stream_only">Tomosha: %1$d · faqat tasvir va ovoz</string>
+    <string name="mb_rp_net_on">Davom etmoqda · %1$d telefon · toʻgʻridan-toʻgʻri</string>
+    <string name="mb_rp_net_off">%1$d telefongacha · hammaga bitta PIN</string>
+    <string name="mb_rp_more">%1$s · u yerda yana bir oʻyinchi</string>
+    <string name="mb_rp_link_gba">Link kabeli</string>
+    <string name="mb_rp_link_nds">DS simsiz</string>
+    <string name="mb_rp_link_on">Davom etmoqda · konsollar ulangan</string>
+    <string name="mb_rp_link_off">Bitta Wi-Fi’da %1$d telefongacha</string>
+    <string name="mb_rp_one_each">%1$s: har bir konsolga bitta oʻyinchi</string>
+</resources>

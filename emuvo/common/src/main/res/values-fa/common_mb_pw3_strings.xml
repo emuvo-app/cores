@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">خالی · بزنید</string>
+    <string name="mb_pw_pick_hint">روی جایی در سمت چپ بزنید تا انتخاب کنید چه کسی بازی کند</string>
+    <string name="mb_pw_slot_how">بازیکن %1$d · نحوه اتصال</string>
+    <string name="mb_pw_slot_one">بازیکن 1 · با چه بازی کند</string>
+    <string name="mb_pw_touch_way">دکمه‌های صفحه</string>
+    <string name="mb_pw_touch_note">بازی با صفحه همین گوشی</string>
+    <string name="mb_pw_pad_way">دسته بازی</string>
+    <string name="mb_pw_pad_note">دکمه‌ای از دسته موردنظر را بزنید</string>
+    <string name="mb_pw_phone_note">کد QR برای این جا</string>
+    <string name="mb_pw_net_note">گوشی دیگری با این بازی</string>
+    <string name="mb_pw_press_any">هر دکمه‌ای از دسته را بزنید</string>
+    <string name="mb_pw_will_be">بازیکن %1$d می‌شود</string>
+    <string name="mb_pw_new_pad">دسته بلوتوث جدید</string>
+    <string name="mb_pw_new_pad_note">اگر هنوز به گوشی وصل نیست</string>
+    <string name="mb_pw_give_head">واگذاری جا</string>
+    <string name="mb_pw_give_row">بازیکن %1$d می‌شود، %2$s منتظر می‌ماند</string>
+    <string name="mb_pw_free_place">خالی کردن جا</string>
+    <string name="mb_pw_free_note">کسی که بازی می‌کند منتظر می‌ماند</string>
+    <string name="mb_pw_src_chosen">جاهای انتخابی: %1$d · خودکار — %2$d</string>
+    <string name="mb_pw_auto">خودکار</string>
+    <string name="mb_pw_cancel">لغو</string>
+</resources>

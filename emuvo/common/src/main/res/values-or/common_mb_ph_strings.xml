@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">ଅନ୍ୟ ଫୋନର କ୍ୟାମେରା ଏଠାକୁ ଧରନ୍ତୁ</string>
+    <string name="mb_ph_nowifi">Wi-Fi ନାହିଁ</string>
+    <string name="mb_ph_nowifi_n">Wi-Fi ରେ ଯୋଡ଼ନ୍ତୁ କିମ୍ବା ହଟସ୍ପଟ୍ ଚାଲୁ କରନ୍ତୁ — QR କୋଡ୍ ନିଜେ ଆସିବ</string>
+    <string name="mb_ph_open_wifi">Wi-Fi ଖୋଲନ୍ତୁ</string>
+    <string name="mb_ph_wifi">ସେହି Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi ଅଛି · ଇଣ୍ଟରନେଟ୍ ଦରକାର ନାହିଁ</string>
+    <string name="mb_ph_wifi_no">କିମ୍ବା ଏହି ଫୋନର ହଟସ୍ପଟ୍</string>
+    <string name="mb_ph_scan">QR କୋଡ୍ ସ୍କାନ୍ କରନ୍ତୁ</string>
+    <string name="mb_ph_scan_n">ବଟନ୍ ଥିବା ପୃଷ୍ଠା ଖୋଲିବ — ଆପ୍ ଦରକାର ନାହିଁ</string>
+    <string name="mb_ph_hold">ଫୋନ୍ ଭୂସମାନ୍ତର ଧରନ୍ତୁ</string>
+    <string name="mb_ph_hold_n">ପ୍ରତି ଫୋନ୍ — ପରବର୍ତ୍ତୀ ଖାଲି ସ୍ଥାନ</string>
+</resources>

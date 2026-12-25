@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">震動</string>
+    <string name="mb_hap_master">震動</string>
+    <string name="mb_hap_master_note">關閉：按鈕、遊戲和手把都不會震動</string>
+    <string name="mb_hap_buttons">螢幕按鈕</string>
+    <string name="mb_hap_button_strength">按鈕震動強度</string>
+    <string name="mb_hap_light">輕</string>
+    <string name="mb_hap_medium">中</string>
+    <string name="mb_hap_strong">強</string>
+    <string name="mb_hap_no_strength">此手機無法變更強度</string>
+    <string name="mb_hap_rumble">遊戲震動強度</string>
+    <string name="mb_hap_rumble_note">手機與手把的馬達，適用於所有支援震動的主機</string>
+    <string name="mb_hap_rumble_note_pad">手把馬達；此手機馬達只有一種強度</string>
+</resources>

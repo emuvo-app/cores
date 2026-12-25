@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sv: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Tillsammans: %1$d telefoner (du är spelare 1). Fler telefoner: PIN %2$s</string>
+    <string name="mb_net_on_player">Tillsammans (du är spelare %1$d)</string>
+</resources>

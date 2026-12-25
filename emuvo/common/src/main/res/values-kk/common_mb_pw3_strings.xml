@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Бос · басыңыз</string>
+    <string name="mb_pw_pick_hint">Сол жақтағы орынды басып, оны кім ойнайтынын таңдаңыз</string>
+    <string name="mb_pw_slot_how">%1$d-ойыншы · қалай қосу</string>
+    <string name="mb_pw_slot_one">1-ойыншы · немен ойнау</string>
+    <string name="mb_pw_touch_way">Экрандағы батырмалар</string>
+    <string name="mb_pw_touch_note">Осы телефонның экранымен ойнау</string>
+    <string name="mb_pw_pad_way">Геймпад</string>
+    <string name="mb_pw_pad_note">Керек геймпадтың батырмасын басыңыз</string>
+    <string name="mb_pw_phone_note">Осы орынға QR-код</string>
+    <string name="mb_pw_net_note">Осы ойыны бар басқа телефон</string>
+    <string name="mb_pw_press_any">Геймпадтың кез келген батырмасын басыңыз</string>
+    <string name="mb_pw_will_be">Ол %1$d-ойыншы болады</string>
+    <string name="mb_pw_new_pad">Жаңа Bluetooth геймпад</string>
+    <string name="mb_pw_new_pad_note">Телефонға әлі қосылмаған болса</string>
+    <string name="mb_pw_give_head">Орнын беру</string>
+    <string name="mb_pw_give_row">%1$d-ойыншы болады, %2$s күтеді</string>
+    <string name="mb_pw_free_place">Орынды босату</string>
+    <string name="mb_pw_free_note">Ойнап отырған адам күтеді</string>
+    <string name="mb_pw_src_chosen">Таңдалған орын: %1$d · Авто — %2$d</string>
+    <string name="mb_pw_auto">Авто</string>
+    <string name="mb_pw_cancel">Бас тарту</string>
+</resources>

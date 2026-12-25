@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema do controle · %1$s</string>
+    <string name="mb_skin_default">Padrão (Emuvo)</string>
+    <string name="mb_skin_classic">Clássico</string>
+    <string name="mb_skin_retro">Retrô</string>
+    <string name="mb_skin_modern">Moderno</string>
+    <string name="mb_skin_transparent">Transparente</string>
+    <string name="mb_skin_for_portrait">Para a tela em retrato</string>
+    <string name="mb_skin_for_landscape">Para a tela em paisagem</string>
+    <string name="mb_skin_this_game">Só para este jogo</string>
+    <string name="mb_skin_both">As duas orientações</string>
+    <string name="mb_skin_hide_pad">Ocultar o controle na tela quando houver um controle conectado</string>
+    <string name="mb_skin_apply">Aplicar</string>
+    <string name="mb_skin_reset">Padrão</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

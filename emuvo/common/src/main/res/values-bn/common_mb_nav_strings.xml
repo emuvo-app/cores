@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">বাছাই</string>
+    <string name="mb_nav_back">ফিরে যান</string>
+    <string name="mb_nav_tabs">ট্যাব</string>
+</resources>

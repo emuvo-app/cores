@@ -1,0 +1,1 @@
+inline Python edit (heredoc)	python3 - "$src/bsnes/target-libretro" <<'PY' || { echo "!! bsnes: RGB565 patch did not apply" >&2; return 1; }	yes

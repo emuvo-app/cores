@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">ใครเล่นอยู่ · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">รอที่ว่าง · %1$d</string>
+    <string name="mb_pw_waits">กำลังรอ · ที่ในเกม: %1$d</string>
+    <string name="mb_pw_src_list">ที่ในเกม: %1$d — ตามรายการเกม</string>
+    <string name="mb_pw_src_most">ที่ในเกม: %1$d — ไม่มีในรายการ ใช้สูงสุดของเครื่อง</string>
+    <string name="mb_pw_give">ผู้เล่น %1$d · %2$s — สละที่</string>
+    <string name="mb_pw_becomes">จะเป็นผู้เล่น %1$d</string>
+    <string name="mb_pw_take">%1$s — เข้าแทนที่</string>
+    <string name="mb_pw_instead">แทนผู้เล่น %1$d</string>
+    <string name="mb_pw_will_wait">%1$s จะรอ</string>
+</resources>

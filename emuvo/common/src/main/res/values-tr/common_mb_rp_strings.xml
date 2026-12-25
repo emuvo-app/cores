@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack tr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Bu oyundaki oyuncular: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s kendiliğinden açılır</string>
+    <string name="mb_rp_tap_off">%1$s gerekmez</string>
+    <string name="mb_rp_tap_two">iki × %1$s</string>
+    <string name="mb_rp_auto">Otomatik, oyun listesine göre</string>
+    <string name="mb_rp_phone_note">Tarayıcıda bir sayfa, QR kodla</string>
+    <string name="mb_rp_stream_note">Görüntü ve ses diğer telefonlara</string>
+    <string name="mb_rp_watching">İzleyen: %1$d · herkesin kendi oyuncusu, sesli</string>
+    <string name="mb_rp_stream_only">İzleyen: %1$d · yalnızca görüntü ve ses</string>
+    <string name="mb_rp_net_on">Sürüyor · %1$d telefon · doğrudan</string>
+    <string name="mb_rp_net_off">En fazla %1$d telefon · herkese tek PIN</string>
+    <string name="mb_rp_more">%1$s · orada bir oyuncu daha</string>
+    <string name="mb_rp_link_gba">Link kablosu</string>
+    <string name="mb_rp_link_nds">DS kablosuz</string>
+    <string name="mb_rp_link_on">Sürüyor · konsollar bağlı</string>
+    <string name="mb_rp_link_off">Tek Wi-Fi ağında en fazla %1$d telefon</string>
+    <string name="mb_rp_one_each">%1$s: konsol başına bir oyuncu</string>
+</resources>

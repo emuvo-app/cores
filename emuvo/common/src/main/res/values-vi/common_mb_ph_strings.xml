@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Hướng camera của điện thoại kia vào đây</string>
+    <string name="mb_ph_nowifi">Không có Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Kết nối Wi-Fi hoặc bật điểm phát sóng — mã QR sẽ tự hiện</string>
+    <string name="mb_ph_open_wifi">Mở Wi-Fi</string>
+    <string name="mb_ph_wifi">Cùng Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Có Wi-Fi · không cần internet</string>
+    <string name="mb_ph_wifi_no">hoặc điểm phát sóng của điện thoại này</string>
+    <string name="mb_ph_scan">Quét mã QR</string>
+    <string name="mb_ph_scan_n">Một trang có nút sẽ mở — không cần ứng dụng</string>
+    <string name="mb_ph_hold">Cầm điện thoại nằm ngang</string>
+    <string name="mb_ph_hold_n">Mỗi điện thoại — chỗ trống tiếp theo</string>
+</resources>

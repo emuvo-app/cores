@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-vi/strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="pref_orientation_land">Xoay ngang</string>
+    <string name="pref_orientation_port">Hướng dọc</string>
+    <string name="pref_orientation_auto">Tự động</string>
+</resources>

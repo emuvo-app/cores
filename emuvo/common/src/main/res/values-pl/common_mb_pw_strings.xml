@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack pl: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Kto gra · %1$d</string>
+    <string name="mb_pw_you">Gracz 1 · ty</string>
+    <string name="mb_pw_touch">Przyciski na ekranie</string>
+    <string name="mb_pw_src_pad">%1$s · pad</string>
+    <string name="mb_pw_src_stream">%1$s · transmisja</string>
+    <string name="mb_pw_src_phone">%1$s · telefon jako pad</string>
+    <string name="mb_pw_src_net">%1$s · gra sieciowa</string>
+    <string name="mb_pw_src_via">Przez %1$s</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Wolne miejsce</string>
+    <string name="mb_pw_free_n">Jeszcze %1$d z %2$d</string>
+    <string name="mb_pw_over">Oglądający bez miejsca: %1$d</string>
+    <string name="mb_pw_over_n">Wszystkie miejsca zajęte: %1$d</string>
+    <string name="mb_pw_ways">Jak grać razem</string>
+    <string name="mb_pw_pads_n">Połączono: %1$d</string>
+    <string name="mb_pw_watching">Oglądający: %1$d · każdy ma swojego gracza</string>
+    <string name="mb_pw_watching_some">Oglądający: %1$d · grają: %2$d</string>
+    <string name="mb_pw_net_on">Trwa · telefony: %1$d</string>
+</resources>

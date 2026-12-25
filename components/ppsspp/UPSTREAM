@@ -1,0 +1,11 @@
+ID=ppsspp
+KIND=lock
+NAME=ppsspp
+REPO=https://github.com/hrydgard/ppsspp.git
+COMMIT=fa50bb1976065c4f8b1b47af227d367fe9771555
+TAG=
+ARTIFACT=
+LICENCES=GPL-2.0 GPL-3.0 LGPL-2.1
+SKIP_SUBMODULES=
+NOTE=PSP engine libppsspp_jni.so + PPSSPP Java/res/assets; ppsspp-mb.patch + mb_bridge.*; GPL-3.0 parts in PPSSPP (libkirk, xBRZ, ...)
+MIRROR_ARCHIVE=

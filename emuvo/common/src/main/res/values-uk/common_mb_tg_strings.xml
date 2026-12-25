@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Вибрати Wi-Fi</string>
+    <string name="mb_tg_hotspot">Точка доступу</string>
+    <string name="mb_tg_hotspot_hint">Увімкніть точку доступу й натисніть «Назад» — повернетеся в гру</string>
+    <string name="mb_tg_help_title">Як грати удвох</string>
+    <string name="mb_tg_h1">1. Одна Wi-Fi на двох</string>
+    <string name="mb_tg_h1n">Зазвичай — домашня Wi-Fi: обидва підключені до неї. Немає Wi-Fi — один тисне «Точка доступу», другий вибирає її у «Вибрати Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Обидва відкривають гру</string>
+    <string name="mb_tg_h2n">Ту саму гру. У її меню — мультиплеєр (буває «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Один — «Створити», другий — «Знайти»</string>
+    <string name="mb_tg_h3n">У меню самої гри (буває «Сервер» / «Клієнт», «Host» / «Join»). Друг з\'явиться в «Гравці» ліворуч.</string>
+    <string name="mb_tg_ok">Зрозуміло</string>
+    <string name="mb_tg_you">ви</string>
+    <string name="mb_tg_friend">друг</string>
+    <string name="mb_tg_pic_multi">Мультиплеєр</string>
+    <string name="mb_tg_pic_create">Створити</string>
+    <string name="mb_tg_pic_find">Знайти</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth через Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc через Wi-Fi</string>
+    <string name="mb_tg_same_file">Однаковий файл гри на обох телефонах.</string>
+    <string name="mb_tg_here">У мережі · ця сама гра</string>
+    <string name="mb_tg_appear">З\'являться тут самі</string>
+    <string name="mb_tg_s2">Другий відкриває цю саму гру</string>
+    <string name="mb_tg_s2n">Він з\'явиться ліворуч сам</string>
+    <string name="mb_tg_s2_done">%1$s тут</string>
+    <string name="mb_tg_s3">У меню самої гри — мультиплеєр</string>
+    <string name="mb_tg_s3n_java">Один — «Створити», другий — «Знайти»</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- moved from app/src/main/res/values-fa/strings.xml: used by the game modules (common) -->
+<resources>
+    <string name="pref_orientation_land">افقی</string>
+    <string name="pref_orientation_port">عمودی</string>
+    <string name="pref_orientation_auto">خودکار</string>
+</resources>

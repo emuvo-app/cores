@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">আর পেছনে যাওয়া যাবে না</string>
+    <string name="mb_tune_how">যেভাবে কাজ করে</string>
+    <string name="mb_tune_inverse">উল্টো</string>
+    <string name="mb_tune_lr">⇄ বাম-ডান</string>
+    <string name="mb_tune_ud">⇅ উপর-নিচ</string>
+    <string name="mb_tune_left">বাম স্টিক</string>
+    <string name="mb_tune_right">ডান স্টিক</string>
+    <string name="mb_tune_trigger_label">ট্রিগার</string>
+    <string name="mb_tune_pressed">চাপা আছে</string>
+    <string name="mb_tune_not_pressed">চাপা নেই</string>
+    <string name="mb_pad_setup_standard">↺ ডিফল্ট</string>
+    <string name="mb_gpx_title">গেমপ্যাড</string>
+    <string name="mb_gp_hint_off">গেমপ্যাড চালু করে Bluetooth বা কেবল দিয়ে যুক্ত করুন — Emuvo নিজেই খুঁজে নেবে</string>
+    <string name="mb_gp_hint_on">সংযুক্ত · %1$s-এর বোতাম আগেই ঠিক করা আছে</string>
+    <string name="mb_gp_setup_sub">গেমপ্যাডের কোন বোতাম %1$s-এর কোন বোতাম</string>
+    <string name="mb_gp_tune_off">গেমপ্যাড যুক্ত থাকলে পাওয়া যায়</string>
+    <string name="mb_pe_hidden_keys">লুকানো বোতাম</string>
+    <string name="mb_nav_sections">বিভাগ</string>
+    <string name="mb_stream_pin_busy">গেমের ফোনে অনেকবার ভুল PIN দেওয়া হয়েছে। %1$d সেকেন্ড পরে আবার চেষ্টা করুন।</string>
+    <string name="mb_save_no_space_progress">জায়গা কম: গেমের অগ্রগতি সেভ হয়নি। ডিভাইসে জায়গা খালি করুন।</string>
+    <string name="mb_stream_pin_locked">গেমের ফোনে অনেকবার ভুল PIN দেওয়া হয়েছে। আবার চেষ্টা: %1$s পরে</string>
+    <string name="mb_stream_q_res">রেজোলিউশন</string>
+    <string name="mb_stream_q_done">হয়ে গেছে</string>
+    <string name="mb_stream_q_fast_note">কম দেরি</string>
+    <string name="mb_stream_q_high_note">ভালো ছবি</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · দেরি ≈ %3$d ms</string>
+    <string name="mb_stream_weak">দুর্বল নেটওয়ার্ক: আপাতত %1$s</string>
+    <string name="mb_stream_weak30">দুর্বল নেটওয়ার্ক: আপাতত %1$s · 30 fps</string>
+    <string name="mb_stream_split">গেম কীভাবে স্ক্রিন ভাগ করে</string>
+    <string name="mb_stream_show">দেখান</string>
+    <string name="mb_stream_fill">ভরাট</string>
+    <string name="mb_stream_fit">মানানসই</string>
+    <string name="mb_stream_part_n">অংশ %1$d</string>
+    <string name="mb_stream_split_found">মনে হয় গেম স্ক্রিন এভাবে ভাগ করে — দেখে নিন</string>
+    <string name="mb_ss_on_tv">টিভিতে গেম</string>
+    <string name="mb_ss_title">দ্বিতীয় স্ক্রিন (HDMI, Miracast)</string>
+    <string name="mb_ss_full">টিভিতে পুরো স্ক্রিনে গেম</string>
+    <string name="mb_ss_full_note">গেম কালো দাগ ছাড়া টিভিতে, আর ফোনটি গেমপ্যাড।</string>
+    <string name="mb_ss_mirror">ফোনের স্ক্রিন মিরর</string>
+    <string name="mb_ss_mirror_note">আগের মতো: ফোনে যা দেখায়, টিভিতেও তা-ই।</string>
+    <string name="mb_ss_ask">যুক্ত হলে জিজ্ঞাসা করুন</string>
+    <string name="mb_ss_connected">টিভি সংযুক্ত</string>
+    <string name="mb_ss_play_full">পুরো স্ক্রিনে খেলুন</string>
+    <string name="mb_ss_no">না</string>
+    <string name="mb_eng_missing">%1$s: এই সংস্করণে গেমের স্ক্রিন নেই।</string>
+    <string name="mb_eng_no_picture">গেম ছবি দেখাচ্ছে না। মেনু → সমস্যা জানান।</string>
+    <string name="mb_eng_no_states">এই এমুলেটর গেমের অবস্থা সেভ করতে পারে না: গেমের ভেতরে সেভ করুন।</string>
+</resources>

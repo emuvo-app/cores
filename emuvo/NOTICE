@@ -1,0 +1,149 @@
+Emuvo
+Copyright 2026 Emuvo authors
+
+This product is a modified version of J2ME Loader
+(https://github.com/nikita36078/J2ME-Loader), licensed under the Apache License 2.0.
+Base commit: afffdde4e677b3d5ef516e713732abc488f19fc0 (2026-11-08, "M3D: Make xclipse hack optional").
+
+Original copyright holders include Nickolay Savchenko, Nikita Shakarun, Yury Kharchenko
+and other J2ME Loader contributors; their notices are kept in the source files.
+Files changed by Emuvo carry a "Modified by Emuvo authors" notice.
+Third-party components and their licenses are listed in app/src/main/assets/licenses.html.
+
+Media of Java games (main process and ":midlet"): FFmpegKit 6.0.LTS (io.github.nikita36078:ffmpeg-kit,
+LGPL-3.0) with FFmpeg n6.0 as shared libraries (libav*.so, libsw*.so; --enable-version3, no GPL parts:
+LGPL-3.0-or-later). https://github.com/arthenica/ffmpeg-kit, https://github.com/FFmpeg/FFmpeg (tag n6.0).
+
+Licensing by module (the licence split, docs/licences.md)
+---------------------------------------------------------
+Emuvo is made of parts with their own licences that run in separate processes and modules and
+talk only through Intent extras and files:
+  app (main process): Emuvo's own code, Apache-2.0 / MIT / LGPL libraries and Google's Play
+    libraries; no third-party GPL code. Java games run in ":midlet" (J2ME Loader, Apache-2.0;
+    Symbian M3G and tone, EPL-1.0; LGPL / MIT libraries; no GPL code).
+  common: Emuvo's own work, published under GPL-2.0-or-later (LICENSES/GPL-2.0.txt; owner's decision
+    2026-12-25). Emuvo, its only author, also uses it in its own app.
+  game_retro (":retro", ":probe"): GPL-3.0-or-later (COPYING) with LibretroDroid and the libretro cores.
+  core_psp, core_dc, core_dolphin, core_ps2_armsx2: GPL (see each engine below).
+  core_ps2: Play! (BSD-2-Clause) with Emuvo's own closed screens.
+  core_n64 (":n64"): GPL-2.0 (GLideN64: GPL-2.0 only) and Emuvo's MIT frontend; no GPL-3.0 code.
+The main module (app: library, store, settings, browser, import) is Emuvo's own closed code:
+Copyright (C) 2026 Emuvo. All rights reserved. (Files from J2ME Loader and other authors in it
+keep their own licences.) Emuvo's own files in the open game modules (game_retro, the engines'
+Emuvo screens, tools/glshim) are GPL-3.0-or-later with an additional permission under GNU GPL
+version 3 section 7 for linking with the Google Play libraries (Billing, Integrity, Feature
+Delivery / Play Core, Play services): see LICENSE-EXCEPTION.md. It covers only files whose header
+states it, never third-party code. J2ME Loader code remains under the Apache License 2.0 (see LICENSE). How to get the
+corresponding source code of the open parts: see the first paragraph of app/src/main/assets/licenses.html
+(the app's «Licences and source code» screen).
+
+Emulation cores (built from source, arm64-v8a) - see tools/cores/cores.lock for exact commits:
+  mGBA          https://github.com/libretro/mgba             MPL-2.0
+  gpSP          https://github.com/libretro/gpsp             GPL-2.0-or-later   (GBA link cable over Wi-Fi)
+  PCSX ReARMed  https://github.com/libretro/pcsx_rearmed     GPL-2.0-or-later (some files BSD/MIT)
+  SwanStation   https://github.com/libretro/swanstation      GPL-3.0            (PlayStation, second engine)
+  ClownMDEmu    https://github.com/clownacy/clownmdemu-libretro  AGPL-3.0
+  bsnes         https://github.com/libretro/bsnes            GPL-3.0
+  PPSSPP        https://github.com/hrydgard/ppsspp           GPL-2.0-or-later   (module core_psp)
+                v1.20.4 (fa50bb1): PPSSPP's own Android runtime (libppsspp_jni.so,
+                Java code org.ppsspp.ppsspp, resources and assets) with Emuvo's patch (tools/cores/ppsspp).
+                Includes GPL-3.0 parts (libkirk, aemu_postoffice, xBRZ), LGPL-2.1+ parts (FFmpeg decoders,
+                at3_standalone) and permissive libraries (glslang, SPIRV-Cross, Vulkan Memory Allocator,
+                Zstandard, libchdr, Lua, rcheevos, Dear ImGui, cpu_features, armips, libadrenotools, naett,
+                miniupnpc, discord-rpc, basis_universal, libpng, zlib, libzip, LZMA SDK, Snappy, SFMT,
+                CityHash, xxHash, minimp3, udis86, jpge, gason, pugixml, RapidJSON, NanoSVG, sol2, stb,
+                PSPSDK); full list with licences in docs/licences.md. Its UI fonts Roboto Condensed and
+                Inconsolata are left out (tools/cores/trim-ui.sh).
+  Play!         https://github.com/jpd002/Play-              BSD-2-Clause       (module core_ps2)
+                1f27232: the libretro core and Play!'s own Android runtime (libPlay.so, Java code
+                com.virtualapplications.play, resources, GameConfig.xml) with Emuvo's patch
+                (tools/cores/play). Copyright (c) 2006-2026, Jean-Philip Desjardins. Links Play--Framework,
+                Play--CodeGen, Nuanceur (BSD-2-Clause), libchdr, Zstandard (BSD-3-Clause), zlib, bzip2,
+                xxHash, SQLite (public domain), ghc::filesystem, nlohmann/json (MIT); see docs/licences.md.
+  Dolphin       https://github.com/dolphin-emu/dolphin       GPL-2.0-or-later   (module core_dolphin)
+                release 2609 (f84df02): Dolphin's own Android engine (libdolphinmain.so, Kotlin code
+                org.dolphinemu.dolphinemu, resources, Data/Sys) with Emuvo's patch (tools/cores/dolphin).
+                Links LGPL-2.1+ (Bochs
+                disassembler, libiconv), GPL-2.0+ (LZO, FreeSurround), MPL-2.0 (mGBA) and permissive libraries
+                (mbedTLS, curl, SFML, ENet, fmt, Dear ImGui, glslang, SPIRV-Cross, zstd, lz4, xxHash, zlib-ng,
+                minizip-ng, libspng, libadrenotools, pugixml, rcheevos, ...); full list in docs/licences.md.
+  Mupen64Plus-Next https://github.com/libretro/mupen64plus-libretro-nx GPL-2.0-or-later; GLideN64
+                GPL-2.0 only. Built without ParaLLEl-RDP, xBRZ (GPL-3.0 only; MIT stand-in
+                header), ParaLLEl-RSP / GNU Lightning and Angrylion (tools/cores/mupen64/mb)  (module core_n64)
+  melonDS DS    https://github.com/JesseTG/melonds-ds        GPL-3.0            (module core_nds)
+  Flycast       https://github.com/flyinghead/flycast        GPL-2.0-or-later   (module core_dc)
+  ARMSX2        https://github.com/ARMSX2/ARMSX2             GPL-3.0-or-later   (module core_ps2_armsx2,
+                Production and test builds, on-demand module, process ":armsx2")
+                tag 2.9.5 (378e6bc): ARMSX2's libretro core (pcsx2-libretro, libarmsx2_libretro_android.so,
+                Vulkan) built from source, modified by Emuvo in 2026 (tools/cores/armsx2/armsx2-libretro-mb.patch:
+                5 files of pcsx2-libretro and pcsx2/GS), with ARMSX2's PGO profile, plus the PCSX2/ARMSX2 resources
+                (GameIndex.yaml, shaders, upscale, patches.zip, armsx2_overrides.yaml, Roboto-Regular).
+                Copyright (C) PCSX2 Dev Team, ARMSX2 contributors; some PCSX2 files LGPL-3.0-or-later.
+                ARMSX2's own Android app code (libemucore, its Java/SDL3 side and UI) is not included.
+                Static libraries that ARMSX2's .github/workflows/scripts/android/build-dependencies.sh
+                downloads and builds for the core: libpng 1.6.51
+                (libpng-2.0), libjpeg-turbo 3.1.4.1 (IJG / BSD-3-Clause / Zlib), zstd 1.5.7 (BSD-3-Clause),
+                lz4 1.10.0 (BSD-2-Clause), libwebp 1.6.0 (BSD-3-Clause), SDL 3.2.26 (Zlib), FreeType 2.14.1
+                (FTL), plutovg 1.3.2 / plutosvg 0.0.7 (MIT), curl 8.11.1 (curl), libpcap 1.10.5
+                (BSD-3-Clause), shaderc v2025.4 with glslang / SPIRV-Tools (Apache-2.0, BSD, MIT); and the
+                libraries in ARMSX2's 3rdparty (SoundTouch LGPL-2.1-or-later, FreeSurround GPL-2.0-or-later,
+                VIXL / libchdr / libzip BSD, fmt / rapidyaml / imgui / rapidjson MIT, LZMA SDK public
+                domain, ...). Licence texts: assets/licenses.html; ARMSX2's COPYING.GPLv3 and
+                ThirdPartyLicenses.html are shipped in the module (assets/armsx2/resources/licenses).
+                Run by Emuvo's PS2 frontend libmbps2.so (tools/ps2front, MIT) with SoundTouch 2.4.1
+                (LGPL-2.1-or-later, unmodified, tools/ps2front/soundtouch) and libretro.h /
+                libretro_vulkan.h (MIT, The RetroArch team). No PS2 BIOS is included.
+                patches.zip: PCSX2's game patches (.pnach) by the PCSX2 community,
+                https://github.com/PCSX2/pcsx2_patches (no licence file upstream), shipped unmodified as
+                PCSX2 and ARMSX2 distribute it.
+N64 (core_n64) runs only in ":n64" (docs/n64-engine.md); in Production builds (editions.json).
+Support data shipped with modules: PPSSPP assets (fonts, UI atlas, shaders, translations, compat.ini),
+Dolphin Data/Sys.
+No console BIOS or commercial game is included.
+Frontend library (module game_retro, process ":retro"):
+  LibretroDroid 0.14.0  https://github.com/Swordfish90/LibretroDroid  GPL-3.0-or-later
+
+Archive support in the browser (libmbarchive.so, tools/archive; main process; Production and test builds):
+  libarchive    https://github.com/libarchive/libarchive     BSD-2-Clause  (v3.8.9, commit 27cbc78; archives
+                without a password; libarchive's own RAR reader)
+                Full text of its licence: LICENSES/libarchive-COPYING.txt (libarchive's COPYING).
+  XZ Utils      https://github.com/tukaani-project/xz        0BSD          (liblzma, v5.8.4, commit d3e650e)
+  7-Zip         https://github.com/ip7z/7zip                 GNU LGPL-2.1-or-later, with the unRAR license
+                restriction for the RAR code and BSD parts   (25.01, commit 5e96a82; archives with a password:
+                .7z, .rar, .zip ZipCrypto / AES; only the sources in tools/archive/sevenzip-sources.txt,
+                compiled unmodified; extraction only, the app creates no archives)
+                7-Zip Copyright (C) 1999-2025 Igor Pavlov. The licenses for files are:
+                  - CPP/7zip/Compress/Rar* files: the "GNU LGPL" with "unRAR license restriction"
+                  - CPP/7zip/Compress/LzfseDecoder.cpp: BSD 3-clause (Copyright (c) 2015-2016, Apple Inc.)
+                  - C/ZstdDec.c: BSD 3-clause (Copyright (c) Facebook, Inc.; Copyright (c) 2023-2025 Igor Pavlov)
+                  - C/Xxh64.c: BSD 2-clause (Copyright (c) 2012-2021 Yann Collet; Copyright (c) 2023-2025 Igor Pavlov)
+                  - some files public domain (as stated in the file), all other files: GNU LGPL
+                Full text: LICENSES/7-Zip-License.txt (7-Zip's DOC/License.txt) and LICENSES/LGPL-2.1.txt.
+  unRAR license restriction (7-Zip's RAR decoder):
+                The decompression engine for RAR archives was developed using source code of unRAR program.
+                All copyrights to original unRAR code are owned by Alexander Roshal.
+                The license for original unRAR code has the following restriction:
+                  The unRAR sources cannot be used to re-create the RAR compression algorithm,
+                  which is proprietary. Distribution of modified unRAR sources in separate form
+                  or as a part of other software is permitted, provided that it is clearly
+                  stated in the documentation and source comments that the code may
+                  not be used to develop a RAR (WinRAR) compatible archiver.
+                THE RAR DECODER CODE IN EMUVO MAY NOT BE USED TO DEVELOP A RAR (WinRAR) COMPATIBLE ARCHIVER.
+                Emuvo only extracts RAR archives; it contains no RAR compression code.
+                Full text of the unRAR licence: LICENSES/unRAR-License.txt (7-Zip's DOC/unRarLicense.txt).
+  7-Zip is linked statically into libmbarchive.so together with Emuvo's wrappers (mbarchive.c,
+  mbsevenzip.cpp, sz_compat.h). As GNU LGPL 2.1 section 6 requires: the complete source of the
+  7-Zip 25.01 code used and the build script (tools/archive/build-archive.sh, sevenzip-sources.txt)
+  are part of the source code of the open components (see the first paragraph of
+  app/src/main/assets/licenses.html), and the object files of Emuvo's wrappers, so that the library
+  can be modified and relinked into a new libmbarchive.so, are sent on request (support@emuvo.app)
+  for every released version, for at least three years after the version's release. Whatever other
+  terms apply to Emuvo, you may modify libmbarchive.so for your own use and reverse engineer it to
+  debug such modifications.
+
+Sound of PSP previews in the library (libmbffmpeg.so, tools/atrac/lgpl):
+  FFmpeg        https://github.com/FFmpeg/FFmpeg             LGPL-2.1-or-later (n7.1.1, commit db69d06e, unmodified;
+                only the ATRAC3 / ATRAC3plus decoders of libavcodec + libavutil, one shared library). Emuvo's
+                libmbatrac.so links to it dynamically; it can be replaced with a modified FFmpeg
+                (tools/atrac/lgpl/README-LGPL.md, LGPL-2.1 section 6(b)). Source + build script: the
+                release's emuvo-libmbffmpeg-n7.1.1-src.tar.gz, or on request (support@emuvo.app).

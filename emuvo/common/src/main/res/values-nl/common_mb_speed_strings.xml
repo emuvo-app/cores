@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">Versnellen</string>
+    <string name="mb_speed_slow">Vertragen</string>
+    <string name="mb_speed_fast_value">Versnellingsfactor</string>
+    <string name="mb_speed_slow_value">Vertragingsfactor</string>
+    <string name="mb_speed_mode">Drukmodus</string>
+    <string name="mb_speed_hold">Vasthouden</string>
+    <string name="mb_speed_toggle">Wisselen</string>
+</resources>

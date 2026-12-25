@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- (owner, 2026-12-13) «Сетевая игра» with more than two phones -->
+<resources>
+    <string name="mb_net_on_many">Playing together: %1$d phones (you are player 1). More phones: PIN %2$s</string>
+    <string name="mb_net_on_player">Playing together (you are player %1$d)</string>
+</resources>

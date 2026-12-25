@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Slot %1$d ist gesperrt</string>
+    <string name="mb_fp_locked_note">Dieser Spielstand ist vor dem Überschreiben geschützt. Wähle einen anderen Slot oder entsperre ihn, wenn du ihn wirklich ersetzen willst.</string>
+    <string name="mb_fp_unlock_save">Entsperren und speichern</string>
+    <string name="mb_fp_other_slot">Anderer Slot</string>
+    <string name="mb_fp_locked_short">Dieser Slot ist gesperrt</string>
+    <string name="mb_fp_no_copy_title">Keine Sicherung dieses Slots</string>
+    <string name="mb_fp_no_copy_space">Nicht genug freier Speicher, um den aktuellen Spielstand für Rückgängig aufzubewahren. Trotzdem speichern? Der aktuelle Spielstand wird endgültig ersetzt.</string>
+    <string name="mb_fp_no_copy_error">Der aktuelle Spielstand konnte nicht für Rückgängig kopiert werden. Trotzdem speichern? Der aktuelle Spielstand wird endgültig ersetzt.</string>
+    <string name="mb_fp_save_anyway">Trotzdem speichern</string>
+    <string name="mb_fp_undo_save">Speichern rückgängig (Slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: der vorherige Spielstand ist zurück</string>
+    <string name="mb_fp_undo_load">Laden rückgängig (zurück zum vorherigen Stand)</string>
+    <string name="mb_fp_undo_load_done">Das Spiel ist wieder beim Stand vor dem Laden</string>
+    <string name="mb_fp_undo_failed">Rückgängig nicht möglich</string>
+    <string name="mb_fp_other_engine">Dieser Slot wurde von einem anderen Emulator gespeichert (%1$s): er kann hier nicht geladen werden</string>
+    <string name="mb_fp_loaded_no_undo">Geladen (ohne Rückweg: der Wiederherstellungspunkt konnte nicht angelegt werden)</string>
+    <string name="mb_fp_no_restore_point">Laden rückgängig ist nicht möglich: der Wiederherstellungspunkt konnte nicht angelegt werden</string>
+    <string name="mb_fp_safe_on">Abgesicherter Modus: die Einstellungen dieses Spiels werden diesmal nicht verwendet</string>
+    <string name="mb_fp_slots_title">Spielstände in Slots</string>
+    <string name="mb_fp_slot_resume">Fortsetzungspunkt</string>
+    <string name="mb_fp_slots_none">Noch keine Spielstände in Slots</string>
+    <string name="mb_fp_slots_java">Java-Spiele speichern ihre Daten selbst (keine Slots)</string>
+    <string name="mb_fp_act_rename">Umbenennen</string>
+    <string name="mb_fp_act_lock">Sperren</string>
+    <string name="mb_fp_act_unlock">Entsperren</string>
+    <string name="mb_fp_act_previous">Vorherige Version wiederherstellen</string>
+    <string name="mb_fp_act_delete">Löschen (wiederherstellbar)</string>
+    <string name="mb_fp_trash_title">Gelöschte Spielstände</string>
+    <string name="mb_fp_trash_restore">Wiederherstellen</string>
+    <string name="mb_fp_done">Fertig</string>
+    <string name="mb_fp_locked_cannot_delete">Der Slot ist gesperrt: zuerst entsperren</string>
+    <string name="mb_fp_restore_occupied">Der Slot ist wieder belegt: lösche zuerst diesen Spielstand</string>
+    <string name="mb_fp_no_space">Nicht genug freier Speicher: nichts wurde geändert</string>
+    <string name="mb_fp_failed">Nicht möglich: nichts wurde geändert</string>
+    <string name="mb_fp_label_hint">Name des Spielstands</string>
+    <string name="mb_fp_slot_locked_note">Gesperrt: kann geladen und exportiert, aber nicht überschrieben oder gelöscht werden</string>
+    <string name="mb_fp_import_locked">Gesperrte Spielstände wurden nicht ersetzt: %1$d</string>
+    <string name="mb_fp_delete_locked">Dieses Spiel hat gesperrte Spielstände: sie bleiben erhalten. Entsperre sie unter Spielstände, um sie zu löschen.</string>
+    <string name="mb_fp_safe_failed_title">Das Spiel ist beim letzten Mal nicht gestartet</string>
+    <string name="mb_fp_safe_failed_note">Es wurde beim Start beendet. Du kannst es einmal mit sicheren Einstellungen starten: deine Einstellungen, Spielstände, BIOS und das Spiel bleiben unverändert.</string>
+    <string name="mb_fp_safe_failed_again">Auch der sichere Start ist fehlgeschlagen: die Ursache liegt wohl nicht in den Einstellungen. Bitte melde das Problem, damit es geprüft werden kann.</string>
+    <string name="mb_fp_safe_start">Sicherer Start</string>
+    <string name="mb_fp_normal_start">Normaler Start</string>
+    <string name="mb_fp_safe_row_note">Einmal, mit sicheren Einstellungen: deine Einstellungen und Spielstände bleiben, wie sie sind</string>
+    <string name="mb_fp_safe_keep">Sichere Einstellungen für dieses Spiel behalten</string>
+    <string name="mb_fp_safe_keep_note">Die eigenen Bild- und Emulatoreinstellungen dieses Spiels werden zurückgesetzt (eine Kopie bleibt erhalten)</string>
+    <string name="mb_fp_safe_keep_confirm">Die eigenen Bild- und Emulatoreinstellungen dieses Spiels zurücksetzen?</string>
+    <string name="mb_fp_safe_keep_done">Die sicheren Einstellungen gelten jetzt für dieses Spiel</string>
+    <string name="mb_fp_reset">Zurücksetzen</string>
+    <string name="mb_fp_import_slots_full">Alle drei Slots sind belegt: lösche zuerst einen unter Spielstände (nichts wurde ersetzt)</string>
+</resources>

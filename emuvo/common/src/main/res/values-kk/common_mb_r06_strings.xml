@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- REPAIR-06 (QA m2): the game's resume point / battery save was not written for lack of room (en/ru/kk; other languages fall back to English) -->
+<resources>
+    <string name="mb_save_no_space_progress">Орын жеткіліксіз: ойын барысы сақталмады. Құрылғыда орын босатыңыз.</string>
+</resources>

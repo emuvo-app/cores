@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Он станет следующим свободным игроком</string>
+    <string name="mb_net_search_title">Поиск сетевой игры…</string>
+    <string name="mb_net_searching">Ищем…</string>
+    <string name="mb_net_manual_note">Если телефона нет в списке</string>
+    <string name="mb_net_none_h">Если никого нет</string>
+    <string name="mb_net_none_s1">На другом телефоне нажмите «%1$s»</string>
+    <string name="mb_net_none_s2n">Или к точке доступа одного из телефонов</string>
+    <string name="mb_net_cancel_game">Отменить игру</string>
+    <string name="mb_net_back_to_game">Вернуться в игру</string>
+</resources>

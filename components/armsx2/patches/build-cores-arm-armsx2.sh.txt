@@ -1,0 +1,63 @@
+    armsx2)
+      # PS2: ARMSX2's libretro core (pcsx2-libretro) with its Vulkan renderer, run by Emuvo's
+      # own Vulkan frontend libmbps2.so (tools/ps2front). ARMSX2's script builds its static Android
+      # dependencies (png, jpeg, zstd, lz4, webp, SDL3, freetype, plutosvg, curl without TLS,
+      # libpcap, shaderc) into a prefix; API 28 is its minimum.
+      local deps="$WORK/armsx2-deps-$commit"
+      if [ ! -f "$deps/lib/libshaderc_combined.a" ]; then
+        rm -rf "$deps" "$WORK/armsx2-depsbuild"; mkdir -p "$deps" "$WORK/armsx2-depsbuild"
+        (cd "$WORK/armsx2-depsbuild" && ANDROID_NDK="$NDK" ANDROID_ABI=$ABI ANDROID_API=28 \
+          bash "$src/.github/workflows/scripts/android/build-dependencies.sh" "$deps") >&2 \
+          || { echo "!! armsx2: dependencies did not build" >&2; return 1; }
+      fi
+      # Emuvo's settings file (folders, BIOS, speed settings) on top of the core's
+      # every file the patch touches back to upstream first (the source dir is cached between runs)
+      # shellcheck disable=SC2046
+      git -C "$src" checkout -q -- $(sed -n 's|^+++ b/||p' "$ROOT/tools/cores/armsx2/armsx2-libretro-mb.patch")
+      git -C "$src" apply "$ROOT/tools/cores/armsx2/armsx2-libretro-mb.patch" \
+        || { echo "!! armsx2: armsx2-libretro-mb.patch did not apply" >&2; return 1; }
+      # flags follow upstream's linux_build_libretro.yml (no Qt/SDL frontends, no X11/Wayland),
+      # Release with LTO and -O3 like ARMSX2's own Android build; the OpenGL renderer stays built
+      # (the Android sources need it) but the frontend only grants Vulkan; 4 KB pages
+      # PGO as in ARMSX2's Play Store build (platforms/android/tools/build-play-aab.sh: -Parmsx2.pgo=
+      # optimize with the profile it keeps in platforms/android/pgo, NDK 29): the profile recorded on
+      # phones from ARMSX2's own core is applied to the same core sources here, with the flags its
+      # Android BuildParameters.cmake uses (static functions keyed by file name, drift tolerated).
+      # ARMSX2_PGO=off, or a build that fails with it, builds without (as before).
+      local pgo="$src/platforms/android/pgo/armsx2.profdata" pflags="" plink=""
+      if [ "${ARMSX2_PGO:-on}" != off ] && [ -f "$pgo" ]; then
+        pflags="-fprofile-use=$pgo -mllvm -static-func-full-module-prefix=false -Wno-error=profile-instr-out-of-date -Wno-error=profile-instr-unprofiled -Wno-profile-instr-out-of-date -Wno-profile-instr-unprofiled -Wno-backend-plugin"
+        plink="-fprofile-use=$pgo"
+      fi
+      armsx2_build() { # extra C/C++ flags, extra link flags
+        rm -rf "$src/build-android"
+        CORE_API=28 cmake_core "$src" "armsx2_libretro*.so" -DANDROID_STL=c++_static \
+          -DCMAKE_PREFIX_PATH="$deps" -DCMAKE_FIND_ROOT_PATH="$deps" \
+          -DENABLE_LIBRETRO=ON -DENABLE_QT_UI=OFF -DENABLE_SDL_FRONTEND=OFF -DENABLE_GSRUNNER=OFF \
+          -DENABLE_TESTS=OFF -DENABLE_RECOMPILER_TEST_HOOKS=OFF -DENABLE_SETCAP=OFF -DUSE_BACKTRACE=OFF \
+          -DX11_API=OFF -DWAYLAND_API=OFF -DUSE_VULKAN=ON -DCMAKE_DISABLE_PRECOMPILE_HEADERS=ON \
+          -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=ON -DLTO_PCSX2_CORE=ON -DARMSX2_ANDROID_HOST_PAGE_SIZE=0x1000 \
+          -DCMAKE_C_FLAGS="-O3 $1" -DCMAKE_CXX_FLAGS="-O3 $1" -DCMAKE_SHARED_LINKER_FLAGS="$2"
+      }
+      so=""
+      if [ -n "$pflags" ]; then
+        so=$(armsx2_build "$pflags" "$plink") || so=""
+        if [ -n "$so" ]; then echo "armsx2: built with ARMSX2's PGO profile" >&2
+        else echo "!! armsx2: the build with the PGO profile failed, building without" >&2; fi
+      fi
+      [ -n "$so" ] || so=$(armsx2_build "" "") ;;
+    armsx2)
+      # shaders, fonts and the game database the core reads from <system>/pcsx2/resources (the
+      # game screen copies them there from the module's assets), with ARMSX2's GameDB overlay and
+      # the game patches (widescreen / no-interlacing) PCSX2 keeps in patches.zip
+      mkdir -p "$OUT/armsx2-resources"
+      (cd "$src/bin/resources" && tar cf - --exclude=dx11 --exclude='Twemoji*' --exclude=icons --exclude=game_controller_db.txt .) \
+        | (cd "$OUT/armsx2-resources" && tar xf -)
+      if [ -f "$src/bin/resources-overlay/armsx2_overrides.yaml" ]; then cp "$src/bin/resources-overlay/armsx2_overrides.yaml" "$OUT/armsx2-resources/"; fi
+      if [ -f "$src/platforms/android/app/src/main/assets/resources/patches.zip" ]; then
+        cp "$src/platforms/android/app/src/main/assets/resources/patches.zip" "$OUT/armsx2-resources/"
+      fi
+      git -C "$src" rev-parse HEAD > "$OUT/armsx2-resources/.armsx2-commit"
+      mkdir -p "$OUT/armsx2-resources/licenses"
+      cp "$src/COPYING.GPLv3" "$OUT/armsx2-resources/licenses/"
+      if [ -f "$src/bin/docs/ThirdPartyLicenses.html" ]; then cp "$src/bin/docs/ThirdPartyLicenses.html" "$OUT/armsx2-resources/licenses/"; fi ;;

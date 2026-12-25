@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack bg: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Кой играе · %1$d</string>
+    <string name="mb_pw_you">Играч 1 · вие</string>
+    <string name="mb_pw_touch">Бутони на екрана</string>
+    <string name="mb_pw_src_pad">%1$s · геймпад</string>
+    <string name="mb_pw_src_stream">%1$s · излъчване</string>
+    <string name="mb_pw_src_phone">%1$s · телефон като геймпад</string>
+    <string name="mb_pw_src_net">%1$s · мрежова игра</string>
+    <string name="mb_pw_src_via">През %1$s</string>
+    <string name="mb_pw_phone_n">Телефон %1$d</string>
+    <string name="mb_pw_free">Свободно място</string>
+    <string name="mb_pw_free_n">Още %1$d от %2$d</string>
+    <string name="mb_pw_over">Гледат без място: %1$d</string>
+    <string name="mb_pw_over_n">Всички %1$d места са заети</string>
+    <string name="mb_pw_ways">Игра заедно</string>
+    <string name="mb_pw_pads_n">Свързани: %1$d</string>
+    <string name="mb_pw_watching">Гледат: %1$d · всеки със свой играч</string>
+    <string name="mb_pw_watching_some">Гледат: %1$d · играят: %2$d</string>
+    <string name="mb_pw_net_on">Тече · %1$d телефона</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">මෙම ක්‍රීඩාවේ ක්‍රීඩකයින්: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s ඉබේම සක්‍රිය වේ</string>
+    <string name="mb_rp_tap_off">%1$s අවශ්‍ය නැත</string>
+    <string name="mb_rp_tap_two">දෙක × %1$s</string>
+    <string name="mb_rp_auto">ස්වයංක්‍රීය, ක්‍රීඩා ලැයිස්තුවට අනුව</string>
+    <string name="mb_rp_phone_note">බ්‍රව්සරයේ පිටුවක්, QR කේතයෙන්</string>
+    <string name="mb_rp_stream_note">රූපය සහ ශබ්දය අනෙක් දුරකථනවලට</string>
+    <string name="mb_rp_watching">නරඹයි: %1$d · එක් එක් අයට තම ක්‍රීඩකයා, ශබ්දය සමඟ</string>
+    <string name="mb_rp_stream_only">නරඹයි: %1$d · රූපය සහ ශබ්දය පමණි</string>
+    <string name="mb_rp_net_on">ක්‍රියාත්මකයි · දුරකථන %1$d · සෘජුව</string>
+    <string name="mb_rp_net_off">දුරකථන %1$d දක්වා · සැමට එක් PIN එකක්</string>
+    <string name="mb_rp_more">%1$s · එහි තවත් ක්‍රීඩකයෙක්</string>
+    <string name="mb_rp_link_gba">ලින්ක් කේබලය</string>
+    <string name="mb_rp_link_nds">DS රැහැන් රහිත</string>
+    <string name="mb_rp_link_on">ක්‍රියාත්මකයි · කොන්සෝල සම්බන්ධයි</string>
+    <string name="mb_rp_link_off">එක් Wi-Fi එකක දුරකථන %1$d දක්වා</string>
+    <string name="mb_rp_one_each">%1$s: කොන්සෝලයකට එක් ක්‍රීඩකයෙක්</string>
+</resources>

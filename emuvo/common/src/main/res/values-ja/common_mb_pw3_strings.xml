@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">空き · タップ</string>
+    <string name="mb_pw_pick_hint">左の枠をタップして、誰が遊ぶかを選びます</string>
+    <string name="mb_pw_slot_how">プレイヤー%1$d · 接続方法</string>
+    <string name="mb_pw_slot_one">プレイヤー1 · 操作方法</string>
+    <string name="mb_pw_touch_way">画面のボタン</string>
+    <string name="mb_pw_touch_note">このスマホの画面で遊ぶ</string>
+    <string name="mb_pw_pad_way">ゲームパッド</string>
+    <string name="mb_pw_pad_note">使いたいゲームパッドのボタンを押す</string>
+    <string name="mb_pw_phone_note">この枠用のQRコード</string>
+    <string name="mb_pw_net_note">このゲームを開いた別のスマホ</string>
+    <string name="mb_pw_press_any">ゲームパッドのボタンをどれか押してください</string>
+    <string name="mb_pw_will_be">プレイヤー%1$dになります</string>
+    <string name="mb_pw_new_pad">新しいBluetoothゲームパッド</string>
+    <string name="mb_pw_new_pad_note">まだスマホに接続していない場合</string>
+    <string name="mb_pw_give_head">枠をゆずる</string>
+    <string name="mb_pw_give_row">プレイヤー%1$dになり、%2$sは待機</string>
+    <string name="mb_pw_free_place">枠を空ける</string>
+    <string name="mb_pw_free_note">遊んでいる人は待機します</string>
+    <string name="mb_pw_src_chosen">選んだ枠: %1$d · 自動 — %2$d</string>
+    <string name="mb_pw_auto">自動</string>
+    <string name="mb_pw_cancel">キャンセル</string>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Tik op een speler om zijn gamepad of telefoon te kiezen</string>
+    <string name="mb_pl2_pad_note">Bluetooth of USB</string>
+    <string name="mb_pl2_qr_s1">Verbind de tweede telefoon met hetzelfde wifi-netwerk</string>
+    <string name="mb_pl2_qr_s1n">of met de hotspot van deze telefoon — geen internet nodig</string>
+    <string name="mb_pl2_qr_s2">Scan de QR-code met de camera</string>
+    <string name="mb_pl2_qr_s3">Houd hem liggend — hij wordt de volgende speler</string>
+    <string name="mb_pl2_qr_browser">of open het adres in een browser</string>
+    <string name="mb_pl2_room">Vrije plaatsen: %1$d van %2$d · nog %3$d min open</string>
+    <string name="mb_pl2_wifi">Wifi-instellingen</string>
+    <string name="mb_pl2_pin_for_other">PIN voor de tweede telefoon</string>
+    <string name="mb_pl2_h_other">Op de andere telefoon</string>
+    <string name="mb_pl2_net_o1">Open dezelfde game</string>
+    <string name="mb_pl2_net_o2">⋮ → Spelers → Netwerkspel → Deelnemen</string>
+    <string name="mb_pl2_net_o3">Kies deze telefoon of voer de PIN in</string>
+    <string name="mb_pl2_net_host_n">Je bent speler 1</string>
+    <string name="mb_pl2_net_join_n">Je bent speler 2</string>
+    <string name="mb_pl2_h_need">Wat je nodig hebt</string>
+    <string name="mb_pl2_need_wifi">Beide telefoons op hetzelfde wifi-netwerk</string>
+    <string name="mb_pl2_need_wifi_n">of één deelt een hotspot</string>
+    <string name="mb_pl2_need_file">Hetzelfde gamebestand op beide telefoons</string>
+    <string name="mb_pl2_need_roles">De een maakt het spel, de ander neemt deel</string>
+    <string name="mb_pl2_need_roles_n">Het spel begint opnieuw op beide telefoons</string>
+    <string name="mb_pl2_stream_o1">Open Emuvo → + → ‘Deelnemen aan een spel’</string>
+    <string name="mb_pl2_stream_o2">Kies deze game en voer de PIN in</string>
+    <string name="mb_pl2_pad_how">Zo verbind je</string>
+    <string name="mb_pl2_pad_s1">Houd de koppelknop ingedrukt tot het lampje knippert</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — de knop aan de bovenrand · andere — zie de handleiding</string>
+    <string name="mb_pl2_pad_s2">Tik erop in de lijst</string>
+    <string name="mb_pl2_pad_s3">Klaar — de gamepad wordt de volgende speler</string>
+    <string name="mb_pl2_pad_usb">Een USB-gamepad maakt automatisch verbinding</string>
+</resources>

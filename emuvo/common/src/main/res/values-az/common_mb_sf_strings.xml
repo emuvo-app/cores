@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Ekran formatı</string>
+    <string name="mb_sf_original">Orijinal</string>
+    <string name="mb_sf_full">Tam ekran</string>
+    <string name="mb_sf_original_note">Konsolun və ya oyunun öz nisbətləri, dartılmadan və kəsilmədən; kənarlarda qara zolaqlar ola bilər.</string>
+    <string name="mb_sf_16_9_note">Şəkil 16:9 formatında, mərkəzdə; başqa formalı ekranlarda qara zolaqlar.</string>
+    <string name="mb_sf_full_note">Şəkil bütün oyun sahəsini doldurur; geniş görünüş olmadan dartılır.</string>
+    <string name="mb_wide">Geniş görünüş</string>
+    <string name="mb_wide_note">Şəkli dartmadan görüş sahəsini genişləndirir</string>
+    <string name="mb_wide_unsupported">Dəstəklənmir</string>
+    <string name="mb_wide_original">«Orijinal» formatında əlçatan deyil</string>
+</resources>

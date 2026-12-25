@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Ketik pemain untuk memilih gamepad atau telefonnya</string>
+    <string name="mb_pl2_pad_note">Bluetooth atau USB</string>
+    <string name="mb_pl2_qr_s1">Sambungkan telefon kedua ke Wi-Fi yang sama</string>
+    <string name="mb_pl2_qr_s1n">atau ke tempat liputan telefon ini — tiada internet diperlukan</string>
+    <string name="mb_pl2_qr_s2">Imbas kod QR dengan kameranya</string>
+    <string name="mb_pl2_qr_s3">Pegang secara melintang — ia menjadi pemain seterusnya</string>
+    <string name="mb_pl2_qr_browser">atau buka alamat dalam pelayar</string>
+    <string name="mb_pl2_room">Tempat kosong: %1$d daripada %2$d · dibuka %3$d min lagi</string>
+    <string name="mb_pl2_wifi">Tetapan Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">PIN untuk telefon kedua</string>
+    <string name="mb_pl2_h_other">Pada telefon lain</string>
+    <string name="mb_pl2_net_o1">Buka permainan yang sama</string>
+    <string name="mb_pl2_net_o2">⋮ → Pemain → Permainan rangkaian → Sertai</string>
+    <string name="mb_pl2_net_o3">Pilih telefon ini atau masukkan PIN</string>
+    <string name="mb_pl2_net_host_n">Anda pemain 1</string>
+    <string name="mb_pl2_net_join_n">Anda pemain 2</string>
+    <string name="mb_pl2_h_need">Apa yang diperlukan</string>
+    <string name="mb_pl2_need_wifi">Kedua-dua telefon pada Wi-Fi yang sama</string>
+    <string name="mb_pl2_need_wifi_n">atau satu berkongsi tempat liputan</string>
+    <string name="mb_pl2_need_file">Fail permainan yang sama pada kedua-dua telefon</string>
+    <string name="mb_pl2_need_roles">Satu mencipta permainan, satu lagi menyertai</string>
+    <string name="mb_pl2_need_roles_n">Permainan bermula semula pada kedua-dua telefon</string>
+    <string name="mb_pl2_stream_o1">Buka Emuvo → + → «Sertai permainan»</string>
+    <string name="mb_pl2_stream_o2">Pilih permainan ini dan masukkan PIN</string>
+    <string name="mb_pl2_pad_how">Cara menyambung</string>
+    <string name="mb_pl2_pad_s1">Tahan butang berpasangan sehingga lampu berkelip</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — butang di tepi atas · lain-lain — rujuk manual</string>
+    <string name="mb_pl2_pad_s2">Ketik gamepad dalam senarai</string>
+    <string name="mb_pl2_pad_s3">Siap — gamepad menjadi pemain seterusnya</string>
+    <string name="mb_pl2_pad_usb">Gamepad USB bersambung secara automatik</string>
+</resources>

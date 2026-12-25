@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">تھیم</string>
+    <string name="mb_skin_title">کنٹرولر تھیم · %1$s</string>
+    <string name="mb_skin_default">ڈیفالٹ (Emuvo)</string>
+    <string name="mb_skin_classic">کلاسک</string>
+    <string name="mb_skin_retro">ریٹرو</string>
+    <string name="mb_skin_modern">جدید</string>
+    <string name="mb_skin_transparent">شفاف</string>
+    <string name="mb_skin_for_portrait">عمودی اسکرین کے لیے</string>
+    <string name="mb_skin_for_landscape">افقی اسکرین کے لیے</string>
+    <string name="mb_skin_this_game">صرف اس گیم کے لیے</string>
+    <string name="mb_skin_both">دونوں سمتیں</string>
+    <string name="mb_skin_hide_pad">گیم پیڈ جڑا ہو تو اسکرین کنٹرولر چھپائیں</string>
+    <string name="mb_skin_apply">لاگو کریں</string>
+    <string name="mb_skin_reset">معیاری</string>
+    <string name="mb_skin_applied">تھیم: %1$s</string>
+</resources>

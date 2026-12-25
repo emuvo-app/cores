@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">කළ යුත්තේ</string>
+    <string name="mb_pw_net_how">ක්‍රියා කරන ආකාරය</string>
+    <string name="mb_pw_net_create_note">ඔබ ක්‍රීඩක 1, අනෙකා එක්වේ</string>
+    <string name="mb_pw_net_join_note">ක්‍රීඩාව සෑදූ දුරකථනයට</string>
+    <string name="mb_pw_net_s1">එකම Wi-Fi ජාලයට සම්බන්ධ වන්න</string>
+    <string name="mb_pw_net_s1n">දුරකථන දෙකම එක් ජාලයක හෝ හොට්ස්පොට් එකක</string>
+    <string name="mb_pw_net_s2">දුරකථන දෙකෙහිම එකම ක්‍රීඩා ගොනුව</string>
+    <string name="mb_pw_net_s2n">නැතිනම් සම්බන්ධ විය නොහැක</string>
+    <string name="mb_pw_net_s3">එකක් සාදයි, අනෙක එක්වේ</string>
+    <string name="mb_pw_net_s3n_restart">දෙකෙහිම ක්‍රීඩාව මුල සිට ආරම්භ වේ</string>
+    <string name="mb_pw_net_s3n">සෑම කෙනෙක්ම තම තිරයේ ක්‍රීඩා කරයි</string>
+    <string name="mb_pw_net_foot">ක්‍රීඩාව සෑදූ අය ක්‍රීඩක 1. සෑම කෙනෙක්ම තම තිරයේ ක්‍රීඩා කරයි.</string>
+    <string name="mb_pw_net_now">සිදුවෙමින්</string>
+    <string name="mb_pw_near">ලබා ගත හැකි ගේම්පෑඩ්</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">සක්‍රියයි</string>
+    <string name="mb_pw_bt_off">අක්‍රියයි</string>
+    <string name="mb_pw_appears_left">වම් පස ඉබේම පෙනේ</string>
+    <string name="mb_pw_none_yet">තවම කිසිවෙක් නැත</string>
+    <string name="mb_pw_tap_to_connect">සම්බන්ධ කිරීමට තට්ටු කරන්න</string>
+    <string name="mb_pw_qr">QR කේතය</string>
+    <string name="mb_pw_connected_n">සම්බන්ධයි · %1$d</string>
+    <string name="mb_pad_pair_failed_short">සම්බන්ධ කළ නොහැකි විය. ගේම්පෑඩය යුගල කිරීමේ ප්‍රකාරයට දමා නැවත උත්සාහ කරන්න.</string>
+</resources>

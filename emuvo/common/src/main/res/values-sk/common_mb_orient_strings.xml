@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Automatické otáčanie</string>
+    <string name="mb_orient_landscape">Na šírku</string>
+    <string name="mb_orient_portrait">Na výšku</string>
+</resources>

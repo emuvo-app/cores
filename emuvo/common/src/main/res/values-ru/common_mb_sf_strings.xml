@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Формат экрана</string>
+    <string name="mb_sf_original">Оригинал</string>
+    <string name="mb_sf_full">Весь экран</string>
+    <string name="mb_sf_original_note">Сохраняет исходные пропорции изображения игры.</string>
+    <string name="mb_sf_16_9_note">Отображает изображение по центру в формате 16:9.</string>
+    <string name="mb_sf_full_note">Изображение заполняет всю игровую область. При отключённом широком обзоре пропорции изображения могут изменяться.</string>
+    <string name="mb_wide">Широкий обзор</string>
+    <string name="mb_wide_note">Расширяет область обзора в поддерживаемых играх.</string>
+    <string name="mb_wide_unsupported">Не поддерживается</string>
+    <string name="mb_wide_original">Недоступен в формате «Оригинал»</string>
+</resources>

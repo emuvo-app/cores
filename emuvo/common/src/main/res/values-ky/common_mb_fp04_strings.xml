@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Тема</string>
+    <string name="mb_skin_title">Пульт темасы · %1$s</string>
+    <string name="mb_skin_default">Демейки (Emuvo)</string>
+    <string name="mb_skin_classic">Классикалык</string>
+    <string name="mb_skin_retro">Ретро</string>
+    <string name="mb_skin_modern">Заманбап</string>
+    <string name="mb_skin_transparent">Тунук</string>
+    <string name="mb_skin_for_portrait">Тигинен турган экран үчүн</string>
+    <string name="mb_skin_for_landscape">Туурасынан турган экран үчүн</string>
+    <string name="mb_skin_this_game">Ушул оюн үчүн гана</string>
+    <string name="mb_skin_both">Эки багыт тең</string>
+    <string name="mb_skin_hide_pad">Геймпад туташканда экрандагы пультту жашыруу</string>
+    <string name="mb_skin_apply">Колдонуу</string>
+    <string name="mb_skin_reset">Стандарттык</string>
+    <string name="mb_skin_applied">Тема: %1$s</string>
+</resources>

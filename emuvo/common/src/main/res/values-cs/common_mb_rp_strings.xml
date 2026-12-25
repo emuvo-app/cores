@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack cs: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Hráčů v této hře: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s se zapne sám</string>
+    <string name="mb_rp_tap_off">%1$s není třeba</string>
+    <string name="mb_rp_tap_two">dva × %1$s</string>
+    <string name="mb_rp_auto">Automaticky, podle seznamu her</string>
+    <string name="mb_rp_phone_note">Stránka v prohlížeči, přes QR kód</string>
+    <string name="mb_rp_stream_note">Obraz a zvuk na další telefony</string>
+    <string name="mb_rp_watching">Sledují: %1$d · každý má svého hráče, se zvukem</string>
+    <string name="mb_rp_stream_only">Sledují: %1$d · jen obraz a zvuk</string>
+    <string name="mb_rp_net_on">Probíhá · telefonů: %1$d · přímo</string>
+    <string name="mb_rp_net_off">Až %1$d telefonů · jeden PIN pro všechny</string>
+    <string name="mb_rp_more">%1$s · tam ještě jeden hráč</string>
+    <string name="mb_rp_link_gba">Kabel Link</string>
+    <string name="mb_rp_link_nds">Bezdrát DS</string>
+    <string name="mb_rp_link_on">Probíhá · konzole propojeny</string>
+    <string name="mb_rp_link_off">Až %1$d telefonů v jedné Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: jeden hráč na konzoli</string>
+</resources>

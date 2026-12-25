@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">چه باید کرد</string>
+    <string name="mb_pw_net_how">چطور کار می‌کند</string>
+    <string name="mb_pw_net_create_note">شما بازیکن 1 هستید، دیگری می‌پیوندد</string>
+    <string name="mb_pw_net_join_note">به گوشی‌ای که بازی را ساخته</string>
+    <string name="mb_pw_net_s1">به همان شبکهٔ Wi-Fi وصل شوید</string>
+    <string name="mb_pw_net_s1n">هر دو گوشی روی یک شبکه یا هات‌اسپات</string>
+    <string name="mb_pw_net_s2">فایل بازی یکسان روی هر دو گوشی</string>
+    <string name="mb_pw_net_s2n">وگرنه وصل نمی‌شوند</string>
+    <string name="mb_pw_net_s3">یکی می‌سازد، دیگری می‌پیوندد</string>
+    <string name="mb_pw_net_s3n_restart">بازی روی هر دو از اول شروع می‌شود</string>
+    <string name="mb_pw_net_s3n">هر کس روی صفحه خودش بازی می‌کند</string>
+    <string name="mb_pw_net_foot">سازنده بازی بازیکن 1 است. هر کس روی صفحه خودش بازی می‌کند.</string>
+    <string name="mb_pw_net_now">در جریان</string>
+    <string name="mb_pw_near">دسته‌های بازی موجود</string>
+    <string name="mb_pw_bt">بلوتوث</string>
+    <string name="mb_pw_bt_on">روشن</string>
+    <string name="mb_pw_bt_off">خاموش</string>
+    <string name="mb_pw_appears_left">خودش در سمت چپ ظاهر می‌شود</string>
+    <string name="mb_pw_none_yet">هنوز کسی نیست</string>
+    <string name="mb_pw_tap_to_connect">برای اتصال بزنید</string>
+    <string name="mb_pw_qr">کد QR</string>
+    <string name="mb_pw_connected_n">وصل‌شده · %1$d</string>
+    <string name="mb_pad_pair_failed_short">اتصال ناموفق بود. دسته را در حالت جفت‌سازی قرار دهید و دوباره تلاش کنید.</string>
+</resources>

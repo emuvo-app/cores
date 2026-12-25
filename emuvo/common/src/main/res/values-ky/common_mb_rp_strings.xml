@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ky: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Бул оюндагы оюнчулар: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s өзү күйөт</string>
+    <string name="mb_rp_tap_off">%1$s керек эмес</string>
+    <string name="mb_rp_tap_two">эки × %1$s</string>
+    <string name="mb_rp_auto">Автоматтык, оюндар тизмеси боюнча</string>
+    <string name="mb_rp_phone_note">Браузердеги барак, QR-код аркылуу</string>
+    <string name="mb_rp_stream_note">Сүрөт жана үн башка телефондорго</string>
+    <string name="mb_rp_watching">Көрүп жатат: %1$d · ар биринин өз оюнчусу, үн менен</string>
+    <string name="mb_rp_stream_only">Көрүп жатат: %1$d · сүрөт жана үн гана</string>
+    <string name="mb_rp_net_on">Жүрүп жатат · %1$d телефон · түз</string>
+    <string name="mb_rp_net_off">%1$d телефонго чейин · бардыгына бир PIN</string>
+    <string name="mb_rp_more">%1$s · ал жерде дагы бир оюнчу</string>
+    <string name="mb_rp_link_gba">Link кабели</string>
+    <string name="mb_rp_link_nds">DS зымсыз</string>
+    <string name="mb_rp_link_on">Жүрүп жатат · консолдор туташты</string>
+    <string name="mb_rp_link_off">Бир Wi-Fi’да %1$d телефонго чейин</string>
+    <string name="mb_rp_one_each">%1$s: ар бир консолго бир оюнчу</string>
+</resources>

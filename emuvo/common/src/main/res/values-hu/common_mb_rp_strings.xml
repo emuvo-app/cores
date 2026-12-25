@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hu: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Játékosok ebben a játékban: %1$d</string>
+    <string name="mb_rp_tap_on">A(z) %1$s magától bekapcsol</string>
+    <string name="mb_rp_tap_off">%1$s nem kell</string>
+    <string name="mb_rp_tap_two">két × %1$s</string>
+    <string name="mb_rp_auto">Automatikus, a játéklista szerint</string>
+    <string name="mb_rp_phone_note">Egy oldal a böngészőben, QR-kóddal</string>
+    <string name="mb_rp_stream_note">Kép és hang más telefonokon</string>
+    <string name="mb_rp_watching">Nézik: %1$d · mindenkinek saját játékos, hanggal</string>
+    <string name="mb_rp_stream_only">Nézik: %1$d · csak kép és hang</string>
+    <string name="mb_rp_net_on">Fut · %1$d telefon · közvetlenül</string>
+    <string name="mb_rp_net_off">Legfeljebb %1$d telefon · egy PIN mindenkinek</string>
+    <string name="mb_rp_more">%1$s · még egy játékos ott</string>
+    <string name="mb_rp_link_gba">Link kábel</string>
+    <string name="mb_rp_link_nds">DS vezeték nélküli</string>
+    <string name="mb_rp_link_on">Fut · konzolok összekötve</string>
+    <string name="mb_rp_link_off">Legfeljebb %1$d telefon egy Wi-Fin</string>
+    <string name="mb_rp_one_each">%1$s: konzolonként egy játékos</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">פורמט מסך</string>
+    <string name="mb_sf_original">מקורי</string>
+    <string name="mb_sf_full">מסך מלא</string>
+    <string name="mb_sf_original_note">הפרופורציות של הקונסולה או המשחק, בלי מתיחה או חיתוך; ייתכנו פסים שחורים בשוליים.</string>
+    <string name="mb_sf_16_9_note">התמונה ב-16:9 במרכז; פסים שחורים במסכים בצורה אחרת.</string>
+    <string name="mb_sf_full_note">התמונה ממלאת את כל אזור המשחק; בלי תצוגה רחבה היא נמתחת.</string>
+    <string name="mb_wide">תצוגה רחבה</string>
+    <string name="mb_wide_note">מרחיבה את שדה הראייה בלי למתוח את התמונה</string>
+    <string name="mb_wide_unsupported">לא נתמך</string>
+    <string name="mb_wide_original">לא זמין עם «מקורי»</string>
+</resources>

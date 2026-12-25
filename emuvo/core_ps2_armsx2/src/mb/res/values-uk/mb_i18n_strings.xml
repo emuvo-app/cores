@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">У цій збірці немає рушія PS2 «З BIOS».</string>
+    <string name="mb_armsx2_game_missing">Не вдається знайти файл гри.</string>
+    <string name="mb_armsx2_boot_failed">Не вдалося запустити гру: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Не вдалося зберегти</string>
+    <string name="mb_armsx2_state_loaded">Завантажено</string>
+    <string name="mb_armsx2_no_state">У цьому слоті нічого не збережено</string>
+    <string name="mb_armsx2_no_picture">Гра не показує зображення: ядру не вдалося запустити диск або BIOS. Спробуйте інший файл гри чи BIOS або Меню → Повідомити про проблему.</string>
+</resources>

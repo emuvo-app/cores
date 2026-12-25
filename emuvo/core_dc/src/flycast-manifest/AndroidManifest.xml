@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dreamcast module with Flycast's own Android engine (used when CI placed it in src/flycast, see
+     core_dc/build.gradle and docs/flycast-engine.md). The game screen is Emuvo's
+     MbFlycastActivity (src/mb, extends Flycast's BaseGLActivity). Flycast's own launcher screen
+     (NativeGLActivity), its file intents, backup agent, achievements receiver and file provider are
+     not declared: Emuvo's library starts the games.
+     Own process (:flycast): Flycast keeps native state per process.
+     The theme must be in the base app (feature-module manifest rule): ppsspp_style (black,
+     fullscreen, app/src/main/res/values/ppsspp_manifest.xml).
+     configChanges as in Flycast's own manifest: rotation does not recreate the screen (Flycast's
+     surface and render thread follow the new size). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution">
+
+    <dist:module dist:title="@string/title_core_dc">
+        <dist:delivery>
+            <dist:on-demand />
+        </dist:delivery>
+        <!-- included in universal (sideload) APKs so test builds contain every system -->
+        <dist:fusing dist:include="true" />
+    </dist:module>
+
+    <uses-feature android:glEsVersion="0x00030000" android:required="false" />
+
+    <application android:hasCode="true">
+        <activity
+            android:name="com.flycast.emulator.MbFlycastActivity"
+            android:screenOrientation="behind"
+            android:configChanges="orientation|navigation|screenSize|smallestScreenSize|screenLayout|uiMode|keyboard|keyboardHidden"
+            android:exported="false"
+            android:preferMinimalPostProcessing="true"
+            android:process=":flycast"
+            android:theme="@style/ppsspp_style" />
+        <!-- the screen to a second phone (ScreenShare: no foreground type: see StreamHost.foreground), in
+             the game's process -->
+        <service
+            android:name="com.flycast.emulator.MbFlycastStream"
+            android:exported="false"
+            android:process=":flycast" />
+    </application>
+</manifest>

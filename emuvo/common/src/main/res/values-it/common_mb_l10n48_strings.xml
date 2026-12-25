@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Non si può tornare più indietro</string>
+    <string name="mb_tune_how">Come funziona</string>
+    <string name="mb_tune_inverse">Invertito</string>
+    <string name="mb_tune_lr">⇄ Sinistra-destra</string>
+    <string name="mb_tune_ud">⇅ Su-giù</string>
+    <string name="mb_tune_left">Levetta sinistra</string>
+    <string name="mb_tune_right">Levetta destra</string>
+    <string name="mb_tune_trigger_label">Grilletto</string>
+    <string name="mb_tune_pressed">Premuto</string>
+    <string name="mb_tune_not_pressed">Non premuto</string>
+    <string name="mb_pad_setup_standard">↺ Predefinito</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Accendi il gamepad e collegalo via Bluetooth o cavo: Emuvo lo trova da solo</string>
+    <string name="mb_gp_hint_on">Connesso · i pulsanti di %1$s sono già assegnati</string>
+    <string name="mb_gp_setup_sub">Quale pulsante del gamepad è quale pulsante di %1$s</string>
+    <string name="mb_gp_tune_off">Disponibile quando è connesso un gamepad</string>
+    <string name="mb_pe_hidden_keys">Pulsanti nascosti</string>
+    <string name="mb_nav_sections">Sezioni</string>
+    <string name="mb_stream_pin_busy">Troppi PIN errati sul telefono con il gioco. Riprova tra %1$d s.</string>
+    <string name="mb_save_no_space_progress">Spazio insufficiente: i progressi non sono stati salvati. Libera spazio sul dispositivo.</string>
+    <string name="mb_stream_pin_locked">Troppi PIN errati sul telefono con il gioco. Riprova tra %1$s</string>
+    <string name="mb_stream_q_res">Risoluzione</string>
+    <string name="mb_stream_q_done">Fatto</string>
+    <string name="mb_stream_q_fast_note">meno ritardo</string>
+    <string name="mb_stream_q_high_note">immagine migliore</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · ritardo ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Rete debole: per ora %1$s</string>
+    <string name="mb_stream_weak30">Rete debole: per ora %1$s · 30 fps</string>
+    <string name="mb_stream_split">Come il gioco divide lo schermo</string>
+    <string name="mb_stream_show">Mostra</string>
+    <string name="mb_stream_fill">Riempi</string>
+    <string name="mb_stream_fit">Adatta</string>
+    <string name="mb_stream_part_n">Parte %1$d</string>
+    <string name="mb_stream_split_found">Sembra che il gioco divida lo schermo così: controlla</string>
+    <string name="mb_ss_on_tv">Gioco sulla TV</string>
+    <string name="mb_ss_title">Secondo schermo (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Gioco a schermo intero sulla TV</string>
+    <string name="mb_ss_full_note">Il gioco è sulla TV senza bande nere, il telefono è il gamepad.</string>
+    <string name="mb_ss_mirror">Duplica lo schermo del telefono</string>
+    <string name="mb_ss_mirror_note">Come prima: la TV mostra ciò che mostra il telefono.</string>
+    <string name="mb_ss_ask">Chiedi alla connessione</string>
+    <string name="mb_ss_connected">TV connessa</string>
+    <string name="mb_ss_play_full">Gioca a schermo intero</string>
+    <string name="mb_ss_no">No</string>
+    <string name="mb_eng_missing">%1$s: in questa versione manca la schermata di gioco.</string>
+    <string name="mb_eng_no_picture">Il gioco non mostra immagini. Menu → Segnala un problema.</string>
+    <string name="mb_eng_no_states">Questo emulatore non può salvare lo stato: salva nel gioco stesso.</string>
+</resources>

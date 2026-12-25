@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Tryck på en spelare för att välja handkontroll eller telefon</string>
+    <string name="mb_pl2_pad_note">Bluetooth eller USB</string>
+    <string name="mb_pl2_qr_s1">Anslut den andra telefonen till samma wifi</string>
+    <string name="mb_pl2_qr_s1n">eller till den här telefonens surfzon — inget internet behövs</string>
+    <string name="mb_pl2_qr_s2">Skanna QR-koden med dess kamera</string>
+    <string name="mb_pl2_qr_s3">Håll den liggande — den blir nästa spelare</string>
+    <string name="mb_pl2_qr_browser">eller öppna adressen i en webbläsare</string>
+    <string name="mb_pl2_room">Lediga platser: %1$d av %2$d · öppet %3$d min till</string>
+    <string name="mb_pl2_wifi">Wifi-inställningar</string>
+    <string name="mb_pl2_pin_for_other">PIN för den andra telefonen</string>
+    <string name="mb_pl2_h_other">På den andra telefonen</string>
+    <string name="mb_pl2_net_o1">Öppna samma spel</string>
+    <string name="mb_pl2_net_o2">⋮ → Spelare → Nätverksspel → Gå med</string>
+    <string name="mb_pl2_net_o3">Välj den här telefonen eller ange PIN-koden</string>
+    <string name="mb_pl2_net_host_n">Du är spelare 1</string>
+    <string name="mb_pl2_net_join_n">Du är spelare 2</string>
+    <string name="mb_pl2_h_need">Vad som behövs</string>
+    <string name="mb_pl2_need_wifi">Båda telefonerna på samma wifi</string>
+    <string name="mb_pl2_need_wifi_n">eller så delar den ena en surfzon</string>
+    <string name="mb_pl2_need_file">Samma spelfil på båda telefonerna</string>
+    <string name="mb_pl2_need_roles">En skapar spelet, den andra går med</string>
+    <string name="mb_pl2_need_roles_n">Spelet börjar om på båda telefonerna</string>
+    <string name="mb_pl2_stream_o1">Öppna Emuvo → + → ”Gå med i ett spel”</string>
+    <string name="mb_pl2_stream_o2">Välj det här spelet och ange PIN-koden</string>
+    <string name="mb_pl2_pad_how">Så ansluter du</string>
+    <string name="mb_pl2_pad_s1">Håll in parkopplingsknappen tills lampan blinkar</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — knappen på överkanten · andra – se bruksanvisningen</string>
+    <string name="mb_pl2_pad_s2">Tryck på den i listan</string>
+    <string name="mb_pl2_pad_s3">Klart — handkontrollen blir nästa spelare</string>
+    <string name="mb_pl2_pad_usb">En USB-handkontroll ansluts automatiskt</string>
+</resources>

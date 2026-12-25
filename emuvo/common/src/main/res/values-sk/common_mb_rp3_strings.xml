@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · cez prepojenie</string>
+    <string name="mb_rp_link_places">Miest: %1$d · na každom telefóne jeden hráč</string>
+    <string name="mb_rp_link_peer_note">Hrá na svojom telefóne</string>
+    <string name="mb_rp_link_one">Na tomto mieste môže hrať len iný telefón cez prepojenie. Prenos je len na pozeranie.</string>
+    <string name="mb_rp_link_next">Iný telefón s touto hrou bude ďalším hráčom</string>
+    <string name="mb_rp_watch_only">Telefón len sleduje — obraz a zvuk, bez hráča</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Boş · toxunun</string>
+    <string name="mb_pw_pick_hint">Kimin oynayacağını seçmək üçün soldakı yerə toxunun</string>
+    <string name="mb_pw_slot_how">Oyunçu %1$d · necə qoşmalı</string>
+    <string name="mb_pw_slot_one">Oyunçu 1 · nə ilə oynamalı</string>
+    <string name="mb_pw_touch_way">Ekran düymələri</string>
+    <string name="mb_pw_touch_note">Bu telefonun ekranı ilə oyna</string>
+    <string name="mb_pw_pad_way">Qeympad</string>
+    <string name="mb_pw_pad_note">İstədiyiniz qeympadda düymə basın</string>
+    <string name="mb_pw_phone_note">Bu yer üçün QR kod</string>
+    <string name="mb_pw_net_note">Bu oyun açıq olan başqa telefon</string>
+    <string name="mb_pw_press_any">Qeympadın istənilən düyməsini basın</string>
+    <string name="mb_pw_will_be">O, oyunçu %1$d olacaq</string>
+    <string name="mb_pw_new_pad">Yeni Bluetooth qeympad</string>
+    <string name="mb_pw_new_pad_note">Hələ telefona qoşulmayıbsa</string>
+    <string name="mb_pw_give_head">Yeri ver</string>
+    <string name="mb_pw_give_row">Oyunçu %1$d olur, %2$s gözləyəcək</string>
+    <string name="mb_pw_free_place">Yeri boşalt</string>
+    <string name="mb_pw_free_note">Oynayan gözləyəcək</string>
+    <string name="mb_pw_src_chosen">Seçilən yerlər: %1$d · Avto — %2$d</string>
+    <string name="mb_pw_auto">Avto</string>
+    <string name="mb_pw_cancel">Ləğv et</string>
+</resources>

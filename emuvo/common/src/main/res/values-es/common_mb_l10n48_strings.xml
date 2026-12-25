@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">No se puede retroceder más</string>
+    <string name="mb_tune_how">Cómo funciona</string>
+    <string name="mb_tune_inverse">Invertido</string>
+    <string name="mb_tune_lr">⇄ Izquierda-derecha</string>
+    <string name="mb_tune_ud">⇅ Arriba-abajo</string>
+    <string name="mb_tune_left">Stick izquierdo</string>
+    <string name="mb_tune_right">Stick derecho</string>
+    <string name="mb_tune_trigger_label">Gatillo</string>
+    <string name="mb_tune_pressed">Pulsado</string>
+    <string name="mb_tune_not_pressed">Sin pulsar</string>
+    <string name="mb_pad_setup_standard">↺ Predeterminado</string>
+    <string name="mb_gpx_title">MANDO</string>
+    <string name="mb_gp_hint_off">Enciende el mando y conéctalo por Bluetooth o cable: Emuvo lo encuentra solo</string>
+    <string name="mb_gp_hint_on">Conectado · los botones de %1$s ya están asignados</string>
+    <string name="mb_gp_setup_sub">Qué botón del mando es cada botón de %1$s</string>
+    <string name="mb_gp_tune_off">Disponible cuando hay un mando conectado</string>
+    <string name="mb_pe_hidden_keys">Botones ocultos</string>
+    <string name="mb_nav_sections">Secciones</string>
+    <string name="mb_stream_pin_busy">Demasiados PIN incorrectos en el teléfono del juego. Inténtalo de nuevo en %1$d s.</string>
+    <string name="mb_save_no_space_progress">No hay espacio suficiente: el progreso del juego no se guardó. Libera espacio en el dispositivo.</string>
+    <string name="mb_stream_pin_locked">Demasiados PIN incorrectos en el teléfono del juego. Inténtalo de nuevo en %1$s</string>
+    <string name="mb_stream_q_res">Resolución</string>
+    <string name="mb_stream_q_done">Listo</string>
+    <string name="mb_stream_q_fast_note">menos retraso</string>
+    <string name="mb_stream_q_high_note">mejor imagen</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · retraso ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Red débil: por ahora %1$s</string>
+    <string name="mb_stream_weak30">Red débil: por ahora %1$s · 30 fps</string>
+    <string name="mb_stream_split">Cómo divide la pantalla el juego</string>
+    <string name="mb_stream_show">Mostrar</string>
+    <string name="mb_stream_fill">Rellenar</string>
+    <string name="mb_stream_fit">Ajustar</string>
+    <string name="mb_stream_part_n">Parte %1$d</string>
+    <string name="mb_stream_split_found">Parece que el juego divide así la pantalla: compruébalo</string>
+    <string name="mb_ss_on_tv">Juego en la TV</string>
+    <string name="mb_ss_title">Segunda pantalla (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Juego a pantalla completa en la TV</string>
+    <string name="mb_ss_full_note">El juego está en la TV sin barras negras y el teléfono es el mando.</string>
+    <string name="mb_ss_mirror">Duplicar la pantalla del teléfono</string>
+    <string name="mb_ss_mirror_note">Como ahora: la TV muestra lo mismo que el teléfono.</string>
+    <string name="mb_ss_ask">Preguntar al conectar</string>
+    <string name="mb_ss_connected">TV conectada</string>
+    <string name="mb_ss_play_full">Jugar a pantalla completa</string>
+    <string name="mb_ss_no">No</string>
+    <string name="mb_eng_missing">%1$s: falta la pantalla del juego en esta versión.</string>
+    <string name="mb_eng_no_picture">El juego no muestra imagen. Menú → Informar de un problema.</string>
+    <string name="mb_eng_no_states">Este emulador no puede guardar el estado: guarda dentro del juego.</string>
+</resources>

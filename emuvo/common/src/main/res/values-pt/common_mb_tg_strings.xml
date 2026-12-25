@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Escolher Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Ative o hotspot e prima «Voltar» — regressa ao jogo</string>
+    <string name="mb_tg_help_title">Como jogar a dois</string>
+    <string name="mb_tg_h1">1. A mesma Wi-Fi para os dois</string>
+    <string name="mb_tg_h1n">Normalmente a Wi-Fi de casa: os dois ligados a ela. Sem Wi-Fi — um toca em «Hotspot», o outro escolhe-o em «Escolher Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Os dois abrem o jogo</string>
+    <string name="mb_tg_h2n">O mesmo jogo. No menu dele — multijogador (pode ser «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Um — «Criar», o outro — «Procurar»</string>
+    <string name="mb_tg_h3n">No menu do próprio jogo (pode ser «Servidor» / «Cliente», «Host» / «Join»). O amigo aparece à esquerda em «Jogadores».</string>
+    <string name="mb_tg_ok">Entendido</string>
+    <string name="mb_tg_you">você</string>
+    <string name="mb_tg_friend">amigo</string>
+    <string name="mb_tg_pic_multi">Multijogador</string>
+    <string name="mb_tg_pic_create">Criar</string>
+    <string name="mb_tg_pic_find">Procurar</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth por Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc por Wi-Fi</string>
+    <string name="mb_tg_same_file">O mesmo ficheiro do jogo nos dois telemóveis.</string>
+    <string name="mb_tg_here">Na rede · o mesmo jogo</string>
+    <string name="mb_tg_appear">Aparecem aqui sozinhos</string>
+    <string name="mb_tg_s2">O outro abre este mesmo jogo</string>
+    <string name="mb_tg_s2n">Ele aparece à esquerda sozinho</string>
+    <string name="mb_tg_s2_done">%1$s está aqui</string>
+    <string name="mb_tg_s3">No menu do próprio jogo — multijogador</string>
+    <string name="mb_tg_s3n_java">Um — «Criar», o outro — «Procurar»</string>
+</resources>

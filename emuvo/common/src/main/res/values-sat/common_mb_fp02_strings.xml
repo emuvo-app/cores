@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_fp2_section">ᱴᱟᱨᱵᱚ, ᱢᱮᱠᱨᱚ, ᱦᱚᱴᱠᱤ</string>
+    <string name="mb_fp2_turbo">ᱴᱟᱨᱵᱚ</string>
+    <string name="mb_fp2_macros">ᱢᱮᱠᱨᱚ ᱠᱚ</string>
+    <string name="mb_fp2_combos">ᱦᱚᱴᱠᱤ ᱡᱚᱲᱟᱣ</string>
+    <string name="mb_fp2_combo_hint">ᱦᱚᱴᱠᱤ ᱵᱚᱛᱟᱢ ᱥᱟᱶ ᱥᱟᱵ ᱠᱷᱟᱱ ᱵᱚᱛᱟᱢ ᱜᱮᱢ ᱤᱪᱤ ᱵᱚᱫᱚᱞ ᱟᱡᱟᱜ ᱠᱟᱹᱢᱤ ᱠᱟᱹᱢᱤᱭᱟ</string>
+    <string name="mb_fp2_screen_actions">ᱥᱠᱨᱤᱱ ᱨᱮ ᱠᱟᱹᱢᱤ ᱵᱚᱛᱟᱢ</string>
+    <string name="mb_fp2_off">ᱵᱚᱸᱫᱽ</string>
+    <string name="mb_fp2_on">ᱪᱟᱹᱞᱩ</string>
+    <string name="mb_fp2_turbo_hold">ᱥᱟᱵ ᱚᱠᱛᱚ · %1$d/ᱥᱮ</string>
+    <string name="mb_fp2_turbo_toggle">ᱤᱪᱤ ᱪᱟᱹᱞᱩ / ᱵᱚᱸᱫᱽ · %1$d/ᱥᱮ</string>
+    <string name="mb_fp2_turbo_hold_m">ᱥᱟᱵ ᱚᱠᱛᱚ</string>
+    <string name="mb_fp2_turbo_toggle_m">ᱤᱪᱤ ᱪᱟᱹᱞᱩ / ᱤᱪᱤ ᱵᱚᱸᱫᱽ</string>
+    <string name="mb_fp2_rate">ᱢᱤᱫ ᱥᱮᱠᱮᱱᱰ ᱨᱮ ᱤᱪᱤ</string>
+    <string name="mb_fp2_rate_n">ᱢᱤᱫ ᱥᱮᱠᱮᱱᱰ ᱨᱮ %1$d</string>
+    <string name="mb_fp2_macro_n">ᱢᱮᱠᱨᱚ %1$d</string>
+    <string name="mb_fp2_macro_empty">ᱵᱟᱝ ᱥᱟᱡᱟᱣ ᱟᱠᱟᱱᱟ</string>
+    <string name="mb_fp2_macro_buttons">ᱵᱚᱛᱟᱢ ᱠᱚ</string>
+    <string name="mb_fp2_macro_add">ᱵᱚᱛᱟᱢ ᱥᱮᱞᱮᱫᱽ</string>
+    <string name="mb_fp2_macro_mode">ᱢᱳᱰ</string>
+    <string name="mb_fp2_macro_together">ᱥᱟᱶᱛᱮ</string>
+    <string name="mb_fp2_macro_sequence">ᱢᱤᱫ ᱛᱟᱭᱚᱢ ᱢᱤᱫ</string>
+    <string name="mb_fp2_macro_delay">ᱵᱮᱨ: %1$d ms</string>
+    <string name="mb_fp2_ms">%1$d ms</string>
+    <string name="mb_fp2_on_screen">ᱥᱠᱨᱤᱱ ᱵᱚᱛᱟᱢ</string>
+    <string name="mb_fp2_macro_clear">ᱢᱮᱠᱨᱚ ᱜᱮᱫ ᱜᱤᱰᱤ</string>
+    <string name="mb_fp2_combo_mod">ᱦᱚᱴᱠᱤ ᱵᱚᱛᱟᱢ</string>
+    <string name="mb_fp2_hk_quick_save">ᱞᱚᱜᱚᱱ ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_fp2_hk_quick_load">ᱞᱚᱜᱚᱱ ᱞᱟᱫᱮ</string>
+    <string name="mb_fp2_hk_screenshot">ᱥᱠᱨᱤᱱᱥᱚᱴ</string>
+    <string name="mb_fp2_hk_swap_screens">ᱥᱠᱨᱤᱱ ᱵᱚᱫᱚᱞ</string>
+    <string name="mb_fp2_hk_toggle_pad">ᱠᱚᱵᱚᱡ ᱫᱮᱠᱷᱟᱣ / ᱩᱠᱩ</string>
+    <string name="mb_fp2_hk_rewind">ᱛᱟᱭᱚᱢ ᱨᱩᱣᱟᱹᱲ</string>
+    <string name="mb_fp2_short_save">ᱥᱟᱸᱪᱟᱣ</string>
+    <string name="mb_fp2_short_load">ᱞᱟᱫᱮ</string>
+    <string name="mb_fp2_net_off">ᱱᱮᱴᱣᱟᱨᱠ ᱜᱮᱢ ᱨᱮ ᱴᱟᱨᱵᱚ ᱟᱨ ᱢᱮᱠᱨᱚ ᱵᱚᱸᱫᱽ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="mb_fp2_rewind_too_big">ᱱᱚᱶᱟ ᱜᱮᱢ ᱞᱟᱹᱜᱤᱫ ᱛᱟᱭᱚᱢ ᱨᱩᱣᱟᱹᱲ ᱵᱚᱸᱫᱽ: ᱵᱟᱪᱷᱟᱣ ᱟᱠᱟᱱ ᱢᱮᱢᱚᱨᱤ ᱞᱟᱹᱜᱤᱫ ᱚᱱᱟᱨᱤᱱ ᱥᱴᱮᱴ ᱟᱹᱰᱤ ᱢᱟᱨᱟᱝ</string>
+    <string name="mb_fp2_rewind_net">ᱱᱮᱴᱣᱟᱨᱠ ᱜᱮᱢ ᱨᱮ ᱛᱟᱭᱚᱢ ᱨᱩᱣᱟᱹᱲ ᱵᱚᱸᱫᱽ ᱢᱮᱱᱟᱜᱼᱟ</string>
+    <string name="mb_fp2_rewind_note">ᱜᱮᱢ ᱛᱟᱭᱚᱢ ᱛᱮ ᱞᱟᱹᱜᱤᱫ ᱛᱟᱭᱚᱢ ᱨᱩᱣᱟᱹᱲ ᱵᱚᱛᱟᱢ (ᱥᱠᱨᱤᱱ, ᱜᱮᱢᱯᱮᱰ ᱟᱨᱵᱟᱝ ᱦᱚᱴᱠᱤ) ᱥᱟᱵ ᱢᱮ ᱾ ᱢᱮᱢᱚᱨᱤ ᱨᱮ ᱜᱮ ᱫᱚᱦᱚᱜᱼᱟ: ᱥᱟᱸᱪᱟᱣ ᱟᱨ ᱥᱞᱚᱴ ᱵᱟᱝ ᱥᱟᱵᱚᱜᱼᱟ</string>
+    <string name="mb_fp2_rewind_len">ᱛᱟᱭᱚᱢ ᱮᱴᱠᱮ ᱥᱟᱦᱟᱫ</string>
+    <string name="mb_fp2_rewind_mem">ᱛᱟᱭᱚᱢ ᱨᱩᱣᱟᱹᱲ ᱞᱟᱹᱜᱤᱫ ᱢᱮᱢᱚᱨᱤ</string>
+    <string name="mb_fp2_rewind_mem_note">ᱵᱟᱹᱲᱛᱤ ᱢᱮᱢᱚᱨᱤ ᱵᱟᱹᱲᱛᱤ ᱫᱷᱟᱯ ᱫᱚᱦᱚᱭᱟ; ᱞᱟᱥᱮᱨ ᱯᱷᱚᱱ ᱨᱮ ᱠᱚᱢ ᱵᱟᱪᱷᱟᱣ ᱢᱮ</string>
+    <string name="mb_fp2_seconds">%1$d ᱥᱮ</string>
+    <string name="mb_fp2_mb">%1$d MB</string>
+    <string name="mb_fp2_java_speed_na">ᱱᱚᱶᱟ ᱜᱮᱢ ᱨᱤᱱ ᱫᱟᱲᱮ ᱵᱟᱝ ᱵᱚᱫᱚᱞᱚᱜᱼᱟ: ᱚᱱᱟ ᱞᱟᱹᱜᱤᱫ ᱵᱟᱝ ᱛᱮᱭᱟᱨ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <string name="mb_fp2_java_speed_note">ᱞᱚᱜᱚᱱ ᱟᱨᱵᱟᱝ ᱞᱟᱥᱮᱨ ᱞᱟᱹᱜᱤᱫ ᱥᱟᱡᱟᱣ ᱜᱮᱢᱯᱮᱰ ᱵᱚᱛᱟᱢ (ᱠᱚᱵᱚᱡ) ᱪᱟᱹᱞᱩ ᱟᱨ ᱵᱚᱸᱫᱽ ᱟᱭ: ᱜᱮᱢ ᱨᱤᱱ ᱚᱠᱛᱚ ᱱᱚᱶᱟ ᱫᱟᱲᱮ ᱛᱮ ᱪᱟᱞᱟᱜᱼᱟ</string>
+</resources>

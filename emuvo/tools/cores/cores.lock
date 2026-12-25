@@ -1,0 +1,129 @@
+# name  repo  commit  license
+mgba          https://github.com/libretro/mgba.git                 7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6  MPL-2.0 [API 23: runs on Android 6]
+gpsp          https://github.com/libretro/gpsp.git                 5819380c2ffb0900219d700a382ee68c464ebb99  GPL-2.0-or-later (GBA link cable over Wi-Fi: netpacket through libmbgl) [API 23: runs on Android 6]
+pcsx_rearmed  https://github.com/libretro/pcsx_rearmed.git         7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e  GPL-2.0-or-later [API 23: runs on Android 6]
+# PS1's second engine (Ps1Engine, chosen on the PS1 page): SwanStation, the libretro core of DuckStation's
+# GPL code, render resolution up to 16x; needs the player's own PS1 BIOS
+swanstation   https://github.com/libretro/swanstation.git          631f0fb31b809e0f889d7c551fe695788e39c1d3  GPL-3.0 (patched: OpenGL ES on LibretroDroid, see build-cores.sh) [API 24: Android 7+]
+clownmdemu    https://github.com/clownacy/clownmdemu-libretro.git  004044c2cee2b3e3c7452145a40f7b5ea648d8c4  AGPL-3.0 (patched: colours after a state load, two Team Players, tools/cores/clownmdemu) [API 23: runs on Android 6]
+# DOS / Windows 9x: DOSBox Pure 1.0-preview6 (the last tag on GitHub; the project moved to
+# codeberg.org/schelling/dosbox-pure afterwards), libretro core in game_retro
+dosbox_pure   https://github.com/schellingb/dosbox-pure.git        a4a0bab7f8931433588f2fcad9045c85b277373d  GPL-2.0-or-later [API 23: runs on Android 6]
+# PLATFORM EXPANSION PACKAGE A (2026-12-06): NES/Famicom/Dendy on FCEUmm; Master System / Game Gear / SG-1000
+# on Gearsystem (release tag 3.9.27). Game Boy / Game Boy Color reuse mgba above (no new library).
+fceumm        https://github.com/libretro/libretro-fceumm.git      fb919fb6fa881aaa6279b765d480220579e5c606  GPL-2.0-or-later (libretro build, jni/Android.mk) [API 23: runs on Android 6]
+gearsystem    https://github.com/drhelius/Gearsystem.git           7babc530c30b5bfd06f300a899e44074f8cadcbc  GPL-3.0 (tag 3.9.27, platforms/libretro/jni) [API 23: runs on Android 6]
+# PLATFORM EXPANSION PACKAGE B (2026-12-06): 16 platforms on 11 cores, on-demand module core_retro_b
+# (Play Feature Delivery, like core_ps2). Shared libraries: WonderSwan/Color, Neo Geo Pocket/Color,
+# PC Engine/CD/SuperGrafx, Atari 5200/800. No BIOS, firmware or game is shipped; Atari800's built-in
+# Altirra OS/BASIC replacements (all-permissive, Avery Lee) and PokeMini's FreeBIOS (Team Pokeme, in
+# the GPL-3.0 tree) are part of the cores' sources.
+beetle_wswan  https://github.com/libretro/beetle-wswan-libretro.git 4b01295838ea89e3f1355bbe4cb5cf98aa6108cd  GPL-2.0-or-later (Mednafen WonderSwan) [API 23: runs on Android 6]
+beetle_ngp    https://github.com/libretro/beetle-ngp-libretro.git  a50d5ac288a81f2104ddf43195a4efdd15c72227  GPL-2.0-or-later (Mednafen NeoPop) [API 23: runs on Android 6]
+geargrafx     https://github.com/drhelius/Geargrafx.git            76f526f66741ca0c3b4eb7d3ce23afd4d8f92158  GPL-3.0 (tag 1.8.10, platforms/libretro/jni) [API 23: runs on Android 6]
+beetle_vb     https://github.com/libretro/beetle-vb-libretro.git   3d8052cfee21bf3987545edc684c37f150155d4f  GPL-2.0-or-later (Mednafen VB) [API 23: runs on Android 6]
+pokemini      https://github.com/libretro/PokeMini.git             132111b76343559860532a1ccc094f93f1ed5650  GPL-3.0-or-later (FreeBIOS built in) [API 23: runs on Android 6]
+stella        https://github.com/stella-emu/stella.git             d55b1aec0d067a4c901a6dcdf81cb8f579685659  GPL-2.0-or-later (tag 7.0, src/os/libretro/jni) [API 23: runs on Android 6]
+prosystem     https://github.com/libretro/prosystem-libretro.git   8a88014287c7a01cd568067e5a557d0a2b2a051f  GPL-2.0-or-later [API 23: runs on Android 6]
+atari800      https://github.com/libretro/libretro-atari800.git    87ed799f7c7f4366f4253169a1cddc7efb9ab80d  GPL-2.0-or-later (Altirra OS/BASIC replacements: all-permissive) [API 23: runs on Android 6]
+handy         https://github.com/libretro/libretro-handy.git       bc55d462f0b2d6b073ea93dc552ebd73cec60fd1  Zlib (HLE boot, lynxboot.img optional) [API 23: runs on Android 6]
+gearcoleco    https://github.com/drhelius/Gearcoleco.git           cc4bea36410d185f97a706f78caf0a96b2d59095  GPL-3.0 (tag 1.8.2, platforms/libretro/jni) [API 23: runs on Android 6]
+freechaf      https://github.com/libretro/FreeChaF.git             76c7a84f1f7e80f3e6f2bba96fe100cb24e99124  GPL-3.0 (Channel F, HLE BIOS built in; home consoles stage 2026-12-12) [API 23: runs on Android 6]
+beetle_pcfx   https://github.com/libretro/beetle-pcfx-libretro.git   c1650bad5fbdcc3c3ccd45e29e3983e1ccf16cff  GPL-2.0-or-later (Mednafen PC-FX; file headers "or any later version"; home consoles stage 2026-12-13) [API level not yet checked]
+blastem       https://github.com/libretro/blastem.git              b910633a2564a167939891c1c66b8b8de0c6f22f  GPL-3.0-or-later (BlastEm libretro fork, branch libretro: Sega 32X + Pico; libchdr/LZMA/dr_flac permissive; Android arm64 build via Makefile.libretro platform=android-arm64; home consoles stage 2026-12-14) [API 21+ by its Makefile; not yet checked on Android 6]
+uzem          https://github.com/libretro/libretro-uzem.git        d991ee94547c8294abc1c4cb73d63116aa58b5bc  MIT (Uzebox; source headers; home consoles stage 2026-12-13) + Emuvo patch tools/cores/uzem/audio-batch.py (sound as batches) [API level not yet checked]
+o2em          https://github.com/libretro/libretro-o2em.git        679d6fec04963f6e70a7ec217e3d0ebb1fe472fc  Artistic-2.0 (Odyssey 2 / Videopac; home consoles stage 2026-12-13) [API level not yet checked]
+freeintv      https://github.com/libretro/FreeIntv.git             23fdc03330c31dc7c866ef216a74baf25e4095e5  GPL-2.0-or-later [API 23: runs on Android 6]
+# PLATFORM EXPANSION PACKAGE C+D (2026-12-07): on-demand modules core_retro_c, core_retro_d, core_scummvm,
+# core_arcade; Sega CD runs on the existing clownmdemu above (its own open boot ROM, no Sega BIOS)
+geolith       https://github.com/libretro/geolith-libretro.git     b165a0dfbfcb3b048f6da3f61cbeab2cc57f9a43  BSD-3-Clause (Neo Geo AES/MVS; player's own BIOS zip)
+neocd         https://github.com/libretro/neocd_libretro.git       b1e04c738cb48a1dae0574b8877f6a116d270ca1  LGPL-3.0 (Neo Geo CD; built-in HLE BIOS, player's BIOS optional)
+virtualjaguar https://github.com/libretro/virtualjaguar-libretro.git a802f787c75857a5f75c1bf4a0d20e6faa977dbd  GPL-3.0 (Atari Jaguar; Atari boot ROMs removed: tools/cores/virtualjaguar/no-bios.py, HLE boot)
+yabause       https://github.com/libretro/yabause.git              8926b0c6c347f8c5c755911ddb0ac695420ffbf8  GPL-2.0-or-later (Sega Saturn; HLE BIOS, player's BIOS optional)
+fuse          https://github.com/libretro/fuse-libretro.git        17dc5532aa29448a764a922a1b99f57d5e308dde  GPL-3.0 (ZX Spectrum; Amstrad ROMs removed, free SE BASIC default: tools/cores/fuse/free-roms.py)
+vice_x64sc    https://github.com/libretro/vice-libretro.git        9dba3735d988a857a596cabcc0281ad20bcc90e4  GPL-2.0-or-later (C64 x64sc; Commodore ROMs replaced by MEGA65 Open ROMs LGPL-3.0+: tools/cores/vice/free-roms.py)
+puae          https://github.com/libretro/libretro-uae.git         f239f06419b39829881cd3b4d4511ea4a54df4a3  GPL-2.0 (Amiga; built-in AROS ROM, APL; player's Kickstart optional)
+fake08        https://github.com/jtothebell/fake-08.git            814991a2571ad3970e386cef48f3b148aa1c27b9  MIT (PICO-8 compatible; z8lua MIT; no Lexaloffle code)
+crocods       https://github.com/libretro/libretro-crocods.git     a9c63b29443715ae2add392010fca4eae7f93e67  MIT + GPL-2.0-or-later parts (Amstrad CPC; Caprice32's libretro frontend is not usable commercially, so CrocoDS; Amstrad firmware removed: tools/cores/crocods/no-rom.py, player's cpc6128.rom + amsdos.rom)
+vecx          https://github.com/libretro/libretro-vecx.git        dccff5402a16d1ea7c112095a8e42632bf149506  GPL-3.0 (Vectrex; GCE system ROM removed: tools/cores/vecx/no-bios.py, player's vectrex.bin)
+scummvm       https://github.com/scummvm/scummvm.git               888782ebfd4ae616474cdc008e6336f688aa4394  GPL-3.0-or-later (libretro backend, LITE engine set)
+mame_compact  https://github.com/libretro/mame.git                 cbcc82810e126c0fdb6fbae4ecef66bf71ff3dde  GPL-2.0 as a whole / per-file (compact driver set tools/cores/mame/drivers.txt; licence audit tools/cores/mame/audit.py)
+bsnes         https://github.com/libretro/bsnes.git                63ee22f7af8f5d1ada295c2c98fd7bf261fa62a7  GPL-3.0-only (patched: RGB565 output, see build-cores.sh) [API 23: runs on Android 6]
+ppsspp                  https://github.com/hrydgard/ppsspp.git                 fa50bb1976065c4f8b1b47af227d367fe9771555  GPL-2.0-or-later (stable v1.20.4: Android engine with MbBridge only, build 10: setSpeed in percent (UI-45, 2026-11-30 — the cached build 9 predated it: slow-down buttons gave 200 %, MANUAL-16); renamed names; 2× button, perf recorder, diagnostics, shader cache, no PPSSPP look while a game starts)
+mupen64plus_next_gles3  https://github.com/libretro/mupen64plus-libretro-nx.git 15bada85906593376e8fd697f1b0b3af3a20f512  GPL-2.0 (GLideN64: GPL-2.0 only) (build 6: GLideN64 only; no ParaLLEl-RDP, no xBRZ, no ParaLLEl-RSP/Lightning, no Angrylion; tools/cores/mupen64/mb)
+melondsds               https://github.com/JesseTG/melonds-ds.git              f394adbacb5722ee97c1b37c8064da9a25818310  GPL-3.0 [API 24: Android 7+, the app says so on Android 6]
+# (B1, night 6: the libretro flycast core was removed — the engine below is the only one)
+# Dreamcast: Flycast's own Android engine, same commit as the libretro core (MbFlycastActivity, docs/flycast-engine.md); bump "build N" when tools/cores/flycast changes
+flycast_engine          https://github.com/flyinghead/flycast.git              3a5267a5e32438026e1c5b97d5de6cd77236f72c  GPL-2.0-or-later (v2.7-102: Android engine libflycast + flycast-mb.patch + flycast-mb-ui.patch, build 7: FEATURE-08 paced speeds)
+play                    https://github.com/jpd002/Play-.git                    1f27232772e484bfb79364b751b84f41f4c87481  BSD-2-Clause (patched: data dir, JNI_OnLoad, see build-cores.sh)
+play_engine             https://github.com/jpd002/Play-.git                    1f27232772e484bfb79364b751b84f41f4c87481  BSD-2-Clause (Play!'s own Android engine libPlay.so + its Java/res, patch tools/cores/play, build 4: FEATURE-08 speed percent)
+# (B1, night 6: the libretro dolphin core was removed — the engine below is the only one)
+# GameCube/Wii: Dolphin's own Android engine, release 2609 (MbDolphinActivity, docs/dolphin-engine.md); bump "build N" when tools/cores/dolphin changes
+dolphin_engine          https://github.com/dolphin-emu/dolphin.git             f84df02055ab9610feec48e65648cac5a3c098fa  GPL-2.0-or-later (release 2609: Android engine + dolphin-mb.patch, build 9: player 2, netplay game file, surface change kept during boot)
+# PS2 on ARMSX2's libretro core (tag 2.9.5, pcsx2-libretro with Vulkan), run by Emuvo's own
+# Vulkan frontend tools/ps2front (libmbps2.so); needs a user-provided BIOS (docs/armsx2-engine.md).
+# ARMSX2's own Android app code (its engine libemucore_4k) is no longer used.
+armsx2                  https://github.com/ARMSX2/ARMSX2.git                   378e6bce00345886eb3f42851f8d8c8e7c29a99f  GPL-3.0-or-later (libretro core, Vulkan, patch tools/cores/armsx2/armsx2-libretro-mb.patch, PGO, build 9: presents to the window itself, no canvas resize then; mb_armsx2_set_speed)
+# PC games prototype (core_pc, only built into the app with -PmbPcPrototype=true): Box64 v0.4.4 for
+# Android, the program shipped as libbox64.so (docs/pc-emulator-research.md)
+box64                   https://github.com/ptitSeb/box64.git                   2f130fab1d6e1a4ee8a71dc60cfdfcc839ad192a  MIT (v0.4.4, Android build, patched: tools/cores/box64, prototype, build 2)
+# Package C+D completion (2026-12-07): MSX / MSX2 on openMSX's libretro core (WizzardSK/openmsx-libretro,
+# branch libretro; openMSX 21.0 with C-BIOS packed in) and Apple II on AppleWin's libretro core
+# (no firmware built in: tools/cores/applewin), both in the on-demand module core_retro_d
+openmsx                 https://github.com/WizzardSK/openmsx-libretro.git      15a40474811af89bac4be02d657905284bda975f  GPL (openMSX: GPL, any version; some files GPL-2.0-or-later, BSD-3, MIT); C-BIOS BSD-2-Clause
+applewin                https://github.com/audetto/AppleWin.git                6e6df2cb7503af105422a01cfa08a0ebc48486a3  GPL-2.0-or-later (firmware removed: tools/cores/applewin/user-firmware.py)
+# (Dev, owner 2026-12-20 «3DS (Azahar) модулін бастау») Nintendo 3DS, module core_3ds: Azahar's own libretro core (release
+# 2127.1.1), OpenGL ES 3.2, without the built-in Nintendo key blob (decrypted games from the player only)
+azahar        https://github.com/azahar-emu/azahar.git             5f885223e336d9059835cc37255a3999f7dcb042  GPL-2.0-or-later [API 28: Android 9+, as Azahar's own Android app]
+# (Dev 2026-12-20, portable list) Arduboy: Arduous (libretro, simavr ATmega32u4), module core_retro_d; games are the player's .hex
+arduous       https://github.com/libretro/arduous.git              831b83e67ad46e8c86b8165649ff81bc6fc6c157  GPL-3.0 (simavr GPL-3.0)
+# (Dev 2026-12-20, portable list) PlayStation Vita: Vita3K's libretro port (upstream Vita3K 4250 66ddb35d6), Vulkan 1.1;
+# the player's firmware (PSP2UPDAT.PUP) in <system>/vita3k; placed in core_vita with the frontend libmbvita.so
+vita3k        https://github.com/WizzardSK/vita3k-libretro.git     499b742b2fc45c4ec325dc91f9ea70ef47786b70  GPL-2.0 [API 28: Android 9+]
+# (Dev 2026-12-20, portable list) Dreamcast VMU: VeMUlator (libretro), module core_retro_d; the player's VMU games (.vms / .dci)
+vemulator     https://github.com/libretro/vemulator-libretro.git   27a062f6ae532e5028e4fb54f523cc689e78146a  GPL-3.0-or-later
+# (Dev, owner 2026-12-20 20:14 «Қосуды баста») Wii U: Cemu's Android port (SSimco/Cemu, branch android-port), native part only
+# (libCemuAndroid, Vulkan); module core_wiiu with the port's Kotlin native interface and Emuvo's screen; step 1: does it build
+cemu          https://github.com/SSimco/Cemu.git                   8759323e5b72594665b55e02f99db3c1e1e7de8a  MPL-2.0 [API 30: Android 11+]
+# (Dev, owner 2026-12-20 20:14 «Қосуды баста») PlayStation 3: ARMSX3 (ARMSX2 team's Android port of upstream RPCS3, LLVM 23
+# built in-tree and linked statically), arm64 only; step 1: does the core (libarmsx3-core) build on the runner
+armsx3        https://github.com/ARMSX2/ARMSX3.git                 5500d41a3161bb5abf76f07977e79d182e868366  GPL-2.0-only [API 33: Android 13+]
+
+# (Dev 2026-12-20, retro computers) C128, VIC-20, Plus/4 / C16: the same VICE source as vice_x64sc built as x128 / xvic /
+# xplus4; no Commodore ROM embedded (tools/cores/vice/free-roms.py): the player's ROMs in system/vice/<machine>
+vice_x128     https://github.com/libretro/vice-libretro.git        9dba3735d988a857a596cabcc0281ad20bcc90e4  GPL-2.0-or-later (C128; player's ROMs)
+vice_xvic     https://github.com/libretro/vice-libretro.git        9dba3735d988a857a596cabcc0281ad20bcc90e4  GPL-2.0-or-later (VIC-20; player's ROMs)
+vice_xplus4   https://github.com/libretro/vice-libretro.git        9dba3735d988a857a596cabcc0281ad20bcc90e4  GPL-2.0-or-later (Plus/4, C16; player's ROMs)
+# (Dev 2026-12-20, retro computers) Atari ST / STE: Hatari libretro, without capsimage (no .ipf), EmuTOS 1.4 (GPL-2.0+) built in
+hatari        https://github.com/libretro/hatari.git               97182f74909036b99ac898f9fc6b6f420a6a7941  GPL-2.0 (EmuTOS GPL-2.0-or-later)
+# (Dev 2026-12-20, retro computers) Classic Macintosh: Mini vMac libretro (Mac II); the player's MacII.ROM and system disk
+minivmac      https://github.com/libretro/libretro-minivmac.git    babdf7b53d361a7225858b68a8a64efe8b06f5e5  GPL-2.0
+# (Dev 2026-12-20, retro computers) NEC PC-98: NP2kai libretro without fmgen (licence: no commercial use without consent);
+# the player's BIOS and font in <system>/np2kai
+np2kai        https://github.com/libretro/NP2kai.git               1ea561cd7fd62b33f4e7b3f1c2e30fc3e6089f28  MIT (NP2kai) + BSD/GPL-2.0+ parts (LICENSES/), fmgen left out
+# (Dev 2026-12-20, mobile systems) N-Gage / N-Gage 2.0 / Symbian S60: EKA2L1's Android native library; step 1: does it build
+eka2l1        https://github.com/EKA2L1/EKA2L1.git                 cb22188fbce015a238192d6425858b1a40546c62  GPL-3.0
+# (Dev 2026-12-20, PC engines) native engines started from the PC category when a game's files are theirs
+prboom        https://github.com/libretro/libretro-prboom.git      ab781e69a8bdb1e8b086df960b09a786f69850f1  GPL-2.0 (Doom; prboom.wad GPL)
+tyrquake      https://github.com/libretro/tyrquake.git             956701d7ddddeb57f3ace660482c053c78c07418  GPL-2.0 (Quake)
+boom3         https://github.com/libretro/boom3.git                3e85f7177229c02151334bb21077aef89b4dbef5  GPL-3.0 (Doom 3 / dhewm3, id Tech 4)
+tic80         https://github.com/nesbox/TIC-80.git                 3f80fb39cdb07e1d4d71ec631edae0b6dc94dd21  MIT (TIC-80; script engines MIT / BSD; Ruby left out)
+easyrpg       https://github.com/EasyRPG/Player.git                79bf7b00b9a7dc1d349f220b017f868f6f718375  GPL-3.0 (RPG Maker 2000/2003; liblcf MIT 98460e4)
+onscripter    https://github.com/iyzsong/onscripter-libretro.git   ec4ff1842d498faaa844d570becf561d088deea0  GPL-3.0-or-later (NScripter games; deps vendored)
+# (Dev 2026-12-20, PC engines) Heroes of Might and Magic II: fheroes2 (SDL2 2.30.10 + SDL2_mixer 2.8.1 built from source); step 1
+fheroes2      https://github.com/ihhub/fheroes2.git                1c5af2c7207c246f73699832431176c9220fab53  GPL-2.0 (SDL2 / SDL2_mixer zlib)
+openlara      https://github.com/XProger/OpenLara.git              3b268ca4bf986c380f44a26ffd9218bf6d376249  BSD-2-Clause (OpenLara; SDL2 zlib)
+ikemen        https://github.com/ikemen-engine/Ikemen-GO.git       8c0bbcd2dccbcfdafadbe0ba79b692fdc8970e06  MIT (Ikemen GO; deps from source: SDL2 zlib, FFmpeg LGPL-2.1 shared, libvpx BSD-3, libxmp MIT)
+krkrsdl2      https://github.com/krkrsdl2/krkrsdl2.git             16a55558a7ef7b00cf8ba64db13dffdc5af93271  MIT (Kirikiri SDL2; Kirikiri Z core BSD-3-Clause; SDL zlib; FAudio zlib)
+vanillaconquer https://github.com/TheAssemblyArmada/Vanilla-Conquer.git 9103a8e5aa9189ac222b74b5e439d0ae2c4fc39a  GPL-3.0 + EA additional terms (Vanilla Conquer; SDL2 zlib; OpenAL Soft LGPL-2.0+ shared)
+openttd       https://github.com/OpenTTD/OpenTTD.git               61342620bc4c0971b28b3578379b53d04d2f11f1  GPL-2.0 (OpenTTD 14.1; SDL2 zlib; xz/liblzma 0BSD)
+openrct2      https://github.com/OpenRCT2/OpenRCT2.git             7a2f140c39b66336139468ed0892de1d1b1fc6a0  GPL-3.0 (OpenRCT2 v0.5.8; SDL2 zlib; libpng, zstd BSD, ICU Unicode, nlohmann MIT; objects / title sequences CC-BY)
+ruffle        https://github.com/ruffle-rs/ruffle.git              cd4cb8f45f144d5a9209f496ee09b60ad136b5b3  MIT OR Apache-2.0 (Ruffle v0.8.0, web build)
+openxcom      https://github.com/Tibiaworx/openxcom-tftd-android.git 6ccae87e8cbcf05c6565231d8f8c2291138918cd  GPL-3.0 (OpenXcom Extended 8.6.1 Android port; data: MeridianOXC 6028475)
+love          https://github.com/love2d/love-android.git          55feb38fa144f4734c26742389f279fb07d955c0  Zlib (LOVE 11.5, love-android 11.5a; submodule love 6eb8d54)
+openbor       https://github.com/DCurrent/openbor.git              541e59c5525b22f706c2d0260831fe07b7ab8b2e  BSD-3-Clause (OpenBOR)
+cloudpilot    https://github.com/cloudpilot-emu/cloudpilot-emu.git cfb42062b61ce769b85d0ea459e4aaa5dfcd8036  GPL-3.0 (CloudpilotEmu, native core + Emuvo main)
+alephone      https://github.com/Aleph-One-Marathon/alephone.git   fc4c274359088614b58c91af5daa541504cb50cf  GPL-3.0 (Aleph One release-20260930, software renderer)
+vcmi          https://github.com/vcmi/vcmi.git                     6901839ae9760dfcd1d5ff2c4aa4ef6968fee752  GPL-2.0-or-later (VCMI 1.7.5, client only, no Qt) + GPL-3.0 (FuzzyLite)
+vxpemu        https://github.com/AloysHF/VxpEmu.git                f2c82fbd9c7130aa48b13829029af73966c04d03  GPL-3.0-or-later (VxpEmu: MediaTek MRE / Vogins VRE .vxp; no firmware)
+wie           https://github.com/dlunch/wie.git                    c16764f30d6c9c0eef362bb780b19bf6ddda1d2a  MIT (WIE 0.3.5 by Inseok Lee: WIPI/SKVM/G-NEX/BREW; Emuvo's libretro frontend tools/cores/wie; font neodgm OFL-1.1)

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Vibrație</string>
+    <string name="mb_hap_master">Vibrație</string>
+    <string name="mb_hap_master_note">Dezactivată: nimic nu vibrează — butoane, jocuri, gamepaduri</string>
+    <string name="mb_hap_buttons">Butoane pe ecran</string>
+    <string name="mb_hap_button_strength">Intensitatea vibrației butoanelor</string>
+    <string name="mb_hap_light">Slabă</string>
+    <string name="mb_hap_medium">Medie</string>
+    <string name="mb_hap_strong">Puternică</string>
+    <string name="mb_hap_no_strength">Acest telefon nu poate schimba intensitatea</string>
+    <string name="mb_hap_rumble">Intensitatea vibrației în jocuri</string>
+    <string name="mb_hap_rumble_note">Motoarele telefonului și ale gamepadului, pentru fiecare consolă cu vibrație</string>
+    <string name="mb_hap_rumble_note_pad">Motoarele gamepadului; motorul acestui telefon are o singură intensitate</string>
+</resources>

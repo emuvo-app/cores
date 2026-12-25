@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Μορφή οθόνης</string>
+    <string name="mb_sf_original">Πρωτότυπο</string>
+    <string name="mb_sf_full">Πλήρης οθόνη</string>
+    <string name="mb_sf_original_note">Οι αναλογίες της κονσόλας ή του παιχνιδιού, χωρίς τέντωμα ή περικοπή· μπορεί να υπάρχουν μαύρες λωρίδες στις άκρες.</string>
+    <string name="mb_sf_16_9_note">Η εικόνα σε 16:9, στο κέντρο· μαύρες λωρίδες σε οθόνες άλλου σχήματος.</string>
+    <string name="mb_sf_full_note">Η εικόνα γεμίζει όλη την περιοχή παιχνιδιού· χωρίς ευρεία προβολή τεντώνεται.</string>
+    <string name="mb_wide">Ευρεία προβολή</string>
+    <string name="mb_wide_note">Διευρύνει το οπτικό πεδίο χωρίς να τεντώνει την εικόνα</string>
+    <string name="mb_wide_unsupported">Δεν υποστηρίζεται</string>
+    <string name="mb_wide_original">Μη διαθέσιμο με «Πρωτότυπο»</string>
+</resources>

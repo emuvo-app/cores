@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_notice_title">Emuvo</string>
+    <string name="mb_notice_yes">Иә</string>
+    <string name="mb_notice_no">Жоқ</string>
+    <string name="mb_notice_saved_slot">%1$d-ұяшыққа сақталды</string>
+    <string name="mb_notice_loaded_slot">%1$d-ұяшық жүктелді</string>
+    <string name="mb_notice_save_failed">%1$d-ұяшыққа сақтау мүмкін болмады. Басқа ұяшықты қолданып көріңіз.</string>
+    <string name="mb_ff_off">өшірулі</string>
+    <string name="mb_ff_on">Жылдамдату %1$s</string>
+    <string name="mb_state_confirm_save">%1$d-ұяшықты қайта жазу керек пе?</string>
+    <string name="mb_state_confirm_save_note">Бұл ұяшықтағы сақтау ауыстырылады.</string>
+    <string name="mb_state_confirm_save_yes">Қайта жазу</string>
+    <string name="mb_state_confirm_load">%1$d-ұяшықты жүктеу керек пе?</string>
+    <string name="mb_state_confirm_load_note">Сол сақтаудан кейін ойнағаныңыз жоғалады.</string>
+    <string name="mb_state_confirm_load_yes">Жүктеу</string>
+    <string name="mb_state_confirm_never">Енді сұрамау</string>
+    <string name="mb_state_confirm_never_note">Сақтау мен жүктеу бұдан былай сұрамайды. Сұрақты қайтару: Баптаулар → Сақтаулар мен файлдар → Сақтауларды қайта жазу мен жүктеуді растау.</string>
+    <string name="mb_shot_saved">Скриншот сақталды: %1$s</string>
+    <string name="mb_shot_failed">Скриншот жасалмады</string>
+</resources>

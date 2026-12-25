@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Графика қатесі</string>
+    <string name="mb_dolphin_gfx_text">Эмулятор процессор мен графиканың үйлесімін жоғалтты. Ойын қатып қалуы мүмкін. Әдетте осы ойын үшін «Dual Core» өшіру көмектеседі — ойын сәл баяулайды, бірақ бұл қатесіз жүреді.</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» өшірулі болса да, эмулятор графика үйлесімін қайта жоғалтты. Бұл ойын эмуляторда әзірге нашар жұмыс істейтін сияқты. Бізге хабарлаңыз — қарап шығамыз.</string>
+    <string name="mb_dolphin_gfx_continue">Осылай жалғастыру</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core-ды өшіріп, қайта іске қосу</string>
+    <string name="mb_dolphin_gfx_off">Бұл ойын үшін «Dual Core» өшірілді</string>
+    <string name="mb_dolphin_gfx_off_note">Ойын қайта басталып жатыр. Ойын сақтаулары мен ұяшықтарыңыз орнында.</string>
+    <string name="mb_dolphin_gfx_done">%1$s үшін «Dual Core» («Екі ағынды режим») өшірулі · оны «Ойын баптаулары» ішінде қосуға болады</string>
+</resources>

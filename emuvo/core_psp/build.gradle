@@ -1,0 +1,78 @@
+// Emuvo on-demand module for PSP (Play Feature Delivery).
+// Always: the PPSSPP libretro core (fallback engine, Emuvo's own game screen).
+// When CI has placed PPSSPP's Android engine in src/ppsspp (tools/cores/build-cores.sh +
+// place-cores.sh): libppsspp_jni.so, PPSSPP's Java runtime with Emuvo's MbBridge, and
+// Emuvo's game screen MbPspActivity (src/mb, extends PpssppActivity). See docs/psp-engine.md.
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+def engine = file('src/ppsspp/java').isDirectory()
+
+android {
+    // PPSSPP's Java code uses BuildConfig of its own package
+    namespace engine ? 'org.ppsspp.ppsspp' : 'app.emuvo.core.psp'
+    compileSdk COMPILE_SDK
+    // night 3 §17: with the NDK known, AGP strips the placed core libraries' symbol tables
+    // (.symtab/.strtab, not used at run time) as it already did for app and game_retro
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        minSdk MIN_SDK
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+            proguardFiles 'proguard-ppsspp.pro'
+        }
+        debug {
+            if (System.getenv('MB_MINIFY_DEBUG') == 'true') { proguardFiles 'proguard-ppsspp.pro' }
+        }
+    }
+
+    buildFeatures {
+        buildConfig engine
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            if (engine) {
+                manifest.srcFile 'src/ppsspp-manifest/AndroidManifest.xml'
+                // src/mb (MbPspActivity) extends PpssppActivity: compiled only with the engine
+                java.srcDirs += ['src/ppsspp/java', 'src/ppsspp-stub/java', 'src/mb/java']
+                res.srcDirs += ['src/ppsspp/res', 'src/mb/res']
+                assets.srcDirs += 'src/ppsspp/assets'
+            }
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    // the only Emuvo code the module uses (MIT; app is only its base for Play Feature Delivery)
+    implementation project(':common')
+    if (engine) {
+        implementation 'androidx.appcompat:appcompat:1.8.0'
+        implementation 'androidx.documentfile:documentfile:1.1.0'
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">다음 빈 플레이어가 됩니다</string>
+    <string name="mb_net_search_title">네트워크 게임 찾는 중…</string>
+    <string name="mb_net_searching">찾는 중…</string>
+    <string name="mb_net_manual_note">휴대폰이 목록에 없으면</string>
+    <string name="mb_net_none_h">아무도 없으면</string>
+    <string name="mb_net_none_s1">다른 휴대폰에서 “%1$s”을(를) 누르세요</string>
+    <string name="mb_net_none_s2n">또는 휴대폰 중 하나의 핫스팟에</string>
+    <string name="mb_net_cancel_game">게임 취소</string>
+    <string name="mb_net_back_to_game">게임으로 돌아가기</string>
+</resources>

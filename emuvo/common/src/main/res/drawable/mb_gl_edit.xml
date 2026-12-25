@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- UX/UI decision 6 (2026-12-19): line icon, edit (✎); 24 dp, 1.8 stroke, white (tinted by the text) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.8" android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000" android:pathData="M4,20H8L19,9L15,5L4,16Z M13.5,6.5L17.5,10.5" />
+</vector>

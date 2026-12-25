@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack tr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Otomatik döndür</string>
+    <string name="mb_orient_landscape">Yatay</string>
+    <string name="mb_orient_portrait">Dikey</string>
+</resources>

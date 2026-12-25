@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- (2026-12-21) the premium gamepad pages: «Стики и курки» as a page, «Настроить геймпад», the gamepad tab -->
+<resources>
+    <string name="mb_tune_how">Қалай жұмыс істейді</string>
+    <string name="mb_tune_inverse">Керісінше</string>
+    <string name="mb_tune_lr">⇄ Сол-оң</string>
+    <string name="mb_tune_ud">⇅ Жоғары-төмен</string>
+    <string name="mb_tune_left">Сол стик</string>
+    <string name="mb_tune_right">Оң стик</string>
+    <string name="mb_tune_trigger_label">Триггер</string>
+    <string name="mb_tune_pressed">Басылды</string>
+    <string name="mb_tune_not_pressed">Әлі басылған жоқ</string>
+    <string name="mb_pad_setup_standard">↺ Стандартты</string>
+    <string name="mb_gpx_title">ГЕЙМПАД</string>
+    <string name="mb_gp_hint_off">Геймпадты қосып, Bluetooth не кабель арқылы жалғаңыз — Emuvo оны өзі табады</string>
+    <string name="mb_gp_hint_on">Қосылған · %1$s батырмалары тағайындалған</string>
+    <string name="mb_gp_setup_sub">Геймпадтың қай батырмасы %1$s-тің қай батырмасы</string>
+    <string name="mb_gp_tune_off">Геймпад қосылғанда қолжетімді</string>
+    <string name="mb_pe_hidden_keys">Жасырын батырмалар</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_dolphin_no_state">Geen stoor in hierdie gleuf nie</string>
+    <string name="mb_dolphin_menu">Kieslys</string>
+    <string name="mb_dolphin_game_missing">Die speletjielêer is nie gevind nie</string>
+    <string name="mb_dolphin_alert_title">Kan nie die speletjie begin nie</string>
+    <string name="mb_dolphin_bad_disc">Hierdie lêer is nie ’n GameCube- of Wii-skyf nie, of dit is beskadig. Kopieer die speletjie weer van jou eie skyf.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopie werk dalk nie met OpenGL op hierdie foon se grafiese skyfie nie. Vulkan word aanbeveel (Videoverwerker).</string>
+</resources>

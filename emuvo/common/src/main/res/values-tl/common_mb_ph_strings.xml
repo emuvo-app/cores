@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Itutok dito ang camera ng kabilang phone</string>
+    <string name="mb_ph_nowifi">Walang Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Kumonekta sa Wi-Fi o i-on ang hotspot — kusang lalabas ang QR code</string>
+    <string name="mb_ph_open_wifi">Buksan ang Wi-Fi</string>
+    <string name="mb_ph_wifi">Parehong Wi-Fi</string>
+    <string name="mb_ph_wifi_n">May Wi-Fi · hindi kailangan ng internet</string>
+    <string name="mb_ph_wifi_no">o ang hotspot ng phone na ito</string>
+    <string name="mb_ph_scan">I-scan ang QR code</string>
+    <string name="mb_ph_scan_n">Magbubukas ang page na may mga button — walang app na kailangan</string>
+    <string name="mb_ph_hold">Hawakan nang pahiga ang phone</string>
+    <string name="mb_ph_hold_n">Bawat phone — ang susunod na bakanteng puwesto</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Vain näin monta paikkaa on auki muille pelaajille</string>
+    <string name="mb_gp_auto_list">Automaattinen, pelilistasta (%1$d)</string>
+    <string name="mb_gp_line">Pelaajia tässä pelissä: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d pelaaja</item>
+        <item quantity="other">%d pelaajaa</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automaattinen (%1$d)</string>
+    <string name="mb_gp_players_title">Pelaajia tässä pelissä</string>
+</resources>

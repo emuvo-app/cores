@@ -1,0 +1,383 @@
+diff --git a/pcsx2-libretro/Main.cpp b/pcsx2-libretro/Main.cpp
+index 24210fb..e024208 100644
+--- a/pcsx2-libretro/Main.cpp
++++ b/pcsx2-libretro/Main.cpp
+@@ -18,6 +18,9 @@
+ //  M4: save states over retro_serialize, disk control, memcard-per-content.
+ 
+ #include <algorithm>
++#ifdef __ANDROID__
++#include <android/native_window.h>
++#endif
+ #include <atomic>
+ #include <cmath>
+ #include <chrono>
+@@ -142,6 +145,26 @@ namespace LibretroCore
+ 
+ // Settings persistence (INI under the frontend's system directory).
+ static std::unique_ptr<INISettingsInterface> s_base_settings;
++
++// Emuvo: how many players' pads are plugged in (2: both ports; 3-5: the multitap in port 1 too;
++// 6-8: in port 2 as well). The frontend opens a port with retro_set_controller_port_device.
++static std::atomic<int> s_mb_ports{2};
++
++// Emuvo: the pads of s_mb_ports in the settings (the caller applies them). Player 2's pad is
++// always in (PCSX2's default leaves port 2 empty, so a second player had no pad).
++static void MbSetPads(int ports)
++{
++	auto lock = Host::GetSettingsLock();
++	s_base_settings->SetBoolValue("Pad", "MultitapPort1", ports > 2);
++	s_base_settings->SetBoolValue("Pad", "MultitapPort2", ports > 5);
++	s_base_settings->SetStringValue("Pad2", "Type", "DualShock2");
++	for (int i = 3; i <= 8; i++)
++	{
++		// unified slots 3-5 (Pad3-Pad5) are port 1's B-D, 6-8 port 2's B-D
++		const bool in = i <= 5 ? ports > 2 && i - 1 <= ports : ports > 5;
++		s_base_settings->SetStringValue(("Pad" + std::to_string(i)).c_str(), "Type", in ? "DualShock2" : "None");
++	}
++}
+ static std::unique_ptr<INISettingsInterface> s_secrets_settings;
+ 
+ static std::atomic<bool> s_shutdown_requested{false};
+@@ -232,6 +255,30 @@ bool LibretroCore::InitializeConfig()
+ 	if (FileSystem::FileExists(secrets_path.c_str()))
+ 		s_secrets_settings->Load();
+ 
++	// Emuvo: the frontend's own values (folders of the memory cards and save states, the
++	// BIOS, speed settings) from <settings>/emuvo.ini, on top of the settings file, every
++	// start; the libretro overrides below still come last.
++	{
++		const std::string mb_path = Path::Combine(EmuFolders::Settings, "emuvo.ini");
++		if (FileSystem::FileExists(mb_path.c_str()))
++		{
++			INISettingsInterface mb(mb_path);
++			if (mb.Load())
++			{
++				auto lock = Host::GetSettingsLock();
++				static constexpr const char* sections[] = {"Folders", "EmuCore", "EmuCore/Speedhacks", "EmuCore/GS",
++					"EmuCore/Gamefixes", "EmuCore/CPU", "EmuCore/CPU/Recompiler", "SPU2", "SPU2/Output", "MemoryCards",
++					"Filenames", "Achievements", "UI"};
++				for (const char* section : sections)
++					for (const auto& [key, value] : mb.GetKeyValueList(section))
++						s_base_settings->SetStringValue(section, key.c_str(), value.c_str());
++			}
++		}
++	}
++
++	// Emuvo: player 2's pad in from the start (players 3-8 when the frontend opens them)
++	MbSetPads(s_mb_ports.load());
++
+ 	// Libretro-core overrides: the shared-context Vulkan renderer, and SDL
+ 	// input/audio replaced by the libretro paths.
+ 	{
+@@ -332,12 +379,40 @@ void Host::EndTextInput()
+ {
+ }
+ 
++#ifdef __ANDROID__
++// Emuvo: the GS presents to the game screen's window itself (its own VKSwapChain), so a frame is
++// drawn into the screen in one step instead of into a canvas the frontend then copies. The
++// frontend hands the window over with mb_armsx2_set_window (null while the screen has none).
++static std::mutex s_mb_window_mutex;
++static ANativeWindow* s_mb_window = nullptr;
++static bool s_mb_present = false;
++#endif
++
+ static std::optional<WindowInfo> BuildLibretroWindowInfo()
+ {
+ 	// M1: no surface at all — the Null renderer is the only allowed provider.
+ 	// M2 will return a WindowInfo describing the negotiated Vulkan context.
+ 	WindowInfo wi;
+ 	wi.type = WindowInfo::Type::Surfaceless;
++#ifdef __ANDROID__
++	{
++		std::lock_guard<std::mutex> lock(s_mb_window_mutex);
++		if (s_mb_present)
++		{
++			// the device is made for Android windows even while there is none yet
++			wi.pending_type = WindowInfo::Type::Android;
++			if (s_mb_window)
++			{
++				wi.type = WindowInfo::Type::Android;
++				wi.window_handle = s_mb_window;
++				wi.surface_width = static_cast<u32>(std::max(1, ANativeWindow_getWidth(s_mb_window)));
++				wi.surface_height = static_cast<u32>(std::max(1, ANativeWindow_getHeight(s_mb_window)));
++				wi.surface_scale = 1.0f;
++				return wi;
++			}
++		}
++	}
++#endif
+ 	wi.surface_width = LibretroCore::kFrameWidth;
+ 	wi.surface_height = LibretroCore::kFrameHeight;
+ 	wi.surface_scale = 1.0f;
+@@ -1762,6 +1837,19 @@ RETRO_API void retro_get_system_av_info(struct retro_system_av_info* info)
+ 
+ RETRO_API void retro_set_controller_port_device(unsigned port, unsigned device)
+ {
++	// Emuvo: a third (… eighth) player plugs the multitap in, its pad with it; PCSX2 sees the
++	// pads come in as a console does (eject ticks), the game running on.
++	if (port < 2 || port >= 8 || device == RETRO_DEVICE_NONE)
++		return;
++	const int want = static_cast<int>(port) + 1;
++	int now = s_mb_ports.load();
++	if (want <= now || !s_mb_ports.compare_exchange_strong(now, want))
++		return;
++	if (!s_base_settings)
++		return; // before the settings: InitializeConfig sets them
++	MbSetPads(want);
++	if (VMManager::HasValidVM())
++		Host::RunOnCPUThread([]() { VMManager::ApplySettings(); }, false);
+ }
+ 
+ RETRO_API void retro_reset(void)
+@@ -2110,6 +2198,7 @@ RETRO_API void retro_unload_game(void)
+ 
+ 	s_base_settings.reset();
+ 	s_secrets_settings.reset();
++	s_mb_ports.store(2); // (Emuvo: the next game starts with two pads again)
+ 	LibretroCore::s_content_path.clear();
+ 	s_disk_images.clear();
+ 	s_disk_index = 0;
+@@ -2138,8 +2227,11 @@ RETRO_API void retro_run(void)
+ 	// bind slots (bypasses InputManager entirely).
+ 	if (VMManager::HasValidVM())
+ 	{
+-		if (PadBase* pad = Pad::GetPad(0))
+-		{
++		// Emuvo: every player's pad, not only the first. Player 2 is the second port's pad; with the
++		// multitap in port 1 (players 3-5 opened) players 2-4 are its slots B-D, and player 2's buttons
++		// also reach port 2's pad, for the games that read player 2 there even with a multitap in;
++		// with both multitaps (players 6-8) port 2's slots A-D are players 5-8.
++		const auto feed = [](PadBase* pad, unsigned port) {
+ 			static constexpr struct
+ 			{
+ 				unsigned retro;
+@@ -2163,17 +2255,17 @@ RETRO_API void retro_run(void)
+ 				{RETRO_DEVICE_ID_JOYPAD_R3, PadDualshock2::Inputs::PAD_R3},
+ 			};
+ 			for (const auto& m : bmap)
+-				pad->Set(m.ds2, input_state_cb(0, RETRO_DEVICE_JOYPAD, 0, m.retro) ? 1.0f : 0.0f);
++				pad->Set(m.ds2, input_state_cb(port, RETRO_DEVICE_JOYPAD, 0, m.retro) ? 1.0f : 0.0f);
+ 
+ 			// Analog sticks: split each axis into the two directional slots.
+ 			const auto axis = [](s16 v, bool positive) {
+ 				const float f = std::clamp(static_cast<float>(v) / 32767.0f, -1.0f, 1.0f);
+ 				return positive ? std::max(f, 0.0f) : std::max(-f, 0.0f);
+ 			};
+-			const s16 lx = input_state_cb(0, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_LEFT, RETRO_DEVICE_ID_ANALOG_X);
+-			const s16 ly = input_state_cb(0, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_LEFT, RETRO_DEVICE_ID_ANALOG_Y);
+-			const s16 rx = input_state_cb(0, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_RIGHT, RETRO_DEVICE_ID_ANALOG_X);
+-			const s16 ry = input_state_cb(0, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_RIGHT, RETRO_DEVICE_ID_ANALOG_Y);
++			const s16 lx = input_state_cb(port, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_LEFT, RETRO_DEVICE_ID_ANALOG_X);
++			const s16 ly = input_state_cb(port, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_LEFT, RETRO_DEVICE_ID_ANALOG_Y);
++			const s16 rx = input_state_cb(port, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_RIGHT, RETRO_DEVICE_ID_ANALOG_X);
++			const s16 ry = input_state_cb(port, RETRO_DEVICE_ANALOG, RETRO_DEVICE_INDEX_ANALOG_RIGHT, RETRO_DEVICE_ID_ANALOG_Y);
+ 			pad->Set(PadDualshock2::Inputs::PAD_L_RIGHT, axis(lx, true));
+ 			pad->Set(PadDualshock2::Inputs::PAD_L_LEFT, axis(lx, false));
+ 			pad->Set(PadDualshock2::Inputs::PAD_L_DOWN, axis(ly, true));
+@@ -2182,6 +2274,20 @@ RETRO_API void retro_run(void)
+ 			pad->Set(PadDualshock2::Inputs::PAD_R_LEFT, axis(rx, false));
+ 			pad->Set(PadDualshock2::Inputs::PAD_R_DOWN, axis(ry, true));
+ 			pad->Set(PadDualshock2::Inputs::PAD_R_UP, axis(ry, false));
++		};
++		const int ports = s_mb_ports.load(std::memory_order_relaxed);
++		for (unsigned port = 0; port < static_cast<unsigned>(ports) && port < 8; port++)
++		{
++			u32 slot = port;
++			if (ports > 2 && ports <= 5)
++				slot = port == 0 ? 0 : port <= 3 ? port + 1 : 1;
++			else if (ports > 5)
++				slot = port == 0 ? 0 : port <= 3 ? port + 1 : port == 4 ? 1 : port;
++			if (PadBase* pad = Pad::GetPad(static_cast<u8>(slot)))
++				feed(pad, port);
++			if (port == 1 && ports > 2 && ports <= 4) // (with a fifth player port 2's pad is theirs)
++				if (PadBase* pad2 = Pad::GetPad(static_cast<u8>(1)))
++					feed(pad2, port);
+ 		}
+ 	}
+ 
+@@ -2476,3 +2582,81 @@ RETRO_API size_t retro_get_memory_size(unsigned id)
+ {
+ 	return 0;
+ }
++
++// Emuvo: the 2× button of the game screen (held): PCSX2's turbo speed (TurboScalar, 2× by
++// default) while held, the normal speed again when let go. Looked up by name by Emuvo's
++// frontend (tools/ps2front); run on the CPU thread as PCSX2's own hotkey does.
++extern "C" __attribute__((visibility("default"))) void mb_armsx2_set_turbo(int on)
++{
++	Host::RunOnCPUThread([on]() {
++		VMManager::SetLimiterMode(on ? LimiterModeType::Turbo : LimiterModeType::Nominal);
++	}, false);
++}
++
++// Emuvo: the speed-up / slow-down buttons (UI-45) at the speed the player chose, in percent of
++// the console's (150-400 faster through TurboScalar, 75-25 slower through SlomoScalar, 100 its
++// own). Through Nominal first, so a new scalar in the same mode takes effect too.
++extern "C" __attribute__((visibility("default"))) void mb_armsx2_set_speed(int percent)
++{
++	Host::RunOnCPUThread([percent]() {
++		LimiterModeType mode = LimiterModeType::Nominal;
++		if (percent > 100)
++		{
++			EmuConfig.EmulationSpeed.TurboScalar = percent / 100.0f;
++			mode = LimiterModeType::Turbo;
++		}
++		else if (percent < 100)
++		{
++			EmuConfig.EmulationSpeed.SlomoScalar = percent / 100.0f;
++			mode = LimiterModeType::Slomo;
++		}
++		VMManager::SetLimiterMode(LimiterModeType::Nominal);
++		VMManager::SetLimiterMode(mode);
++	}, false);
++}
++
++#ifdef __ANDROID__
++// Emuvo: the game screen's window for the GS to present to (see BuildLibretroWindowInfo), or null
++// when the screen has none (background). Returns once the GS thread has taken the new window (or
++// let go of the old one), at most 2 s, so the frontend may give the old window back afterwards.
++extern "C" __attribute__((visibility("default"))) void mb_armsx2_set_window(void* window)
++{
++	ANativeWindow* old;
++	{
++		std::lock_guard<std::mutex> lock(s_mb_window_mutex);
++		s_mb_present = true;
++		old = s_mb_window;
++		s_mb_window = static_cast<ANativeWindow*>(window);
++		if (s_mb_window)
++			ANativeWindow_acquire(s_mb_window);
++	}
++	if (MTGS::IsOpen())
++	{
++		auto done = std::make_shared<std::atomic_bool>(false);
++		MTGS::UpdateDisplayWindow();
++		Host::RunOnGSThread([done]() { done->store(true, std::memory_order_release); });
++		for (int i = 0; i < 2000 && !done->load(std::memory_order_acquire); i++)
++			std::this_thread::sleep_for(std::chrono::milliseconds(1));
++		if (!done->load(std::memory_order_acquire))
++			log_cb(RETRO_LOG_ERROR, "The GS thread did not take the new window in time.\n");
++	}
++	if (old)
++		ANativeWindow_release(old);
++}
++
++// Emuvo: the game screen's pause (menu, background): the VM itself stops, so the GS shows the
++// last frame (and presents it again on a new window, MTGS::UpdateDisplayWindow).
++extern "C" __attribute__((visibility("default"))) void mb_armsx2_set_paused(int on)
++{
++	Host::RunOnCPUThread([on]() {
++		if (VMManager::HasValidVM())
++			VMManager::SetPaused(on != 0);
++	}, false);
++}
++
++// Emuvo: frames the GS has presented to the window so far (the frontend's frame count).
++extern "C" __attribute__((visibility("default"))) unsigned long long mb_armsx2_presented_frames(void)
++{
++	return VKLibretro::PresentedFrames();
++}
++#endif
+diff --git a/pcsx2/GS/Renderers/Common/GSRenderer.cpp b/pcsx2/GS/Renderers/Common/GSRenderer.cpp
+index e131e90..8c035c0 100644
+--- a/pcsx2/GS/Renderers/Common/GSRenderer.cpp
++++ b/pcsx2/GS/Renderers/Common/GSRenderer.cpp
+@@ -1278,7 +1278,9 @@ void GSRenderer::VSync(u32 field, bool registers_written, bool idle_frame)
+ 			// clamped to the geometry advertised to the frontend — so internal
+ 			// upscale survives the present pass. Resize before the draw rect
+ 			// below is computed so the whole frame stays consistent.
+-			if (VKLibretro::Active)
++			// (Emuvo: not when the GS presents to the game screen's own window; that window's size
++			// is the screen's, the picture is fitted into it like in the standalone app)
++			if (VKLibretro::Active && !g_gs_device->HasSurface())
+ 			{
+ 				const float aspect = GetCurrentAspectRatioFloat(GetVideoMode() == GSVideoMode::SDTV_480P);
+ 				float fwidth = static_cast<float>(current->GetWidth());
+diff --git a/pcsx2/GS/Renderers/Vulkan/GSDeviceVK.cpp b/pcsx2/GS/Renderers/Vulkan/GSDeviceVK.cpp
+index 1376ffd..c1fea41 100644
+--- a/pcsx2/GS/Renderers/Vulkan/GSDeviceVK.cpp
++++ b/pcsx2/GS/Renderers/Vulkan/GSDeviceVK.cpp
+@@ -3868,6 +3868,8 @@ void GSDeviceVK::EndPresent()
+ 
+ 	SubmitCommandBuffer(m_swap_chain.get());
+ 	MoveToNextCommandBuffer();
++	if (VKLibretro::Active)
++		VKLibretro::NotePresented(); // Emuvo: the frontend's frame count
+ 
+ 	InvalidateCachedState();
+ }
+diff --git a/pcsx2/GS/Renderers/Vulkan/VKLibretro.cpp b/pcsx2/GS/Renderers/Vulkan/VKLibretro.cpp
+index 5bba9b2..d05bca1 100644
+--- a/pcsx2/GS/Renderers/Vulkan/VKLibretro.cpp
++++ b/pcsx2/GS/Renderers/Vulkan/VKLibretro.cpp
+@@ -5,6 +5,7 @@
+ 
+ #include "common/Console.h"
+ 
++#include <atomic>
+ #include <condition_variable>
+ #include <cstring>
+ #include <mutex>
+@@ -154,6 +155,10 @@ namespace VKLibretro
+ 	static u64 s_frame_serial = 0;
+ 	static u64 s_frame_consumed = 0;
+ 	static bool s_pacing = false;
++	// Emuvo: free running (mb_armsx2_set_free_running): the GS thread never waits for the
++	// frontend, as in ARMSX2's own app where it presents to its swapchain itself; the frontend
++	// shows the newest frame whenever it gets to it. The PS2's speed stays with the frame limiter.
++	static bool s_mb_free_running = false;
+ 
+ 	void PublishFrame(const Frame& frame)
+ 	{
+@@ -163,7 +168,7 @@ namespace VKLibretro
+ 		// Block the GS thread until retro_run picks the frame up (or pacing
+ 		// gets aborted for shutdown): one presented frame per retro_run.
+ 		s_frame_consumed_cv.wait(
+-			lock, []() { return !s_pacing || s_frame_consumed == s_frame_serial; });
++			lock, []() { return !s_pacing || s_mb_free_running || s_frame_consumed == s_frame_serial; });
+ 	}
+ 
+ 	bool ConsumeFrame(Frame* out_frame)
+@@ -202,3 +207,28 @@ namespace VKLibretro
+ 		s_frame_consumed_cv.notify_all();
+ 	}
+ } // namespace VKLibretro
++
++namespace VKLibretro
++{
++	static std::atomic<u64> s_mb_presented{0};
++
++	void NotePresented()
++	{
++		s_mb_presented.fetch_add(1, std::memory_order_relaxed);
++	}
++
++	u64 PresentedFrames()
++	{
++		return s_mb_presented.load(std::memory_order_relaxed);
++	}
++} // namespace VKLibretro
++
++// Emuvo's frontend (tools/ps2front) turns this on once the game runs: looked up by name
++extern "C" __attribute__((visibility("default"))) void mb_armsx2_set_free_running(int on)
++{
++	{
++		std::lock_guard<std::mutex> lock(VKLibretro::s_frame_mutex);
++		VKLibretro::s_mb_free_running = on != 0;
++	}
++	VKLibretro::s_frame_consumed_cv.notify_all();
++}
+diff --git a/pcsx2/GS/Renderers/Vulkan/VKLibretro.h b/pcsx2/GS/Renderers/Vulkan/VKLibretro.h
+index 0f333e3..2d4fe56 100644
+--- a/pcsx2/GS/Renderers/Vulkan/VKLibretro.h
++++ b/pcsx2/GS/Renderers/Vulkan/VKLibretro.h
+@@ -80,4 +80,8 @@ namespace VKLibretro
+ 	void AbortPacing();
+ 
+ 	void Shutdown();
++
++	// Emuvo: counts the frames the GS presented to its own swap chain (the frontend's window).
++	void NotePresented();
++	u64 PresentedFrames();
+ } // namespace VKLibretro

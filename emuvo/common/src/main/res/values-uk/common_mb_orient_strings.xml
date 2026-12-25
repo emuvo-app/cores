@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Автоповорот</string>
+    <string name="mb_orient_landscape">Альбомна</string>
+    <string name="mb_orient_portrait">Портретна</string>
+</resources>

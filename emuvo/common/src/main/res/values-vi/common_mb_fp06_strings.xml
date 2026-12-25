@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Rung</string>
+    <string name="mb_hap_master">Rung</string>
+    <string name="mb_hap_master_note">Tắt: không gì rung — nút, trò chơi, tay cầm</string>
+    <string name="mb_hap_buttons">Nút trên màn hình</string>
+    <string name="mb_hap_button_strength">Độ mạnh rung của nút</string>
+    <string name="mb_hap_light">Nhẹ</string>
+    <string name="mb_hap_medium">Vừa</string>
+    <string name="mb_hap_strong">Mạnh</string>
+    <string name="mb_hap_no_strength">Điện thoại này không đổi được độ mạnh</string>
+    <string name="mb_hap_rumble">Độ mạnh rung trong trò chơi</string>
+    <string name="mb_hap_rumble_note">Mô-tơ của điện thoại và tay cầm, cho mọi máy có rung</string>
+    <string name="mb_hap_rumble_note_pad">Mô-tơ tay cầm; mô-tơ của điện thoại này chỉ có một mức</string>
+</resources>

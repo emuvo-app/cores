@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- package C+D completion (2026-12-07): Apple II firmware, ScummVM folders, Arcade screen. MASTER-04: machine-prepared, needs review by a native speaker -->
+<resources>
+    <string name="mb_arcade_no_engine">このビルドには Arcade のゲーム画面が含まれていません。</string>
+    <string name="mb_arcade_no_picture">ゲームの画面が表示されません。ROM セットが不完全か、この MAME が対応していない可能性があります。メニュー → 問題を報告。</string>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ky: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Ким ойноп жатат · %1$d</string>
+    <string name="mb_pw_you">1-оюнчу · сиз</string>
+    <string name="mb_pw_touch">Экрандагы баскычтар</string>
+    <string name="mb_pw_src_pad">%1$s · геймпад</string>
+    <string name="mb_pw_src_stream">%1$s · трансляция</string>
+    <string name="mb_pw_src_phone">%1$s · телефон геймпад катары</string>
+    <string name="mb_pw_src_net">%1$s · тармактык оюн</string>
+    <string name="mb_pw_src_via">%1$s аркылуу</string>
+    <string name="mb_pw_phone_n">%1$d-телефон</string>
+    <string name="mb_pw_free">Бош орун</string>
+    <string name="mb_pw_free_n">%2$d ичинен дагы %1$d</string>
+    <string name="mb_pw_over">Орунсуз көрүп жатат: %1$d</string>
+    <string name="mb_pw_over_n">Бардык %1$d орун ээленген</string>
+    <string name="mb_pw_ways">Чогуу ойноо</string>
+    <string name="mb_pw_pads_n">Туташкан: %1$d</string>
+    <string name="mb_pw_watching">Көрүп жатат: %1$d · ар биринин өз оюнчусу</string>
+    <string name="mb_pw_watching_some">Көрүп жатат: %1$d · ойноп жатат: %2$d</string>
+    <string name="mb_pw_net_on">Жүрүп жатат · %1$d телефон</string>
+</resources>

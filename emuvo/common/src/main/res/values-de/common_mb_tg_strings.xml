@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">WLAN wählen</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Hotspot einschalten und «Zurück» drücken — schon bist du wieder im Spiel</string>
+    <string name="mb_tg_help_title">So spielt ihr zu zweit</string>
+    <string name="mb_tg_h1">1. Ein WLAN für beide</string>
+    <string name="mb_tg_h1n">Meist das WLAN zu Hause: beide sind damit verbunden. Kein WLAN — einer tippt «Hotspot», der andere wählt ihn unter «WLAN wählen».</string>
+    <string name="mb_tg_h2">2. Beide öffnen das Spiel</string>
+    <string name="mb_tg_h2n">Dasselbe Spiel. In seinem Menü — Mehrspieler (heißt mal «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Einer — «Erstellen», der andere — «Suchen»</string>
+    <string name="mb_tg_h3n">Im Menü des Spiels selbst (heißt mal «Server» / «Client», «Host» / «Join»). Der Freund erscheint links in «Spieler».</string>
+    <string name="mb_tg_ok">Verstanden</string>
+    <string name="mb_tg_you">du</string>
+    <string name="mb_tg_friend">Freund</string>
+    <string name="mb_tg_pic_multi">Mehrspieler</string>
+    <string name="mb_tg_pic_create">Erstellen</string>
+    <string name="mb_tg_pic_find">Suchen</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth über WLAN</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc über WLAN</string>
+    <string name="mb_tg_same_file">Dieselbe Spieldatei auf beiden Handys.</string>
+    <string name="mb_tg_here">Im Netz · dasselbe Spiel</string>
+    <string name="mb_tg_appear">Erscheinen hier von selbst</string>
+    <string name="mb_tg_s2">Der andere öffnet dieses Spiel</string>
+    <string name="mb_tg_s2n">Er erscheint links von selbst</string>
+    <string name="mb_tg_s2_done">%1$s ist da</string>
+    <string name="mb_tg_s3">Im Menü des Spiels — Mehrspieler</string>
+    <string name="mb_tg_s3n_java">Einer — «Erstellen», der andere — «Suchen»</string>
+</resources>

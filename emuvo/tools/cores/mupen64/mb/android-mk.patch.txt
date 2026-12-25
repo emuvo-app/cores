@@ -1,0 +1,3 @@
+# --- Emuvo: no xBRZ (GPL-3.0 only), see tools/cores/mupen64/mb ---
+SOURCES_CXX := $(filter-out $(VIDEODIR_GLIDEN64)/src/GLideNHQ/TextureFilters_xbrz.cpp,$(SOURCES_CXX))
+# --- end Emuvo ---

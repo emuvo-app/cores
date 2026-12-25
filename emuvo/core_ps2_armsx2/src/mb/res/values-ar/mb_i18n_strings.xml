@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">محرك PS2 المسمّى ARMSX2 غير موجود في هذا الإصدار.</string>
+    <string name="mb_armsx2_game_missing">يتعذّر العثور على ملف اللعبة.</string>
+    <string name="mb_armsx2_boot_failed">تعذّر تشغيل اللعبة: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">تعذّر الحفظ</string>
+    <string name="mb_armsx2_state_loaded">تم التحميل</string>
+    <string name="mb_armsx2_no_state">لا يوجد حفظ في هذه الخانة</string>
+    <string name="mb_armsx2_no_picture">لا تعرض اللعبة أي صورة: تعذّر على النواة تشغيل القرص أو BIOS. جرّب ملف لعبة أو BIOS آخر، أو القائمة ← الإبلاغ عن مشكلة.</string>
+</resources>

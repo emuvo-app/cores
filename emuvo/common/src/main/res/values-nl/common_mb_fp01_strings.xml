@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Slot %1$d is vergrendeld</string>
+    <string name="mb_fp_locked_note">Deze opslag is beschermd tegen overschrijven. Kies een ander slot of ontgrendel hem als je hem echt wilt vervangen.</string>
+    <string name="mb_fp_unlock_save">Ontgrendelen en opslaan</string>
+    <string name="mb_fp_other_slot">Ander slot</string>
+    <string name="mb_fp_locked_short">Dit slot is vergrendeld</string>
+    <string name="mb_fp_no_copy_title">Geen kopie van dit slot</string>
+    <string name="mb_fp_no_copy_space">Niet genoeg vrije ruimte om de huidige opslag te bewaren voor ongedaan maken. Toch opslaan? De huidige opslag wordt definitief vervangen.</string>
+    <string name="mb_fp_no_copy_error">De huidige opslag kon niet worden gekopieerd voor ongedaan maken. Toch opslaan? De huidige opslag wordt definitief vervangen.</string>
+    <string name="mb_fp_save_anyway">Toch opslaan</string>
+    <string name="mb_fp_undo_save">Opslaan ongedaan maken (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: de vorige opslag is terug</string>
+    <string name="mb_fp_undo_load">Laden ongedaan maken (terug naar waar je was)</string>
+    <string name="mb_fp_undo_load_done">Het spel is terug op het moment vóór het laden</string>
+    <string name="mb_fp_undo_failed">Ongedaan maken lukte niet</string>
+    <string name="mb_fp_other_engine">Dit slot is opgeslagen door een andere emulator (%1$s): het kan hier niet worden geladen</string>
+    <string name="mb_fp_loaded_no_undo">Geladen (geen weg terug: het herstelpunt kon niet worden bewaard)</string>
+    <string name="mb_fp_no_restore_point">Laden ongedaan maken is niet mogelijk: het herstelpunt kon niet worden bewaard</string>
+    <string name="mb_fp_safe_on">Veilige modus: de instellingen van dit spel worden deze keer niet gebruikt</string>
+    <string name="mb_fp_slots_title">Opslagen in slots</string>
+    <string name="mb_fp_slot_resume">Hervatpunt</string>
+    <string name="mb_fp_slots_none">Nog geen opslagen in slots</string>
+    <string name="mb_fp_slots_java">Java-spellen bewaren hun eigen gegevens (geen slots)</string>
+    <string name="mb_fp_act_rename">Hernoemen</string>
+    <string name="mb_fp_act_lock">Vergrendelen</string>
+    <string name="mb_fp_act_unlock">Ontgrendelen</string>
+    <string name="mb_fp_act_previous">Vorige versie terugzetten</string>
+    <string name="mb_fp_act_delete">Verwijderen (herstelbaar)</string>
+    <string name="mb_fp_trash_title">Verwijderde opslagen</string>
+    <string name="mb_fp_trash_restore">Herstellen</string>
+    <string name="mb_fp_done">Klaar</string>
+    <string name="mb_fp_locked_cannot_delete">Het slot is vergrendeld: ontgrendel het eerst</string>
+    <string name="mb_fp_restore_occupied">Het slot is weer bezet: verwijder eerst die opslag</string>
+    <string name="mb_fp_no_space">Niet genoeg vrije ruimte: er is niets gewijzigd</string>
+    <string name="mb_fp_failed">Lukte niet: er is niets gewijzigd</string>
+    <string name="mb_fp_label_hint">Naam van de opslag</string>
+    <string name="mb_fp_slot_locked_note">Vergrendeld: kan geladen en geëxporteerd worden, niet overschreven of verwijderd</string>
+    <string name="mb_fp_import_locked">Vergrendelde opslagen niet vervangen: %1$d</string>
+    <string name="mb_fp_delete_locked">Dit spel heeft vergrendelde opslagen: ze blijven bewaard. Ontgrendel ze bij Opslagen om ze te verwijderen.</string>
+    <string name="mb_fp_safe_failed_title">Het spel startte de vorige keer niet</string>
+    <string name="mb_fp_safe_failed_note">Het sloot tijdens het starten. Je kunt het één keer starten met veilige instellingen: je instellingen, opslagen, BIOS en het spel blijven ongewijzigd.</string>
+    <string name="mb_fp_safe_failed_again">Ook de veilige start mislukte: de oorzaak ligt waarschijnlijk niet in de instellingen. Meld het probleem zodat het kan worden onderzocht.</string>
+    <string name="mb_fp_safe_start">Veilige start</string>
+    <string name="mb_fp_normal_start">Normale start</string>
+    <string name="mb_fp_safe_row_note">Eén keer, met veilige instellingen: je instellingen en opslagen blijven zoals ze zijn</string>
+    <string name="mb_fp_safe_keep">Veilige instellingen houden voor dit spel</string>
+    <string name="mb_fp_safe_keep_note">De eigen beeld- en emulatorinstellingen van dit spel worden teruggezet (er blijft een kopie)</string>
+    <string name="mb_fp_safe_keep_confirm">De eigen beeld- en emulatorinstellingen van dit spel terugzetten?</string>
+    <string name="mb_fp_safe_keep_done">De veilige instellingen gelden nu voor dit spel</string>
+    <string name="mb_fp_reset">Terugzetten</string>
+    <string name="mb_fp_import_slots_full">Alle drie de slots zijn bezet: verwijder er eerst één bij Opslagen (er is niets vervangen)</string>
+</resources>

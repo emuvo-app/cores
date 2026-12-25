@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- as in the full app: the libraries ask for a newer Android than MIN_SDK; the engines check
+         the Android version themselves before they start -->
+    <uses-sdk tools:overrideLibrary="com.google.oboe,androidx.*,com.google.android.material" />
+
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="false"
+        android:allowNativeHeapPointerTagging="false"
+        android:label="Emuvo open"
+        android:largeHeap="true"
+        android:theme="@style/Theme.AppCompat.DayNight">
+        <!-- the screens the game modules open by name (app.emuvo.common.AppScreens); the open
+             host has the library (this launcher) and «start again»; the others are skipped -->
+        <meta-data android:name="app.emuvo.screen.LIBRARY" android:value="app.emuvo.openhost.LauncherActivity" />
+        <meta-data android:name="app.emuvo.screen.LAUNCH_GAME" android:value="app.emuvo.openhost.RelaunchActivity" />
+        <activity
+            android:name=".LauncherActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".RelaunchActivity"
+            android:exported="false"
+            android:theme="@style/MbTransparent" />
+    </application>
+</manifest>

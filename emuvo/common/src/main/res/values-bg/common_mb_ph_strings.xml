@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Насочете камерата на другия телефон</string>
+    <string name="mb_ph_nowifi">Няма Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Свържете се с Wi-Fi или включете точката за достъп — QR кодът ще се появи сам</string>
+    <string name="mb_ph_open_wifi">Отвори Wi-Fi</string>
+    <string name="mb_ph_wifi">Същата Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Има Wi-Fi · не е нужен интернет</string>
+    <string name="mb_ph_wifi_no">или точката за достъп на този телефон</string>
+    <string name="mb_ph_scan">Сканирайте QR кода</string>
+    <string name="mb_ph_scan_n">Ще се отвори страница с бутони — не е нужно приложение</string>
+    <string name="mb_ph_hold">Дръжте телефона хоризонтално</string>
+    <string name="mb_ph_hold_n">Всеки телефон — следващото свободно място</string>
+</resources>

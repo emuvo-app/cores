@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроков в этой игре» (owner, 2026-12-13: a game's own number of players, GamePlayers) -->
+<resources>
+    <string name="mb_gp_players_title">Бұл ойындағы ойыншылар</string>
+    <string name="mb_gp_note">Басқа ойыншыларға осынша орын ашылады</string>
+    <string name="mb_gp_players_auto">Автоматты (%1$d)</string>
+    <string name="mb_gp_auto_list">Автоматты, ойындар тізімі бойынша (%1$d)</string>
+    <string name="mb_gp_line">Бұл ойындағы ойыншылар: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d ойыншы</item>
+        <item quantity="other">%d ойыншы</item>
+    </plurals>
+</resources>

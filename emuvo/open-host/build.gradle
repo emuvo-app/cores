@@ -1,0 +1,77 @@
+// Emuvo open host (MIT): a small base app for the game modules in the open repository, in
+// place of Emuvo's app. A game file, a platform and «Launch»: the game opens in its engine's
+// process the same way Emuvo opens it (the same Intent extras, app.emuvo.common). No
+// licence check, no server, no Google library.
+// Build it in this repository with -PmbHost=open (settings.gradle then includes open-host instead
+// of app); the export of tools/publish-open.sh builds it by default.
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'app.emuvo.openhost'
+    compileSdk COMPILE_SDK
+
+    defaultConfig {
+        applicationId "app.emuvo.open"
+        minSdk MIN_SDK
+        targetSdk TARGET_SDK
+        versionCode 1
+        versionName "0.1-open"
+        ndk {
+            abiFilters 'arm64-v8a'
+        }
+    }
+
+    // the game modules have these flavours: their base must have the same
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // (the modules this copy of the source has: the published one is without core_ps2)
+    dynamicFeatures = [':game_retro', ':core_psp', ':core_ps2', ':core_dolphin', ':core_n64', ':core_nds', ':core_dc', ':core_ps2_armsx2'].findAll { rootProject.findProject(it) != null }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation project(':common')
+    // Kotlin's jdk7/jdk8 stdlib parts are used by two game modules (LibretroDroid in game_retro,
+    // Dolphin in core_dolphin): one copy in the base for both (Apache-2.0)
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:2.2.10'
+    // the versions of the game modules (a library in the base and a feature runs from the base)
+    implementation 'androidx.appcompat:appcompat:1.8.0'
+    implementation 'androidx.preference:preference:1.2.1'
+    implementation 'androidx.core:core-ktx:1.19.0'
+    implementation 'androidx.fragment:fragment-ktx:1.8.9'
+    implementation 'com.google.android.material:material:1.13.0'
+    // used by several game modules (game_retro, core_dolphin, core_dc, core_psp): one copy in the
+    // base, as the full app has them (Apache-2.0)
+    implementation 'androidx.activity:activity:1.13.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.11.0'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.11.0'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0'
+    implementation 'androidx.documentfile:documentfile:1.1.0'
+    implementation 'org.jetbrains.kotlinx:kotlinx-serialization-core:1.11.0'
+}

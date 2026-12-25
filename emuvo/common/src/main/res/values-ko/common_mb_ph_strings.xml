@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">다른 휴대폰의 카메라를 비추세요</string>
+    <string name="mb_ph_nowifi">Wi-Fi 없음</string>
+    <string name="mb_ph_nowifi_n">Wi-Fi에 연결하거나 핫스팟을 켜세요 — QR 코드가 저절로 나타납니다</string>
+    <string name="mb_ph_open_wifi">Wi-Fi 열기</string>
+    <string name="mb_ph_wifi">같은 Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Wi-Fi 있음 · 인터넷 필요 없음</string>
+    <string name="mb_ph_wifi_no">또는 이 휴대폰의 핫스팟</string>
+    <string name="mb_ph_scan">QR 코드 스캔</string>
+    <string name="mb_ph_scan_n">버튼 페이지가 열립니다 — 앱 필요 없음</string>
+    <string name="mb_ph_hold">휴대폰을 가로로 드세요</string>
+    <string name="mb_ph_hold_n">휴대폰마다 다음 빈자리</string>
+</resources>

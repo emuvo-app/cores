@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">O que fazer</string>
+    <string name="mb_pw_net_how">Como funciona</string>
+    <string name="mb_pw_net_create_note">É o jogador 1, o outro entra</string>
+    <string name="mb_pw_net_join_note">Ao telemóvel que criou o jogo</string>
+    <string name="mb_pw_net_s1">Ligue-se à mesma rede Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Os dois telemóveis numa rede ou num hotspot</string>
+    <string name="mb_pw_net_s2">O mesmo ficheiro do jogo nos dois telemóveis</string>
+    <string name="mb_pw_net_s2n">Caso contrário não ligam</string>
+    <string name="mb_pw_net_s3">Um cria, o outro entra</string>
+    <string name="mb_pw_net_s3n_restart">O jogo recomeça nos dois</string>
+    <string name="mb_pw_net_s3n">Cada um joga no seu ecrã</string>
+    <string name="mb_pw_net_foot">Quem cria o jogo é o jogador 1. Cada um joga no seu ecrã.</string>
+    <string name="mb_pw_net_now">A decorrer</string>
+    <string name="mb_pw_near">Comandos disponíveis</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Ligado</string>
+    <string name="mb_pw_bt_off">Desligado</string>
+    <string name="mb_pw_appears_left">Aparece à esquerda sozinho</string>
+    <string name="mb_pw_none_yet">Ainda ninguém</string>
+    <string name="mb_pw_tap_to_connect">Toque para ligar</string>
+    <string name="mb_pw_qr">Código QR</string>
+    <string name="mb_pw_connected_n">Ligados · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Não foi possível ligar. Ponha o comando em modo de emparelhamento e tente de novo.</string>
+</resources>

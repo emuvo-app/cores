@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Grafikfejl</string>
+    <string name="mb_dolphin_gfx_text">Emulatoren mistede synkroniseringen mellem processor og grafik. Spillet kan fryse. Det hjælper som regel at slå “Dual Core” fra for dette spil — det kører lidt langsommere, men uden denne fejl.</string>
+    <string name="mb_dolphin_gfx_again">Emulatoren mistede igen grafiksynkroniseringen, selvom “Dual Core” allerede er slået fra. Dette spil ser ikke ud til at køre godt i emulatoren endnu. Fortæl os det — vi kigger på det.</string>
+    <string name="mb_dolphin_gfx_continue">Fortsæt alligevel</string>
+    <string name="mb_dolphin_gfx_fix">Slå Dual Core fra og genstart</string>
+    <string name="mb_dolphin_gfx_off">“Dual Core” er slået fra for dette spil</string>
+    <string name="mb_dolphin_gfx_off_note">Spillet starter igen. Dine spillagringer og pladser bevares.</string>
+    <string name="mb_dolphin_gfx_done">“Dual Core” er slået fra for %1$s · kan slås til i “Spilindstillinger”</string>
+</resources>

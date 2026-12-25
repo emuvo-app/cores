@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">此存档位中没有存档</string>
+    <string name="mb_dolphin_menu">菜单</string>
+    <string name="mb_dolphin_game_missing">未找到游戏文件</string>
+    <string name="mb_dolphin_alert_title">无法启动游戏</string>
+    <string name="mb_dolphin_bad_disc">此文件不是 GameCube 或 Wii 光盘，或已损坏。请从你自己的光盘重新复制游戏。</string>
+    <string name="mb_dolphin_stereo_vulkan">在此手机的图形芯片上，立体显示可能无法配合 OpenGL 使用。建议使用 Vulkan（视频后端）。</string>
+</resources>

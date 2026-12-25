@@ -1,0 +1,64 @@
+    flycast_engine)
+      # Dreamcast: Flycast's own Android engine (the only one: B1, night 6)
+      build_flycast_engine "$src" || return 1
+      return 0 ;;
+
+# ---- build_flycast_engine (tools/cores/build-cores.sh)
+build_flycast_engine() { # src
+  local src="$1" mb="$ROOT/tools/cores/flycast"
+  local app="$src/shell/android-studio/flycast/src/main" out="$OUT/flycast-android"
+  # start from upstream's files (the source dir is cached between runs; version.h is generated)
+  git -C "$src" reset -q --hard HEAD
+  git -C "$src" clean -fdq -- shell/android-studio core/version.h
+  git -C "$src" apply "$mb/flycast-mb.patch" || { echo "!! flycast_engine: flycast-mb.patch did not apply" >&2; return 1; }
+  # Flycast's own screens off inside Emuvo (errors and notices go to Emuvo's game screen)
+  git -C "$src" apply "$mb/flycast-mb-ui.patch" || { echo "!! flycast_engine: flycast-mb-ui.patch did not apply" >&2; return 1; }
+  # Flycast's CMakeLists sets ZLIB_LIBRARY to "-lz" when CMake runs on a Mac (its Xcode setting,
+  # evaluated before project()), which ninja then wants as a file: give it the NDK's libz.so
+  local ndkroot libz
+  ndkroot=$(cd "$(dirname "$TOOLCHAIN")/../.." && pwd)
+  local triple=aarch64-linux-android; [ "$ABI" = armeabi-v7a ] && triple=arm-linux-androideabi   # (32-bit: its own libz)
+  libz=$(ls "$ndkroot"/toolchains/llvm/prebuilt/*/sysroot/usr/lib/$triple/21/libz.so 2>/dev/null | head -1)
+  cmake -S "$src" -B "$src/build-mb" -G Ninja -DCMAKE_TOOLCHAIN_FILE="$TOOLCHAIN" -DANDROID_ABI=$ABI \
+    ${libz:+-DZLIB_LIBRARY="$libz"} -DCMAKE_OSX_ARCHITECTURES= \
+    -DANDROID_PLATFORM=android-21 -DCMAKE_BUILD_TYPE=Release -DANDROID_STL=c++_static \
+    -DANDROID_ARM_MODE=arm -DANDROID_WEAK_API_DEFS=ON -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON \
+    -DUSE_OPENMP=OFF -DUSE_BREAKPAD=OFF -DUSE_LUA=OFF -DSENTRY_UPLOAD_URL= \
+    -DCMAKE_POLICY_VERSION_MINIMUM=3.5 >&2
+  cmake --build "$src/build-mb" --target flycast --parallel >&2 \
+    || { echo "!! flycast_engine: build failed (an older library must not be taken)" >&2; return 1; }
+  # custom GPU driver hooks of libadrenotools (Flycast's Video > custom driver); optional
+  cmake --build "$src/build-mb" --target hook_impl main_hook file_redirect_hook gsl_alloc_hook --parallel >&2 \
+    || echo "flycast_engine: GPU driver hook libraries not built (custom drivers unavailable)" >&2
+  rm -rf "$out"; mkdir -p "$out/jni"
+  local so
+  so=$(find "$src/build-mb" -name "libflycast.so" -type f | head -1)
+  [ -n "$so" ] || { echo "!! flycast_engine: libflycast.so not built" >&2; return 1; }
+  cp "$so" "$out/jni/"
+  for h in hook_impl main_hook file_redirect_hook gsl_alloc_hook; do
+    so=$(find "$src/build-mb" -name "lib$h.so" -type f | head -1)
+    [ -n "$so" ] && cp "$so" "$out/jni/"
+  done
+  # debug info goes, the symbol table stays (see build_one)
+  "$NDK"/toolchains/llvm/prebuilt/*/bin/llvm-strip --strip-debug "$out"/jni/*.so
+  ls -la "$out/jni" >&2
+  # the JNI functions Emuvo's MbBridge declares are really in the library
+  local nm bad=0 m
+  nm=$(ls "$NDK"/toolchains/llvm/prebuilt/*/bin/llvm-nm | head -1)
+  "$nm" -D --defined-only "$out/jni/libflycast.so" > "$src/build-mb/mb-dynsym.txt"
+  for m in $(sed -n 's/^[[:space:]]*public static native [^ ]* \([A-Za-z0-9_]*\)(.*/\1/p' \
+      "$ROOT/core_dc/src/mb/java/com/flycast/emulator/MbBridge.java"); do
+    grep -q " Java_com_flycast_emulator_MbBridge_${m}\$" "$src/build-mb/mb-dynsym.txt" \
+      || { echo "!! flycast_engine: libflycast.so has no JNI function for MbBridge.$m" >&2; bad=1; }
+  done
+  [ "$bad" = 0 ] || return 1
+  # Flycast's Java code (patched; com.flycast.emulator.* and the Game SDK's com.google.androidgamesdk.*)
+  # and its resources without the launcher icons, banner and file provider / network files of its
+  # own app (place-cores.sh); its app_name stays out (Emuvo's base has one)
+  cp -R "$app/java" "$out/java"
+  mkdir -p "$out/res"
+  (cd "$app/res" && for d in values* drawable mipmap; do [ -d "$d" ] && cp -R "$d" "$out/res/"; done)
+  rm -f "$out/res/values/donottranslate.xml"
+  cp "$src/LICENSE" "$out/LICENSE" 2>/dev/null || true
+  git -C "$src" rev-parse HEAD > "$out/COMMIT"
+}

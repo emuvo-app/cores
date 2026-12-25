@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN این بازی</string>
+    <string name="mb_sw_waiting">در انتظار اتصال…</string>
+    <string name="mb_sw_watching">تماشا · %1$d</string>
+    <string name="mb_sw_plays">بازیکن %1$d · بازی می‌کند</string>
+    <string name="mb_sw_watch">تماشا می‌کند</string>
+    <string name="mb_sw_watch_only">تصویر و صدا · بازی نمی‌کند</string>
+    <string name="mb_sw_note_play">هر گوشی که تماشا می‌کند بازیکن خالی بعدی است.</string>
+    <string name="mb_sw_note_watch">اینجا هر کنسول یک بازیکن: تماشاگر بازی نمی‌کند. بازیکن دیگر از راه اتصال کنسول‌ها بازی می‌کند.</string>
+    <string name="mb_sw_s3n">تصویر و صدا به گوشی دوم فرستاده می‌شود</string>
+</resources>

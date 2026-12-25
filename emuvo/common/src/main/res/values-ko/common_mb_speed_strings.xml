@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-45: the speed-up and slow-down buttons -->
+<resources>
+    <string name="mb_speed_fast">가속</string>
+    <string name="mb_speed_slow">감속</string>
+    <string name="mb_speed_fast_value">가속 배율</string>
+    <string name="mb_speed_slow_value">감속 배율</string>
+    <string name="mb_speed_mode">누르기 방식</string>
+    <string name="mb_speed_hold">누르고 있기</string>
+    <string name="mb_speed_toggle">전환</string>
+</resources>

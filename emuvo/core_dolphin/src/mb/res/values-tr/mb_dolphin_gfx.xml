@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Grafik hatası</string>
+    <string name="mb_dolphin_gfx_text">Emülatör işlemci ile grafik arasındaki eşzamanlamayı kaybetti. Oyun donabilir. Genelde bu oyun için “Dual Core”u kapatmak işe yarar — biraz yavaşlar ama bu hata olmaz.</string>
+    <string name="mb_dolphin_gfx_again">“Dual Core” zaten kapalı olmasına rağmen emülatör grafik eşzamanlamasını yine kaybetti. Bu oyun emülatörde henüz iyi çalışmıyor gibi. Bize bildirin, inceleyelim.</string>
+    <string name="mb_dolphin_gfx_continue">Yine de devam et</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core’u kapat ve yeniden başlat</string>
+    <string name="mb_dolphin_gfx_off">Bu oyun için “Dual Core” kapalı</string>
+    <string name="mb_dolphin_gfx_off_note">Oyun yeniden başlıyor. Oyun kayıtlarınız ve yuvalarınız korunur.</string>
+    <string name="mb_dolphin_gfx_done">%1$s için “Dual Core” kapalı · “Oyun ayarları”ndan açabilirsiniz</string>
+</resources>

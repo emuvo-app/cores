@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Wi-Fi тандоо</string>
+    <string name="mb_tg_hotspot">Хотспот</string>
+    <string name="mb_tg_hotspot_hint">Хотспотту күйгүзүп, «Артка» басыңыз — оюнга кайтасыз</string>
+    <string name="mb_tg_help_title">Экөө кантип ойнойт</string>
+    <string name="mb_tg_h1">1. Экөөнө бир Wi-Fi</string>
+    <string name="mb_tg_h1n">Адатта үйдөгү Wi-Fi: экөө тең ага туташкан. Wi-Fi жок болсо — бирөө «Хотспот» басат, экинчиси аны «Wi-Fi тандоо» аркылуу тандайт.</string>
+    <string name="mb_tg_h2">2. Экөө тең оюнду ачат</string>
+    <string name="mb_tg_h2n">Ошол эле оюнду. Анын менюсунда — көп оюнчу («Bluetooth», «Ad Hoc», «Wireless» болушу мүмкүн).</string>
+    <string name="mb_tg_h3">3. Бирөө — «Түзүү», экинчиси — «Издөө»</string>
+    <string name="mb_tg_h3n">Оюндун өз менюсунда («Сервер» / «Кардар», «Host» / «Join» болушу мүмкүн). Досуңуз «Оюнчулар» терезесинде сол жакта чыгат.</string>
+    <string name="mb_tg_ok">Түшүндүм</string>
+    <string name="mb_tg_you">сиз</string>
+    <string name="mb_tg_friend">дос</string>
+    <string name="mb_tg_pic_multi">Көп оюнчу</string>
+    <string name="mb_tg_pic_create">Түзүү</string>
+    <string name="mb_tg_pic_find">Издөө</string>
+    <string name="mb_tg_sub_java">Java · Wi-Fi аркылуу Bluetooth</string>
+    <string name="mb_tg_sub_psp">PSP · Wi-Fi аркылуу Ad Hoc</string>
+    <string name="mb_tg_same_file">Эки телефондо тең бирдей оюн файлы.</string>
+    <string name="mb_tg_here">Тармакта · ушул эле оюн</string>
+    <string name="mb_tg_appear">Бул жерде өздөрү чыгат</string>
+    <string name="mb_tg_s2">Экинчиси ушул эле оюнду ачат</string>
+    <string name="mb_tg_s2n">Ал сол жакта өзү чыгат</string>
+    <string name="mb_tg_s2_done">%1$s бул жерде</string>
+    <string name="mb_tg_s3">Оюндун өз менюсунда — көп оюнчу</string>
+    <string name="mb_tg_s3n_java">Бирөө — «Түзүү», экинчиси — «Издөө»</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">主題</string>
+    <string name="mb_skin_title">手把主題 · %1$s</string>
+    <string name="mb_skin_default">預設（Emuvo）</string>
+    <string name="mb_skin_classic">經典</string>
+    <string name="mb_skin_retro">復古</string>
+    <string name="mb_skin_modern">現代</string>
+    <string name="mb_skin_transparent">透明</string>
+    <string name="mb_skin_for_portrait">用於直向畫面</string>
+    <string name="mb_skin_for_landscape">用於橫向畫面</string>
+    <string name="mb_skin_this_game">僅用於此遊戲</string>
+    <string name="mb_skin_both">兩種方向</string>
+    <string name="mb_skin_hide_pad">連線手把時隱藏螢幕手把</string>
+    <string name="mb_skin_apply">套用</string>
+    <string name="mb_skin_reset">標準</string>
+    <string name="mb_skin_applied">主題：%1$s</string>
+</resources>

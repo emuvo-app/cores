@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">තේමාව</string>
+    <string name="mb_skin_title">පාලක තේමාව · %1$s</string>
+    <string name="mb_skin_default">පෙරනිමි (Emuvo)</string>
+    <string name="mb_skin_classic">සම්භාව්‍ය</string>
+    <string name="mb_skin_retro">රෙට්‍රෝ</string>
+    <string name="mb_skin_modern">නවීන</string>
+    <string name="mb_skin_transparent">විනිවිද පෙනෙන</string>
+    <string name="mb_skin_for_portrait">සිරස් තිරය සඳහා</string>
+    <string name="mb_skin_for_landscape">තිරස් තිරය සඳහා</string>
+    <string name="mb_skin_this_game">මෙම ක්‍රීඩාවට පමණක්</string>
+    <string name="mb_skin_both">දිශානති දෙකම</string>
+    <string name="mb_skin_hide_pad">ගේම්පෑඩයක් සම්බන්ධ විට තිර පාලකය සඟවන්න</string>
+    <string name="mb_skin_apply">යොදන්න</string>
+    <string name="mb_skin_reset">සම්මත</string>
+    <string name="mb_skin_applied">තේමාව: %1$s</string>
+</resources>

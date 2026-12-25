@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · از راه اتصال</string>
+    <string name="mb_rp_link_places">جاها: %1$d · یک بازیکن در هر گوشی</string>
+    <string name="mb_rp_link_peer_note">روی گوشی خودش بازی می‌کند</string>
+    <string name="mb_rp_link_one">این جا را فقط گوشی دیگری از راه اتصال بازی می‌کند. پخش فقط برای تماشاست.</string>
+    <string name="mb_rp_link_next">گوشی دیگری با این بازی بازیکن بعدی می‌شود</string>
+    <string name="mb_rp_watch_only">گوشی فقط تماشا می‌کند — تصویر و صدا، بدون بازیکن</string>
+</resources>

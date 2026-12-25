@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_title">ସ୍କ୍ରିନ୍</string>
+    <string name="mb_sq_close">ବନ୍ଦ</string>
+    <string name="mb_sq_restart">ଗେମ୍ ପୁନଃଆରମ୍ଭ ପରେ ଲାଗୁ ହୁଏ</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">ଛବି ଘୁରାନ୍ତୁ</string>
+</resources>

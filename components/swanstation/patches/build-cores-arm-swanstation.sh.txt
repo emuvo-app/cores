@@ -1,0 +1,12 @@
+    swanstation)
+      # PS1's second engine (Ps1Engine). LibretroDroid answers GET_PREFERRED_HW_RENDER with
+      # OPENGLES3 and accepts any context in SET_HW_RENDER; SwanStation counted only OPENGLES2 /
+      # OPENGLES_VERSION as "prefers GLES" and then asked for desktop OpenGL first, which
+      # LibretroDroid granted on its OpenGL ES surface (desktop GLSL on GLES: nothing drawn).
+      # Emuvo patch: OPENGLES3 counts as GLES too.
+      git -C "$src" checkout -q -- .   # the cached checkout may hold earlier edits: upstream first
+      sed -i.bak 's/(preferred_renderer == RETRO_HW_CONTEXT_OPENGLES2 || preferred_renderer == RETRO_HW_CONTEXT_OPENGLES_VERSION)/(preferred_renderer == RETRO_HW_CONTEXT_OPENGLES2 || preferred_renderer == RETRO_HW_CONTEXT_OPENGLES3 || preferred_renderer == RETRO_HW_CONTEXT_OPENGLES_VERSION)/' \
+        "$src/src/libretro/libretro_host_interface.cpp" && rm -f "$src/src/libretro/libretro_host_interface.cpp.bak"
+      grep -q "RETRO_HW_CONTEXT_OPENGLES3 || preferred_renderer" "$src/src/libretro/libretro_host_interface.cpp" \
+        || { echo "!! swanstation: GLES patch did not apply" >&2; return 1; }
+      so=$(CORE_API=24 cmake_core "$src" "swanstation_libretro*.so" -DANDROID_STL=c++_static) ;;

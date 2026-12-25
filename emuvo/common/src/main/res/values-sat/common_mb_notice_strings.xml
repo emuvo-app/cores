@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_yes">ᱦᱮᱸ</string>
+    <string name="mb_notice_no">ᱵᱟᱝ</string>
+    <string name="mb_notice_saved_slot">ᱥᱞᱚᱴ %1$d ᱨᱮ ᱥᱟᱸᱪᱟᱣ ᱮᱱᱟ</string>
+    <string name="mb_notice_loaded_slot">ᱥᱞᱚᱴ %1$d ᱞᱟᱫᱮ ᱮᱱᱟ</string>
+    <string name="mb_notice_save_failed">ᱥᱞᱚᱴ %1$d ᱨᱮ ᱵᱟᱝ ᱥᱟᱸᱪᱟᱣ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <string name="mb_ff_off">ᱵᱚᱸᱫᱽ</string>
+    <string name="mb_ff_on">ᱞᱚᱜᱚᱱ ᱥᱟᱢᱟᱝ %1$s</string>
+    <string name="mb_state_confirm_save">ᱥᱞᱚᱴ %1$d ᱩᱯᱨᱩᱢ ᱟᱢ ᱥᱮ?</string>
+    <string name="mb_state_confirm_save_note">ᱱᱚᱶᱟ ᱥᱞᱚᱴ ᱨᱮᱱᱟᱜ ᱥᱟᱸᱪᱟᱣ ᱵᱚᱫᱚᱞᱚᱜᱼᱟ ᱾</string>
+    <string name="mb_state_confirm_save_yes">ᱩᱯᱨᱩᱢ</string>
+    <string name="mb_state_confirm_load">ᱥᱞᱚᱴ %1$d ᱞᱟᱫᱮ ᱟᱢ ᱥᱮ?</string>
+    <string name="mb_state_confirm_load_note">ᱚᱱᱟ ᱥᱟᱸᱪᱟᱣ ᱛᱟᱭᱚᱢ ᱡᱟᱦᱟᱸ ᱮᱱᱮᱡ ᱞᱮᱫᱟᱢ ᱚᱱᱟ ᱟᱫᱚᱜᱼᱟ ᱾</string>
+    <string name="mb_state_confirm_load_yes">ᱞᱟᱫᱮ</string>
+    <string name="mb_state_confirm_never">ᱫᱚᱦᱲᱟ ᱵᱟᱝ ᱠᱩᱞᱤ</string>
+    <string name="mb_state_confirm_never_note">ᱥᱟᱸᱪᱟᱣ ᱟᱨ ᱞᱟᱫᱮ ᱞᱟᱦᱟ ᱟᱨ ᱵᱟᱝ ᱠᱩᱞᱤᱭᱚᱜᱼᱟ ᱾ ᱫᱚᱦᱲᱟ ᱪᱟᱹᱞᱩ ᱞᱟᱹᱜᱤᱫ: ᱥᱟᱡᱟᱣᱠᱚ → ᱜᱮᱢ ᱟᱨ ᱥᱟᱸᱪᱟᱣ ᱾</string>
+    <string name="mb_shot_saved">ᱥᱠᱨᱤᱱᱥᱚᱴ ᱥᱟᱸᱪᱟᱣ ᱮᱱᱟ: %1$s</string>
+    <string name="mb_shot_failed">ᱥᱠᱨᱤᱱᱥᱚᱴ ᱵᱟᱝ ᱦᱟᱛᱟᱣ ᱜᱟᱱ ᱞᱮᱱᱟ</string>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_title">Emuvo</string>
+</resources>

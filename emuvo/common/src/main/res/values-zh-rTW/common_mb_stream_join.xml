@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">兩支手機必須連接同一個 Wi-Fi 網路或熱點。</string>
+    <string name="mb_stream_pick_note">選擇要加入的遊戲</string>
+    <string name="mb_stream_looking">正在尋找已開啟「遊戲投放」的手機</string>
+    <string name="mb_stream_manual_note">如果沒有自動找到遊戲</string>
+    <string name="mb_stream_addr_note">遊戲手機的位址，例如 %1$s</string>
+    <string name="mb_stream_next">下一步</string>
+    <string name="mb_stream_connect">連線</string>
+</resources>

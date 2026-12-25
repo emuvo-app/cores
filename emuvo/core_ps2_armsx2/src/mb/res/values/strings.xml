@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo's PS2 game screen on ARMSX2's engine (MbArmsx2Activity) -->
+<resources>
+    <string name="mb_armsx2_no_engine">The PS2 engine ARMSX2 is missing from this build.</string>
+    <string name="mb_armsx2_game_missing">The game file cannot be found.</string>
+    <string name="mb_armsx2_boot_failed">The game could not start: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Could not save</string>
+    <string name="mb_armsx2_state_loaded">Loaded</string>
+    <string name="mb_armsx2_no_state">Nothing is saved in this slot</string>
+    <string name="mb_armsx2_no_picture">The game shows no picture: the core could not start the disc or the BIOS. Try another game file or BIOS, or Menu → Report a problem.</string>
+</resources>

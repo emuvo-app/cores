@@ -1,0 +1,45 @@
+    dolphin_engine)
+      # GameCube/Wii: Dolphin's own Android engine (the only one: B1, night 6)
+      build_dolphin_engine "$src" || return 1
+      return 0 ;;
+
+# ---- build_dolphin_engine (tools/cores/build-cores.sh)
+build_dolphin_engine() { # src
+  local src="$1" mb="$ROOT/tools/cores/dolphin"
+  local dndk="${DOLPHIN_NDK:-$NDK}"
+  local out="$OUT/dolphin-android"
+  # start from upstream's files (the source dir is cached between runs; the patch renames files)
+  git -C "$src" reset -q --hard HEAD
+  git -C "$src" clean -fdq -- Source/Android
+  git -C "$src" apply "$mb/dolphin-mb.patch" || { echo "!! dolphin_engine: dolphin-mb.patch did not apply" >&2; return 1; }
+  cmake -S "$src" -B "$src/build-android" -G Ninja \
+    -DCMAKE_TOOLCHAIN_FILE="$dndk/build/cmake/android.toolchain.cmake" -DANDROID_ABI=$ABI \
+    -DANDROID_PLATFORM=android-24 -DCMAKE_BUILD_TYPE=Release -DANDROID_STL=c++_static \
+    -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON -DENABLE_TESTS=OFF -DENABLE_ANALYTICS=OFF \
+    -DENCODE_FRAMEDUMPS=OFF >&2
+  cmake --build "$src/build-android" --target main --parallel >&2 \
+    || { echo "!! dolphin_engine: build failed (an older library must not be taken)" >&2; return 1; }
+  # custom GPU driver hooks (Dolphin's Graphics > GPU driver); optional
+  cmake --build "$src/build-android" --target hook_impl main_hook gsl_alloc_hook file_redirect_hook --parallel >&2 \
+    || echo "dolphin_engine: GPU driver hook libraries not built (custom drivers unavailable)" >&2
+  rm -rf "$out"; mkdir -p "$out/jni" "$out/assets"
+  local so
+  so=$(find "$src/build-android" -name "libdolphinmain.so" -type f | head -1)
+  [ -n "$so" ] || { echo "!! dolphin_engine: libdolphinmain.so not built" >&2; return 1; }
+  cp "$so" "$out/jni/"
+  for h in hook_impl main_hook gsl_alloc_hook file_redirect_hook; do
+    so=$(find "$src/build-android" -name "lib$h.so" -type f | head -1)
+    [ -n "$so" ] && cp "$so" "$out/jni/"
+  done
+  # debug info goes, the symbol table stays (see build_one)
+  "$dndk"/toolchains/llvm/prebuilt/*/bin/llvm-strip --strip-debug "$out"/jni/*.so
+  ls -la "$out/jni" >&2
+  # Dolphin's Kotlin code (patched), resources and Sys (Data/Sys without Themes, as Dolphin's
+  # Source/Android/jni/CMakeLists.txt copies it into the app's assets)
+  cp -R "$src/Source/Android/app/src/main/java" "$out/java"
+  cp -R "$src/Source/Android/app/src/main/res" "$out/res"
+  cp -R "$src/Data/Sys" "$out/assets/Sys"
+  rm -rf "$out/assets/Sys/Themes"
+  cp "$src/COPYING" "$out/COPYING" 2>/dev/null || cp "$src/license.txt" "$out/COPYING" 2>/dev/null || true
+  git -C "$src" rev-parse HEAD > "$out/COMMIT"
+}

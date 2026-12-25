@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack uk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Для інших гравців відкрито лише стільки місць</string>
+    <string name="mb_gp_auto_list">Автоматично, за списком ігор (%1$d)</string>
+    <string name="mb_gp_line">Гравців у цій грі: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d гравець</item>
+        <item quantity="few">%d гравці</item>
+        <item quantity="many">%d гравців</item>
+        <item quantity="other">%d гравця</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Автоматично (%1$d)</string>
+    <string name="mb_gp_players_title">Гравців у цій грі</string>
+</resources>

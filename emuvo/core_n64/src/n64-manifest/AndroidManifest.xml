@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- N64 module with Emuvo's game screen (used when CI placed libmbn64.so, see
+     core_n64/build.gradle): MbN64Activity (src/mb) runs the Mupen64Plus-Next core with GLideN64
+     through libmbn64.so. Own process ":n64", one game per process. The screen uses only android.*
+     (no AndroidX, Material or Kotlin: GLideN64 is GPL-2.0 only), so its theme MbN64Theme (common) is
+     on the platform's Material theme. configChanges: rotation and size changes go to the surface,
+     the game goes on. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution">
+
+    <dist:module dist:instant="false" dist:title="@string/title_core_n64">
+        <dist:delivery>
+            <dist:install-time />
+        </dist:delivery>
+        <!-- included in universal (sideload) APKs so test builds contain every system -->
+        <dist:fusing dist:include="true" />
+    </dist:module>
+
+    <application android:hasCode="true">
+        <activity
+            android:name="app.emuvo.n64.MbN64Activity"
+            android:screenOrientation="behind"
+            android:configChanges="keyboard|keyboardHidden|navigation|uiMode|orientation|screenSize|screenLayout|smallestScreenSize|density"
+            android:exported="false"
+            android:process=":n64"
+            android:resizeableActivity="true"
+            android:theme="@style/MbN64Theme" />
+        <!-- the screen to a second phone (ScreenShare: no foreground type: see StreamHost.foreground), in
+             the game's process -->
+        <service
+            android:name="app.emuvo.n64.MbN64Stream"
+            android:exported="false"
+            android:process=":n64" />
+    </application>
+</manifest>

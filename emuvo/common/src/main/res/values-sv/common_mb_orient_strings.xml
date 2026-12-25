@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sv: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Rotera automatiskt</string>
+    <string name="mb_orient_landscape">Liggande</string>
+    <string name="mb_orient_portrait">Stående</string>
+</resources>

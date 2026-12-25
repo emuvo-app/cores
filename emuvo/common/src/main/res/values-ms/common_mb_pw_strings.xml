@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ms: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Siapa bermain · %1$d</string>
+    <string name="mb_pw_you">Pemain 1 · anda</string>
+    <string name="mb_pw_touch">Butang pada skrin</string>
+    <string name="mb_pw_src_pad">%1$s · gamepad</string>
+    <string name="mb_pw_src_stream">%1$s · siaran</string>
+    <string name="mb_pw_src_phone">%1$s · telefon sebagai gamepad</string>
+    <string name="mb_pw_src_net">%1$s · permainan rangkaian</string>
+    <string name="mb_pw_src_via">Melalui %1$s</string>
+    <string name="mb_pw_phone_n">Telefon %1$d</string>
+    <string name="mb_pw_free">Tempat kosong</string>
+    <string name="mb_pw_free_n">%1$d lagi daripada %2$d</string>
+    <string name="mb_pw_over">Menonton tanpa tempat: %1$d</string>
+    <string name="mb_pw_over_n">Kesemua %1$d tempat penuh</string>
+    <string name="mb_pw_ways">Main bersama</string>
+    <string name="mb_pw_pads_n">Disambungkan: %1$d</string>
+    <string name="mb_pw_watching">Menonton: %1$d · masing-masing ada pemain sendiri</string>
+    <string name="mb_pw_watching_some">Menonton: %1$d · bermain: %2$d</string>
+    <string name="mb_pw_net_on">Berjalan · %1$d telefon</string>
+</resources>

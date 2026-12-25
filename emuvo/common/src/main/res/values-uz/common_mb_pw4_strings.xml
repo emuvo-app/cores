@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Nima qilish kerak</string>
+    <string name="mb_pw_net_how">Qanday ishlaydi</string>
+    <string name="mb_pw_net_create_note">Siz 1-oʻyinchisiz, ikkinchisi qoʻshiladi</string>
+    <string name="mb_pw_net_join_note">Oʻyinni yaratgan telefonga</string>
+    <string name="mb_pw_net_s1">Bitta Wi-Fi tarmogʻiga ulaning</string>
+    <string name="mb_pw_net_s1n">Ikkala telefon bitta tarmoqda yoki hotspotda</string>
+    <string name="mb_pw_net_s2">Ikkala telefonda bir xil oʻyin fayli</string>
+    <string name="mb_pw_net_s2n">Aks holda ulanmaydi</string>
+    <string name="mb_pw_net_s3">Biri yaratadi, ikkinchisi qoʻshiladi</string>
+    <string name="mb_pw_net_s3n_restart">Oʻyin ikkalasida ham boshidan boshlanadi</string>
+    <string name="mb_pw_net_s3n">Har kim oʻz ekranida oʻynaydi</string>
+    <string name="mb_pw_net_foot">Oʻyinni yaratgan — 1-oʻyinchi. Har kim oʻz ekranida oʻynaydi.</string>
+    <string name="mb_pw_net_now">Davom etmoqda</string>
+    <string name="mb_pw_near">Mavjud geympadlar</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Yoqilgan</string>
+    <string name="mb_pw_bt_off">Oʻchirilgan</string>
+    <string name="mb_pw_appears_left">Chapda oʻzi chiqadi</string>
+    <string name="mb_pw_none_yet">Hali hech kim yoʻq</string>
+    <string name="mb_pw_tap_to_connect">Ulash uchun bosing</string>
+    <string name="mb_pw_qr">QR-kod</string>
+    <string name="mb_pw_connected_n">Ulangan · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Ulanmadi. Geympadni juftlash rejimiga qoʻying va qayta urinib koʻring.</string>
+</resources>

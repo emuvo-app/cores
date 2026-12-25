@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Tiada simpanan dalam slot ini</string>
+    <string name="mb_dolphin_menu">Menu</string>
+    <string name="mb_dolphin_game_missing">Fail permainan tidak ditemui</string>
+    <string name="mb_dolphin_alert_title">Tidak dapat memulakan permainan</string>
+    <string name="mb_dolphin_bad_disc">Fail ini bukan cakera GameCube atau Wii, atau ia rosak. Salin permainan sekali lagi daripada cakera anda sendiri.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopi mungkin tidak berfungsi dengan OpenGL pada cip grafik telefon ini. Vulkan disyorkan (Bahagian Belakang Video).</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Tema</string>
+    <string name="mb_skin_title">Tema del mando · %1$s</string>
+    <string name="mb_skin_default">Predeterminado (Emuvo)</string>
+    <string name="mb_skin_classic">Clásico</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Moderno</string>
+    <string name="mb_skin_transparent">Transparente</string>
+    <string name="mb_skin_for_portrait">Para la pantalla vertical</string>
+    <string name="mb_skin_for_landscape">Para la pantalla horizontal</string>
+    <string name="mb_skin_this_game">Solo para este juego</string>
+    <string name="mb_skin_both">Ambas orientaciones</string>
+    <string name="mb_skin_hide_pad">Ocultar el mando en pantalla cuando haya un mando conectado</string>
+    <string name="mb_skin_apply">Aplicar</string>
+    <string name="mb_skin_reset">Estándar</string>
+    <string name="mb_skin_applied">Tema: %1$s</string>
+</resources>

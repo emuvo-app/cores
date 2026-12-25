@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fa: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">فقط همین تعداد جا برای بازیکنان دیگر باز است</string>
+    <string name="mb_gp_auto_list">خودکار، از فهرست بازی‌ها (%1$d)</string>
+    <string name="mb_gp_line">بازیکنان این بازی: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d بازیکن</item>
+        <item quantity="other">%d بازیکن</item>
+    </plurals>
+    <string name="mb_gp_players_auto">خودکار (%1$d)</string>
+    <string name="mb_gp_players_title">بازیکنان این بازی</string>
+</resources>

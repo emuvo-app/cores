@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_armsx2_no_engine">මෙම නිකුතුවේ PS2 එන්ජිම ARMSX2 නැත.</string>
+    <string name="mb_armsx2_game_missing">ක්‍රීඩා ගොනුව සොයා ගත නොහැක.</string>
+    <string name="mb_armsx2_boot_failed">ක්‍රීඩාව ආරම්භ කළ නොහැකි විය: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">සුරැකිය නොහැකි විය</string>
+    <string name="mb_armsx2_state_loaded">පූරණය කළා</string>
+    <string name="mb_armsx2_no_state">මෙම ස්ලොට් එකේ කිසිවක් සුරැකී නැත</string>
+    <string name="mb_armsx2_no_picture">ක්‍රීඩාව රූපයක් නොපෙන්වයි: core එකට තැටිය හෝ BIOS ආරම්භ කළ නොහැකි විය. වෙනත් ක්‍රීඩා ගොනුවක් හෝ BIOS එකක් උත්සාහ කරන්න, නැතහොත් මෙනුව → ගැටලුවක් වාර්තා කරන්න.</string>
+</resources>

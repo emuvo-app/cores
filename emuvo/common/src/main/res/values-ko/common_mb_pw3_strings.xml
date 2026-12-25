@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">빈자리 · 탭</string>
+    <string name="mb_pw_pick_hint">왼쪽 자리를 탭해 누가 플레이할지 고르세요</string>
+    <string name="mb_pw_slot_how">플레이어 %1$d · 연결 방법</string>
+    <string name="mb_pw_slot_one">플레이어 1 · 무엇으로 플레이</string>
+    <string name="mb_pw_touch_way">화면 버튼</string>
+    <string name="mb_pw_touch_note">이 휴대폰 화면으로 플레이</string>
+    <string name="mb_pw_pad_way">게임패드</string>
+    <string name="mb_pw_pad_note">원하는 게임패드의 버튼을 누르세요</string>
+    <string name="mb_pw_phone_note">이 자리용 QR 코드</string>
+    <string name="mb_pw_net_note">이 게임을 연 다른 휴대폰</string>
+    <string name="mb_pw_press_any">게임패드의 아무 버튼이나 누르세요</string>
+    <string name="mb_pw_will_be">플레이어 %1$d이(가) 됩니다</string>
+    <string name="mb_pw_new_pad">새 Bluetooth 게임패드</string>
+    <string name="mb_pw_new_pad_note">아직 휴대폰에 연결하지 않았다면</string>
+    <string name="mb_pw_give_head">자리 양보</string>
+    <string name="mb_pw_give_row">플레이어 %1$d이(가) 되고 %2$s은(는) 대기</string>
+    <string name="mb_pw_free_place">자리 비우기</string>
+    <string name="mb_pw_free_note">플레이하던 사람은 대기</string>
+    <string name="mb_pw_src_chosen">선택한 자리: %1$d · 자동 — %2$d</string>
+    <string name="mb_pw_auto">자동</string>
+    <string name="mb_pw_cancel">취소</string>
+</resources>

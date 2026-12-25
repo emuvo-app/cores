@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Bản dựng này thiếu engine PS2 ARMSX2.</string>
+    <string name="mb_armsx2_game_missing">Không tìm thấy tệp game.</string>
+    <string name="mb_armsx2_boot_failed">Không thể khởi động game: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Không thể lưu</string>
+    <string name="mb_armsx2_state_loaded">Đã tải</string>
+    <string name="mb_armsx2_no_state">Ô này chưa có bản lưu</string>
+    <string name="mb_armsx2_no_picture">Game không hiển thị hình: core không khởi động được đĩa hoặc BIOS. Hãy thử tệp game hoặc BIOS khác, hoặc Menu → Báo cáo sự cố.</string>
+</resources>

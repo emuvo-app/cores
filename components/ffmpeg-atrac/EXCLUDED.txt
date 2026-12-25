@@ -1,0 +1,2 @@
+tools/atrac/mbatrac.c	closed (Emuvo, all rights reserved / closed module): NOT included
+tools/atrac/test/pcm_dump.c	closed (Emuvo, all rights reserved / closed module): NOT included

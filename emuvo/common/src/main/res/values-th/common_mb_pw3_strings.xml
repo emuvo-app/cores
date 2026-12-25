@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">ว่าง · แตะ</string>
+    <string name="mb_pw_pick_hint">แตะที่ทางซ้ายเพื่อเลือกว่าใครเล่นตำแหน่งนี้</string>
+    <string name="mb_pw_slot_how">ผู้เล่น %1$d · วิธีเชื่อมต่อ</string>
+    <string name="mb_pw_slot_one">ผู้เล่น 1 · เล่นด้วยอะไร</string>
+    <string name="mb_pw_touch_way">ปุ่มบนจอ</string>
+    <string name="mb_pw_touch_note">เล่นบนจอของโทรศัพท์นี้</string>
+    <string name="mb_pw_pad_way">จอยเกม</string>
+    <string name="mb_pw_pad_note">กดปุ่มบนจอยเกมที่ต้องการ</string>
+    <string name="mb_pw_phone_note">QR โค้ดสำหรับที่นี้</string>
+    <string name="mb_pw_net_note">โทรศัพท์อีกเครื่องที่เปิดเกมนี้</string>
+    <string name="mb_pw_press_any">กดปุ่มใดก็ได้บนจอยเกม</string>
+    <string name="mb_pw_will_be">จะเป็นผู้เล่น %1$d</string>
+    <string name="mb_pw_new_pad">จอยเกม Bluetooth ใหม่</string>
+    <string name="mb_pw_new_pad_note">ถ้ายังไม่ได้เชื่อมต่อกับโทรศัพท์</string>
+    <string name="mb_pw_give_head">สละที่</string>
+    <string name="mb_pw_give_row">เป็นผู้เล่น %1$d, %2$s จะรอ</string>
+    <string name="mb_pw_free_place">เคลียร์ที่</string>
+    <string name="mb_pw_free_note">คนที่เล่นอยู่จะรอ</string>
+    <string name="mb_pw_src_chosen">ที่ที่เลือก: %1$d · อัตโนมัติ — %2$d</string>
+    <string name="mb_pw_auto">อัตโนมัติ</string>
+    <string name="mb_pw_cancel">ยกเลิก</string>
+</resources>

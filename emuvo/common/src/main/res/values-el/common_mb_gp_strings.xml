@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack el: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Μόνο τόσες θέσεις είναι ανοιχτές για άλλους παίκτες</string>
+    <string name="mb_gp_auto_list">Αυτόματα, από τη λίστα παιχνιδιών (%1$d)</string>
+    <string name="mb_gp_line">Παίκτες σε αυτό το παιχνίδι: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d παίκτης</item>
+        <item quantity="other">%d παίκτες</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Αυτόματο (%1$d)</string>
+    <string name="mb_gp_players_title">Παίκτες σε αυτό το παιχνίδι</string>
+</resources>

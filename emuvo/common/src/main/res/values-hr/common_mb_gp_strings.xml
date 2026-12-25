@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack hr: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Samo toliko mjesta otvoreno je drugim igračima</string>
+    <string name="mb_gp_auto_list">Automatski, s popisa igara (%1$d)</string>
+    <string name="mb_gp_line">Igrača u ovoj igri: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d igrač</item>
+        <item quantity="few">%d igrača</item>
+        <item quantity="other">%d igrača</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automatski (%1$d)</string>
+    <string name="mb_gp_players_title">Igrača u ovoj igri</string>
+</resources>

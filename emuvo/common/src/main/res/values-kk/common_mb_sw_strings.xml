@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">Осы ойынның PIN-і</string>
+    <string name="mb_sw_waiting">Қосылу күтілуде…</string>
+    <string name="mb_sw_watching">Көріп отыр · %1$d</string>
+    <string name="mb_sw_plays">%1$d-ойыншы · ойнап жатыр</string>
+    <string name="mb_sw_watch">Көріп отыр</string>
+    <string name="mb_sw_watch_only">Сурет пен дыбыс · ойнамайды</string>
+    <string name="mb_sw_note_play">Көріп отырған әр телефон келесі бос ойыншы болып ойнайды.</string>
+    <string name="mb_sw_note_watch">Мұнда бір консольде бір ойыншы: көріп отырған ойнамайды. Басқа ойыншы консольдер байланысы арқылы ойнайды.</string>
+    <string name="mb_sw_s3n">Сурет пен дыбыс екінші телефонға беріледі</string>
+</resources>

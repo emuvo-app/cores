@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The game loading screen's bar: the light grey part (UI-77, was lime) fills forward (fast at first, slower and slower,
+     it never stops short of the end by itself) and a light shine keeps running over the bar.
+     An animated vector: from Android 7.1 it is animated on the render thread, so the bar moves on
+     even while the game's engine keeps the main thread busy at its start. -->
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt">
+    <aapt:attr name="android:drawable">
+        <vector
+            android:width="300dp"
+            android:height="6dp"
+            android:viewportWidth="300"
+            android:viewportHeight="6">
+            <group
+                android:name="fill"
+                android:pivotX="0"
+                android:scaleX="0.02">
+                <path
+                    android:fillColor="#FFE6E9EF"
+                    android:pathData="M0,0 H300 V6 H0 Z" />
+            </group>
+            <group
+                android:name="shine"
+                android:translateX="-70">
+                <path
+                    android:fillColor="#59FFFFFF"
+                    android:pathData="M0,0 H22 V6 H0 Z" />
+                <path
+                    android:fillColor="#8CFFFFFF"
+                    android:pathData="M22,0 H40 V6 H22 Z" />
+                <path
+                    android:fillColor="#59FFFFFF"
+                    android:pathData="M40,0 H62 V6 H40 Z" />
+            </group>
+        </vector>
+    </aapt:attr>
+    <target android:name="fill">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="30000"
+                android:interpolator="@android:interpolator/decelerate_cubic"
+                android:propertyName="scaleX"
+                android:valueFrom="0.02"
+                android:valueTo="0.94"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+    <target android:name="shine">
+        <aapt:attr name="android:animation">
+            <objectAnimator
+                android:duration="1300"
+                android:interpolator="@android:interpolator/accelerate_decelerate"
+                android:propertyName="translateX"
+                android:repeatCount="infinite"
+                android:valueFrom="-70"
+                android:valueTo="310"
+                android:valueType="floatType" />
+        </aapt:attr>
+    </target>
+</animated-vector>

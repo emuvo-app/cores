@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">এটি পরের খালি খেলোয়াড় হবে</string>
+    <string name="mb_net_search_title">নেটওয়ার্ক গেম খোঁজা হচ্ছে…</string>
+    <string name="mb_net_searching">খোঁজা হচ্ছে…</string>
+    <string name="mb_net_manual_note">ফোনটি তালিকায় না থাকলে</string>
+    <string name="mb_net_none_h">কেউ না থাকলে</string>
+    <string name="mb_net_none_s1">অন্য ফোনে «%1$s» চাপুন</string>
+    <string name="mb_net_none_s2n">অথবা কোনো একটি ফোনের হটস্পটে</string>
+    <string name="mb_net_cancel_game">গেম বাতিল করুন</string>
+    <string name="mb_net_back_to_game">গেমে ফিরে যান</string>
+</resources>

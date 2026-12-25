@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">פנוי · הקישו</string>
+    <string name="mb_pw_pick_hint">הקישו על מקום משמאל כדי לבחור מי ישחק בו</string>
+    <string name="mb_pw_slot_how">שחקן %1$d · איך לחבר</string>
+    <string name="mb_pw_slot_one">שחקן 1 · במה לשחק</string>
+    <string name="mb_pw_touch_way">כפתורי מסך</string>
+    <string name="mb_pw_touch_note">משחק במסך של הטלפון הזה</string>
+    <string name="mb_pw_pad_way">בקר</string>
+    <string name="mb_pw_pad_note">לחצו על כפתור בבקר הרצוי</string>
+    <string name="mb_pw_phone_note">קוד QR למקום הזה</string>
+    <string name="mb_pw_net_note">טלפון אחר עם המשחק הזה</string>
+    <string name="mb_pw_press_any">לחצו על כפתור כלשהו בבקר</string>
+    <string name="mb_pw_will_be">הוא יהיה שחקן %1$d</string>
+    <string name="mb_pw_new_pad">בקר Bluetooth חדש</string>
+    <string name="mb_pw_new_pad_note">אם עוד לא חובר לטלפון</string>
+    <string name="mb_pw_give_head">ויתור על המקום</string>
+    <string name="mb_pw_give_row">יהיה שחקן %1$d, %2$s ימתין</string>
+    <string name="mb_pw_free_place">פינוי המקום</string>
+    <string name="mb_pw_free_note">מי שמשחק ימתין</string>
+    <string name="mb_pw_src_chosen">מקומות שנבחרו: %1$d · אוטומטי — %2$d</string>
+    <string name="mb_pw_auto">אוטומטי</string>
+    <string name="mb_pw_cancel">ביטול</string>
+</resources>

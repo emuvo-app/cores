@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">اسکرین فارمیٹ</string>
+    <string name="mb_sf_original">اصل</string>
+    <string name="mb_sf_full">پوری اسکرین</string>
+    <string name="mb_sf_original_note">کنسول یا گیم کے اپنے تناسب، بغیر کھینچے یا کاٹے؛ کناروں پر کالی پٹیاں ہو سکتی ہیں۔</string>
+    <string name="mb_sf_16_9_note">تصویر 16:9 میں، درمیان میں؛ دوسری شکل کی اسکرین پر کالی پٹیاں۔</string>
+    <string name="mb_sf_full_note">تصویر پورا گیم ایریا بھرتی ہے؛ وائیڈ ویو کے بغیر یہ کھنچ جاتی ہے۔</string>
+    <string name="mb_wide">وائیڈ ویو</string>
+    <string name="mb_wide_note">تصویر کھینچے بغیر دیکھنے کا دائرہ بڑھاتا ہے</string>
+    <string name="mb_wide_unsupported">معاون نہیں</string>
+    <string name="mb_wide_original">«اصل» کے ساتھ دستیاب نہیں</string>
+</resources>

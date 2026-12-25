@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sk: machine-prepared, needs review by a native speaker -->
+    <string name="mb_rp_count">Hráčov v tejto hre: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s sa zapne sám</string>
+    <string name="mb_rp_tap_off">%1$s nie je potrebný</string>
+    <string name="mb_rp_tap_two">dva × %1$s</string>
+    <string name="mb_rp_auto">Automaticky, podľa zoznamu hier</string>
+    <string name="mb_rp_phone_note">Stránka v prehliadači, cez QR kód</string>
+    <string name="mb_rp_stream_note">Obraz a zvuk na ďalšie telefóny</string>
+    <string name="mb_rp_watching">Pozerajú: %1$d · každý má svojho hráča, so zvukom</string>
+    <string name="mb_rp_stream_only">Pozerajú: %1$d · len obraz a zvuk</string>
+    <string name="mb_rp_net_on">Prebieha · telefónov: %1$d · priamo</string>
+    <string name="mb_rp_net_off">Až %1$d telefónov · jeden PIN pre všetkých</string>
+    <string name="mb_rp_more">%1$s · tam ešte jeden hráč</string>
+    <string name="mb_rp_link_gba">Kábel Link</string>
+    <string name="mb_rp_link_nds">Bezdrôt DS</string>
+    <string name="mb_rp_link_on">Prebieha · konzoly prepojené</string>
+    <string name="mb_rp_link_off">Až %1$d telefónov v jednej Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: jeden hráč na konzolu</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack pt-rBR: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Juntos: %1$d celulares (você é o jogador 1). Mais celulares: PIN %2$s</string>
+    <string name="mb_net_on_player">Juntos (você é o jogador %1$d)</string>
+</resources>

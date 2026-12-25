@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP06 §2: the global «Vibration» switch (general settings) -->
+<resources>
+    <string name="mb_hap_header">Värinä</string>
+    <string name="mb_hap_master">Värinä</string>
+    <string name="mb_hap_master_note">Pois: mikään ei värise — painikkeet, pelit, peliohjaimet</string>
+    <string name="mb_hap_buttons">Näytön painikkeet</string>
+    <string name="mb_hap_button_strength">Painikkeiden värinän voimakkuus</string>
+    <string name="mb_hap_light">Kevyt</string>
+    <string name="mb_hap_medium">Keskitaso</string>
+    <string name="mb_hap_strong">Voimakas</string>
+    <string name="mb_hap_no_strength">Tämä puhelin ei voi muuttaa voimakkuutta</string>
+    <string name="mb_hap_rumble">Värinän voimakkuus peleissä</string>
+    <string name="mb_hap_rumble_note">Puhelimen ja peliohjaimen moottorit, jokaiselle värinää tukevalle konsolille</string>
+    <string name="mb_hap_rumble_note_pad">Peliohjaimen moottorit; tämän puhelimen moottorilla on yksi voimakkuus</string>
+</resources>

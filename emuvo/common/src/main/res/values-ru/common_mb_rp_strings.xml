@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» of the libretro consoles (owner, 2026-12-13: the approved prototype emuvo-retro-players) -->
+<resources>
+    <string name="mb_rp_count">Игроков в этой игре: %1$d</string>
+    <string name="mb_rp_tap_on">%1$s включится сам</string>
+    <string name="mb_rp_tap_off">%1$s не нужен</string>
+    <string name="mb_rp_tap_two">два %1$s</string>
+    <string name="mb_rp_auto">Автоматически, по списку игр</string>
+    <string name="mb_rp_phone_note">Страница в браузере, по QR-коду</string>
+    <string name="mb_rp_stream_note">Картинка и звук на другие телефоны</string>
+    <string name="mb_rp_watching">Смотрят: %1$d · у каждого свой игрок, со звуком</string>
+    <string name="mb_rp_stream_only">Смотрят: %1$d · только картинка и звук</string>
+    <string name="mb_rp_net_on">Идёт · телефонов: %1$d · напрямую</string>
+    <string name="mb_rp_net_off">До %1$d телефонов · PIN один на всех</string>
+    <string name="mb_rp_more">%1$s · ещё игрок</string>
+    <string name="mb_rp_link_gba">Кабель Link</string>
+    <string name="mb_rp_link_nds">Беспроводная связь DS</string>
+    <string name="mb_rp_link_on">Идёт · консоли соединены</string>
+    <string name="mb_rp_link_off">До %1$d телефонов в одной сети Wi-Fi</string>
+    <string name="mb_rp_one_each">%1$s: один игрок на консоль</string>
+</resources>

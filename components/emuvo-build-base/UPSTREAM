@@ -1,0 +1,11 @@
+ID=_build-base
+KIND=base
+NAME=
+REPO=
+COMMIT=
+TAG=
+ARTIFACT=
+LICENCES=MIT GPL-3.0
+SKIP_SUBMODULES=
+NOTE=the Gradle build, the open host (MIT, builds the modules without Emuvo's closed app), common (MIT) and the native build scripts
+MIRROR_ARCHIVE=

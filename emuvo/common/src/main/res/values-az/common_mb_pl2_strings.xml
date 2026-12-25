@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Oyunçunun geympadını və ya telefonunu seçmək üçün ona toxunun</string>
+    <string name="mb_pl2_pad_note">Bluetooth və ya USB</string>
+    <string name="mb_pl2_qr_s1">İkinci telefonu eyni Wi-Fi şəbəkəsinə qoşun</string>
+    <string name="mb_pl2_qr_s1n">və ya bu telefonun giriş nöqtəsinə — internet lazım deyil</string>
+    <string name="mb_pl2_qr_s2">QR kodu onun kamerası ilə skan edin</string>
+    <string name="mb_pl2_qr_s3">Onu üfüqi tutun — növbəti oyunçu olacaq</string>
+    <string name="mb_pl2_qr_browser">və ya ünvanı brauzerdə açın</string>
+    <string name="mb_pl2_room">Boş yer: %1$d / %2$d · giriş daha %3$d dəq açıqdır</string>
+    <string name="mb_pl2_wifi">Wi-Fi ayarları</string>
+    <string name="mb_pl2_pin_for_other">İkinci telefon üçün PIN</string>
+    <string name="mb_pl2_h_other">Digər telefonda</string>
+    <string name="mb_pl2_net_o1">Eyni oyunu açın</string>
+    <string name="mb_pl2_net_o2">⋮ → Oyunçular → Şəbəkə oyunu → Qoşul</string>
+    <string name="mb_pl2_net_o3">Bu telefonu seçin və ya PIN daxil edin</string>
+    <string name="mb_pl2_net_host_n">Siz — oyunçu 1</string>
+    <string name="mb_pl2_net_join_n">Siz — oyunçu 2</string>
+    <string name="mb_pl2_h_need">Nə lazımdır</string>
+    <string name="mb_pl2_need_wifi">Hər iki telefon eyni Wi-Fi şəbəkəsində</string>
+    <string name="mb_pl2_need_wifi_n">və ya biri giriş nöqtəsi paylayır</string>
+    <string name="mb_pl2_need_file">Hər iki telefonda eyni oyun faylı</string>
+    <string name="mb_pl2_need_roles">Biri oyun yaradır, digəri qoşulur</string>
+    <string name="mb_pl2_need_roles_n">Oyun hər iki telefonda yenidən başlayacaq</string>
+    <string name="mb_pl2_stream_o1">Emuvo → + → «Oyuna qoşul» açın</string>
+    <string name="mb_pl2_stream_o2">Bu oyunu seçin və PIN daxil edin</string>
+    <string name="mb_pl2_pad_how">Necə qoşmalı</string>
+    <string name="mb_pl2_pad_s1">İndikator yanıb-sönənə qədər cütləşmə düyməsini basılı saxlayın</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — yuxarı kənardakı düymə · digərləri — təlimata baxın</string>
+    <string name="mb_pl2_pad_s2">Siyahıda ona toxunun</string>
+    <string name="mb_pl2_pad_s3">Hazırdır — geympad növbəti oyunçu olacaq</string>
+    <string name="mb_pl2_pad_usb">USB geympad avtomatik qoşulur</string>
+</resources>

@@ -1,0 +1,75 @@
+// Emuvo on-demand module for PS2 on ARMSX2's libretro core (GPL-3.0-or-later, test builds)
+// (Play Feature Delivery). When CI has placed the core (tools/cores/build-cores.sh armsx2 +
+// place-cores.sh: libarmsx2_libretro_android.so in jniLibs, its resources in src/armsx2/assets)
+// and Emuvo's Vulkan frontend libmbps2.so (tools/ps2front), Emuvo's game screen
+// MbArmsx2Activity and Ps2Retro (src/mb) are compiled in. Without it the module is empty.
+// See docs/armsx2-engine.md.
+plugins {
+    id 'com.android.dynamic-feature'
+}
+
+def engine = file('src/armsx2/assets').isDirectory()
+
+android {
+    namespace 'app.emuvo.core.ps2armsx2'
+    compileSdk COMPILE_SDK
+    // night 3 §17: with the NDK known, AGP strips the placed core libraries' symbol tables
+    // (.symtab/.strtab, not used at run time) as it already did for app and game_retro
+    ndkVersion NDK_VERSION
+
+    defaultConfig {
+        minSdk MIN_SDK
+    }
+
+    flavorDimensions 'default'
+    productFlavors {
+        play {}
+        open {}
+        fdroid {}
+        dev {}
+        midlet {}
+    }
+
+    buildTypes {
+        release {
+            // native function names for Play's crash reports (see app/build.gradle)
+            ndk { debugSymbolLevel 'SYMBOL_TABLE' }
+            // Ps2Retro's natives and the callbacks libmbps2.so looks up by name
+            proguardFiles 'proguard-armsx2.pro'
+        }
+        debug {
+            // CI's minified debug build (MB_MINIFY_DEBUG=true): the same R8 rules as a release
+            if (System.getenv('MB_MINIFY_DEBUG') == 'true') { proguardFiles 'proguard-armsx2.pro' }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets {
+        main {
+            if (engine) {
+                manifest.srcFile 'src/armsx2-manifest/AndroidManifest.xml'
+                java.srcDirs += ['src/mb/java']
+                res.srcDirs += 'src/mb/res'
+                assets.srcDirs += 'src/mb/assets'
+                assets.srcDirs += 'src/armsx2/assets'
+            }
+        }
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    implementation project(MB_HOST)   // the base: :app, or :open-host in the open build
+    // the only Emuvo code the module uses (MIT; app is only its base for Play Feature Delivery)
+    implementation project(':common')
+    if (engine) {
+        implementation 'androidx.appcompat:appcompat:1.8.0'
+    }
+}

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">No es pot retrocedir més</string>
+    <string name="mb_tune_how">Com funciona</string>
+    <string name="mb_tune_inverse">Invertit</string>
+    <string name="mb_tune_lr">⇄ Esquerra-dreta</string>
+    <string name="mb_tune_ud">⇅ Amunt-avall</string>
+    <string name="mb_tune_left">Palanca esquerra</string>
+    <string name="mb_tune_right">Palanca dreta</string>
+    <string name="mb_tune_trigger_label">Gallet</string>
+    <string name="mb_tune_pressed">Premut</string>
+    <string name="mb_tune_not_pressed">Sense prémer</string>
+    <string name="mb_pad_setup_standard">↺ Per defecte</string>
+    <string name="mb_gpx_title">COMANDAMENT</string>
+    <string name="mb_gp_hint_off">Encén el comandament i connecta’l per Bluetooth o cable: Emuvo el troba sol</string>
+    <string name="mb_gp_hint_on">Connectat · els botons de %1$s ja estan assignats</string>
+    <string name="mb_gp_setup_sub">Quin botó del comandament és cada botó de %1$s</string>
+    <string name="mb_gp_tune_off">Disponible quan hi ha un comandament connectat</string>
+    <string name="mb_pe_hidden_keys">Botons amagats</string>
+    <string name="mb_nav_sections">Seccions</string>
+    <string name="mb_stream_pin_busy">Massa PIN incorrectes al telèfon del joc. Torna-ho a provar d’aquí a %1$d s.</string>
+    <string name="mb_save_no_space_progress">No hi ha prou espai: el progrés del joc no s’ha desat. Allibera espai al dispositiu.</string>
+    <string name="mb_stream_pin_locked">Massa PIN incorrectes al telèfon del joc. Torna-ho a provar d’aquí a %1$s</string>
+    <string name="mb_stream_q_res">Resolució</string>
+    <string name="mb_stream_q_done">Fet</string>
+    <string name="mb_stream_q_fast_note">menys retard</string>
+    <string name="mb_stream_q_high_note">millor imatge</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · retard ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Xarxa feble: de moment %1$s</string>
+    <string name="mb_stream_weak30">Xarxa feble: de moment %1$s · 30 fps</string>
+    <string name="mb_stream_split">Com divideix la pantalla el joc</string>
+    <string name="mb_stream_show">Mostra</string>
+    <string name="mb_stream_fill">Omple</string>
+    <string name="mb_stream_fit">Ajusta</string>
+    <string name="mb_stream_part_n">Part %1$d</string>
+    <string name="mb_stream_split_found">Sembla que el joc divideix així la pantalla: comprova-ho</string>
+    <string name="mb_ss_on_tv">Joc a la TV</string>
+    <string name="mb_ss_title">Segona pantalla (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Joc a pantalla completa a la TV</string>
+    <string name="mb_ss_full_note">El joc és a la TV sense barres negres i el telèfon és el comandament.</string>
+    <string name="mb_ss_mirror">Duplica la pantalla del telèfon</string>
+    <string name="mb_ss_mirror_note">Com abans: la TV mostra el mateix que el telèfon.</string>
+    <string name="mb_ss_ask">Pregunta en connectar</string>
+    <string name="mb_ss_connected">TV connectada</string>
+    <string name="mb_ss_play_full">Juga a pantalla completa</string>
+    <string name="mb_ss_no">No</string>
+    <string name="mb_eng_missing">%1$s: falta la pantalla del joc en aquesta versió.</string>
+    <string name="mb_eng_no_picture">El joc no mostra imatge. Menú → Informa d’un problema.</string>
+    <string name="mb_eng_no_states">Aquest emulador no pot desar l’estat: desa dins del joc.</string>
+</resources>

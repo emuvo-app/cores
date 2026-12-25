@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Îndreptați camera celuilalt telefon</string>
+    <string name="mb_ph_nowifi">Fără Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Conectați-vă la Wi-Fi sau porniți hotspotul — codul QR apare singur</string>
+    <string name="mb_ph_open_wifi">Deschide Wi-Fi</string>
+    <string name="mb_ph_wifi">Același Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Există Wi-Fi · nu e nevoie de internet</string>
+    <string name="mb_ph_wifi_no">sau hotspotul acestui telefon</string>
+    <string name="mb_ph_scan">Scanați codul QR</string>
+    <string name="mb_ph_scan_n">Se deschide o pagină cu butoane — nu e nevoie de aplicație</string>
+    <string name="mb_ph_hold">Țineți telefonul orizontal</string>
+    <string name="mb_ph_hold_n">Fiecare telefon — următorul loc liber</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Обидва телефони мають бути в одній мережі Wi-Fi або точці доступу.</string>
+    <string name="mb_stream_pick_note">Виберіть гру, до якої хочете приєднатися</string>
+    <string name="mb_stream_looking">Шукаємо телефон, на якому запущена гра з «Трансляцією гри»</string>
+    <string name="mb_stream_manual_note">Якщо гра не знайшлася сама</string>
+    <string name="mb_stream_addr_note">Адреса телефона з грою, наприклад %1$s</string>
+    <string name="mb_stream_next">Далі</string>
+    <string name="mb_stream_connect">Підключитися</string>
+</resources>

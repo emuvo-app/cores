@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">La ranura %1$d està bloquejada</string>
+    <string name="mb_fp_locked_note">Aquesta partida desada està protegida contra la sobreescriptura. Tria una altra ranura o desbloqueja-la si de debò la vols substituir.</string>
+    <string name="mb_fp_unlock_save">Desbloqueja i desa</string>
+    <string name="mb_fp_other_slot">Una altra ranura</string>
+    <string name="mb_fp_locked_short">La ranura està bloquejada</string>
+    <string name="mb_fp_no_copy_title">No hi ha còpia de la ranura</string>
+    <string name="mb_fp_no_copy_space">No hi ha prou espai lliure per conservar la partida actual per desfer. Vols desar igualment? La partida actual se substituirà definitivament.</string>
+    <string name="mb_fp_no_copy_error">No s\'ha pogut copiar la partida actual per desfer. Vols desar igualment? La partida actual se substituirà definitivament.</string>
+    <string name="mb_fp_save_anyway">Desa igualment</string>
+    <string name="mb_fp_undo_save">Desfés el desament (ranura %1$d)</string>
+    <string name="mb_fp_undo_save_done">Ranura %1$d: ha tornat la partida anterior</string>
+    <string name="mb_fp_undo_load">Desfés la càrrega (torna on eres)</string>
+    <string name="mb_fp_undo_load_done">El joc ha tornat al moment d\'abans de la càrrega</string>
+    <string name="mb_fp_undo_failed">No s\'ha pogut desfer</string>
+    <string name="mb_fp_other_engine">Aquesta ranura es va desar amb un altre emulador (%1$s): no es pot carregar aquí</string>
+    <string name="mb_fp_loaded_no_undo">Carregada (sense tornada: no s\'ha pogut conservar el punt de restauració)</string>
+    <string name="mb_fp_no_restore_point">No es podrà desfer la càrrega: no s\'ha pogut conservar el punt de restauració</string>
+    <string name="mb_fp_safe_on">Mode segur: aquesta vegada no s\'usa la configuració del joc</string>
+    <string name="mb_fp_slots_title">Partides a les ranures</string>
+    <string name="mb_fp_slot_resume">Punt de continuació</string>
+    <string name="mb_fp_slots_none">Encara no hi ha partides a les ranures</string>
+    <string name="mb_fp_slots_java">Els jocs Java desen les seves dades ells mateixos (sense ranures)</string>
+    <string name="mb_fp_act_rename">Canvia el nom</string>
+    <string name="mb_fp_act_lock">Bloqueja</string>
+    <string name="mb_fp_act_unlock">Desbloqueja</string>
+    <string name="mb_fp_act_previous">Restaura la versió anterior</string>
+    <string name="mb_fp_act_delete">Suprimeix (es pot restaurar)</string>
+    <string name="mb_fp_trash_title">Partides suprimides</string>
+    <string name="mb_fp_trash_restore">Restaura</string>
+    <string name="mb_fp_done">Fet</string>
+    <string name="mb_fp_locked_cannot_delete">La ranura està bloquejada: desbloqueja-la primer</string>
+    <string name="mb_fp_restore_occupied">La ranura torna a estar ocupada: suprimeix primer aquella partida</string>
+    <string name="mb_fp_no_space">No hi ha prou espai lliure: no s\'ha canviat res</string>
+    <string name="mb_fp_failed">No s\'ha pogut: no s\'ha canviat res</string>
+    <string name="mb_fp_label_hint">Nom de la partida</string>
+    <string name="mb_fp_slot_locked_note">Bloquejada: es pot carregar i exportar, no es pot sobreescriure ni suprimir</string>
+    <string name="mb_fp_import_locked">No s\'han substituït les partides bloquejades: %1$d</string>
+    <string name="mb_fp_delete_locked">El joc té partides bloquejades: s\'han conservat. Desbloqueja-les a Desades per suprimir-les.</string>
+    <string name="mb_fp_safe_failed_title">El joc no es va iniciar l\'última vegada</string>
+    <string name="mb_fp_safe_failed_note">Es va tancar en iniciar-se. El pots iniciar una vegada amb configuració segura: la configuració, les partides, la BIOS i el joc no canvien.</string>
+    <string name="mb_fp_safe_failed_again">L\'inici segur també ha fallat: probablement la causa no és la configuració. Informa del problema perquè es revisi.</string>
+    <string name="mb_fp_safe_start">Inici segur</string>
+    <string name="mb_fp_normal_start">Inici normal</string>
+    <string name="mb_fp_safe_row_note">Una vegada, amb configuració segura: la configuració i les partides es queden com estan</string>
+    <string name="mb_fp_safe_keep">Conserva la configuració segura per a aquest joc</string>
+    <string name="mb_fp_safe_keep_note">Es restableix la configuració d\'imatge i d\'emulador pròpia del joc (es conserva una còpia)</string>
+    <string name="mb_fp_safe_keep_confirm">Vols restablir la configuració d\'imatge i d\'emulador pròpia del joc?</string>
+    <string name="mb_fp_safe_keep_done">Ara la configuració segura és la del joc</string>
+    <string name="mb_fp_reset">Restableix</string>
+    <string name="mb_fp_import_slots_full">Les tres ranures estan ocupades: suprimeix-ne primer una a Desades (no s\'ha substituït res)</string>
+</resources>

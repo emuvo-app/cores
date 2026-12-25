@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_playeng_load_failed">පූරණය කළ නොහැකි විය: තවම ඉක්මන් සුරැකීමක් නැත, නැතහොත් එය වෙනත් ක්‍රීඩාවකිනි</string>
+    <string name="mb_playeng_loaded">පූරණය කළා</string>
+    <string name="mb_playeng_not_started">ක්‍රීඩාව තවමත් ආරම්භ වෙමින් පවතී</string>
+    <string name="mb_playeng_boot_failed">PS2 ඉමියුලේටරයට මෙම ක්‍රීඩාව ආරම්භ කළ නොහැකි විය: %1$s</string>
+    <string name="mb_playeng_save_failed">සුරැකිය නොහැකි විය. නිදහස් ඉඩ පරීක්ෂා කර නැවත උත්සාහ කරන්න.</string>
+    <string name="mb_playeng_game_missing">ක්‍රීඩා ගොනුව විවෘත කළ නොහැක.</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Ecran</string>
+    <string name="mb_sq_close">Închide</string>
+    <string name="mb_sq_restart">Se aplică după repornirea jocului</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">Rotește imaginea</string>
+</resources>

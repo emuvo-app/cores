@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">O slot %1$d está bloqueado</string>
+    <string name="mb_fp_locked_note">Este save está protegido contra substituição. Escolha outro slot ou desbloqueie-o se quiser mesmo substituí-lo.</string>
+    <string name="mb_fp_unlock_save">Desbloquear e salvar</string>
+    <string name="mb_fp_other_slot">Outro slot</string>
+    <string name="mb_fp_locked_short">Este slot está bloqueado</string>
+    <string name="mb_fp_no_copy_title">Sem cópia deste slot</string>
+    <string name="mb_fp_no_copy_space">Não há espaço livre suficiente para manter o save atual para desfazer. Salvar mesmo assim? O save atual será substituído para sempre.</string>
+    <string name="mb_fp_no_copy_error">Não foi possível copiar o save atual para desfazer. Salvar mesmo assim? O save atual será substituído para sempre.</string>
+    <string name="mb_fp_save_anyway">Salvar mesmo assim</string>
+    <string name="mb_fp_undo_save">Desfazer salvamento (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: o save anterior voltou</string>
+    <string name="mb_fp_undo_load">Desfazer carregamento (voltar aonde estava)</string>
+    <string name="mb_fp_undo_load_done">O jogo voltou ao momento antes do carregamento</string>
+    <string name="mb_fp_undo_failed">Não foi possível desfazer</string>
+    <string name="mb_fp_other_engine">Este slot foi salvo por outro emulador (%1$s): não pode ser carregado aqui</string>
+    <string name="mb_fp_loaded_no_undo">Carregado (sem volta: o ponto de restauração não pôde ser mantido)</string>
+    <string name="mb_fp_no_restore_point">Não será possível desfazer o carregamento: o ponto de restauração não pôde ser mantido</string>
+    <string name="mb_fp_safe_on">Modo seguro: as configurações deste jogo não são usadas desta vez</string>
+    <string name="mb_fp_slots_title">Saves nos slots</string>
+    <string name="mb_fp_slot_resume">Ponto de continuação</string>
+    <string name="mb_fp_slots_none">Ainda não há saves nos slots</string>
+    <string name="mb_fp_slots_java">Jogos Java guardam seus próprios dados (sem slots)</string>
+    <string name="mb_fp_act_rename">Renomear</string>
+    <string name="mb_fp_act_lock">Bloquear</string>
+    <string name="mb_fp_act_unlock">Desbloquear</string>
+    <string name="mb_fp_act_previous">Restaurar a versão anterior</string>
+    <string name="mb_fp_act_delete">Excluir (recuperável)</string>
+    <string name="mb_fp_trash_title">Saves excluídos</string>
+    <string name="mb_fp_trash_restore">Restaurar</string>
+    <string name="mb_fp_done">Pronto</string>
+    <string name="mb_fp_locked_cannot_delete">O slot está bloqueado: desbloqueie-o primeiro</string>
+    <string name="mb_fp_restore_occupied">O slot está ocupado de novo: exclua esse save primeiro</string>
+    <string name="mb_fp_no_space">Espaço livre insuficiente: nada foi alterado</string>
+    <string name="mb_fp_failed">Não foi possível: nada foi alterado</string>
+    <string name="mb_fp_label_hint">Nome do save</string>
+    <string name="mb_fp_slot_locked_note">Bloqueado: pode ser carregado e exportado, não substituído nem excluído</string>
+    <string name="mb_fp_import_locked">Saves bloqueados não substituídos: %1$d</string>
+    <string name="mb_fp_delete_locked">Este jogo tem saves bloqueados: eles são mantidos. Desbloqueie-os em Saves para excluí-los.</string>
+    <string name="mb_fp_safe_failed_title">O jogo não iniciou da última vez</string>
+    <string name="mb_fp_safe_failed_note">Ele fechou ao iniciar. Você pode iniciá-lo uma vez com configurações seguras: suas configurações, saves, BIOS e o jogo não mudam.</string>
+    <string name="mb_fp_safe_failed_again">O início seguro também falhou: a causa provavelmente não está nas configurações. Informe o problema para que seja verificado.</string>
+    <string name="mb_fp_safe_start">Início seguro</string>
+    <string name="mb_fp_normal_start">Início normal</string>
+    <string name="mb_fp_safe_row_note">Uma vez, com configurações seguras: suas configurações e saves ficam como estão</string>
+    <string name="mb_fp_safe_keep">Manter configurações seguras para este jogo</string>
+    <string name="mb_fp_safe_keep_note">As configurações de imagem e de emulador próprias deste jogo são redefinidas (uma cópia é mantida)</string>
+    <string name="mb_fp_safe_keep_confirm">Redefinir as configurações de imagem e de emulador próprias deste jogo?</string>
+    <string name="mb_fp_safe_keep_done">As configurações seguras agora são as deste jogo</string>
+    <string name="mb_fp_reset">Redefinir</string>
+    <string name="mb_fp_import_slots_full">Os três slots estão ocupados: exclua um em Saves (nada foi substituído)</string>
+</resources>

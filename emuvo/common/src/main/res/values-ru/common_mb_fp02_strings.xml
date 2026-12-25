@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 02 (2026-12-08) -->
+<resources>
+    <string name="mb_fp2_section">Турбо, макросы, горячие клавиши</string>
+    <string name="mb_fp2_turbo">Турбо</string>
+    <string name="mb_fp2_macros">Макросы</string>
+    <string name="mb_fp2_combos">Сочетания горячих клавиш</string>
+    <string name="mb_fp2_combo_hint">Вместе с кнопкой горячих клавиш кнопка выполняет действие вместо нажатия в игре</string>
+    <string name="mb_fp2_screen_actions">Кнопки действий на экране</string>
+    <string name="mb_fp2_off">Выкл.</string>
+    <string name="mb_fp2_on">Вкл.</string>
+    <string name="mb_fp2_turbo_hold">Пока удерживается · %1$d/с</string>
+    <string name="mb_fp2_turbo_toggle">Нажатие вкл. / выкл. · %1$d/с</string>
+    <string name="mb_fp2_turbo_hold_m">Пока удерживается</string>
+    <string name="mb_fp2_turbo_toggle_m">Нажатие вкл. / нажатие выкл.</string>
+    <string name="mb_fp2_rate">Нажатий в секунду</string>
+    <string name="mb_fp2_rate_n">%1$d в секунду</string>
+    <string name="mb_fp2_macro_n">Макрос %1$d</string>
+    <string name="mb_fp2_macro_empty">Не задан</string>
+    <string name="mb_fp2_macro_buttons">Кнопки</string>
+    <string name="mb_fp2_macro_add">Добавить кнопку</string>
+    <string name="mb_fp2_macro_mode">Режим</string>
+    <string name="mb_fp2_macro_together">Одновременно</string>
+    <string name="mb_fp2_macro_sequence">По очереди</string>
+    <string name="mb_fp2_macro_delay">Задержка: %1$d мс</string>
+    <string name="mb_fp2_ms">%1$d мс</string>
+    <string name="mb_fp2_on_screen">Кнопка на экране</string>
+    <string name="mb_fp2_macro_clear">Удалить макрос</string>
+    <string name="mb_fp2_combo_mod">Кнопка горячих клавиш</string>
+    <string name="mb_fp2_hk_quick_save">Быстрое сохранение</string>
+    <string name="mb_fp2_hk_quick_load">Быстрая загрузка</string>
+    <string name="mb_fp2_hk_screenshot">Снимок экрана</string>
+    <string name="mb_fp2_hk_swap_screens">Поменять экраны местами</string>
+    <string name="mb_fp2_hk_toggle_pad">Показать / скрыть управление</string>
+    <string name="mb_fp2_hk_rewind">Перемотка назад</string>
+    <string name="mb_fp2_short_save">Сохр.</string>
+    <string name="mb_fp2_short_load">Загр.</string>
+    <string name="mb_fp2_net_off">Турбо и макросы выключены в сетевой игре</string>
+    <string name="mb_fp2_rewind_too_big">Перемотка для этой игры выключена: её состояние слишком велико для выбранной памяти</string>
+    <string name="mb_fp2_rewind_net">Перемотка выключена в сетевой игре</string>
+    <string name="mb_fp2_rewind_note">Удерживайте кнопку перемотки (на экране, на геймпаде или горячей клавишей), чтобы вернуть игру назад. Хранится только в памяти: сохранения и слоты не затрагиваются</string>
+    <string name="mb_fp2_rewind_len">Длительность перемотки</string>
+    <string name="mb_fp2_rewind_mem">Память для перемотки</string>
+    <string name="mb_fp2_rewind_mem_note">Больше памяти — больше шагов; на слабом телефоне выберите меньше</string>
+    <string name="mb_fp2_seconds">%1$d с</string>
+    <string name="mb_fp2_mb">%1$d МБ</string>
+    <string name="mb_fp2_java_speed_na">Скорость этой игры нельзя изменить: её не удалось подготовить</string>
+    <string name="mb_fp2_java_speed_note">Кнопка геймпада «Ускорение» или «Замедление» (Управление) включает и выключает: собственное время игры идёт с этой скоростью</string>
+    <string name="mb_rewind_end">Дальше назад нельзя</string>
+</resources>

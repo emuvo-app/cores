@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">O espaço %1$d está bloqueado</string>
+    <string name="mb_fp_locked_note">Esta gravação está protegida contra substituição. Escolha outro espaço ou desbloqueie-o se quiser mesmo substituí-la.</string>
+    <string name="mb_fp_unlock_save">Desbloquear e guardar</string>
+    <string name="mb_fp_other_slot">Outro espaço</string>
+    <string name="mb_fp_locked_short">Este espaço está bloqueado</string>
+    <string name="mb_fp_no_copy_title">Sem cópia deste espaço</string>
+    <string name="mb_fp_no_copy_space">Não há espaço livre suficiente para manter a gravação atual para anular. Guardar mesmo assim? A gravação atual será substituída de vez.</string>
+    <string name="mb_fp_no_copy_error">Não foi possível copiar a gravação atual para anular. Guardar mesmo assim? A gravação atual será substituída de vez.</string>
+    <string name="mb_fp_save_anyway">Guardar mesmo assim</string>
+    <string name="mb_fp_undo_save">Anular gravação (espaço %1$d)</string>
+    <string name="mb_fp_undo_save_done">Espaço %1$d: a gravação anterior voltou</string>
+    <string name="mb_fp_undo_load">Anular carregamento (voltar onde estava)</string>
+    <string name="mb_fp_undo_load_done">O jogo voltou ao momento antes do carregamento</string>
+    <string name="mb_fp_undo_failed">Não foi possível anular</string>
+    <string name="mb_fp_other_engine">Este espaço foi guardado por outro emulador (%1$s): não pode ser carregado aqui</string>
+    <string name="mb_fp_loaded_no_undo">Carregado (sem volta: o ponto de restauro não pôde ser mantido)</string>
+    <string name="mb_fp_no_restore_point">Não será possível anular o carregamento: o ponto de restauro não pôde ser mantido</string>
+    <string name="mb_fp_safe_on">Modo seguro: as definições deste jogo não são usadas desta vez</string>
+    <string name="mb_fp_slots_title">Gravações nos espaços</string>
+    <string name="mb_fp_slot_resume">Ponto de continuação</string>
+    <string name="mb_fp_slots_none">Ainda não há gravações nos espaços</string>
+    <string name="mb_fp_slots_java">Os jogos Java guardam os seus próprios dados (sem espaços)</string>
+    <string name="mb_fp_act_rename">Mudar o nome</string>
+    <string name="mb_fp_act_lock">Bloquear</string>
+    <string name="mb_fp_act_unlock">Desbloquear</string>
+    <string name="mb_fp_act_previous">Repor a versão anterior</string>
+    <string name="mb_fp_act_delete">Eliminar (recuperável)</string>
+    <string name="mb_fp_trash_title">Gravações eliminadas</string>
+    <string name="mb_fp_trash_restore">Recuperar</string>
+    <string name="mb_fp_done">Concluído</string>
+    <string name="mb_fp_locked_cannot_delete">O espaço está bloqueado: desbloqueie-o primeiro</string>
+    <string name="mb_fp_restore_occupied">O espaço voltou a estar ocupado: elimine primeiro essa gravação</string>
+    <string name="mb_fp_no_space">Espaço livre insuficiente: nada foi alterado</string>
+    <string name="mb_fp_failed">Não foi possível: nada foi alterado</string>
+    <string name="mb_fp_label_hint">Nome da gravação</string>
+    <string name="mb_fp_slot_locked_note">Bloqueado: pode ser carregado e exportado, não substituído nem eliminado</string>
+    <string name="mb_fp_import_locked">Gravações bloqueadas não substituídas: %1$d</string>
+    <string name="mb_fp_delete_locked">Este jogo tem gravações bloqueadas: são mantidas. Desbloqueie-as em Gravações para as eliminar.</string>
+    <string name="mb_fp_safe_failed_title">O jogo não arrancou da última vez</string>
+    <string name="mb_fp_safe_failed_note">Fechou ao arrancar. Pode iniciá-lo uma vez com definições seguras: as suas definições, gravações, BIOS e o jogo não mudam.</string>
+    <string name="mb_fp_safe_failed_again">O arranque seguro também falhou: a causa provavelmente não está nas definições. Comunique o problema para ser verificado.</string>
+    <string name="mb_fp_safe_start">Arranque seguro</string>
+    <string name="mb_fp_normal_start">Arranque normal</string>
+    <string name="mb_fp_safe_row_note">Uma vez, com definições seguras: as suas definições e gravações ficam como estão</string>
+    <string name="mb_fp_safe_keep">Manter definições seguras para este jogo</string>
+    <string name="mb_fp_safe_keep_note">As definições de imagem e de emulador próprias deste jogo são repostas (fica uma cópia)</string>
+    <string name="mb_fp_safe_keep_confirm">Repor as definições de imagem e de emulador próprias deste jogo?</string>
+    <string name="mb_fp_safe_keep_done">As definições seguras são agora as deste jogo</string>
+    <string name="mb_fp_reset">Repor</string>
+    <string name="mb_fp_import_slots_full">Os três espaços estão ocupados: elimine um em Gravações (nada foi substituído)</string>
+</resources>

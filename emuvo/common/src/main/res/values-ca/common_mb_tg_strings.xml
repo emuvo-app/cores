@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Tria la Wi-Fi</string>
+    <string name="mb_tg_hotspot">Punt d\'accés</string>
+    <string name="mb_tg_hotspot_hint">Activa el punt d\'accés i prem «Enrere»: tornaràs al joc</string>
+    <string name="mb_tg_help_title">Com jugar entre dos</string>
+    <string name="mb_tg_h1">1. Una mateixa Wi-Fi per als dos</string>
+    <string name="mb_tg_h1n">Normalment la Wi-Fi de casa: tots dos connectats. Sense Wi-Fi — un toca «Punt d\'accés» i l\'altre el tria a «Tria la Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Tots dos obren el joc</string>
+    <string name="mb_tg_h2n">El mateix joc. Al seu menú — multijugador (pot ser «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Un — «Crea», l\'altre — «Cerca»</string>
+    <string name="mb_tg_h3n">Al menú del mateix joc (pot ser «Servidor» / «Client», «Host» / «Join»). L\'amic apareixerà a l\'esquerra a «Jugadors».</string>
+    <string name="mb_tg_ok">Entesos</string>
+    <string name="mb_tg_you">tu</string>
+    <string name="mb_tg_friend">amic</string>
+    <string name="mb_tg_pic_multi">Multijugador</string>
+    <string name="mb_tg_pic_create">Crea</string>
+    <string name="mb_tg_pic_find">Cerca</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth per Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc per Wi-Fi</string>
+    <string name="mb_tg_same_file">El mateix fitxer del joc als dos telèfons.</string>
+    <string name="mb_tg_here">A la xarxa · el mateix joc</string>
+    <string name="mb_tg_appear">Apareixeran aquí sols</string>
+    <string name="mb_tg_s2">L\'altre obre aquest mateix joc</string>
+    <string name="mb_tg_s2n">Apareixerà a l\'esquerra sol</string>
+    <string name="mb_tg_s2_done">%1$s és aquí</string>
+    <string name="mb_tg_s3">Al menú del mateix joc — multijugador</string>
+    <string name="mb_tg_s3n_java">Un — «Crea», l\'altre — «Cerca»</string>
+</resources>

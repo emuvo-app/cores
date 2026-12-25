@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Design</string>
+    <string name="mb_skin_title">Controller-Design · %1$s</string>
+    <string name="mb_skin_default">Standard (Emuvo)</string>
+    <string name="mb_skin_classic">Klassisch</string>
+    <string name="mb_skin_retro">Retro</string>
+    <string name="mb_skin_modern">Modern</string>
+    <string name="mb_skin_transparent">Transparent</string>
+    <string name="mb_skin_for_portrait">Für den Hochformat-Bildschirm</string>
+    <string name="mb_skin_for_landscape">Für den Querformat-Bildschirm</string>
+    <string name="mb_skin_this_game">Nur für dieses Spiel</string>
+    <string name="mb_skin_both">Beide Ausrichtungen</string>
+    <string name="mb_skin_hide_pad">Controller ausblenden, wenn ein Gamepad verbunden ist</string>
+    <string name="mb_skin_apply">Anwenden</string>
+    <string name="mb_skin_reset">Standard</string>
+    <string name="mb_skin_applied">Design: %1$s</string>
+</resources>

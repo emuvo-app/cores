@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack bn: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">একসাথে: %1$dটি ফোন (আপনি খেলোয়াড় ১)। আরও ফোন: PIN %2$s</string>
+    <string name="mb_net_on_player">একসাথে (আপনি খেলোয়াড় %1$d)</string>
+</resources>

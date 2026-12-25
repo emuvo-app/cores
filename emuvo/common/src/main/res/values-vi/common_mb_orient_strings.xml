@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack vi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_orient_auto">Tự xoay</string>
+    <string name="mb_orient_landscape">Ngang</string>
+    <string name="mb_orient_portrait">Dọc</string>
+</resources>

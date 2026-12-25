@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">De PS2-engine ARMSX2 ontbreekt in deze build.</string>
+    <string name="mb_armsx2_game_missing">Het gamebestand kan niet worden gevonden.</string>
+    <string name="mb_armsx2_boot_failed">De game kon niet starten: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Kon niet opslaan</string>
+    <string name="mb_armsx2_state_loaded">Geladen</string>
+    <string name="mb_armsx2_no_state">Er is niets opgeslagen in dit slot</string>
+    <string name="mb_armsx2_no_picture">De game toont geen beeld: de core kon de schijf of de BIOS niet starten. Probeer een ander gamebestand of een andere BIOS, of Menu → Probleem melden.</string>
+</resources>

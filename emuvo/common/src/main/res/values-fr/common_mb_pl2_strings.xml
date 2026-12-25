@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
+<resources>
+    <string name="mb_pl2_tap_player">Touchez un joueur pour choisir sa manette ou son téléphone</string>
+    <string name="mb_pl2_pad_note">Bluetooth ou USB</string>
+    <string name="mb_pl2_qr_s1">Connectez le second téléphone au même Wi-Fi</string>
+    <string name="mb_pl2_qr_s1n">ou au point d\'accès de ce téléphone — pas besoin d\'internet</string>
+    <string name="mb_pl2_qr_s2">Scannez le QR code avec son appareil photo</string>
+    <string name="mb_pl2_qr_s3">Tenez-le à l\'horizontale — il devient le joueur suivant</string>
+    <string name="mb_pl2_qr_browser">ou ouvrez l\'adresse dans un navigateur</string>
+    <string name="mb_pl2_room">Places libres : %1$d sur %2$d · ouvert encore %3$d min</string>
+    <string name="mb_pl2_wifi">Paramètres Wi-Fi</string>
+    <string name="mb_pl2_pin_for_other">PIN pour le second téléphone</string>
+    <string name="mb_pl2_h_other">Sur l\'autre téléphone</string>
+    <string name="mb_pl2_net_o1">Ouvrez le même jeu</string>
+    <string name="mb_pl2_net_o2">⋮ → Joueurs → Jeu en réseau → Rejoindre</string>
+    <string name="mb_pl2_net_o3">Choisissez ce téléphone ou saisissez le PIN</string>
+    <string name="mb_pl2_net_host_n">Vous êtes le joueur 1</string>
+    <string name="mb_pl2_net_join_n">Vous êtes le joueur 2</string>
+    <string name="mb_pl2_h_need">Ce qu\'il faut</string>
+    <string name="mb_pl2_need_wifi">Les deux téléphones sur le même Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">ou l\'un partage un point d\'accès</string>
+    <string name="mb_pl2_need_file">Le même fichier de jeu sur les deux téléphones</string>
+    <string name="mb_pl2_need_roles">L\'un crée la partie, l\'autre la rejoint</string>
+    <string name="mb_pl2_need_roles_n">Le jeu redémarre sur les deux téléphones</string>
+    <string name="mb_pl2_stream_o1">Ouvrez Emuvo → + → « Rejoindre un jeu »</string>
+    <string name="mb_pl2_stream_o2">Choisissez ce jeu et saisissez le PIN</string>
+    <string name="mb_pl2_pad_how">Comment connecter</string>
+    <string name="mb_pl2_pad_s1">Maintenez le bouton d’appairage jusqu’à ce que le voyant clignote</string>
+    <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — le bouton sur la tranche supérieure · autres : voir la notice</string>
+    <string name="mb_pl2_pad_s2">Touchez-la dans la liste</string>
+    <string name="mb_pl2_pad_s3">C\'est fait — la manette devient le joueur suivant</string>
+    <string name="mb_pl2_pad_usb">Une manette USB se connecte automatiquement</string>
+</resources>

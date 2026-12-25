@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_sq_title">Οθόνη</string>
+    <string name="mb_sq_close">Κλείσιμο</string>
+    <string name="mb_sq_restart">Εφαρμόζεται μετά την επανεκκίνηση του παιχνιδιού</string>
+    <!-- MASTER-04 2026-12-10: machine-prepared, needs review by a native speaker -->
+    <string name="mb_sq_turn">Περιστροφή εικόνας</string>
+</resources>

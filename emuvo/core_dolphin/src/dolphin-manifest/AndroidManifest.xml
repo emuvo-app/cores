@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- GameCube/Wii module with Dolphin's own Android engine (used when CI placed it in src/dolphin,
+     see core_dolphin/build.gradle and docs/dolphin-engine.md). The game screen is Emuvo's
+     MbDolphinActivity (src/mb, extends Dolphin's EmulationActivity); Dolphin's settings screens
+     are reachable from its pause menu. Dolphin's game list, TV screens, launcher, document
+     provider and file pickers are not declared.
+     Own process (:dolphin): Dolphin keeps native state per process (MbBridge.attach starts it).
+     Themes named here must be in the base app (feature-module manifest rule): the game screen
+     uses ppsspp_style (black, fullscreen, app/src/main/res/values/ppsspp_manifest.xml); every
+     Dolphin activity sets its own Dolphin theme in onCreate (ThemeHelper.setTheme).
+     No configChanges on the game screen: as in Dolphin's own manifest (it is built for recreation).
+     <!-USES_SDK-> below is replaced by core_dolphin/build.gradle (tools:overrideLibrary list). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--USES_SDK-->
+
+    <dist:module dist:title="@string/title_core_dolphin">
+        <dist:delivery>
+            <dist:on-demand />
+        </dist:delivery>
+        <!-- included in universal (sideload) APKs so test builds contain every system -->
+        <dist:fusing dist:include="true" />
+    </dist:module>
+
+    <uses-feature android:glEsVersion="0x00030000" android:required="false" />
+
+    <application android:hasCode="true">
+        <!-- Emuvo's game screen only: Dolphin's own settings, cheats and user data screens are not
+             declared (Emuvo's menus and settings are the only ones; docs/licences.md) -->
+        <activity
+            android:name="org.dolphinemu.dolphinemu.MbDolphinActivity"
+            android:screenOrientation="behind"
+            android:exported="false"
+            android:preferMinimalPostProcessing="true"
+            android:process=":dolphin"
+            android:theme="@style/ppsspp_style" />
+        <!-- the screen to a second phone (ScreenShare: no foreground type: see StreamHost.foreground), in
+             the game's process -->
+        <service
+            android:name="org.dolphinemu.dolphinemu.MbDolphinStream"
+            android:exported="false"
+            android:process=":dolphin" />
+    </application>
+</manifest>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ro: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">Doar atâtea locuri sunt deschise altor jucători</string>
+    <string name="mb_gp_auto_list">Automat, din lista de jocuri (%1$d)</string>
+    <string name="mb_gp_line">Jucători în acest joc: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">%d jucător</item>
+        <item quantity="few">%d jucători</item>
+        <item quantity="other">%d de jucători</item>
+    </plurals>
+    <string name="mb_gp_players_auto">Automat (%1$d)</string>
+    <string name="mb_gp_players_title">Jucători în acest joc</string>
+</resources>

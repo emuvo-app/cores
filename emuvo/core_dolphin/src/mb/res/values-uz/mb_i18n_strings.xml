@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">Bu slotda saqlanma yoʻq</string>
+    <string name="mb_dolphin_menu">Menyu</string>
+    <string name="mb_dolphin_game_missing">Oʻyin fayli topilmadi</string>
+    <string name="mb_dolphin_alert_title">Oʻyinni ishga tushirib boʻlmaydi</string>
+    <string name="mb_dolphin_bad_disc">Bu fayl GameCube yoki Wii diski emas yoki shikastlangan. Oʻyinni oʻz diskingizdan qayta nusxalang.</string>
+    <string name="mb_dolphin_stereo_vulkan">Bu telefonning grafik chipida stereoskopiya OpenGL bilan ishlamasligi mumkin. Vulkan tavsiya etiladi (Video interfeysi).</string>
+</resources>

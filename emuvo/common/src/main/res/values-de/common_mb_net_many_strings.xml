@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack de: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Gemeinsam: %1$d Telefone (du bist Spieler 1). Weitere Telefone: PIN %2$s</string>
+    <string name="mb_net_on_player">Gemeinsam (du bist Spieler %1$d)</string>
+</resources>

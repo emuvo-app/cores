@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ro: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Cine joacă · %1$d</string>
+    <string name="mb_pw_you">Jucătorul 1 · tu</string>
+    <string name="mb_pw_touch">Butoane pe ecran</string>
+    <string name="mb_pw_src_pad">%1$s · controller</string>
+    <string name="mb_pw_src_stream">%1$s · transmisie</string>
+    <string name="mb_pw_src_phone">%1$s · telefon ca controller</string>
+    <string name="mb_pw_src_net">%1$s · joc în rețea</string>
+    <string name="mb_pw_src_via">Prin %1$s</string>
+    <string name="mb_pw_phone_n">Telefonul %1$d</string>
+    <string name="mb_pw_free">Loc liber</string>
+    <string name="mb_pw_free_n">Încă %1$d din %2$d</string>
+    <string name="mb_pw_over">Privesc fără loc: %1$d</string>
+    <string name="mb_pw_over_n">Toate cele %1$d locuri ocupate</string>
+    <string name="mb_pw_ways">Cum jucați împreună</string>
+    <string name="mb_pw_pads_n">Conectate: %1$d</string>
+    <string name="mb_pw_watching">Privesc: %1$d · fiecare cu jucătorul lui</string>
+    <string name="mb_pw_watching_some">Privesc: %1$d · joacă: %2$d</string>
+    <string name="mb_pw_net_on">În curs · %1$d telefoane</string>
+</resources>

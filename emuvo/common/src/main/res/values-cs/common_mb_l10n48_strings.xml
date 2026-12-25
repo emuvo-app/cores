@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Dál zpět to nejde</string>
+    <string name="mb_tune_how">Jak to funguje</string>
+    <string name="mb_tune_inverse">Obráceně</string>
+    <string name="mb_tune_lr">⇄ Vlevo-vpravo</string>
+    <string name="mb_tune_ud">⇅ Nahoru-dolů</string>
+    <string name="mb_tune_left">Levá páčka</string>
+    <string name="mb_tune_right">Pravá páčka</string>
+    <string name="mb_tune_trigger_label">Spoušť</string>
+    <string name="mb_tune_pressed">Stisknuto</string>
+    <string name="mb_tune_not_pressed">Nestisknuto</string>
+    <string name="mb_pad_setup_standard">↺ Výchozí</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Zapněte gamepad a připojte ho přes Bluetooth nebo kabelem — Emuvo ho najde samo</string>
+    <string name="mb_gp_hint_on">Připojeno · tlačítka %1$s jsou už nastavená</string>
+    <string name="mb_gp_setup_sub">Které tlačítko gamepadu je které tlačítko %1$s</string>
+    <string name="mb_gp_tune_off">Dostupné, když je připojen gamepad</string>
+    <string name="mb_pe_hidden_keys">Skrytá tlačítka</string>
+    <string name="mb_nav_sections">Sekce</string>
+    <string name="mb_stream_pin_busy">Příliš mnoho chybných PINů na telefonu s hrou. Zkuste to znovu za %1$d s.</string>
+    <string name="mb_save_no_space_progress">Málo místa: postup ve hře nebyl uložen. Uvolněte místo v zařízení.</string>
+    <string name="mb_stream_pin_locked">Příliš mnoho chybných PINů na telefonu s hrou. Zkuste to znovu za %1$s</string>
+    <string name="mb_stream_q_res">Rozlišení</string>
+    <string name="mb_stream_q_done">Hotovo</string>
+    <string name="mb_stream_q_fast_note">menší zpoždění</string>
+    <string name="mb_stream_q_high_note">lepší obraz</string>
+    <string name="mb_stream_q_sum">%1$s · 60 sn./s · %2$d Mbit/s · zpoždění ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Slabá síť: zatím %1$s</string>
+    <string name="mb_stream_weak30">Slabá síť: zatím %1$s · 30 sn./s</string>
+    <string name="mb_stream_split">Jak hra dělí obrazovku</string>
+    <string name="mb_stream_show">Zobrazit</string>
+    <string name="mb_stream_fill">Vyplnit</string>
+    <string name="mb_stream_fit">Přizpůsobit</string>
+    <string name="mb_stream_part_n">Část %1$d</string>
+    <string name="mb_stream_split_found">Zdá se, že hra dělí obrazovku takto — zkontrolujte</string>
+    <string name="mb_ss_on_tv">Hra na TV</string>
+    <string name="mb_ss_title">Druhá obrazovka (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Hra na celou obrazovku TV</string>
+    <string name="mb_ss_full_note">Hra je na TV bez černých pruhů, telefon slouží jako gamepad.</string>
+    <string name="mb_ss_mirror">Zrcadlit obrazovku telefonu</string>
+    <string name="mb_ss_mirror_note">Jako dřív: televize ukazuje to, co telefon.</string>
+    <string name="mb_ss_ask">Zeptat se při připojení</string>
+    <string name="mb_ss_connected">TV připojena</string>
+    <string name="mb_ss_play_full">Hrát na celou obrazovku</string>
+    <string name="mb_ss_no">Ne</string>
+    <string name="mb_eng_missing">%1$s: v této verzi chybí herní obrazovka.</string>
+    <string name="mb_eng_no_picture">Hra nezobrazuje obraz. Nabídka → Nahlásit problém.</string>
+    <string name="mb_eng_no_states">Tento emulátor neumí uložit stav hry: ukládejte přímo ve hře.</string>
+</resources>

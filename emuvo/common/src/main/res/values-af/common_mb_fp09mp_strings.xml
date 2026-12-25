@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Dit word die volgende vrye speler</string>
+    <string name="mb_net_search_title">Soek ’n netwerkspeletjie…</string>
+    <string name="mb_net_searching">Soek tans…</string>
+    <string name="mb_net_manual_note">As die foon nie in die lys is nie</string>
+    <string name="mb_net_none_h">As niemand daar is nie</string>
+    <string name="mb_net_none_s1">Tik “%1$s” op die ander foon</string>
+    <string name="mb_net_none_s2n">Of aan die warmkol van een van die fone</string>
+    <string name="mb_net_cancel_game">Kanselleer speletjie</string>
+    <string name="mb_net_back_to_game">Terug na die speletjie</string>
+</resources>

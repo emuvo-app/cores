@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_armsx2_no_engine">Die PS2-enjin ARMSX2 ontbreek in hierdie weergawe.</string>
+    <string name="mb_armsx2_game_missing">Die speletjielêer kan nie gevind word nie.</string>
+    <string name="mb_armsx2_boot_failed">Die speletjie kon nie begin nie: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Kon nie stoor nie</string>
+    <string name="mb_armsx2_state_loaded">Gelaai</string>
+    <string name="mb_armsx2_no_state">Niks is in hierdie gleuf gestoor nie</string>
+    <string name="mb_armsx2_no_picture">Die speletjie wys geen beeld nie: die kern kon nie die skyf of die BIOS begin nie. Probeer ’n ander speletjielêer of BIOS, of Kieslys → Rapporteer ’n probleem.</string>
+</resources>

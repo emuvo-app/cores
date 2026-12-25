@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">U ovom utoru nema spremanja</string>
+    <string name="mb_dolphin_menu">Izbornik</string>
+    <string name="mb_dolphin_game_missing">Datoteka igre nije pronađena</string>
+    <string name="mb_dolphin_alert_title">Nije moguće pokrenuti igru</string>
+    <string name="mb_dolphin_bad_disc">Ova datoteka nije GameCube ili Wii disk ili je oštećena. Ponovno kopirajte igru s vlastitog diska.</string>
+    <string name="mb_dolphin_stereo_vulkan">Stereoskopija možda neće raditi s OpenGL-om na grafičkom čipu ovog telefona. Preporučuje se Vulkan (Video Backend).</string>
+</resources>

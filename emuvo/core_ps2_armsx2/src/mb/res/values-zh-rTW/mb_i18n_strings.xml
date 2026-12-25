@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">此版本缺少 PS2 引擎 ARMSX2。</string>
+    <string name="mb_armsx2_game_missing">找不到遊戲檔案。</string>
+    <string name="mb_armsx2_boot_failed">遊戲無法啟動：%1$s</string>
+    <string name="mb_armsx2_state_save_failed">無法儲存</string>
+    <string name="mb_armsx2_state_loaded">已載入</string>
+    <string name="mb_armsx2_no_state">此欄位中沒有存檔</string>
+    <string name="mb_armsx2_no_picture">遊戲沒有顯示畫面：核心無法啟動光碟或 BIOS。請嘗試其他遊戲檔案或 BIOS，或選擇 選單 → 回報問題。</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack zh-rTW: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">只對其他玩家開放這麼多位置</string>
+    <string name="mb_gp_auto_list">自動，依遊戲清單 (%1$d)</string>
+    <string name="mb_gp_line">本遊戲玩家數：%1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="other">%d 位玩家</item>
+    </plurals>
+    <string name="mb_gp_players_auto">自動 (%1$d)</string>
+    <string name="mb_gp_players_title">本遊戲玩家數</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Beide telefoons moeten op hetzelfde wifi-netwerk of dezelfde hotspot zitten.</string>
+    <string name="mb_stream_pick_note">Kies het spel waaraan je wilt meedoen</string>
+    <string name="mb_stream_looking">Zoeken naar een telefoon met een spel met «Spel uitzenden» aan</string>
+    <string name="mb_stream_manual_note">Als het spel niet automatisch is gevonden</string>
+    <string name="mb_stream_addr_note">Adres van de spel-telefoon, bijvoorbeeld %1$s</string>
+    <string name="mb_stream_next">Volgende</string>
+    <string name="mb_stream_connect">Verbinden</string>
+</resources>

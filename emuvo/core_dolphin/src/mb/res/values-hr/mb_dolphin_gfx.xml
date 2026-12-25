@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Pogreška grafike</string>
+    <string name="mb_dolphin_gfx_text">Emulator je izgubio sinkronizaciju procesora i grafike. Igra se može zamrznuti. Obično pomaže isključiti «Dual Core» za ovu igru — radit će malo sporije, ali bez ove pogreške.</string>
+    <string name="mb_dolphin_gfx_again">Emulator je ponovno izgubio sinkronizaciju grafike, iako je «Dual Core» već isključen. Čini se da ova igra još ne radi dobro u emulatoru. Javite nam — pogledat ćemo.</string>
+    <string name="mb_dolphin_gfx_continue">Nastavi ovako</string>
+    <string name="mb_dolphin_gfx_fix">Isključi Dual Core i ponovno pokreni</string>
+    <string name="mb_dolphin_gfx_off">«Dual Core» isključen je za ovu igru</string>
+    <string name="mb_dolphin_gfx_off_note">Igra se ponovno pokreće. Spremanja igre i vaši utori su tu.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» isključen za %1$s · uključuje se u «Postavkama igre»</string>
+</resources>

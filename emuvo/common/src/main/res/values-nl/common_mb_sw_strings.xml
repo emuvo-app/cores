@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN van dit spel</string>
+    <string name="mb_sw_waiting">Wachten op verbinding…</string>
+    <string name="mb_sw_watching">Kijken · %1$d</string>
+    <string name="mb_sw_plays">Speler %1$d · speelt</string>
+    <string name="mb_sw_watch">Kijkt</string>
+    <string name="mb_sw_watch_only">Beeld en geluid · speelt niet</string>
+    <string name="mb_sw_note_play">Elke telefoon die kijkt, speelt de volgende vrije speler.</string>
+    <string name="mb_sw_note_watch">Hier één speler per console: wie kijkt, speelt niet. Een andere speler speelt via de consoleverbinding.</string>
+    <string name="mb_sw_s3n">Beeld en geluid gaan naar de tweede telefoon</string>
+</resources>

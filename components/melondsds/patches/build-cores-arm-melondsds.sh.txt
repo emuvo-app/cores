@@ -1,0 +1,7 @@
+    melondsds)
+      # Android 7+: melonDS's network code uses getifaddrs (API 24); the app says so on Android 6
+      # OpenGL off explicitly: this melonDS has no OpenGL ES ("melonDS does not support OpenGL ES
+      # yet"); the CI's cached build dir once had it on (2026-12-01) and would keep it otherwise
+      # (32-bit ARM: melonDS has no ARMv7 JIT backend, its interpreter only)
+      local mjit=""; [ "$ABI" = armeabi-v7a ] && mjit="-DENABLE_JIT=OFF"
+      so=$(CORE_API=24 cmake_core "$src" "melondsds_libretro*.so" -DENABLE_OPENGL=OFF -DOPENGL_PROFILE=OpenGLES3 -DANDROID_STL=c++_static $mjit) ;;

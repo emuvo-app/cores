@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Η μηχανή PS2 ARMSX2 λείπει από αυτή την έκδοση.</string>
+    <string name="mb_armsx2_game_missing">Το αρχείο του παιχνιδιού δεν βρίσκεται.</string>
+    <string name="mb_armsx2_boot_failed">Το παιχνίδι δεν μπόρεσε να ξεκινήσει: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Δεν ήταν δυνατή η αποθήκευση</string>
+    <string name="mb_armsx2_state_loaded">Φορτώθηκε</string>
+    <string name="mb_armsx2_no_state">Δεν υπάρχει τίποτα αποθηκευμένο σε αυτή τη θέση</string>
+    <string name="mb_armsx2_no_picture">Το παιχνίδι δεν εμφανίζει εικόνα: ο πυρήνας δεν μπόρεσε να ξεκινήσει τον δίσκο ή το BIOS. Δοκιμάστε άλλο αρχείο παιχνιδιού ή BIOS ή Μενού → Αναφορά προβλήματος.</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Wala sa build na ito ang PS2 engine na ARMSX2.</string>
+    <string name="mb_armsx2_game_missing">Hindi mahanap ang game file.</string>
+    <string name="mb_armsx2_boot_failed">Hindi masimulan ang laro: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Hindi ma-save</string>
+    <string name="mb_armsx2_state_loaded">Na-load</string>
+    <string name="mb_armsx2_no_state">Walang naka-save sa slot na ito</string>
+    <string name="mb_armsx2_no_picture">Walang ipinapakitang larawan ang laro: hindi masimulan ng core ang disc o ang BIOS. Subukan ang ibang game file o BIOS, o Menu → Mag-ulat ng problema.</string>
+</resources>

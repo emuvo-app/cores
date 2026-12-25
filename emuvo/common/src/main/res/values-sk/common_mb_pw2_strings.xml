@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Kto hrá · %1$d z %2$d</string>
+    <string name="mb_pw_waiting">Čakajú na miesto · %1$d</string>
+    <string name="mb_pw_waits">Čaká · miest v hre: %1$d</string>
+    <string name="mb_pw_src_list">Miest v hre: %1$d — podľa zoznamu hier</string>
+    <string name="mb_pw_src_most">Miest v hre: %1$d — hra nie je v zozname, maximum konzoly</string>
+    <string name="mb_pw_give">Hráč %1$d · %2$s — prenechať miesto</string>
+    <string name="mb_pw_becomes">bude hráčom %1$d</string>
+    <string name="mb_pw_take">%1$s — zabrať miesto</string>
+    <string name="mb_pw_instead">Namiesto hráča %1$d</string>
+    <string name="mb_pw_will_wait">%1$s bude čakať</string>
+</resources>

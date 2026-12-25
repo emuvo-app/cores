@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">PIN αυτού του παιχνιδιού</string>
+    <string name="mb_sw_waiting">Αναμονή για σύνδεση…</string>
+    <string name="mb_sw_watching">Βλέπουν · %1$d</string>
+    <string name="mb_sw_plays">Παίκτης %1$d · παίζει</string>
+    <string name="mb_sw_watch">Βλέπει</string>
+    <string name="mb_sw_watch_only">Εικόνα και ήχος · δεν παίζει</string>
+    <string name="mb_sw_note_play">Κάθε τηλέφωνο που βλέπει παίζει ως ο επόμενος ελεύθερος παίκτης.</string>
+    <string name="mb_sw_note_watch">Εδώ ένας παίκτης ανά κονσόλα: όποιος βλέπει δεν παίζει. Άλλος παίκτης παίζει μέσω της σύνδεσης κονσολών.</string>
+    <string name="mb_sw_s3n">Η εικόνα και ο ήχος θα μεταδίδονται στο δεύτερο τηλέφωνο</string>
+</resources>

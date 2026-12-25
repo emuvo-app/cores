@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ko: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">함께: 휴대폰 %1$d대 (나는 플레이어 1). 휴대폰 추가: PIN %2$s</string>
+    <string name="mb_net_on_player">함께 (나는 플레이어 %1$d)</string>
+</resources>

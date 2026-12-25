@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Boʻsh · bosing</string>
+    <string name="mb_pw_pick_hint">Kim oʻynashini tanlash uchun chapdagi joyni bosing</string>
+    <string name="mb_pw_slot_how">Oʻyinchi %1$d · qanday ulash</string>
+    <string name="mb_pw_slot_one">Oʻyinchi 1 · nima bilan oʻynash</string>
+    <string name="mb_pw_touch_way">Ekran tugmalari</string>
+    <string name="mb_pw_touch_note">Shu telefon ekranida oʻynash</string>
+    <string name="mb_pw_pad_way">Geympad</string>
+    <string name="mb_pw_pad_note">Kerakli geympad tugmasini bosing</string>
+    <string name="mb_pw_phone_note">Bu joy uchun QR-kod</string>
+    <string name="mb_pw_net_note">Shu oʻyin ochiq boshqa telefon</string>
+    <string name="mb_pw_press_any">Geympadning istalgan tugmasini bosing</string>
+    <string name="mb_pw_will_be">U %1$d-oʻyinchi boʻladi</string>
+    <string name="mb_pw_new_pad">Yangi Bluetooth geympad</string>
+    <string name="mb_pw_new_pad_note">Hali telefonga ulanmagan boʻlsa</string>
+    <string name="mb_pw_give_head">Joyni berish</string>
+    <string name="mb_pw_give_row">%1$d-oʻyinchi boʻladi, %2$s kutadi</string>
+    <string name="mb_pw_free_place">Joyni boʻshatish</string>
+    <string name="mb_pw_free_note">Oʻynayotgan kutadi</string>
+    <string name="mb_pw_src_chosen">Tanlangan joylar: %1$d · Avto — %2$d</string>
+    <string name="mb_pw_auto">Avto</string>
+    <string name="mb_pw_cancel">Bekor qilish</string>
+</resources>

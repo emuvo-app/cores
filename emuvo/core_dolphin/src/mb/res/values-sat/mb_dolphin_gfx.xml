@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dolphin «GFX FIFO» error window (2026-12-15); machine-prepared, needs review by a native speaker -->
+    <string name="mb_dolphin_gfx_title">ᱜᱨᱟᱯᱷᱤᱠᱥ ᱵᱷᱩᱞ</string>
+    <string name="mb_dolphin_gfx_text">ᱤᱢᱩᱞᱮᱴᱚᱨ ᱨᱮ ᱯᱨᱚᱥᱮᱥᱚᱨ ᱟᱨ ᱜᱨᱟᱯᱷᱤᱠᱥ ᱨᱮᱭᱟᱜ ᱢᱤᱞ ᱟᱫ ᱮᱱᱟ ᱾ ᱜᱮᱢ ᱛᱤᱝᱜᱩ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ ᱾ ᱱᱚᱶᱟ ᱜᱮᱢ ᱞᱟᱹᱜᱤᱫ «Dual Core» ᱵᱚᱸᱫᱚ ᱞᱮᱠᱷᱟᱱ ᱡᱟᱹᱥᱛᱤ ᱜᱚᱲᱚ ᱦᱩᱭᱩᱜᱼᱟ — ᱠᱷᱟᱹᱞᱤ ᱞᱟᱦᱟᱭ ᱪᱟᱞᱟᱜᱼᱟ, ᱢᱮᱱᱠᱷᱟᱱ ᱱᱚᱶᱟ ᱵᱷᱩᱞ ᱵᱟᱹᱱᱩᱜᱼᱟ ᱾</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» ᱵᱚᱸᱫᱚ ᱛᱟᱦᱮᱸ ᱛᱮ ᱦᱚᱸ ᱤᱢᱩᱞᱮᱴᱚᱨ ᱫᱚᱦᱲᱟ ᱜᱨᱟᱯᱷᱤᱠᱥ ᱢᱤᱞ ᱟᱫ ᱮᱫᱟ ᱾ ᱱᱚᱶᱟ ᱜᱮᱢ ᱫᱚ ᱱᱤᱛ ᱦᱟᱹᱵᱤᱡ ᱤᱢᱩᱞᱮᱴᱚᱨ ᱨᱮ ᱵᱮᱥ ᱵᱟᱝ ᱪᱟᱞᱟᱜ ᱠᱟᱱᱟ ᱾ ᱟᱞᱮ ᱵᱟᱰᱟᱭ ᱦᱚᱪᱚᱭᱮᱢ — ᱟᱞᱮ ᱧᱮᱞᱟ ᱾</string>
+    <string name="mb_dolphin_gfx_continue">ᱱᱚᱣᱟ ᱞᱮᱠᱟ ᱜᱮ ᱞᱟᱦᱟ ᱛᱮ</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core ᱵᱚᱸᱫᱚ ᱠᱟᱛᱮ ᱫᱚᱦᱲᱟ ᱮᱦᱚᱵ</string>
+    <string name="mb_dolphin_gfx_off">ᱱᱚᱶᱟ ᱜᱮᱢ ᱞᱟᱹᱜᱤᱫ «Dual Core» ᱵᱚᱸᱫᱚ ᱮᱱᱟ</string>
+    <string name="mb_dolphin_gfx_off_note">ᱜᱮᱢ ᱫᱚᱦᱲᱟ ᱮᱦᱚᱵ ᱦᱩᱭᱩᱜ ᱠᱟᱱᱟ ᱾ ᱜᱮᱢ ᱥᱟᱸᱪᱟᱣ ᱟᱨ ᱟᱢᱟᱜ ᱥᱞᱚᱴ ᱫᱚ ᱢᱮᱱᱟᱜᱼᱟ ᱾</string>
+    <string name="mb_dolphin_gfx_done">%1$s ᱞᱟᱹᱜᱤᱫ «Dual Core» ᱵᱚᱸᱫᱚ · «ᱜᱮᱢ ᱥᱟᱡᱟᱣ» ᱨᱮ ᱮᱦᱚᱵ ᱫᱟᱲᱮᱭᱟᱜᱼᱟ</string>
+</resources>

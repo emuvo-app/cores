@@ -1,0 +1,32 @@
+    ppsspp)
+      # PSP: only PPSSPP's own Android engine (the libretro core is no longer used)
+      build_ppsspp_engine "$src" || return 1
+      return 0 ;;
+
+# ---- build_ppsspp_engine (tools/cores/build-cores.sh)
+build_ppsspp_engine() { # src
+  local src="$1" mb="$ROOT/tools/cores/ppsspp"
+  local patch="$mb/ppsspp-mb.patch" files
+  # start from upstream's version of the patched files (the source dir is cached between runs)
+  files=$(sed -n 's|^+++ b/||p' "$patch")
+  # shellcheck disable=SC2086
+  git -C "$src" checkout -q -- $files
+  git -C "$src" apply "$patch" || { echo "!! ppsspp: $patch did not apply" >&2; return 1; }
+  cp "$mb/mb_bridge.cpp" "$mb/mb_bridge.h" "$src/android/jni/"
+  cmake -S "$src" -B "$src/build-jni" -G Ninja -DCMAKE_TOOLCHAIN_FILE="$TOOLCHAIN" -DANDROID_ABI=$ABI \
+    -DANDROID_PLATFORM=android-21 -DCMAKE_BUILD_TYPE=Release -DANDROID=true -DANDROID_TOOLCHAIN=clang \
+    -DANDROID_CPP_FEATURES= -DANDROID_STL=c++_static -DCMAKE_CXX_FLAGS="-include cstdlib" >&2
+  cmake --build "$src/build-jni" --target ppsspp_jni --parallel >&2 \
+    || { echo "!! ppsspp: build failed (an older library must not be taken)" >&2; return 1; }
+  local jni; jni=$(find "$src/build-jni" -name "libppsspp_jni.so" -type f | head -1)
+  [ -n "$jni" ] || { echo "!! ppsspp: libppsspp_jni.so not built" >&2; return 1; }
+  cp "$jni" "$OUT/libppsspp_jni.so"
+  "$NDK"/toolchains/llvm/prebuilt/*/bin/llvm-strip --strip-debug "$OUT/libppsspp_jni.so"
+  ls -la "$OUT/libppsspp_jni.so" >&2
+  # Java (patched PpssppActivity included), resources and assets of PPSSPP's Android app
+  rm -rf "$OUT/ppsspp-android"; mkdir -p "$OUT/ppsspp-android/java" "$OUT/ppsspp-android/res"
+  cp -R "$src/android/src/org" "$OUT/ppsspp-android/java/"
+  cp -R "$src/android/res/." "$OUT/ppsspp-android/res/"
+  cp -R "$src/android/normal/res/." "$OUT/ppsspp-android/res/"
+  cp -R "$src/assets" "$OUT/ppsspp-android/assets"
+}

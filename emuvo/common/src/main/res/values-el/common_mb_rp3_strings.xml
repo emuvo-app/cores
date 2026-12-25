@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · μέσω της σύνδεσης</string>
+    <string name="mb_rp_link_places">Θέσεις: %1$d · ένας παίκτης ανά τηλέφωνο</string>
+    <string name="mb_rp_link_peer_note">Παίζει στο δικό του τηλέφωνο</string>
+    <string name="mb_rp_link_one">Αυτή τη θέση μπορεί να την παίξει μόνο άλλο τηλέφωνο μέσω της σύνδεσης. Η μετάδοση είναι μόνο για παρακολούθηση.</string>
+    <string name="mb_rp_link_next">Άλλο τηλέφωνο με αυτό το παιχνίδι θα γίνει ο επόμενος παίκτης</string>
+    <string name="mb_rp_watch_only">Το τηλέφωνο μόνο βλέπει — εικόνα και ήχος, χωρίς παίκτη</string>
+</resources>

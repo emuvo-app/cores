@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Choose Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Turn on the hotspot and press «Back» — you will be back in the game</string>
+    <string name="mb_tg_help_title">How to play together</string>
+    <string name="mb_tg_h1">1. One Wi-Fi for both</string>
+    <string name="mb_tg_h1n">Usually the home Wi-Fi: both are connected to it. No Wi-Fi — one taps «Hotspot», the other picks it in «Choose Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Both open the game</string>
+    <string name="mb_tg_h2n">The same game. In its menu — multiplayer (it may be «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. One — «Create», the other — «Find»</string>
+    <string name="mb_tg_h3n">In the game\'s own menu (it may be «Server» / «Client», «Host» / «Join»). Your friend shows in «Players» on the left.</string>
+    <string name="mb_tg_ok">Got it</string>
+    <string name="mb_tg_you">you</string>
+    <string name="mb_tg_friend">friend</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Create</string>
+    <string name="mb_tg_pic_find">Find</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth over Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc over Wi-Fi</string>
+    <string name="mb_tg_same_file">The same game file on both phones.</string>
+    <string name="mb_tg_here">Online · the same game</string>
+    <string name="mb_tg_appear">They will show here by themselves</string>
+    <string name="mb_tg_s2">The other one opens this game</string>
+    <string name="mb_tg_s2n">They will show on the left by themselves</string>
+    <string name="mb_tg_s2_done">%1$s is here</string>
+    <string name="mb_tg_s3">In the game\'s own menu — multiplayer</string>
+    <string name="mb_tg_s3n_java">One — «Create», the other — «Find»</string>
+</resources>

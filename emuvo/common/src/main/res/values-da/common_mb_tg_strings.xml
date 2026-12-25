@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Vælg wi-fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Slå hotspot til, og tryk på «Tilbage» — så er du tilbage i spillet</string>
+    <string name="mb_tg_help_title">Sådan spiller I to</string>
+    <string name="mb_tg_h1">1. Samme wi-fi til begge</string>
+    <string name="mb_tg_h1n">Typisk wi-fi derhjemme: begge er forbundet til det. Intet wi-fi — den ene trykker «Hotspot», den anden vælger det under «Vælg wi-fi».</string>
+    <string name="mb_tg_h2">2. Begge åbner spillet</string>
+    <string name="mb_tg_h2n">Det samme spil. I dets menu — multiplayer (kan hedde «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Den ene — «Opret», den anden — «Find»</string>
+    <string name="mb_tg_h3n">I spillets egen menu (kan hedde «Server» / «Klient», «Host» / «Join»). Vennen dukker op til venstre i «Spillere».</string>
+    <string name="mb_tg_ok">Forstået</string>
+    <string name="mb_tg_you">dig</string>
+    <string name="mb_tg_friend">ven</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Opret</string>
+    <string name="mb_tg_pic_find">Find</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth via wi-fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc via wi-fi</string>
+    <string name="mb_tg_same_file">Den samme spilfil på begge telefoner.</string>
+    <string name="mb_tg_here">På netværket · samme spil</string>
+    <string name="mb_tg_appear">Dukker op her af sig selv</string>
+    <string name="mb_tg_s2">Den anden åbner det samme spil</string>
+    <string name="mb_tg_s2n">Han dukker op til venstre af sig selv</string>
+    <string name="mb_tg_s2_done">%1$s er her</string>
+    <string name="mb_tg_s3">I spillets egen menu — multiplayer</string>
+    <string name="mb_tg_s3n_java">Den ene — «Opret», den anden — «Find»</string>
+</resources>

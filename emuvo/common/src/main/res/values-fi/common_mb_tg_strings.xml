@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Valitse Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Laita hotspot päälle ja paina ”Takaisin” — palaat peliin</string>
+    <string name="mb_tg_help_title">Näin pelaatte kahdestaan</string>
+    <string name="mb_tg_h1">1. Sama Wi-Fi molemmille</string>
+    <string name="mb_tg_h1n">Yleensä kodin Wi-Fi: molemmat ovat siinä. Ei Wi-Fiä — toinen napauttaa ”Hotspot”, toinen valitsee sen kohdassa ”Valitse Wi-Fi”.</string>
+    <string name="mb_tg_h2">2. Molemmat avaavat pelin</string>
+    <string name="mb_tg_h2n">Sama peli. Sen valikossa — moninpeli (voi olla ”Bluetooth”, ”Ad Hoc”, ”Wireless”).</string>
+    <string name="mb_tg_h3">3. Toinen — ”Luo”, toinen — ”Etsi”</string>
+    <string name="mb_tg_h3n">Pelin omassa valikossa (voi olla ”Palvelin” / ”Asiakas”, ”Host” / ”Join”). Kaveri näkyy vasemmalla kohdassa ”Pelaajat”.</string>
+    <string name="mb_tg_ok">Selvä</string>
+    <string name="mb_tg_you">sinä</string>
+    <string name="mb_tg_friend">kaveri</string>
+    <string name="mb_tg_pic_multi">Moninpeli</string>
+    <string name="mb_tg_pic_create">Luo</string>
+    <string name="mb_tg_pic_find">Etsi</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth Wi-Fin kautta</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc Wi-Fin kautta</string>
+    <string name="mb_tg_same_file">Sama pelitiedosto molemmissa puhelimissa.</string>
+    <string name="mb_tg_here">Verkossa · sama peli</string>
+    <string name="mb_tg_appear">Ilmestyvät tähän itsestään</string>
+    <string name="mb_tg_s2">Toinen avaa saman pelin</string>
+    <string name="mb_tg_s2n">Hän ilmestyy vasemmalle itsestään</string>
+    <string name="mb_tg_s2_done">%1$s on täällä</string>
+    <string name="mb_tg_s3">Pelin omassa valikossa — moninpeli</string>
+    <string name="mb_tg_s3n_java">Toinen — ”Luo”, toinen — ”Etsi”</string>
+</resources>

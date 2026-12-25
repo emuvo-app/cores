@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_skin_menu">Θέμα</string>
+    <string name="mb_skin_title">Θέμα χειριστηρίου · %1$s</string>
+    <string name="mb_skin_default">Προεπιλογή (Emuvo)</string>
+    <string name="mb_skin_classic">Κλασικό</string>
+    <string name="mb_skin_retro">Ρετρό</string>
+    <string name="mb_skin_modern">Μοντέρνο</string>
+    <string name="mb_skin_transparent">Διαφανές</string>
+    <string name="mb_skin_for_portrait">Για κατακόρυφη οθόνη</string>
+    <string name="mb_skin_for_landscape">Για οριζόντια οθόνη</string>
+    <string name="mb_skin_this_game">Μόνο για αυτό το παιχνίδι</string>
+    <string name="mb_skin_both">Και οι δύο προσανατολισμοί</string>
+    <string name="mb_skin_hide_pad">Απόκρυψη του χειριστηρίου οθόνης όταν συνδέεται χειριστήριο</string>
+    <string name="mb_skin_apply">Εφαρμογή</string>
+    <string name="mb_skin_reset">Τυπικό</string>
+    <string name="mb_skin_applied">Θέμα: %1$s</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ky: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Чогуу: %1$d телефон (сиз 1-оюнчусуз). Дагы телефондор: PIN %2$s</string>
+    <string name="mb_net_on_player">Чогуу (сиз %1$d-оюнчусуз)</string>
+</resources>

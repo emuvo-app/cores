@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · সংযোগে</string>
+    <string name="mb_rp_link_places">জায়গা: %1$d · প্রতি ফোনে একজন খেলোয়াড়</string>
+    <string name="mb_rp_link_peer_note">নিজের ফোনে খেলছে</string>
+    <string name="mb_rp_link_one">এই জায়গায় শুধু অন্য ফোন সংযোগে খেলতে পারে। সম্প্রচার শুধু দেখার জন্য।</string>
+    <string name="mb_rp_link_next">এই গেম থাকা অন্য ফোন পরের খেলোয়াড় হবে</string>
+    <string name="mb_rp_watch_only">ফোন শুধু দেখে — ছবি ও শব্দ, খেলোয়াড় নয়</string>
+</resources>

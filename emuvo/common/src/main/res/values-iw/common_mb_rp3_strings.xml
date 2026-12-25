@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · דרך החיבור</string>
+    <string name="mb_rp_link_places">מקומות: %1$d · שחקן אחד בכל טלפון</string>
+    <string name="mb_rp_link_peer_note">משחק בטלפון שלו</string>
+    <string name="mb_rp_link_one">במקום הזה יכול לשחק רק טלפון אחר דרך החיבור. השידור רק לצפייה.</string>
+    <string name="mb_rp_link_next">טלפון אחר עם המשחק יהיה השחקן הבא</string>
+    <string name="mb_rp_watch_only">הטלפון רק צופה — תמונה וקול, בלי שחקן</string>
+</resources>

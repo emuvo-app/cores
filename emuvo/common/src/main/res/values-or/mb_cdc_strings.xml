@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_arcade_no_engine">ଏହି ବିଲ୍ଡରେ Arcade ଗେମ୍ ସ୍କ୍ରିନ୍ ନାହିଁ।</string>
+    <string name="mb_arcade_no_picture">ଗେମ୍ କୌଣସି ଛବି ଦେଖାଉନାହିଁ। ଏହାର ROM ସେଟ୍ ଅସମ୍ପୂର୍ଣ୍ଣ କିମ୍ବା ଏହି MAME ଦ୍ୱାରା ସମର୍ଥିତ ନଥାଇପାରେ। ମେନୁ → ସମସ୍ୟା ଜଣାନ୍ତୁ।</string>
+</resources>

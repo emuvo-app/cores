@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">خطأ في الرسومات</string>
+    <string name="mb_dolphin_gfx_text">فقد المحاكي التزامن بين المعالج والرسومات. قد تتجمد اللعبة. عادةً يفيد إيقاف «Dual Core» لهذه اللعبة — ستعمل أبطأ قليلًا ولكن دون هذا الخطأ.</string>
+    <string name="mb_dolphin_gfx_again">فقد المحاكي تزامن الرسومات مرة أخرى رغم أن «Dual Core» متوقف بالفعل. يبدو أن هذه اللعبة لا تعمل جيدًا في المحاكي بعد. أخبرنا وسنتحقق.</string>
+    <string name="mb_dolphin_gfx_continue">المتابعة على أي حال</string>
+    <string name="mb_dolphin_gfx_fix">إيقاف Dual Core وإعادة التشغيل</string>
+    <string name="mb_dolphin_gfx_off">تم إيقاف «Dual Core» لهذه اللعبة</string>
+    <string name="mb_dolphin_gfx_off_note">تُعاد اللعبة من جديد. حفظ اللعبة وخاناتك باقية.</string>
+    <string name="mb_dolphin_gfx_done">«Dual Core» متوقف لـ %1$s · يمكن تشغيله من «إعدادات اللعبة»</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Co udělat</string>
+    <string name="mb_pw_net_how">Jak to funguje</string>
+    <string name="mb_pw_net_create_note">Jste hráč 1, druhý se připojí</string>
+    <string name="mb_pw_net_join_note">K telefonu, který hru vytvořil</string>
+    <string name="mb_pw_net_s1">Připojte se ke stejné síti Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Oba telefony v jedné síti nebo hotspot</string>
+    <string name="mb_pw_net_s2">Stejný soubor hry v obou telefonech</string>
+    <string name="mb_pw_net_s2n">Jinak se nepřipojí</string>
+    <string name="mb_pw_net_s3">Jeden vytvoří, druhý se připojí</string>
+    <string name="mb_pw_net_s3n_restart">Hra začne znovu na obou</string>
+    <string name="mb_pw_net_s3n">Každý hraje na své obrazovce</string>
+    <string name="mb_pw_net_foot">Kdo hru vytvoří, je hráč 1. Každý hraje na své obrazovce.</string>
+    <string name="mb_pw_net_now">Probíhá</string>
+    <string name="mb_pw_near">Dostupné gamepady</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Zapnuto</string>
+    <string name="mb_pw_bt_off">Vypnuto</string>
+    <string name="mb_pw_appears_left">Objeví se vlevo sám</string>
+    <string name="mb_pw_none_yet">Zatím nikdo</string>
+    <string name="mb_pw_tap_to_connect">Klepnutím připojíte</string>
+    <string name="mb_pw_qr">QR kód</string>
+    <string name="mb_pw_connected_n">Připojeno · %1$d</string>
+    <string name="mb_pad_pair_failed_short">Připojení se nezdařilo. Přepněte gamepad do režimu párování a zkuste to znovu.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">它將成為下一位空閒玩家</string>
+    <string name="mb_net_search_title">正在搜尋連線遊戲…</string>
+    <string name="mb_net_searching">正在搜尋…</string>
+    <string name="mb_net_manual_note">如果手機不在清單中</string>
+    <string name="mb_net_none_h">如果沒有人</string>
+    <string name="mb_net_none_s1">在另一支手機上輕觸「%1$s」</string>
+    <string name="mb_net_none_s2n">或連線到其中一支手機的熱點</string>
+    <string name="mb_net_cancel_game">取消遊戲</string>
+    <string name="mb_net_back_to_game">返回遊戲</string>
+</resources>

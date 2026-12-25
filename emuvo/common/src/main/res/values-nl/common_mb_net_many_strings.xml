@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack nl: machine-prepared, needs review by a native speaker -->
+    <string name="mb_net_on_many">Samen: %1$d telefoons (jij bent speler 1). Meer telefoons: pincode %2$s</string>
+    <string name="mb_net_on_player">Samen (jij bent speler %1$d)</string>
+</resources>

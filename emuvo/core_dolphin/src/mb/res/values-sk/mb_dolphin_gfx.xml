@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">Chyba grafiky</string>
+    <string name="mb_dolphin_gfx_text">Emulátor stratil synchronizáciu procesora a grafiky. Hra môže zamrznúť. Zvyčajne pomôže vypnúť pre túto hru „Dual Core“ — pobeží o niečo pomalšie, ale bez tejto chyby.</string>
+    <string name="mb_dolphin_gfx_again">Emulátor opäť stratil synchronizáciu grafiky, hoci „Dual Core“ je už vypnutý. Zdá sa, že táto hra v emulátore zatiaľ nefunguje dobre. Dajte nám vedieť — pozrieme sa.</string>
+    <string name="mb_dolphin_gfx_continue">Pokračovať aj tak</string>
+    <string name="mb_dolphin_gfx_fix">Vypnúť Dual Core a reštartovať</string>
+    <string name="mb_dolphin_gfx_off">„Dual Core“ je pre túto hru vypnutý</string>
+    <string name="mb_dolphin_gfx_off_note">Hra sa spúšťa znova. Uložené hry a vaše sloty zostávajú.</string>
+    <string name="mb_dolphin_gfx_done">„Dual Core“ je pre %1$s vypnutý · zapnete v „Nastaveniach hry“</string>
+</resources>

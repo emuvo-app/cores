@@ -1,0 +1,1 @@
+inline sed edit	sed -i.bak 's/(preferred_renderer == RETRO_HW_CONTEXT_OPENGLES2 || preferred_renderer == RETRO_HW_CONTEXT_OPENGLES_VERSION)/(preferred_renderer == RETRO_HW_CONT	yes

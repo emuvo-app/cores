@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки» GBA / DS (owner, 2026-12-13 19:21 «Енгіз») -->
+<resources>
+    <string name="mb_rp_link_by">%1$s · lewat koneksi</string>
+    <string name="mb_rp_link_places">Tempat: %1$d · satu pemain per ponsel</string>
+    <string name="mb_rp_link_peer_note">Bermain di ponselnya sendiri</string>
+    <string name="mb_rp_link_one">Tempat ini hanya bisa dimainkan ponsel lain lewat koneksi. Siaran hanya untuk menonton.</string>
+    <string name="mb_rp_link_next">Ponsel lain dengan game ini menjadi pemain berikutnya</string>
+    <string name="mb_rp_watch_only">Ponsel hanya menonton — gambar dan suara, tanpa pemain</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the one stream window (owner, 2026-12-13 19:39) -->
+<resources>
+    <string name="mb_sw_pin_label">ଏହି ଗେମର PIN</string>
+    <string name="mb_sw_waiting">ସଂଯୋଗ ପାଇଁ ଅପେକ୍ଷା…</string>
+    <string name="mb_sw_watching">ଦେଖୁଛନ୍ତି · %1$d</string>
+    <string name="mb_sw_plays">ଖେଳାଳି %1$d · ଖେଳୁଛି</string>
+    <string name="mb_sw_watch">ଦେଖୁଛି</string>
+    <string name="mb_sw_watch_only">ଛବି ଓ ଶବ୍ଦ · ଖେଳୁନାହିଁ</string>
+    <string name="mb_sw_note_play">ଦେଖୁଥିବା ପ୍ରତି ଫୋନ୍ ପରବର୍ତ୍ତୀ ଖାଲି ଖେଳାଳି ଭାବେ ଖେଳେ।</string>
+    <string name="mb_sw_note_watch">ଏଠାରେ ପ୍ରତି କନସୋଲରେ ଜଣେ: ଯିଏ ଦେଖେ ସେ ଖେଳେ ନାହିଁ। ଅନ୍ୟ ଖେଳାଳି କନସୋଲ୍ ସଂଯୋଗରେ ଖେଳେ।</string>
+    <string name="mb_sw_s3n">ଛବି ଓ ଶବ୍ଦ ଦ୍ୱିତୀୟ ଫୋନକୁ ଯିବ</string>
+</resources>

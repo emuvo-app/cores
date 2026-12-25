@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dolphin «GFX FIFO» error window (owner 2026-12-15 «Енгіз», EMUVO_DOLPHIN_GFX_ERROR.html) -->
+<resources>
+    <string name="mb_dolphin_gfx_title">ග්‍රැෆික් දෝෂය</string>
+    <string name="mb_dolphin_gfx_text">ඉමියුලේටරයට ප්‍රොසෙසරය සහ ග්‍රැෆික් අතර සමමුහුර්තය අහිමි විය. ක්‍රීඩාව ඇණහිටිය හැක. සාමාන්‍යයෙන් මෙම ක්‍රීඩාවට «Dual Core» අක්‍රිය කිරීම උදව් වේ — මඳක් සෙමින් ධාවනය වුවත් මෙම දෝෂය නැත.</string>
+    <string name="mb_dolphin_gfx_again">«Dual Core» දැනටමත් අක්‍රිය වුවද ඉමියුලේටරයට නැවත ග්‍රැෆික් සමමුහුර්තය අහිමි විය. මෙම ක්‍රීඩාව තවමත් ඉමියුලේටරයේ හොඳින් ධාවනය නොවන බව පෙනේ. අපට දන්වන්න — අපි සොයා බලන්නෙමු.</string>
+    <string name="mb_dolphin_gfx_continue">එසේම දිගටම</string>
+    <string name="mb_dolphin_gfx_fix">Dual Core අක්‍රිය කර නැවත අරඹන්න</string>
+    <string name="mb_dolphin_gfx_off">මෙම ක්‍රීඩාවට «Dual Core» අක්‍රියයි</string>
+    <string name="mb_dolphin_gfx_off_note">ක්‍රීඩාව නැවත ආරම්භ වේ. ක්‍රීඩා සුරැකීම් සහ ඔබේ ස්ලොට් ඇත.</string>
+    <string name="mb_dolphin_gfx_done">%1$s සඳහා «Dual Core» අක්‍රියයි · «ක්‍රීඩා සැකසුම්» හි සක්‍රිය කළ හැක</string>
+</resources>

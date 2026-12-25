@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the connecting windows as the mockup (owner, 2026-12-13 18:17 «Иә») -->
+<resources>
+    <string name="mb_pw_net_what">Què cal fer</string>
+    <string name="mb_pw_net_how">Com funciona</string>
+    <string name="mb_pw_net_create_note">Ets el jugador 1, l’altre s’uneix</string>
+    <string name="mb_pw_net_join_note">Al telèfon que ha creat la partida</string>
+    <string name="mb_pw_net_s1">Connecta’t a la mateixa xarxa Wi-Fi</string>
+    <string name="mb_pw_net_s1n">Els dos telèfons a la mateixa xarxa o punt d’accés</string>
+    <string name="mb_pw_net_s2">El mateix fitxer del joc als dos telèfons</string>
+    <string name="mb_pw_net_s2n">Si no, no es connectaran</string>
+    <string name="mb_pw_net_s3">Un crea, l’altre s’uneix</string>
+    <string name="mb_pw_net_s3n_restart">El joc torna a començar als dos</string>
+    <string name="mb_pw_net_s3n">Cadascú juga a la seva pantalla</string>
+    <string name="mb_pw_net_foot">Qui crea la partida és el jugador 1. Cadascú juga a la seva pantalla.</string>
+    <string name="mb_pw_net_now">En curs</string>
+    <string name="mb_pw_near">Comandaments disponibles</string>
+    <string name="mb_pw_bt">Bluetooth</string>
+    <string name="mb_pw_bt_on">Activat</string>
+    <string name="mb_pw_bt_off">Desactivat</string>
+    <string name="mb_pw_appears_left">Apareixerà a l’esquerra sol</string>
+    <string name="mb_pw_none_yet">Encara ningú</string>
+    <string name="mb_pw_tap_to_connect">Toca per connectar</string>
+    <string name="mb_pw_qr">Codi QR</string>
+    <string name="mb_pw_connected_n">Connectats · %1$d</string>
+    <string name="mb_pad_pair_failed_short">No s\'ha pogut connectar. Posa el comandament en mode d\'aparellament i torna-ho a provar.</string>
+</resources>

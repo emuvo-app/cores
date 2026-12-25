@@ -1,0 +1,232 @@
+# Emuvo (Modified by Emuvo, 2026-11-22): inside Emuvo, Flycast draws none of its own screens
+# (game list, loading screen, error window, menus, pause icon, notices, FPS, VMU screens, on-screen gamepad
+# and its pictures); errors and notices go to MbFlycastActivity. Applied after flycast-mb.patch (build-cores.sh).
+diff -ru a/core/rend/gles/gldraw.cpp b/core/rend/gles/gldraw.cpp
+--- a/core/rend/gles/gldraw.cpp
++++ b/core/rend/gles/gldraw.cpp
+@@ -1040,7 +1040,11 @@
+ 	height = settings.display.height;
+ 	glViewport(0, 0, width, height);
+ 	glBindFramebuffer(GL_FRAMEBUFFER, gl.ofbo.origFbo);
++#ifdef __ANDROID__
++	const bool showVmus = false;	// Modified by Emuvo, 2026-11-22: no VMU screens over the game
++#else
+ 	const bool showVmus = config::FloatVMUs;
++#endif
+ #else
+ 	const bool showVmus = true;
+ #endif
+diff -ru a/core/rend/vulkan/vulkan_context.cpp b/core/rend/vulkan/vulkan_context.cpp
+--- a/core/rend/vulkan/vulkan_context.cpp
++++ b/core/rend/vulkan/vulkan_context.cpp
+@@ -1168,7 +1168,11 @@
+ 	{
+ 		try {
+ 			NewFrame();
++#ifdef __ANDROID__
++			auto overlayCmdBuffer = PrepareOverlay(false, true);	// Modified by Emuvo, 2026-11-22: no VMU screens
++#else
+ 			auto overlayCmdBuffer = PrepareOverlay(config::FloatVMUs, true);
++#endif
+ 			gui_draw_osd();
+ 			if (GetVendorID() == VulkanContext::VENDOR_NVIDIA && image)
+ 			{
+diff -ru a/core/ui/gui.cpp b/core/ui/gui.cpp
+--- a/core/ui/gui.cpp
++++ b/core/ui/gui.cpp
+@@ -61,6 +61,63 @@
+ #include <unistd.h>
+ #endif
+ #include <mutex>
++#ifdef __ANDROID__
++#include <jni.h>
++// Modified by Emuvo, 2026-11-22 (tools/cores/flycast/flycast-mb-ui.patch): inside Emuvo, Flycast's own
++// screens (game list, loading screen, error window, menus, pause icon, notices, on-screen gamepad)
++// are not drawn; errors and notices go to Emuvo's game screen (MbFlycastActivity.mbFlycastError /
++// mbFlycastNotice), which tells them in Emuvo's words.
++extern JavaVM* g_jvm;
++extern jobject g_activity;
++static bool mbFlycastCall(const char *method, const std::string& text)
++{
++	if (g_jvm == nullptr || g_activity == nullptr)
++		return false;
++	JNIEnv *env = nullptr;
++	bool attached = false;
++	if (g_jvm->GetEnv((void **)&env, JNI_VERSION_1_6) != JNI_OK)
++	{
++		if (g_jvm->AttachCurrentThread(&env, nullptr) != JNI_OK)
++			return false;
++		attached = true;
++	}
++	bool done = false;
++	jclass cls = env->GetObjectClass(g_activity);
++	jmethodID mid = cls != nullptr ? env->GetMethodID(cls, method, "(Ljava/lang/String;)Z") : nullptr;
++	if (mid == nullptr)
++		env->ExceptionClear();
++	else
++	{
++		// only ASCII goes across (JNI's modified UTF-8): the Java side never shows the text itself
++		std::string ascii;
++		for (char c : text)
++			ascii += (c > 0 && c < 127) ? c : '?';
++		jstring s = env->NewStringUTF(ascii.c_str());
++		done = env->CallBooleanMethod(g_activity, mid, s);
++		if (env->ExceptionCheck())
++		{
++			env->ExceptionClear();
++			done = false;
++		}
++		env->DeleteLocalRef(s);
++	}
++	if (cls != nullptr)
++		env->DeleteLocalRef(cls);
++	if (attached)
++		g_jvm->DetachCurrentThread();
++	return done;
++}
++// Emuvo's game screen hosts Flycast (it answers mbFlycastEmbedded)
++static bool mbEmbedded()
++{
++	static int embedded = -1;
++	if (embedded < 0 && g_activity != nullptr)	// asked once the activity is known
++		embedded = mbFlycastCall("mbFlycastEmbedded", "") ? 1 : 0;
++	return embedded == 1;
++}
++#else
++static bool mbEmbedded() { return false; }
++#endif
+ #include <algorithm>
+ 
+ bool game_started;
+@@ -772,6 +829,14 @@
+ 
+ void os_notify(const char *msg, int durationMs, const char *details)
+ {
++#ifdef __ANDROID__
++	// Modified by Emuvo, 2026-11-22: Emuvo's notice (or nothing), not Flycast's text on the picture
++	if (mbEmbedded())
++	{
++		mbFlycastCall("mbFlycastNotice", msg != nullptr ? msg : "");
++		return;
++	}
++#endif
+ 	if (gui_state != GuiState::Closed && gui_state != GuiState::Pause)
+ 	{
+ 		std::lock_guard<std::mutex> _{osd_message_mutex};
+@@ -1235,6 +1300,28 @@
+ 
+ static void gui_display_loadscreen()
+ {
++	if (mbEmbedded())
++	{
++		// Modified by Emuvo, 2026-11-22: no Flycast loading window (no box art, label, progress bar or Cancel);
++		// only what it does: start the game when loaded, stop with the error if loading failed
++		try {
++			gameLoader.getProgress();
++			if (gameLoader.ready() && !custom_texture.isPreloading())
++			{
++				if (NetworkHandshake::instance != nullptr)
++				{
++					networkStatus = NetworkHandshake::instance->start();
++					gui_setState(GuiState::NetworkStart);
++				}
++				else
++					gui_setState(GuiState::Closed);
++			}
++		} catch (const FlycastException& ex) {
++			ERROR_LOG(BOOT, "%s", ex.what());
++			gui_stop_game(ex.what());
++		}
++		return;
++	}
+ 	drawBoxartBackground();
+ 	centerNextWindow();
+ 	ImGui::SetNextWindowSize(ScaledVec2(330, 0));
+@@ -1350,6 +1437,34 @@
+ 	error_msg_shown = false;
+ 	bool gui_open = gui_is_open();
+ 
++	// Modified by Emuvo, 2026-11-22: inside Emuvo none of Flycast's screens is drawn; its menus close at once
++	// (Emuvo's pause menu and settings take their place), the loading screen only follows
++	// the load (gui_display_loadscreen) and the game list is an empty picture
++	if (mbEmbedded())
++	{
++		switch (gui_state)
++		{
++		case GuiState::Loading:
++			gui_display_loadscreen();
++			break;
++		case GuiState::Main:
++		case GuiState::SelectDisk:
++		case GuiState::Pause:
++		case GuiState::Closed:
++			break;
++		default:
++			gui_setState(GuiState::Closed);
++			break;
++		}
++		ImGui::Render();
++		gui_endFrame(gui_open);
++		uiThreadRunner.execTasks();
++		ImguiFileTexture::resetLoadCount();
++		if (gui_state == GuiState::Closed)
++			emu.start();
++		return;
++	}
++
+ 	switch (gui_state)
+ 	{
+ 	case GuiState::Settings:
+@@ -1436,6 +1551,13 @@
+ {
+ 	gui_newFrame();
+ 	ImGui::NewFrame();
++	if (mbEmbedded())
++	{
++		// Modified by Emuvo, 2026-11-22: no notices, FPS text or on-screen gamepad of Flycast's over the game
++		ImGui::Render();
++		uiThreadRunner.execTasks();
++		return;
++	}
+ 
+ #ifdef USE_RACHIEVEMENTS
+ 	if (!achievements::notifier.draw())
+@@ -1565,6 +1687,11 @@
+ }
+ 
+ void gui_error(const std::string& what) {
++#ifdef __ANDROID__
++	// Modified by Emuvo, 2026-11-22: Emuvo's dialog, in its own words and without the file's path
++	if (mbEmbedded() && mbFlycastCall("mbFlycastError", what))
++		return;
++#endif
+ 	error_msg = what;
+ }
+ 
+diff -ru a/core/ui/vgamepad.cpp b/core/ui/vgamepad.cpp
+--- a/core/ui/vgamepad.cpp
++++ b/core/ui/vgamepad.cpp
+@@ -127,6 +127,10 @@
+ static ImTextureID loadOSDButtons()
+ {
+ 	ImTextureID id{};
++#ifdef __ANDROID__
++	// Modified by Emuvo, 2026-11-22: the button pictures are not in Emuvo's build (Emuvo draws its own pad)
++	return id;
++#endif
+ 	// custom image
+ 	std::string path = config::loadStr(CFG_SECTION, getButtonsCfgName());
+ 	if (loadOSDButtons(path))
+diff -ru a/resources/resources.cmake b/resources/resources.cmake
+--- a/resources/resources.cmake
++++ b/resources/resources.cmake
+@@ -36,7 +36,8 @@
+             fonts/Roboto-Medium.ttf.zip
+             fonts/Roboto-Bold.ttf.zip
+             fonts/fa-solid-900.ttf.zip)
+-    if(ANDROID OR IOS)
++    # Modified by Emuvo, 2026-11-22: not on Android (Emuvo draws its own on-screen pad)
++    if(IOS)
+         cmrc_add_resources(flycast-resources
+                 WHENCE resources
+                 resources/picture/buttons.png

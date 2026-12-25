@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_armsx2_no_engine">Ядро эмулятора PS2 ARMSX2 недоступно в этой версии приложения.</string>
+    <string name="mb_armsx2_game_missing">Файл игры не найден.</string>
+    <string name="mb_armsx2_boot_failed">Игра не запустилась: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Не удалось сохранить</string>
+    <string name="mb_armsx2_state_loaded">Загружено</string>
+    <string name="mb_armsx2_no_state">В этом слоте ничего не сохранено</string>
+    <string name="mb_armsx2_no_picture">Игра не показывает изображение: ядро не смогло запустить диск или BIOS. Попробуйте другой файл игры или BIOS, или Меню → Сообщить о проблеме.</string>
+</resources>

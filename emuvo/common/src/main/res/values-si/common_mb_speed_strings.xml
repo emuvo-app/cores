@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_speed_fast">වේගවත් කිරීම</string>
+    <string name="mb_speed_slow">මන්දගාමී කිරීම</string>
+    <string name="mb_speed_fast_value">වේගවත් කිරීමේ අනුපාතය</string>
+    <string name="mb_speed_slow_value">මන්දගාමී කිරීමේ අනුපාතය</string>
+    <string name="mb_speed_mode">එබීමේ ප්‍රකාරය</string>
+    <string name="mb_speed_hold">අල්ලාගෙන සිටින්න</string>
+    <string name="mb_speed_toggle">මාරු කරන්න</string>
+</resources>

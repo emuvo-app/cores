@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack fi: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Kuka pelaa · %1$d</string>
+    <string name="mb_pw_you">Pelaaja 1 · sinä</string>
+    <string name="mb_pw_touch">Näytön painikkeet</string>
+    <string name="mb_pw_src_pad">%1$s · peliohjain</string>
+    <string name="mb_pw_src_stream">%1$s · lähetys</string>
+    <string name="mb_pw_src_phone">%1$s · puhelin peliohjaimena</string>
+    <string name="mb_pw_src_net">%1$s · verkkopeli</string>
+    <string name="mb_pw_src_via">Yhteys: %1$s</string>
+    <string name="mb_pw_phone_n">Puhelin %1$d</string>
+    <string name="mb_pw_free">Vapaa paikka</string>
+    <string name="mb_pw_free_n">Vielä %1$d / %2$d</string>
+    <string name="mb_pw_over">Katsoo ilman paikkaa: %1$d</string>
+    <string name="mb_pw_over_n">Kaikki %1$d paikkaa varattu</string>
+    <string name="mb_pw_ways">Pelaa yhdessä</string>
+    <string name="mb_pw_pads_n">Yhdistetty: %1$d</string>
+    <string name="mb_pw_watching">Katsoo: %1$d · jokaisella oma pelaaja</string>
+    <string name="mb_pw_watching_some">Katsoo: %1$d · pelaa: %2$d</string>
+    <string name="mb_pw_net_on">Käynnissä · %1$d puhelinta</string>
+</resources>

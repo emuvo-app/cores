@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_cs_landscape">තිරස්</string>
+    <string name="mb_cs_portrait">සිරස්</string>
+</resources>

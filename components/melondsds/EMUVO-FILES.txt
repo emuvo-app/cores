@@ -1,0 +1,2 @@
+core_nds/build.gradle
+core_nds/src/main/AndroidManifest.xml

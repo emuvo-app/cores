@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack ca: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">Qui juga · %1$d</string>
+    <string name="mb_pw_you">Jugador 1 · tu</string>
+    <string name="mb_pw_touch">Botons a la pantalla</string>
+    <string name="mb_pw_src_pad">%1$s · comandament</string>
+    <string name="mb_pw_src_stream">%1$s · transmissió</string>
+    <string name="mb_pw_src_phone">%1$s · telèfon com a comandament</string>
+    <string name="mb_pw_src_net">%1$s · joc en xarxa</string>
+    <string name="mb_pw_src_via">A través de %1$s</string>
+    <string name="mb_pw_phone_n">Telèfon %1$d</string>
+    <string name="mb_pw_free">Plaça lliure</string>
+    <string name="mb_pw_free_n">%1$d més de %2$d</string>
+    <string name="mb_pw_over">Mirant sense plaça: %1$d</string>
+    <string name="mb_pw_over_n">Les %1$d places ocupades</string>
+    <string name="mb_pw_ways">Jugar junts</string>
+    <string name="mb_pw_pads_n">Connectats: %1$d</string>
+    <string name="mb_pw_watching">Mirant: %1$d · cadascú el seu jugador</string>
+    <string name="mb_pw_watching_some">Mirant: %1$d · juguen: %2$d</string>
+    <string name="mb_pw_net_on">En curs · %1$d telèfons</string>
+</resources>

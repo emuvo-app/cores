@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Santali (Ol Chiki): the pause menu's «Screen» window and its neighbours (FP06 AUTONOMOUS). Machine-made by the CI
+     assistant, NOT reviewed by a Santali speaker. Everything not here falls back to English. -->
+<resources>
+    <string name="mb_sq_title">ᱥᱠᱨᱤᱱ</string>
+    <string name="mb_sf_title">ᱥᱠᱨᱤᱱ ᱫᱷᱟᱸᱪ</string>
+    <string name="mb_report_title">ᱵᱷᱩᱞ ᱠᱟᱛᱷᱟ ᱞᱟᱹᱭ ᱢᱮ</string>
+    <string name="mb_pad_pair">ᱜᱮᱢᱯᱮᱰ ᱡᱚᱲᱟᱣ ᱢᱮ</string>
+    <string name="mb_pad_pair_note">ᱥᱟᱹᱨᱤ ᱜᱮᱢᱯᱮᱰ ᱛᱮ ᱠᱷᱮᱞ</string>
+    <string name="mb_reset_layout">ᱵᱩᱴᱟᱹᱢ ᱫᱚᱦᱚ ᱫᱚᱦᱲᱟ</string>
+    <string name="mb_skin_menu">ᱛᱷᱤᱢ</string>
+    <string name="mb_playeng_not_started">ᱜᱮᱢ ᱫᱚ ᱮᱦᱚᱵ ᱦᱩᱭ ᱠᱟᱱᱟ</string>
+    <string name="mb_sq_restart">ᱜᱮᱢ ᱫᱚᱦᱲᱟ ᱮᱦᱚᱵ ᱛᱟᱭᱚᱢ ᱠᱟᱹᱢᱤᱭᱟ</string>
+    <string name="mb_sq_close">ᱵᱚᱸᱫᱽ</string>
+    <string name="mb_sq_turn">ᱪᱤᱛᱟᱹᱨ ᱜᱩᱰᱤᱭᱟᱹᱣ ᱢᱮ</string>
+    <string name="mb_wide_unsupported">ᱵᱟᱝ ᱥᱟᱦᱟᱭᱚᱜ ᱠᱟᱱᱟ</string>
+    <string name="mb_wide_original">«ᱚᱨᱤᱡᱤᱱᱟᱞ» ᱥᱟᱶ ᱵᱟᱝ ᱧᱟᱢᱚᱜᱼᱟ</string>
+    <string name="mb_wide">ᱚᱥᱟᱨ ᱧᱮᱞ</string>
+</resources>

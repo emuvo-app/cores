@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">它将成为下一位空闲玩家</string>
+    <string name="mb_net_search_title">正在搜索联机游戏…</string>
+    <string name="mb_net_searching">正在搜索…</string>
+    <string name="mb_net_manual_note">如果手机不在列表中</string>
+    <string name="mb_net_none_h">如果没有人</string>
+    <string name="mb_net_none_s1">在另一部手机上点按“%1$s”</string>
+    <string name="mb_net_none_s2n">或连接其中一部手机的热点</string>
+    <string name="mb_net_cancel_game">取消游戏</string>
+    <string name="mb_net_back_to_game">返回游戏</string>
+</resources>

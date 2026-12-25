@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_dolphin_no_state">Бұл ұяшықта сақтау жоқ</string>
+    <string name="mb_dolphin_menu">Мәзір</string>
+    <string name="mb_dolphin_game_missing">Ойын файлы табылмады</string>
+    <string name="mb_dolphin_alert_title">Ойын іске қосылмайды</string>
+    <string name="mb_dolphin_bad_disc">Бұл файл GameCube не Wii дискі емес, не бүлінген. Ойынды өз дискіңізден қайта көшіріңіз.</string>
+    <string name="mb_dolphin_stereo_vulkan">Бұл телефонның графикалық чипінде OpenGL-мен стереоскопия жұмыс істемеуі мүмкін. Vulkan ұсынылады (Видео бэкенді).</string>
+</resources>

@@ -1,0 +1,11 @@
+ID=mgba
+KIND=lock
+NAME=mgba
+REPO=https://github.com/libretro/mgba.git
+COMMIT=7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6
+TAG=
+ARTIFACT=
+LICENCES=MPL-2.0
+SKIP_SUBMODULES=
+NOTE=GBA; MPL-2.0 (file-level copyleft); no Emuvo patch
+MIRROR_ARCHIVE=

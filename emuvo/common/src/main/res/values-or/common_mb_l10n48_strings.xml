@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">ଆଉ ପଛକୁ ଯାଇହେବ ନାହିଁ</string>
+    <string name="mb_tune_how">ଏହା କିପରି କାମ କରେ</string>
+    <string name="mb_tune_inverse">ଓଲଟା</string>
+    <string name="mb_tune_lr">⇄ ବାମ-ଡାହାଣ</string>
+    <string name="mb_tune_ud">⇅ ଉପର-ତଳ</string>
+    <string name="mb_tune_left">ବାମ ଷ୍ଟିକ</string>
+    <string name="mb_tune_right">ଡାହାଣ ଷ୍ଟିକ</string>
+    <string name="mb_tune_trigger_label">ଟ୍ରିଗର</string>
+    <string name="mb_tune_pressed">ଦବାଯାଇଛି</string>
+    <string name="mb_tune_not_pressed">ଦବାଯାଇ ନାହିଁ</string>
+    <string name="mb_pad_setup_standard">↺ ଡିଫଲ୍ଟ</string>
+    <string name="mb_gpx_title">ଗେମପ୍ୟାଡ</string>
+    <string name="mb_gp_hint_off">ଗେମପ୍ୟାଡ ଚାଲୁ କରି Bluetooth କିମ୍ବା କେବୁଲରେ ଯୋଡ଼ନ୍ତୁ — Emuvo ନିଜେ ଖୋଜିନେବ</string>
+    <string name="mb_gp_hint_on">ସଂଯୁକ୍ତ · %1$s ର ବଟନ ଆଗରୁ ସେଟ ହୋଇଛି</string>
+    <string name="mb_gp_setup_sub">ଗେମପ୍ୟାଡର କେଉଁ ବଟନ %1$s ର କେଉଁ ବଟନ</string>
+    <string name="mb_gp_tune_off">ଗେମପ୍ୟାଡ ସଂଯୁକ୍ତ ଥିଲେ ଉପଲବ୍ଧ</string>
+    <string name="mb_pe_hidden_keys">ଲୁଚିଥିବା ବଟନ</string>
+    <string name="mb_nav_sections">ବିଭାଗ</string>
+    <string name="mb_stream_pin_busy">ଗେମ ଫୋନରେ ବହୁତ ଭୁଲ PIN। %1$d ସେକେଣ୍ଡ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="mb_save_no_space_progress">ସ୍ଥାନ କମ: ଗେମର ଅଗ୍ରଗତି ସେଭ ହେଲା ନାହିଁ। ଡିଭାଇସରେ ସ୍ଥାନ ଖାଲି କରନ୍ତୁ।</string>
+    <string name="mb_stream_pin_locked">ଗେମ ଫୋନରେ ବହୁତ ଭୁଲ PIN। ପୁଣି ଚେଷ୍ଟା: %1$s ପରେ</string>
+    <string name="mb_stream_q_res">ରିଜୋଲ୍ୟୁସନ</string>
+    <string name="mb_stream_q_done">ହୋଇଗଲା</string>
+    <string name="mb_stream_q_fast_note">କମ ବିଳମ୍ବ</string>
+    <string name="mb_stream_q_high_note">ଭଲ ଛବି</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · ବିଳମ୍ବ ≈ %3$d ms</string>
+    <string name="mb_stream_weak">ଦୁର୍ବଳ ନେଟୱାର୍କ: ବର୍ତ୍ତମାନ %1$s</string>
+    <string name="mb_stream_weak30">ଦୁର୍ବଳ ନେଟୱାର୍କ: ବର୍ତ୍ତମାନ %1$s · 30 fps</string>
+    <string name="mb_stream_split">ଗେମ ସ୍କ୍ରିନକୁ କିପରି ଭାଗ କରେ</string>
+    <string name="mb_stream_show">ଦେଖାନ୍ତୁ</string>
+    <string name="mb_stream_fill">ଭରନ୍ତୁ</string>
+    <string name="mb_stream_fit">ଫିଟ</string>
+    <string name="mb_stream_part_n">ଭାଗ %1$d</string>
+    <string name="mb_stream_split_found">ଗେମ ସ୍କ୍ରିନକୁ ଏପରି ଭାଗ କରୁଥିବା ଲାଗୁଛି — ଯାଞ୍ଚ କରନ୍ତୁ</string>
+    <string name="mb_ss_on_tv">ଟିଭିରେ ଗେମ</string>
+    <string name="mb_ss_title">ଦ୍ୱିତୀୟ ସ୍କ୍ରିନ (HDMI, Miracast)</string>
+    <string name="mb_ss_full">ଟିଭିରେ ପୂରା ସ୍କ୍ରିନ ଗେମ</string>
+    <string name="mb_ss_full_note">ଗେମ କଳା ପଟି ବିନା ଟିଭିରେ, ଫୋନ ହେଉଛି ଗେମପ୍ୟାଡ।</string>
+    <string name="mb_ss_mirror">ଫୋନ ସ୍କ୍ରିନ ମିରର</string>
+    <string name="mb_ss_mirror_note">ପୂର୍ବ ପରି: ଫୋନରେ ଯାହା ଅଛି ଟିଭି ତାହା ଦେଖାଏ।</string>
+    <string name="mb_ss_ask">ଯୋଡ଼ିବା ବେଳେ ପଚାରନ୍ତୁ</string>
+    <string name="mb_ss_connected">ଟିଭି ସଂଯୁକ୍ତ</string>
+    <string name="mb_ss_play_full">ପୂରା ସ୍କ୍ରିନରେ ଖେଳନ୍ତୁ</string>
+    <string name="mb_ss_no">ନା</string>
+    <string name="mb_eng_missing">%1$s: ଏହି ସଂସ୍କରଣରେ ଗେମ ସ୍କ୍ରିନ ନାହିଁ।</string>
+    <string name="mb_eng_no_picture">ଗେମ ଛବି ଦେଖାଉ ନାହିଁ। ମେନୁ → ସମସ୍ୟା ଜଣାନ୍ତୁ।</string>
+    <string name="mb_eng_no_states">ଏହି ଏମୁଲେଟର ଗେମର ସ୍ଥିତି ସେଭ କରିପାରେ ନାହିଁ: ଗେମ ଭିତରେ ସେଭ କରନ୍ତୁ।</string>
+</resources>

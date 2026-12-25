@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_armsx2_no_engine">Az ARMSX2 PS2-motor hiányzik ebből a verzióból.</string>
+    <string name="mb_armsx2_game_missing">A játékfájl nem található.</string>
+    <string name="mb_armsx2_boot_failed">A játékot nem sikerült elindítani: %1$s</string>
+    <string name="mb_armsx2_state_save_failed">Nem sikerült menteni</string>
+    <string name="mb_armsx2_state_loaded">Betöltve</string>
+    <string name="mb_armsx2_no_state">Ezen a helyen nincs mentés</string>
+    <string name="mb_armsx2_no_picture">A játék nem mutat képet: a mag nem tudta elindítani a lemezt vagy a BIOS-t. Próbálj másik játékfájlt vagy BIOS-t, vagy Menü → Probléma jelentése.</string>
+</resources>

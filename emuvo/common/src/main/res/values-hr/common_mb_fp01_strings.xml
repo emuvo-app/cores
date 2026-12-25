@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">Utor %1$d je zaključan</string>
+    <string name="mb_fp_locked_note">Ovo spremanje zaštićeno je od prepisivanja. Odaberite drugi utor ili ga otključajte ako ga stvarno želite zamijeniti.</string>
+    <string name="mb_fp_unlock_save">Otključaj i spremi</string>
+    <string name="mb_fp_other_slot">Drugi utor</string>
+    <string name="mb_fp_locked_short">Utor je zaključan</string>
+    <string name="mb_fp_no_copy_title">Nema kopije ovog utora</string>
+    <string name="mb_fp_no_copy_space">Nema dovoljno slobodnog prostora za čuvanje trenutnog spremanja za poništavanje. Ipak spremiti? Trenutno spremanje bit će trajno zamijenjeno.</string>
+    <string name="mb_fp_no_copy_error">Trenutno spremanje nije se moglo kopirati za poništavanje. Ipak spremiti? Trenutno spremanje bit će trajno zamijenjeno.</string>
+    <string name="mb_fp_save_anyway">Ipak spremi</string>
+    <string name="mb_fp_undo_save">Poništi spremanje (utor %1$d)</string>
+    <string name="mb_fp_undo_save_done">Utor %1$d: prethodno spremanje je vraćeno</string>
+    <string name="mb_fp_undo_load">Poništi učitavanje (natrag gdje ste bili)</string>
+    <string name="mb_fp_undo_load_done">Igra je vraćena na trenutak prije učitavanja</string>
+    <string name="mb_fp_undo_failed">Poništavanje nije uspjelo</string>
+    <string name="mb_fp_other_engine">Ovaj utor spremio je drugi emulator (%1$s): ovdje se ne može učitati</string>
+    <string name="mb_fp_loaded_no_undo">Učitano (bez povratka: točka vraćanja nije se mogla sačuvati)</string>
+    <string name="mb_fp_no_restore_point">Poništavanje učitavanja neće biti moguće: točka vraćanja nije se mogla sačuvati</string>
+    <string name="mb_fp_safe_on">Sigurni način: postavke ove igre ovaj put se ne koriste</string>
+    <string name="mb_fp_slots_title">Spremanja u utorima</string>
+    <string name="mb_fp_slot_resume">Točka nastavka</string>
+    <string name="mb_fp_slots_none">Još nema spremanja u utorima</string>
+    <string name="mb_fp_slots_java">Java igre same čuvaju svoje podatke (bez utora)</string>
+    <string name="mb_fp_act_rename">Preimenuj</string>
+    <string name="mb_fp_act_lock">Zaključaj</string>
+    <string name="mb_fp_act_unlock">Otključaj</string>
+    <string name="mb_fp_act_previous">Vrati prethodnu verziju</string>
+    <string name="mb_fp_act_delete">Izbriši (može se vratiti)</string>
+    <string name="mb_fp_trash_title">Izbrisana spremanja</string>
+    <string name="mb_fp_trash_restore">Vrati</string>
+    <string name="mb_fp_done">Gotovo</string>
+    <string name="mb_fp_locked_cannot_delete">Utor je zaključan: prvo ga otključajte</string>
+    <string name="mb_fp_restore_occupied">Utor je opet zauzet: prvo izbrišite to spremanje</string>
+    <string name="mb_fp_no_space">Nema dovoljno slobodnog prostora: ništa nije promijenjeno</string>
+    <string name="mb_fp_failed">Nije uspjelo: ništa nije promijenjeno</string>
+    <string name="mb_fp_label_hint">Naziv spremanja</string>
+    <string name="mb_fp_slot_locked_note">Zaključano: može se učitati i izvesti, ne i prepisati ili izbrisati</string>
+    <string name="mb_fp_import_locked">Zaključana spremanja nisu zamijenjena: %1$d</string>
+    <string name="mb_fp_delete_locked">Ova igra ima zaključana spremanja: zadržana su. Otključajte ih u Spremanjima da biste ih izbrisali.</string>
+    <string name="mb_fp_safe_failed_title">Igra se prošli put nije pokrenula</string>
+    <string name="mb_fp_safe_failed_note">Zatvorila se pri pokretanju. Možete je jednom pokrenuti sa sigurnim postavkama: vaše postavke, spremanja, BIOS i igra se ne mijenjaju.</string>
+    <string name="mb_fp_safe_failed_again">Ni sigurno pokretanje nije uspjelo: uzrok vjerojatno nije u postavkama. Prijavite problem da se provjeri.</string>
+    <string name="mb_fp_safe_start">Sigurno pokretanje</string>
+    <string name="mb_fp_normal_start">Uobičajeno pokretanje</string>
+    <string name="mb_fp_safe_row_note">Jednom, sa sigurnim postavkama: vaše postavke i spremanja ostaju kakvi jesu</string>
+    <string name="mb_fp_safe_keep">Zadrži sigurne postavke za ovu igru</string>
+    <string name="mb_fp_safe_keep_note">Vlastite postavke slike i emulatora ove igre vraćaju se na zadano (kopija se čuva)</string>
+    <string name="mb_fp_safe_keep_confirm">Vratiti vlastite postavke slike i emulatora ove igre na zadano?</string>
+    <string name="mb_fp_safe_keep_done">Sigurne postavke sada su postavke ove igre</string>
+    <string name="mb_fp_reset">Vrati na zadano</string>
+    <string name="mb_fp_import_slots_full">Sva tri utora su zauzeta: prvo izbrišite jedan u Spremanjima (ništa nije zamijenjeno)</string>
+</resources>

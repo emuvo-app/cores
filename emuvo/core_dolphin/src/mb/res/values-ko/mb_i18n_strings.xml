@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">이 슬롯에 저장 데이터가 없습니다</string>
+    <string name="mb_dolphin_menu">메뉴</string>
+    <string name="mb_dolphin_game_missing">게임 파일을 찾을 수 없습니다</string>
+    <string name="mb_dolphin_alert_title">게임을 시작할 수 없습니다</string>
+    <string name="mb_dolphin_bad_disc">이 파일은 GameCube 또는 Wii 디스크가 아니거나 손상되었습니다. 본인의 디스크에서 게임을 다시 복사하세요.</string>
+    <string name="mb_dolphin_stereo_vulkan">이 휴대폰의 그래픽 칩에서는 OpenGL로 입체 영상이 작동하지 않을 수 있습니다. Vulkan을 권장합니다(비디오 백엔드).</string>
+</resources>

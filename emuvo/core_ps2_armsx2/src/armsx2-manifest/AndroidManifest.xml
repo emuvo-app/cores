@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PS2 module with ARMSX2's libretro core (used when CI placed it, see core_ps2_armsx2/build.gradle
+     and docs/armsx2-engine.md). The only screen is Emuvo's MbArmsx2Activity (src/mb), started by
+     Emuvo (Armsx2Engine), with Emuvo's own Vulkan frontend libmbps2.so. Own process: the core
+     keeps its emulator state per process (one VM at a time, JIT and fast-memory reservations), apart
+     from the library. Theme: a base-app style (resources named in a feature module's manifest must be
+     in the base app). configChanges: rotation and size changes go to the surface, the game goes on. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:dist="http://schemas.android.com/apk/distribution">
+
+    <dist:module dist:title="@string/title_core_ps2_armsx2">
+        <dist:delivery>
+            <dist:on-demand />
+        </dist:delivery>
+        <!-- included in universal (sideload) APKs so test builds contain every system -->
+        <dist:fusing dist:include="true" />
+    </dist:module>
+
+    <application android:hasCode="true">
+        <activity
+            android:name="app.emuvo.armsx2.MbArmsx2Activity"
+            android:screenOrientation="behind"
+            android:configChanges="keyboard|keyboardHidden|navigation|uiMode|orientation|screenSize|screenLayout|smallestScreenSize|density"
+            android:exported="false"
+            android:process=":armsx2"
+            android:resizeableActivity="true"
+            android:theme="@style/MbGameTheme" />
+        <!-- the screen to a second phone (ScreenShare: no foreground type: see StreamHost.foreground), in
+             the game's process -->
+        <service
+            android:name="app.emuvo.armsx2.MbArmsx2Stream"
+            android:exported="false"
+            android:process=":armsx2" />
+    </application>
+</manifest>

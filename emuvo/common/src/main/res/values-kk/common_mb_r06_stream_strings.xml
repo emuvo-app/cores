@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- REPAIR-06 (QA m6): en/ru/kk; other languages fall back to English -->
+<resources>
+    <!-- QA m6: the stream's PIN window while the game phone refuses every PIN for a while (C-008 lock) -->
+    <string name="mb_stream_pin_busy">Ойын телефонында қате PIN тым көп. %1$d с кейін қайталаңыз.</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
+<resources>
+    <string name="mb_ph_aim">Στρέψτε την κάμερα του άλλου τηλεφώνου</string>
+    <string name="mb_ph_nowifi">Χωρίς Wi-Fi</string>
+    <string name="mb_ph_nowifi_n">Συνδεθείτε σε Wi-Fi ή ενεργοποιήστε το hotspot — ο κωδικός QR θα εμφανιστεί μόνος του</string>
+    <string name="mb_ph_open_wifi">Άνοιγμα Wi-Fi</string>
+    <string name="mb_ph_wifi">Το ίδιο Wi-Fi</string>
+    <string name="mb_ph_wifi_n">Υπάρχει Wi-Fi · δεν χρειάζεται ίντερνετ</string>
+    <string name="mb_ph_wifi_no">ή το hotspot αυτού του τηλεφώνου</string>
+    <string name="mb_ph_scan">Σαρώστε τον κωδικό QR</string>
+    <string name="mb_ph_scan_n">Ανοίγει σελίδα με κουμπιά — δεν χρειάζεται εφαρμογή</string>
+    <string name="mb_ph_hold">Κρατήστε το τηλέφωνο οριζόντια</string>
+    <string name="mb_ph_hold_n">Κάθε τηλέφωνο — η επόμενη ελεύθερη θέση</string>
+</resources>

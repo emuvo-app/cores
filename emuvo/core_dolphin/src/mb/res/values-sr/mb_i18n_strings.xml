@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="mb_dolphin_no_state">У овом слоту нема сачуване позиције</string>
+    <string name="mb_dolphin_menu">Мени</string>
+    <string name="mb_dolphin_game_missing">Датотека игре није пронађена</string>
+    <string name="mb_dolphin_alert_title">Није могуће покренути игру</string>
+    <string name="mb_dolphin_bad_disc">Ова датотека није GameCube или Wii диск или је оштећена. Поново копирајте игру са сопственог диска.</string>
+    <string name="mb_dolphin_stereo_vulkan">Стереоскопија можда неће радити са OpenGL-ом на графичком чипу овог телефона. Препоручује се Vulkan (Video Backend).</string>
+</resources>

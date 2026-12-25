@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">屏幕格式</string>
+    <string name="mb_sf_original">原始</string>
+    <string name="mb_sf_full">全屏</string>
+    <string name="mb_sf_original_note">主机或游戏原本的比例，不拉伸也不裁剪；边缘可能有黑边。</string>
+    <string name="mb_sf_16_9_note">画面以 16:9 居中显示；其他形状的屏幕上会有黑边。</string>
+    <string name="mb_sf_full_note">画面填满整个游戏区域；关闭宽视野时会被拉伸。</string>
+    <string name="mb_wide">宽视野</string>
+    <string name="mb_wide_note">扩大视野而不拉伸画面</string>
+    <string name="mb_wide_unsupported">不支持</string>
+    <string name="mb_wide_original">在“原始”下不可用</string>
+</resources>

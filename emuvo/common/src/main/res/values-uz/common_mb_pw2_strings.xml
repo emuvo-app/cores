@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Kim oʻynayapti · %1$d / %2$d</string>
+    <string name="mb_pw_waiting">Joy kutmoqda · %1$d</string>
+    <string name="mb_pw_waits">Kutmoqda · oʻyindagi joylar: %1$d</string>
+    <string name="mb_pw_src_list">Oʻyindagi joylar: %1$d — oʻyinlar roʻyxati boʻyicha</string>
+    <string name="mb_pw_src_most">Oʻyindagi joylar: %1$d — roʻyxatda yoʻq, konsol maksimumi</string>
+    <string name="mb_pw_give">Oʻyinchi %1$d · %2$s — joyni berish</string>
+    <string name="mb_pw_becomes">%1$d-oʻyinchi boʻladi</string>
+    <string name="mb_pw_take">%1$s — joy olish</string>
+    <string name="mb_pw_instead">%1$d-oʻyinchi oʻrniga</string>
+    <string name="mb_pw_will_wait">%1$s kutadi</string>
+</resources>

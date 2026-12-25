@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">କିଏ ଖେଳୁଛି · %1$d</string>
+    <string name="mb_pw_you">ଖେଳାଳି 1 · ଆପଣ</string>
+    <string name="mb_pw_touch">ସ୍କ୍ରିନ୍ ବଟନ୍</string>
+    <string name="mb_pw_src_pad">%1$s · ଗେମପ୍ୟାଡ୍</string>
+    <string name="mb_pw_src_stream">%1$s · ପ୍ରସାରଣ</string>
+    <string name="mb_pw_src_phone">%1$s · ଗେମପ୍ୟାଡ୍ ଭାବେ ଫୋନ୍</string>
+    <string name="mb_pw_src_net">%1$s · ନେଟୱାର୍କ ଖେଳ</string>
+    <string name="mb_pw_src_via">%1$s ମାଧ୍ୟମରେ</string>
+    <string name="mb_pw_phone_n">ଫୋନ୍ %1$d</string>
+    <string name="mb_pw_free">ଖାଲି ସ୍ଥାନ</string>
+    <string name="mb_pw_free_n">%2$d ରୁ ଆଉ %1$d</string>
+    <string name="mb_pw_over">ସ୍ଥାନ ବିନା ଦେଖୁଛନ୍ତି: %1$d</string>
+    <string name="mb_pw_over_n">ସବୁ %1$d ସ୍ଥାନ ପୂର୍ଣ୍ଣ</string>
+    <string name="mb_pw_ways">ମିଶି ଖେଳନ୍ତୁ</string>
+    <string name="mb_pw_pads_n">ସଂଯୁକ୍ତ: %1$d</string>
+    <string name="mb_pw_watching">ଦେଖୁଛନ୍ତି: %1$d · ପ୍ରତ୍ୟେକଙ୍କ ନିଜ ଖେଳାଳି</string>
+    <string name="mb_pw_watching_some">ଦେଖୁଛନ୍ତି: %1$d · ଖେଳୁଛନ୍ତି: %2$d</string>
+    <string name="mb_pw_net_on">ଚାଲୁଛି · %1$d ଫୋନ୍</string>
+</resources>

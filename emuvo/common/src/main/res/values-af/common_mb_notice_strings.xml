@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_yes">Ja</string>
+    <string name="mb_notice_no">Nee</string>
+    <string name="mb_notice_saved_slot">In gleuf %1$d gestoor</string>
+    <string name="mb_notice_loaded_slot">Gleuf %1$d gelaai</string>
+    <string name="mb_notice_save_failed">Kon nie in gleuf %1$d stoor nie. Probeer ’n ander gleuf.</string>
+    <string name="mb_ff_off">af</string>
+    <string name="mb_ff_on">Vinnig vorentoe %1$s</string>
+    <string name="mb_state_confirm_save">Oorskryf gleuf %1$d?</string>
+    <string name="mb_state_confirm_save_note">Die stoorlêer in hierdie gleuf sal vervang word.</string>
+    <string name="mb_state_confirm_save_yes">Oorskryf</string>
+    <string name="mb_state_confirm_load">Laai gleuf %1$d?</string>
+    <string name="mb_state_confirm_load_note">Wat jy sedert daardie stoor gespeel het, sal verlore gaan.</string>
+    <string name="mb_state_confirm_load_yes">Laai</string>
+    <string name="mb_state_confirm_never">Moenie weer vra nie</string>
+    <string name="mb_state_confirm_never_note">Stoor en laai vra nie meer nie. Om die vraag weer aan te skakel: Instellings → Stoorpunte en lêers → Bevestig oorskryf en laai van stoorlêers.</string>
+    <string name="mb_shot_saved">Skermskoot gestoor: %1$s</string>
+    <string name="mb_shot_failed">Kon nie ’n skermskoot neem nie</string>
+    <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
+    <string name="mb_notice_title">Emuvo</string>
+</resources>

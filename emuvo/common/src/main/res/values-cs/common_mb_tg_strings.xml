@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- playing together over Wi-Fi: Java and PSP «Игроки», «?» (owner, 2026-12-13 21:32) -->
+<resources>
+    <string name="mb_tg_pick_wifi">Vybrat Wi-Fi</string>
+    <string name="mb_tg_hotspot">Hotspot</string>
+    <string name="mb_tg_hotspot_hint">Zapněte hotspot a stiskněte «Zpět» — vrátíte se do hry</string>
+    <string name="mb_tg_help_title">Jak hrát ve dvou</string>
+    <string name="mb_tg_h1">1. Jedna Wi-Fi pro oba</string>
+    <string name="mb_tg_h1n">Obvykle domácí Wi-Fi: oba jsou k ní připojeni. Není Wi-Fi — jeden klepne na «Hotspot», druhý ho vybere ve «Vybrat Wi-Fi».</string>
+    <string name="mb_tg_h2">2. Oba otevřou hru</string>
+    <string name="mb_tg_h2n">Stejnou hru. V jejím menu — hra více hráčů (bývá «Bluetooth», «Ad Hoc», «Wireless»).</string>
+    <string name="mb_tg_h3">3. Jeden — «Vytvořit», druhý — «Najít»</string>
+    <string name="mb_tg_h3n">V menu samotné hry (bývá «Server» / «Klient», «Host» / «Join»). Kamarád se objeví vlevo v «Hráči».</string>
+    <string name="mb_tg_ok">Rozumím</string>
+    <string name="mb_tg_you">vy</string>
+    <string name="mb_tg_friend">kamarád</string>
+    <string name="mb_tg_pic_multi">Multiplayer</string>
+    <string name="mb_tg_pic_create">Vytvořit</string>
+    <string name="mb_tg_pic_find">Najít</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth přes Wi-Fi</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc přes Wi-Fi</string>
+    <string name="mb_tg_same_file">Stejný soubor hry na obou telefonech.</string>
+    <string name="mb_tg_here">V síti · stejná hra</string>
+    <string name="mb_tg_appear">Objeví se tu samy</string>
+    <string name="mb_tg_s2">Druhý otevře tutéž hru</string>
+    <string name="mb_tg_s2n">Objeví se vlevo sám</string>
+    <string name="mb_tg_s2_done">%1$s je tady</string>
+    <string name="mb_tg_s3">V menu samotné hry — hra více hráčů</string>
+    <string name="mb_tg_s3n_java">Jeden — «Vytvořit», druhý — «Najít»</string>
+</resources>

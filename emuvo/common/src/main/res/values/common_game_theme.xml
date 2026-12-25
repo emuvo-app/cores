@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The game screens' theme (engine modules: N64, PS2 ARMSX2, libretro): no action bar, black
+     behind the game, Emuvo's colours for dialogs. -->
+<resources>
+    <style name="MbGameTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- MANUAL QA 02 §4: no starting window (a black one with the system bars for ~2 s while the game's
+             process starts, on the owner's phone): the library stays until the game screen draws -->
+        <item name="android:windowDisablePreview">true</item>
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <!-- the PSP screen (core_psp manifest names it ppsspp_style): fullscreen, black before the
+         first frame (Emuvo's own theme, MIT) -->
+    <style name="ppsspp_style" parent="Theme.AppCompat.NoActionBar">
+        <!-- MANUAL QA 02 §4: no starting window (a black one with the system bars for ~2 s while the game's
+             process starts, on the owner's phone): the library stays until the game screen draws -->
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+    <!-- a screen of the host that only hands over (no window of its own) -->
+    <style name="MbTransparent" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>

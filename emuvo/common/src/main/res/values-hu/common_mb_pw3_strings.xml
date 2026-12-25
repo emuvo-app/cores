@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
+<resources>
+    <string name="mb_pw_free_slot">Szabad · koppints</string>
+    <string name="mb_pw_pick_hint">Koppints balra egy helyre, és válaszd ki, ki játssza</string>
+    <string name="mb_pw_slot_how">%1$d. játékos · csatlakoztatás</string>
+    <string name="mb_pw_slot_one">1. játékos · mivel játsszon</string>
+    <string name="mb_pw_touch_way">Képernyőgombok</string>
+    <string name="mb_pw_touch_note">Játék a telefon képernyőjén</string>
+    <string name="mb_pw_pad_way">Kontroller</string>
+    <string name="mb_pw_pad_note">Nyomj meg egy gombot a kívánt kontrolleren</string>
+    <string name="mb_pw_phone_note">QR-kód ehhez a helyhez</string>
+    <string name="mb_pw_net_note">Másik telefon ezzel a játékkal</string>
+    <string name="mb_pw_press_any">Nyomd meg a kontroller bármelyik gombját</string>
+    <string name="mb_pw_will_be">%1$d. játékos lesz</string>
+    <string name="mb_pw_new_pad">Új Bluetooth-kontroller</string>
+    <string name="mb_pw_new_pad_note">Ha még nincs csatlakoztatva a telefonhoz</string>
+    <string name="mb_pw_give_head">Hely átadása</string>
+    <string name="mb_pw_give_row">%1$d. játékos lesz, %2$s várni fog</string>
+    <string name="mb_pw_free_place">Hely felszabadítása</string>
+    <string name="mb_pw_free_note">Aki játssza, várni fog</string>
+    <string name="mb_pw_src_chosen">Választott helyek: %1$d · Auto — %2$d</string>
+    <string name="mb_pw_auto">Auto</string>
+    <string name="mb_pw_cancel">Mégse</string>
+</resources>

@@ -1,0 +1,64 @@
+[submodule "upstream/armsx2"]
+	path = upstream/armsx2
+	url = https://github.com/ARMSX2/ARMSX2.git
+	shallow = true
+[submodule "upstream/bsnes"]
+	path = upstream/bsnes
+	url = https://github.com/libretro/bsnes.git
+	shallow = true
+[submodule "upstream/clownmdemu"]
+	path = upstream/clownmdemu
+	url = https://github.com/clownacy/clownmdemu-libretro.git
+	shallow = true
+[submodule "upstream/dolphin_engine"]
+	path = upstream/dolphin_engine
+	url = https://github.com/dolphin-emu/dolphin.git
+	shallow = true
+[submodule "upstream/ffmpeg-atrac"]
+	path = upstream/ffmpeg-atrac
+	url = https://github.com/FFmpeg/FFmpeg.git
+	shallow = true
+[submodule "upstream/ffmpegkit"]
+	path = upstream/ffmpegkit
+	url = https://github.com/nikita36078/ffmpeg-kit.git
+	shallow = true
+[submodule "upstream/flycast_engine"]
+	path = upstream/flycast_engine
+	url = https://github.com/flyinghead/flycast.git
+	shallow = true
+[submodule "upstream/gpsp"]
+	path = upstream/gpsp
+	url = https://github.com/libretro/gpsp.git
+	shallow = true
+[submodule "upstream/libretrodroid"]
+	path = upstream/libretrodroid
+	url = https://github.com/Swordfish90/LibretroDroid.git
+	shallow = true
+[submodule "upstream/melondsds"]
+	path = upstream/melondsds
+	url = https://github.com/JesseTG/melonds-ds.git
+	shallow = true
+[submodule "upstream/mgba"]
+	path = upstream/mgba
+	url = https://github.com/libretro/mgba.git
+	shallow = true
+[submodule "upstream/mupen64plus_next_gles3"]
+	path = upstream/mupen64plus_next_gles3
+	url = https://github.com/libretro/mupen64plus-libretro-nx.git
+	shallow = true
+[submodule "upstream/pcsx_rearmed"]
+	path = upstream/pcsx_rearmed
+	url = https://github.com/libretro/pcsx_rearmed.git
+	shallow = true
+[submodule "upstream/ppsspp"]
+	path = upstream/ppsspp
+	url = https://github.com/hrydgard/ppsspp.git
+	shallow = true
+[submodule "upstream/sevenzip-archive"]
+	path = upstream/sevenzip-archive
+	url = https://github.com/ip7z/7zip.git
+	shallow = true
+[submodule "upstream/swanstation"]
+	path = upstream/swanstation
+	url = https://github.com/libretro/swanstation.git
+	shallow = true

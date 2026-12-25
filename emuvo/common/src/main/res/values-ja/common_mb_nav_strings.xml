@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_nav_select">選択</string>
+    <string name="mb_nav_back">戻る</string>
+    <string name="mb_nav_tabs">タブ</string>
+</resources>

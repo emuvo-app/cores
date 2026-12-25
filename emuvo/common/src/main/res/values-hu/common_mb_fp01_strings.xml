@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">A(z) %1$d. hely zárolva van</string>
+    <string name="mb_fp_locked_note">Ez a mentés védve van a felülírás ellen. Válassz másik helyet, vagy oldd fel, ha tényleg le akarod cserélni.</string>
+    <string name="mb_fp_unlock_save">Feloldás és mentés</string>
+    <string name="mb_fp_other_slot">Másik hely</string>
+    <string name="mb_fp_locked_short">A hely zárolva van</string>
+    <string name="mb_fp_no_copy_title">Erről a helyről nincs másolat</string>
+    <string name="mb_fp_no_copy_space">Nincs elég szabad hely a jelenlegi mentés visszavonáshoz való megtartására. Mégis mented? A jelenlegi mentés végleg lecserélődik.</string>
+    <string name="mb_fp_no_copy_error">A jelenlegi mentést nem sikerült visszavonáshoz lemásolni. Mégis mented? A jelenlegi mentés végleg lecserélődik.</string>
+    <string name="mb_fp_save_anyway">Mentés mégis</string>
+    <string name="mb_fp_undo_save">Mentés visszavonása (%1$d. hely)</string>
+    <string name="mb_fp_undo_save_done">%1$d. hely: az előző mentés visszakerült</string>
+    <string name="mb_fp_undo_load">Betöltés visszavonása (vissza oda, ahol voltál)</string>
+    <string name="mb_fp_undo_load_done">A játék visszaállt a betöltés előtti pillanatra</string>
+    <string name="mb_fp_undo_failed">A visszavonás nem sikerült</string>
+    <string name="mb_fp_other_engine">Ezt a helyet egy másik emulátor mentette (%1$s): itt nem tölthető be</string>
+    <string name="mb_fp_loaded_no_undo">Betöltve (nincs visszaút: a visszaállítási pontot nem sikerült megtartani)</string>
+    <string name="mb_fp_no_restore_point">A betöltés visszavonása nem lesz lehetséges: a visszaállítási pontot nem sikerült megtartani</string>
+    <string name="mb_fp_safe_on">Csökkentett mód: a játék beállításai most nincsenek használva</string>
+    <string name="mb_fp_slots_title">Mentések a helyeken</string>
+    <string name="mb_fp_slot_resume">Folytatási pont</string>
+    <string name="mb_fp_slots_none">Még nincsenek mentések a helyeken</string>
+    <string name="mb_fp_slots_java">A Java-játékok maguk tárolják az adataikat (nincsenek helyek)</string>
+    <string name="mb_fp_act_rename">Átnevezés</string>
+    <string name="mb_fp_act_lock">Zárolás</string>
+    <string name="mb_fp_act_unlock">Feloldás</string>
+    <string name="mb_fp_act_previous">Előző verzió visszaállítása</string>
+    <string name="mb_fp_act_delete">Törlés (visszaállítható)</string>
+    <string name="mb_fp_trash_title">Törölt mentések</string>
+    <string name="mb_fp_trash_restore">Visszaállítás</string>
+    <string name="mb_fp_done">Kész</string>
+    <string name="mb_fp_locked_cannot_delete">A hely zárolva van: előbb oldd fel</string>
+    <string name="mb_fp_restore_occupied">A hely ismét foglalt: előbb töröld azt a mentést</string>
+    <string name="mb_fp_no_space">Nincs elég szabad hely: semmi sem változott</string>
+    <string name="mb_fp_failed">Nem sikerült: semmi sem változott</string>
+    <string name="mb_fp_label_hint">A mentés neve</string>
+    <string name="mb_fp_slot_locked_note">Zárolva: betölthető és exportálható, nem írható felül és nem törölhető</string>
+    <string name="mb_fp_import_locked">A zárolt mentések nem lettek lecserélve: %1$d</string>
+    <string name="mb_fp_delete_locked">A játéknak zárolt mentései vannak: megmaradnak. Törléshez oldd fel őket a Mentések részben.</string>
+    <string name="mb_fp_safe_failed_title">A játék legutóbb nem indult el</string>
+    <string name="mb_fp_safe_failed_note">Indításkor bezárult. Egyszer elindíthatod biztonságos beállításokkal: a beállításaid, mentéseid, a BIOS és a játék nem változnak.</string>
+    <string name="mb_fp_safe_failed_again">A biztonságos indítás sem sikerült: az ok valószínűleg nem a beállításokban van. Jelentsd a hibát, hogy megvizsgálhassák.</string>
+    <string name="mb_fp_safe_start">Biztonságos indítás</string>
+    <string name="mb_fp_normal_start">Normál indítás</string>
+    <string name="mb_fp_safe_row_note">Egyszer, biztonságos beállításokkal: a beállításaid és mentéseid változatlanok maradnak</string>
+    <string name="mb_fp_safe_keep">Biztonságos beállítások megtartása ehhez a játékhoz</string>
+    <string name="mb_fp_safe_keep_note">A játék saját kép- és emulátorbeállításai visszaállnak (egy másolat megmarad)</string>
+    <string name="mb_fp_safe_keep_confirm">Visszaállítod a játék saját kép- és emulátorbeállításait?</string>
+    <string name="mb_fp_safe_keep_done">Mostantól a biztonságos beállítások érvényesek erre a játékra</string>
+    <string name="mb_fp_reset">Visszaállítás</string>
+    <string name="mb_fp_import_slots_full">Mindhárom hely foglalt: előbb törölj egyet a Mentések részben (semmi sem lett lecserélve)</string>
+</resources>

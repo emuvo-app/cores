@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Stane se dalším volným hráčem</string>
+    <string name="mb_net_search_title">Hledání síťové hry…</string>
+    <string name="mb_net_searching">Hledání…</string>
+    <string name="mb_net_manual_note">Pokud telefon není v seznamu</string>
+    <string name="mb_net_none_h">Pokud tu nikdo není</string>
+    <string name="mb_net_none_s1">Na druhém telefonu klepněte na „%1$s“</string>
+    <string name="mb_net_none_s2n">Nebo k hotspotu jednoho z telefonů</string>
+    <string name="mb_net_cancel_game">Zrušit hru</string>
+    <string name="mb_net_back_to_game">Zpět do hry</string>
+</resources>

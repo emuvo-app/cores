@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2026 Emuvo -->
+<!-- SPDX-License-Identifier: GPL-2.0-or-later -->
+<!-- UI-44: the screen format (Оригинал / 16:9 / Весь экран) and «Широкий обзор» -->
+<resources>
+    <string name="mb_sf_title">Format skrin</string>
+    <string name="mb_sf_original">Asal</string>
+    <string name="mb_sf_full">Skrin penuh</string>
+    <string name="mb_sf_original_note">Nisbah asal konsol atau permainan, tanpa diregang atau dipotong; jalur hitam mungkin muncul di tepi.</string>
+    <string name="mb_sf_16_9_note">Gambar dalam format 16:9 di tengah; jalur hitam pada skrin berbentuk lain.</string>
+    <string name="mb_sf_full_note">Gambar memenuhi seluruh kawasan permainan; tanpa paparan lebar ia diregangkan.</string>
+    <string name="mb_wide">Paparan lebar</string>
+    <string name="mb_wide_note">Meluaskan medan pandangan tanpa meregangkan imej</string>
+    <string name="mb_wide_unsupported">Tidak disokong</string>
+    <string name="mb_wide_original">Tidak tersedia dengan «Asal»</string>
+</resources>

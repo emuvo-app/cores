@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack sat: machine-prepared, needs review by a native speaker -->
+    <string name="mb_skin_title">ᱠᱚᱵᱚᱡᱤᱭᱟᱹ ᱛᱷᱤᱢ · %1$s</string>
+    <string name="mb_skin_default">ᱢᱩᱞ ᱯᱷᱮᱲᱟᱛ (Emuvo)</string>
+    <string name="mb_skin_classic">ᱢᱟᱨᱮ</string>
+    <string name="mb_skin_retro">ᱨᱮᱴᱨᱚ</string>
+    <string name="mb_skin_modern">ᱱᱟᱶᱟ ᱦᱟᱹᱴᱤᱧ</string>
+    <string name="mb_skin_transparent">ᱥᱟᱯᱷᱟ</string>
+    <string name="mb_skin_for_portrait">ᱥᱤᱫᱷᱟ ᱥᱠᱨᱤᱱ ᱞᱟᱹᱜᱤᱫ</string>
+    <string name="mb_skin_for_landscape">ᱜᱤᱛᱤᱡ ᱥᱠᱨᱤᱱ ᱞᱟᱹᱜᱤᱫ</string>
+    <string name="mb_skin_this_game">ᱱᱚᱶᱟ ᱜᱮᱢ ᱞᱟᱹᱜᱤᱫ ᱜᱮ</string>
+    <string name="mb_skin_both">ᱵᱟᱨᱭᱟ ᱚᱨᱤᱮᱱᱴᱮᱥᱚᱱ</string>
+    <string name="mb_skin_hide_pad">ᱜᱮᱢᱯᱮᱰ ᱡᱩᱲᱟᱹᱣ ᱠᱷᱟᱱ ᱠᱚᱵᱚᱡᱤᱭᱟᱹ ᱩᱠᱩ</string>
+    <string name="mb_skin_apply">ᱞᱟᱹᱜᱩ</string>
+    <string name="mb_skin_reset">ᱢᱩᱞ</string>
+    <string name="mb_skin_applied">ᱛᱷᱤᱢ: %1$s</string>
+</resources>

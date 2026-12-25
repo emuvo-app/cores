@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Игроки»: who waits for a place, giving a place (owner, 2026-12-13 17:36 «Енгіз») -->
+<resources>
+    <string name="mb_pw_who_of">Wie speelt · %1$d van %2$d</string>
+    <string name="mb_pw_waiting">Wachten op een plek · %1$d</string>
+    <string name="mb_pw_waits">Wacht · plekken in het spel: %1$d</string>
+    <string name="mb_pw_src_list">Plekken in het spel: %1$d — volgens de spellenlijst</string>
+    <string name="mb_pw_src_most">Plekken in het spel: %1$d — niet in de lijst, maximum van de console</string>
+    <string name="mb_pw_give">Speler %1$d · %2$s — plek afstaan</string>
+    <string name="mb_pw_becomes">wordt speler %1$d</string>
+    <string name="mb_pw_take">%1$s — plek innemen</string>
+    <string name="mb_pw_instead">In plaats van speler %1$d</string>
+    <string name="mb_pw_will_wait">%1$s gaat wachten</string>
+</resources>

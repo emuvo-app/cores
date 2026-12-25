@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">Θα γίνει ο επόμενος ελεύθερος παίκτης</string>
+    <string name="mb_net_search_title">Αναζήτηση παιχνιδιού δικτύου…</string>
+    <string name="mb_net_searching">Αναζήτηση…</string>
+    <string name="mb_net_manual_note">Αν το τηλέφωνο δεν είναι στη λίστα</string>
+    <string name="mb_net_none_h">Αν δεν υπάρχει κανείς</string>
+    <string name="mb_net_none_s1">Στο άλλο τηλέφωνο πατήστε «%1$s»</string>
+    <string name="mb_net_none_s2n">Ή στο σημείο πρόσβασης ενός από τα τηλέφωνα</string>
+    <string name="mb_net_cancel_game">Ακύρωση παιχνιδιού</string>
+    <string name="mb_net_back_to_game">Επιστροφή στο παιχνίδι</string>
+</resources>

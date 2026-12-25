@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="mb_cs_landscape">أفقي</string>
+    <string name="mb_cs_portrait">عمودي</string>
+</resources>

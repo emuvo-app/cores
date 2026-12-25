@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack si: machine-prepared, needs review by a native speaker -->
+    <string name="mb_gp_note">අනෙක් ක්‍රීඩකයින්ට විවෘත වන්නේ මෙපමණ ස්ථාන පමණි</string>
+    <string name="mb_gp_auto_list">ස්වයංක්‍රීය, ක්‍රීඩා ලැයිස්තුවෙන් (%1$d)</string>
+    <string name="mb_gp_line">මෙම ක්‍රීඩාවේ ක්‍රීඩකයින්: %1$d</string>
+    <plurals name="mb_gp_n">
+        <item quantity="one">ක්‍රීඩකයින් %d</item>
+        <item quantity="other">ක්‍රීඩකයින් %d</item>
+    </plurals>
+    <string name="mb_gp_players_auto">ස්වයංක්‍රීය (%1$d)</string>
+    <string name="mb_gp_players_title">මෙම ක්‍රීඩාවේ ක්‍රීඩකයින්</string>
+</resources>

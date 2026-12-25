@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- MASTER-04 pack iw: machine-prepared, needs review by a native speaker -->
+    <string name="mb_pw_who">מי משחק · %1$d</string>
+    <string name="mb_pw_you">שחקן 1 · אתה</string>
+    <string name="mb_pw_touch">כפתורים על המסך</string>
+    <string name="mb_pw_src_pad">%1$s · בקר</string>
+    <string name="mb_pw_src_stream">%1$s · שידור</string>
+    <string name="mb_pw_src_phone">%1$s · טלפון כבקר</string>
+    <string name="mb_pw_src_net">%1$s · משחק ברשת</string>
+    <string name="mb_pw_src_via">דרך %1$s</string>
+    <string name="mb_pw_phone_n">טלפון %1$d</string>
+    <string name="mb_pw_free">מקום פנוי</string>
+    <string name="mb_pw_free_n">עוד %1$d מתוך %2$d</string>
+    <string name="mb_pw_over">צופים בלי מקום: %1$d</string>
+    <string name="mb_pw_over_n">כל %1$d המקומות תפוסים</string>
+    <string name="mb_pw_ways">משחק משותף</string>
+    <string name="mb_pw_pads_n">מחוברים: %1$d</string>
+    <string name="mb_pw_watching">צופים: %1$d · לכל אחד שחקן משלו</string>
+    <string name="mb_pw_watching_some">צופים: %1$d · משחקים: %2$d</string>
+    <string name="mb_pw_net_on">פעיל · %1$d טלפונים</string>
+</resources>

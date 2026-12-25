@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FEATURE PACK 01 (save protection, Safe Mode) -->
+<resources>
+    <string name="mb_fp_locked_title">%1$d slotu kilidlidir</string>
+    <string name="mb_fp_locked_note">Bu yaddaş üzərinə yazılmaqdan qorunur. Başqa slot seçin və ya həqiqətən əvəz etmək istəyirsinizsə kilidi açın.</string>
+    <string name="mb_fp_unlock_save">Kilidi aç və yadda saxla</string>
+    <string name="mb_fp_other_slot">Başqa slot</string>
+    <string name="mb_fp_locked_short">Slot kilidlidir</string>
+    <string name="mb_fp_no_copy_title">Slotun ehtiyat nüsxəsi yoxdur</string>
+    <string name="mb_fp_no_copy_space">Geri qaytarmaq üçün cari yaddaşı saxlamağa kifayət qədər boş yer yoxdur. Yenə də yadda saxlanılsın? Cari yaddaş həmişəlik əvəz olunacaq.</string>
+    <string name="mb_fp_no_copy_error">Geri qaytarmaq üçün cari yaddaşı köçürmək alınmadı. Yenə də yadda saxlanılsın? Cari yaddaş həmişəlik əvəz olunacaq.</string>
+    <string name="mb_fp_save_anyway">Yenə də yadda saxla</string>
+    <string name="mb_fp_undo_save">Yadda saxlamanı geri qaytar (slot %1$d)</string>
+    <string name="mb_fp_undo_save_done">Slot %1$d: əvvəlki yaddaş geri qayıtdı</string>
+    <string name="mb_fp_undo_load">Yükləməni geri qaytar (olduğun yerə qayıt)</string>
+    <string name="mb_fp_undo_load_done">Oyun yükləmədən əvvəlki ana qayıtdı</string>
+    <string name="mb_fp_undo_failed">Geri qaytarmaq alınmadı</string>
+    <string name="mb_fp_other_engine">Bu slot başqa emulyatorla (%1$s) saxlanılıb: burada yüklənə bilməz</string>
+    <string name="mb_fp_loaded_no_undo">Yükləndi (geri dönüş yoxdur: bərpa nöqtəsi saxlanıla bilmədi)</string>
+    <string name="mb_fp_no_restore_point">Yükləməni geri qaytarmaq mümkün olmayacaq: bərpa nöqtəsi saxlanıla bilmədi</string>
+    <string name="mb_fp_safe_on">Təhlükəsiz rejim: bu dəfə oyunun ayarları istifadə olunmur</string>
+    <string name="mb_fp_slots_title">Slotlardakı yaddaşlar</string>
+    <string name="mb_fp_slot_resume">Davam nöqtəsi</string>
+    <string name="mb_fp_slots_none">Slotlarda hələ yaddaş yoxdur</string>
+    <string name="mb_fp_slots_java">Java oyunları öz məlumatlarını özləri saxlayır (slot yoxdur)</string>
+    <string name="mb_fp_act_rename">Adını dəyiş</string>
+    <string name="mb_fp_act_lock">Kilidlə</string>
+    <string name="mb_fp_act_unlock">Kilidi aç</string>
+    <string name="mb_fp_act_previous">Əvvəlki versiyanı bərpa et</string>
+    <string name="mb_fp_act_delete">Sil (bərpa oluna bilər)</string>
+    <string name="mb_fp_trash_title">Silinmiş yaddaşlar</string>
+    <string name="mb_fp_trash_restore">Bərpa et</string>
+    <string name="mb_fp_done">Hazırdır</string>
+    <string name="mb_fp_locked_cannot_delete">Slot kilidlidir: əvvəlcə kilidi açın</string>
+    <string name="mb_fp_restore_occupied">Slot yenidən doludur: əvvəlcə o yaddaşı silin</string>
+    <string name="mb_fp_no_space">Kifayət qədər boş yer yoxdur: heç nə dəyişmədi</string>
+    <string name="mb_fp_failed">Alınmadı: heç nə dəyişmədi</string>
+    <string name="mb_fp_label_hint">Yaddaşın adı</string>
+    <string name="mb_fp_slot_locked_note">Kilidli: yüklənə və ixrac oluna bilər, üzərinə yazıla və silinə bilməz</string>
+    <string name="mb_fp_import_locked">Kilidli yaddaşlar əvəz olunmadı: %1$d</string>
+    <string name="mb_fp_delete_locked">Oyunun kilidli yaddaşları var: onlar saxlanıldı. Silmək üçün Yaddaşlar bölməsində kilidi açın.</string>
+    <string name="mb_fp_safe_failed_title">Oyun keçən dəfə başlamadı</string>
+    <string name="mb_fp_safe_failed_note">Başlayarkən bağlandı. Onu bir dəfə təhlükəsiz ayarlarla başlada bilərsiniz: ayarlarınız, yaddaşlar, BIOS və oyun dəyişmir.</string>
+    <string name="mb_fp_safe_failed_again">Təhlükəsiz başlatma da alınmadı: səbəb, yəqin ki, ayarlarda deyil. Yoxlanılması üçün problemi bildirin.</string>
+    <string name="mb_fp_safe_start">Təhlükəsiz başlat</string>
+    <string name="mb_fp_normal_start">Adi başlat</string>
+    <string name="mb_fp_safe_row_note">Bir dəfə, təhlükəsiz ayarlarla: ayarlarınız və yaddaşlar olduğu kimi qalır</string>
+    <string name="mb_fp_safe_keep">Bu oyun üçün təhlükəsiz ayarları saxla</string>
+    <string name="mb_fp_safe_keep_note">Oyunun öz görüntü və emulyator ayarları sıfırlanır (nüsxə saxlanılır)</string>
+    <string name="mb_fp_safe_keep_confirm">Oyunun öz görüntü və emulyator ayarları sıfırlansın?</string>
+    <string name="mb_fp_safe_keep_done">Təhlükəsiz ayarlar artıq bu oyunun ayarlarıdır</string>
+    <string name="mb_fp_reset">Sıfırla</string>
+    <string name="mb_fp_import_slots_full">Üç slotun hamısı doludur: əvvəlcə Yaddaşlar bölməsində birini silin (heç nə əvəz olunmadı)</string>
+</resources>

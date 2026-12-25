@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FP09 №8–14 (owner, 2026-12-14 «Енгіз»): the new texts of «Игроки» and its windows -->
+<resources>
+    <string name="mb_pw_next_free">بازیکن آزاد بعدی می‌شود</string>
+    <string name="mb_net_search_title">در حال جستجوی بازی شبکه‌ای…</string>
+    <string name="mb_net_searching">در حال جستجو…</string>
+    <string name="mb_net_manual_note">اگر گوشی در فهرست نیست</string>
+    <string name="mb_net_none_h">اگر کسی نیست</string>
+    <string name="mb_net_none_s1">روی گوشی دیگر «%1$s» را بزنید</string>
+    <string name="mb_net_none_s2n">یا به هات‌اسپات یکی از گوشی‌ها</string>
+    <string name="mb_net_cancel_game">لغو بازی</string>
+    <string name="mb_net_back_to_game">بازگشت به بازی</string>
+</resources>

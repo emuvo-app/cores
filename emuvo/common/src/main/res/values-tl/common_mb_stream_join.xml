@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- «Присоединиться к игре» windows (owner 2026-12-15 «Енгіз», EMUVO_JOIN_GAME.html) -->
+<resources>
+    <string name="mb_stream_same_wifi">Dapat nasa iisang Wi-Fi network o hotspot ang dalawang phone.</string>
+    <string name="mb_stream_pick_note">Piliin ang larong gusto mong salihan</string>
+    <string name="mb_stream_looking">Hinahanap ang phone na may larong naka-on ang «Pag-stream ng laro»</string>
+    <string name="mb_stream_manual_note">Kung hindi kusang nahanap ang laro</string>
+    <string name="mb_stream_addr_note">Address ng phone ng laro, halimbawa %1$s</string>
+    <string name="mb_stream_next">Susunod</string>
+    <string name="mb_stream_connect">Kumonekta</string>
+</resources>

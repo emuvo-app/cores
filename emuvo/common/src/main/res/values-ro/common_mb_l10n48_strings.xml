@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
+<resources>
+    <string name="mb_rewind_end">Nu se poate merge mai înapoi</string>
+    <string name="mb_tune_how">Cum funcționează</string>
+    <string name="mb_tune_inverse">Inversat</string>
+    <string name="mb_tune_lr">⇄ Stânga-dreapta</string>
+    <string name="mb_tune_ud">⇅ Sus-jos</string>
+    <string name="mb_tune_left">Stick stânga</string>
+    <string name="mb_tune_right">Stick dreapta</string>
+    <string name="mb_tune_trigger_label">Trăgaci</string>
+    <string name="mb_tune_pressed">Apăsat</string>
+    <string name="mb_tune_not_pressed">Neapăsat</string>
+    <string name="mb_pad_setup_standard">↺ Implicit</string>
+    <string name="mb_gpx_title">GAMEPAD</string>
+    <string name="mb_gp_hint_off">Pornește gamepadul și conectează-l prin Bluetooth sau cablu — Emuvo îl găsește singur</string>
+    <string name="mb_gp_hint_on">Conectat · butoanele %1$s sunt deja setate</string>
+    <string name="mb_gp_setup_sub">Ce buton de pe gamepad este fiecare buton %1$s</string>
+    <string name="mb_gp_tune_off">Disponibil când este conectat un gamepad</string>
+    <string name="mb_pe_hidden_keys">Butoane ascunse</string>
+    <string name="mb_nav_sections">Secțiuni</string>
+    <string name="mb_stream_pin_busy">Prea multe PIN-uri greșite pe telefonul cu jocul. Încearcă din nou peste %1$d s.</string>
+    <string name="mb_save_no_space_progress">Spațiu insuficient: progresul jocului nu a fost salvat. Eliberează spațiu pe dispozitiv.</string>
+    <string name="mb_stream_pin_locked">Prea multe PIN-uri greșite pe telefonul cu jocul. Încearcă din nou peste %1$s</string>
+    <string name="mb_stream_q_res">Rezoluție</string>
+    <string name="mb_stream_q_done">Gata</string>
+    <string name="mb_stream_q_fast_note">întârziere mai mică</string>
+    <string name="mb_stream_q_high_note">imagine mai bună</string>
+    <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · întârziere ≈ %3$d ms</string>
+    <string name="mb_stream_weak">Rețea slabă: deocamdată %1$s</string>
+    <string name="mb_stream_weak30">Rețea slabă: deocamdată %1$s · 30 fps</string>
+    <string name="mb_stream_split">Cum împarte jocul ecranul</string>
+    <string name="mb_stream_show">Arată</string>
+    <string name="mb_stream_fill">Umple</string>
+    <string name="mb_stream_fit">Încadrează</string>
+    <string name="mb_stream_part_n">Partea %1$d</string>
+    <string name="mb_stream_split_found">Se pare că jocul împarte ecranul așa — verifică</string>
+    <string name="mb_ss_on_tv">Joc pe TV</string>
+    <string name="mb_ss_title">Al doilea ecran (HDMI, Miracast)</string>
+    <string name="mb_ss_full">Joc pe tot ecranul televizorului</string>
+    <string name="mb_ss_full_note">Jocul este pe TV fără benzi negre, telefonul este gamepad.</string>
+    <string name="mb_ss_mirror">Oglindește ecranul telefonului</string>
+    <string name="mb_ss_mirror_note">Ca înainte: televizorul arată ce arată telefonul.</string>
+    <string name="mb_ss_ask">Întreabă la conectare</string>
+    <string name="mb_ss_connected">TV conectat</string>
+    <string name="mb_ss_play_full">Joacă pe tot ecranul</string>
+    <string name="mb_ss_no">Nu</string>
+    <string name="mb_eng_missing">%1$s: ecranul jocului lipsește din această versiune.</string>
+    <string name="mb_eng_no_picture">Jocul nu afișează imagine. Meniu → Raportează o problemă.</string>
+    <string name="mb_eng_no_states">Acest emulator nu poate salva starea jocului: salvează în joc.</string>
+</resources>
