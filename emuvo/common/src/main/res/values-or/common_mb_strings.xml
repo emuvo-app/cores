@@ -8,7 +8,7 @@
     <string name="mb_flycast_game_missing">Dreamcast ଗେମ୍ ଫାଇଲ୍ ମିଳିଲା ନାହିଁ। «+» ଦ୍ୱାରା ଗେମ୍ ପୁଣି ଯୋଡ଼ନ୍ତୁ।</string>
     <string name="mb_wii_mode">କଣ୍ଟ୍ରୋଲର୍</string>
     <string name="mb_flycast_no_state">ଏହି ସ୍ଲଟରେ କିଛି ସେଭ୍ ହୋଇନାହିଁ</string>
-    <string name="mb_state_failed">ଏହି ସ୍ଲଟ୍ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="mb_state_failed">ଏହି ସ୍ଲଟ୍ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ। ଅନ୍ୟ ସ୍ଲଟ୍ ବାଛନ୍ତୁ।</string>
     <string name="mb_core_options">ଏମୁଲେଟର୍ ସେଟିଂସ୍</string>
     <string name="mb_pad_dpad_right">ଡି-ପ୍ୟାଡ୍ →</string>
     <string name="mb_pad_dpad_left">ଡି-ପ୍ୟାଡ୍ ←</string>
@@ -44,10 +44,10 @@
     <!-- MASTER-04 pack or: machine-prepared, needs review by a native speaker -->
     <string name="mb_coreopts_off">ବନ୍ଦ</string>
     <string name="mb_coreopts_restart_now">କିଛି ବଦଳାଯାଇଥିବା ସେଟିଂସ୍ ଗେମ୍ ପୁଣି ଆରମ୍ଭ ହେବା ପରେ ହିଁ କାମ କରେ। ବର୍ତ୍ତମାନ ପୁନଃଆରମ୍ଭ କରିବେ? ଆପଣଙ୍କ ସ୍ଥାନ ସେଭ୍ ହେବ।</string>
-    <string name="mb_err_maybe_bios">ଏହି ସିଷ୍ଟମର କିଛି ଗେମକୁ BIOS ଦରକାର: ନିଜର ଏଠାରେ ଯୋଡନ୍ତୁ: ସେଟିଂସ୍ → ଗେମ ସିଷ୍ଟମ → ଏହି ସିଷ୍ଟମ → ସିଷ୍ଟମ୍ → BIOS।</string>
+    <string name="mb_err_maybe_bios">ଏହି ସିଷ୍ଟମର କିଛି ଗେମକୁ BIOS ଦରକାର: ନିଜର ଏଠାରେ ଯୋଡ଼ନ୍ତୁ: ସେଟିଂସ୍ → ଗେମ ସିଷ୍ଟମ → ଏହି ସିଷ୍ଟମ → ସିଷ୍ଟମ୍ → BIOS।</string>
     <string name="mb_players_count">ଖେଳାଳି ସଂଖ୍ୟା</string>
     <string name="mb_players_title">ଖେଳାଳି</string>
-    <string name="mb_err_load_game">ଏମୁଲେଟର୍ %1$s ଖୋଲିପାରିଲା ନାହିଁ। ଫାଇଲ୍ ହୁଏତ ନଷ୍ଟ କିମ୍ବା %2$s ଗେମ୍ ନୁହେଁ।</string>
+    <string name="mb_err_load_game">ଏମୁଲେଟର୍ %1$s ଖୋଲିପାରିଲା ନାହିଁ। ଫାଇଲ୍ ହୁଏତ ନଷ୍ଟ କିମ୍ବା %2$s ଗେମ୍ ନୁହେଁ। ଅନ୍ୟ ଏକ କପି ଯୋଡ଼ି ଦେଖନ୍ତୁ।</string>
     <string name="mb_players_pressed">ବଟନ୍ ପରୀକ୍ଷା: %1$s</string>
     <string name="mb_players_joined">ଖେଳାଳି %1$d: %2$s</string>
     <string name="mb_players_free">ଖାଲି ସ୍ଥାନ</string>
@@ -56,7 +56,7 @@
     <string name="mb_players_menu">ଖେଳାଳି</string>
     <string name="mb_players_closed">ବନ୍ଦ (ଖେଳାଳି ସଂଖ୍ୟା ବଢ଼ାନ୍ତୁ)</string>
     <string name="mb_err_gl">ଏହି ଡିଭାଇସର ଗ୍ରାଫିକ୍ସ (OpenGL ES 3) ଏହି ଏମୁଲେଟର୍ ଦ୍ୱାରା ସମର୍ଥିତ ନୁହେଁ।</string>
-    <string name="mb_phone_no_network">ଏହି ଫୋନ୍ Wi-Fi ନେଟୱର୍କରେ ନାହିଁ। Wi-Fi ସହ ସଂଯୋଗ କରନ୍ତୁ କିମ୍ବା ହଟସ୍ପଟ୍ ଚାଲୁ କରନ୍ତୁ, ତା’ପରେ ପୁଣି ଖୋଲନ୍ତୁ।</string>
+    <string name="mb_phone_no_network">ଏହି ଫୋନ୍ Wi-Fi ନେଟୱାର୍କରେ ନାହିଁ। Wi-Fi ସହ ସଂଯୋଗ କରନ୍ତୁ କିମ୍ବା ହଟସ୍ପଟ୍ ଚାଲୁ କରନ୍ତୁ, ତା’ପରେ ପୁଣି ଖୋଲନ୍ତୁ।</string>
     <string name="mb_players_note">ସ୍ଥାନଟି ଅନ୍ୟ ଗେମପ୍ୟାଡକୁ ଦେବାକୁ ଜଣେ ଖେଳାଳିଙ୍କୁ ଟାପ୍ କରନ୍ତୁ (ଦୁଇ ସ୍ଥାନର ଖେଳାଳି ଅଦଳବଦଳ ହୁଅନ୍ତି)। କେଉଁ ଖେଳାଳି ଦେଖିବାକୁ ଗେମପ୍ୟାଡରେ ବଟନ୍ ଦବାନ୍ତୁ। ଫେରି ଆସୁଥିବା ଗେମପ୍ୟାଡ୍ ଖାଲି ଥିଲେ ଏହାର ପୁରୁଣା ସ୍ଥାନ ପାଏ।</string>
     <string name="mb_phone_connect">ଫୋନକୁ ଗେମପ୍ୟାଡ୍ ଭାବେ ସଂଯୋଗ କରନ୍ତୁ</string>
     <string name="mb_cannot_start">ଗେମ୍ ଆରମ୍ଭ ହୋଇପାରିବ ନାହିଁ</string>
@@ -78,7 +78,7 @@
     <string name="mb_phone_name">%1$s (ଫୋନ୍)</string>
     <string name="mb_flycast_error_title">ଗେମ୍ ଆରମ୍ଭ ହୋଇପାରିବ ନାହିଁ</string>
     <string name="mb_flycast_error_disc">ଏହି ଫାଇଲ୍ Dreamcast ଡିସ୍କ ନୁହେଁ, କିମ୍ବା ନଷ୍ଟ ହୋଇଛି। ଆପଣଙ୍କ ନିଜ ଡିସ୍କରୁ ଗେମ୍ ପୁଣି କପି କରନ୍ତୁ।</string>
-    <string name="mb_flycast_error_bios">Dreamcast BIOS ଫାଇଲ ନାହିଁ ବା ନଷ୍ଟ। ନିଜ କନସୋଲର BIOS ଯୋଡନ୍ତୁ: ସେଟିଂସ୍ → ଗେମ ସିଷ୍ଟମ → Dreamcast → ସିଷ୍ଟମ୍ → BIOS।</string>
+    <string name="mb_flycast_error_bios">Dreamcast BIOS ଫାଇଲ ନାହିଁ ବା ନଷ୍ଟ। ନିଜ କନସୋଲର BIOS ଯୋଡ଼ନ୍ତୁ: ସେଟିଂସ୍ → ଗେମ ସିଷ୍ଟମ → Dreamcast → ସିଷ୍ଟମ୍ → BIOS।</string>
     <string name="mb_flycast_error_other">ତ୍ରୁଟି କାରଣରୁ Dreamcast ଗେମ୍ ବନ୍ଦ ହେଲା। ପୁଣି ଆରମ୍ଭ କରିବାକୁ ଚେଷ୍ଟା କରନ୍ତୁ; ପୁଣି ହେଲେ ସମସ୍ୟା ରିପୋର୍ଟ ପଠାନ୍ତୁ।</string>
     <string name="mb_loading_opening">ଗେମ୍ ଖୋଲୁଛି…</string>
     <string name="mb_loading_step_file">ଫାଇଲ୍ ଯାଞ୍ଚ ହେଲା</string>

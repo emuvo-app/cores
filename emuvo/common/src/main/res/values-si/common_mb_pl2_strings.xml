@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
 <resources>
-    <string name="mb_pl2_tap_player">ක්‍රීඩකයාගේ ගේම්පෑඩය හෝ දුරකථනය තෝරා ගැනීමට ඔහු මත තට්ටු කරන්න</string>
+    <string name="mb_pl2_tap_player">ක්‍රීඩකයෙකුගේ ගේම්පෑඩය හෝ දුරකථනය තේරීමට එම ක්‍රීඩකයා තට්ටු කරන්න</string>
     <string name="mb_pl2_pad_note">Bluetooth හෝ USB</string>
     <string name="mb_pl2_qr_s1">දෙවන දුරකථනය එම Wi-Fi වෙත සම්බන්ධ කරන්න</string>
     <string name="mb_pl2_qr_s1n">හෝ මෙම දුරකථනයේ හොට්ස්පොට් වෙත — අන්තර්ජාලය අවශ්‍ය නැත</string>
@@ -13,7 +13,7 @@
     <string name="mb_pl2_pin_for_other">දෙවන දුරකථනය සඳහා PIN</string>
     <string name="mb_pl2_h_other">අනෙක් දුරකථනයේ</string>
     <string name="mb_pl2_net_o1">එම ක්‍රීඩාවම විවෘත කරන්න</string>
-    <string name="mb_pl2_net_o2">⋮ → ක්‍රීඩකයන් → ජාල ක්‍රීඩාව → එක්වන්න</string>
+    <string name="mb_pl2_net_o2">⋮ → ක්‍රීඩකයින් → ජාල ක්‍රීඩාව → එක්වන්න</string>
     <string name="mb_pl2_net_o3">මෙම දුරකථනය තෝරන්න හෝ PIN ඇතුළු කරන්න</string>
     <string name="mb_pl2_net_host_n">ඔබ ක්‍රීඩක 1</string>
     <string name="mb_pl2_net_join_n">ඔබ ක්‍රීඩක 2</string>

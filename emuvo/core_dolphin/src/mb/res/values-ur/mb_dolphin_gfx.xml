@@ -7,6 +7,6 @@
     <string name="mb_dolphin_gfx_continue">ایسے ہی جاری رکھیں</string>
     <string name="mb_dolphin_gfx_fix">Dual Core بند کر کے دوبارہ شروع کریں</string>
     <string name="mb_dolphin_gfx_off">اس گیم کے لیے «Dual Core» بند ہے</string>
-    <string name="mb_dolphin_gfx_off_note">گیم دوبارہ شروع ہو رہا ہے۔ گیم کی سیوز اور آپ کے سلاٹ محفوظ ہیں۔</string>
+    <string name="mb_dolphin_gfx_off_note">گیم دوبارہ شروع ہو رہا ہے۔ گیم کے سیوز اور آپ کے سلاٹ محفوظ ہیں۔</string>
     <string name="mb_dolphin_gfx_done">%1$s کے لیے «Dual Core» بند ہے · «گیم کی ترتیبات» میں آن کر سکتے ہیں</string>
 </resources>

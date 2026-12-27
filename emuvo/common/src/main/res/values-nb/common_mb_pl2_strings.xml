@@ -3,13 +3,13 @@
 <resources>
     <string name="mb_pl2_tap_player">Trykk på en spiller for å velge spillerens kontroller eller telefon</string>
     <string name="mb_pl2_pad_note">Bluetooth eller USB</string>
-    <string name="mb_pl2_qr_s1">Koble den andre telefonen til samme wifi</string>
+    <string name="mb_pl2_qr_s1">Koble den andre telefonen til samme Wi-Fi</string>
     <string name="mb_pl2_qr_s1n">eller til denne telefonens Wi-Fi-sone — internett trengs ikke</string>
     <string name="mb_pl2_qr_s2">Skann QR-koden med kameraet</string>
     <string name="mb_pl2_qr_s3">Hold den liggende — den blir neste spiller</string>
     <string name="mb_pl2_qr_browser">eller åpne adressen i en nettleser</string>
     <string name="mb_pl2_room">Ledige plasser: %1$d av %2$d · åpent %3$d min til</string>
-    <string name="mb_pl2_wifi">Wifi-innstillinger</string>
+    <string name="mb_pl2_wifi">Wi-Fi-innstillinger</string>
     <string name="mb_pl2_pin_for_other">PIN for den andre telefonen</string>
     <string name="mb_pl2_h_other">På den andre telefonen</string>
     <string name="mb_pl2_net_o1">Åpne det samme spillet</string>
@@ -18,7 +18,7 @@
     <string name="mb_pl2_net_host_n">Du er spiller 1</string>
     <string name="mb_pl2_net_join_n">Du er spiller 2</string>
     <string name="mb_pl2_h_need">Dette trenger du</string>
-    <string name="mb_pl2_need_wifi">Begge telefonene på samme wifi</string>
+    <string name="mb_pl2_need_wifi">Begge telefonene på samme Wi-Fi</string>
     <string name="mb_pl2_need_wifi_n">eller den ene deler en Wi-Fi-sone</string>
     <string name="mb_pl2_need_file">Samme spillfil på begge telefonene</string>
     <string name="mb_pl2_need_roles">Én oppretter spillet, den andre blir med</string>

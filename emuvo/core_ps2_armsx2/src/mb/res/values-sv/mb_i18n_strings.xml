@@ -6,6 +6,6 @@
     <string name="mb_armsx2_boot_failed">Spelet kunde inte starta: %1$s</string>
     <string name="mb_armsx2_state_save_failed">Kunde inte spara</string>
     <string name="mb_armsx2_state_loaded">Inläst</string>
-    <string name="mb_armsx2_no_state">Inget är sparat i den här platsen</string>
+    <string name="mb_armsx2_no_state">Inget är sparat på den här platsen</string>
     <string name="mb_armsx2_no_picture">Spelet visar ingen bild: kärnan kunde inte starta skivan eller BIOS. Prova en annan spelfil eller ett annat BIOS, eller Meny → Rapportera ett problem.</string>
 </resources>

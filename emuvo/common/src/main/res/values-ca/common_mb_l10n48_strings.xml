@@ -6,8 +6,8 @@
     <string name="mb_tune_inverse">Invertit</string>
     <string name="mb_tune_lr">⇄ Esquerra-dreta</string>
     <string name="mb_tune_ud">⇅ Amunt-avall</string>
-    <string name="mb_tune_left">Palanca esquerra</string>
-    <string name="mb_tune_right">Palanca dreta</string>
+    <string name="mb_tune_left">Joystick esquerre</string>
+    <string name="mb_tune_right">Joystick dret</string>
     <string name="mb_tune_trigger_label">Gallet</string>
     <string name="mb_tune_pressed">Premut</string>
     <string name="mb_tune_not_pressed">Sense prémer</string>

@@ -9,9 +9,9 @@
     <string name="mb_fp2_off">Fra</string>
     <string name="mb_fp2_on">Til</string>
     <string name="mb_fp2_turbo_hold">Mens den holdes · %1$d/s</string>
-    <string name="mb_fp2_turbo_toggle">Tryk til / fra · %1$d/s</string>
+    <string name="mb_fp2_turbo_toggle">Til / fra med et tryk · %1$d/s</string>
     <string name="mb_fp2_turbo_hold_m">Mens den holdes</string>
-    <string name="mb_fp2_turbo_toggle_m">Tryk til / tryk fra</string>
+    <string name="mb_fp2_turbo_toggle_m">Til / fra med et tryk</string>
     <string name="mb_fp2_rate">Tryk pr. sekund</string>
     <string name="mb_fp2_rate_n">%1$d pr. sekund</string>
     <string name="mb_fp2_macro_n">Makro %1$d</string>
@@ -26,8 +26,8 @@
     <string name="mb_fp2_on_screen">Knap på skærmen</string>
     <string name="mb_fp2_macro_clear">Slet makroen</string>
     <string name="mb_fp2_combo_mod">Genvejsknap</string>
-    <string name="mb_fp2_hk_quick_save">Hurtig gem</string>
-    <string name="mb_fp2_hk_quick_load">Hurtig indlæsning</string>
+    <string name="mb_fp2_hk_quick_save">Hurtiggem</string>
+    <string name="mb_fp2_hk_quick_load">Hurtigindlæs</string>
     <string name="mb_fp2_hk_screenshot">Skærmbillede</string>
     <string name="mb_fp2_hk_swap_screens">Byt skærme</string>
     <string name="mb_fp2_hk_toggle_pad">Vis / skjul styring</string>

@@ -12,7 +12,7 @@
     <string name="mb_fp_save_anyway">Yenə də yadda saxla</string>
     <string name="mb_fp_undo_save">Yadda saxlamanı geri qaytar (slot %1$d)</string>
     <string name="mb_fp_undo_save_done">Slot %1$d: əvvəlki yaddaş geri qayıtdı</string>
-    <string name="mb_fp_undo_load">Yükləməni geri qaytar (olduğun yerə qayıt)</string>
+    <string name="mb_fp_undo_load">Yükləməni geri qaytar (olduğunuz yerə qayıt)</string>
     <string name="mb_fp_undo_load_done">Oyun yükləmədən əvvəlki ana qayıtdı</string>
     <string name="mb_fp_undo_failed">Geri qaytarmaq alınmadı</string>
     <string name="mb_fp_other_engine">Bu slot başqa emulyatorla (%1$s) saxlanılıb: burada yüklənə bilməz</string>

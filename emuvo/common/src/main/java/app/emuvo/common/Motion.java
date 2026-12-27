@@ -33,8 +33,18 @@ public final class Motion {
 
 	public static boolean on(Context c) {
 		if (Build.VERSION.SDK_INT >= 26 && !ValueAnimator.areAnimatorsEnabled()) return false;
-		return Prefs.of(c).getBoolean(PREF, true);
+		// asked by every cover and touch: the settings' file is looked at again (Prefs: another process may have changed it)
+		// at most every 0.4 s (2026-12-25)
+		long now = android.os.SystemClock.uptimeMillis();
+		if (askedAt == 0 || now - askedAt > 400) {
+			answer = Prefs.of(c).getBoolean(PREF, true);
+			askedAt = now;
+		}
+		return answer;
 	}
+
+	private static volatile long askedAt;
+	private static volatile boolean answer = true;
 
 	/**
 	 * {@code ms} with motion on, else 0: the end state is applied at once and the animation's end

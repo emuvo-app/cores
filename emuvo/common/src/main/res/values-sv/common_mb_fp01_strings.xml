@@ -38,7 +38,7 @@
     <string name="mb_fp_label_hint">Sparningens namn</string>
     <string name="mb_fp_slot_locked_note">Låst: kan laddas och exporteras, inte skrivas över eller raderas</string>
     <string name="mb_fp_import_locked">Låsta sparningar ersattes inte: %1$d</string>
-    <string name="mb_fp_delete_locked">Spelet har låsta sparningar: de behålls. Lås upp dem under Sparningar för att radera dem.</string>
+    <string name="mb_fp_delete_locked">Spelet har låsta sparningar: de behålls. Lås upp dem under Sparfiler för att radera dem.</string>
     <string name="mb_fp_safe_failed_title">Spelet startade inte förra gången</string>
     <string name="mb_fp_safe_failed_note">Det stängdes vid start. Du kan starta det en gång med säkra inställningar: dina inställningar, sparningar, BIOS och spelet ändras inte.</string>
     <string name="mb_fp_safe_failed_again">Även den säkra starten misslyckades: orsaken ligger troligen inte i inställningarna. Rapportera problemet så att det kan kontrolleras.</string>
@@ -50,5 +50,5 @@
     <string name="mb_fp_safe_keep_confirm">Återställa spelets egna bild- och emulatorinställningar?</string>
     <string name="mb_fp_safe_keep_done">De säkra inställningarna gäller nu för spelet</string>
     <string name="mb_fp_reset">Återställ</string>
-    <string name="mb_fp_import_slots_full">Alla tre platser är upptagna: radera en under Sparningar först (inget ersattes)</string>
+    <string name="mb_fp_import_slots_full">Alla tre platser är upptagna: radera en under Sparfiler först (inget ersattes)</string>
 </resources>

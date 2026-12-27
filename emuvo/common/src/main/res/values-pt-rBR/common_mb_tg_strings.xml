@@ -5,8 +5,8 @@
     <string name="mb_tg_hotspot">Hotspot</string>
     <string name="mb_tg_hotspot_hint">Ative o hotspot e toque em «Voltar» — você volta ao jogo</string>
     <string name="mb_tg_help_title">Como jogar a dois</string>
-    <string name="mb_tg_h1">1. A mesma Wi-Fi para os dois</string>
-    <string name="mb_tg_h1n">Normalmente a Wi-Fi de casa: os dois conectados a ela. Sem Wi-Fi — um toca em «Hotspot», o outro escolhe em «Escolher Wi-Fi».</string>
+    <string name="mb_tg_h1">1. O mesmo Wi-Fi para os dois</string>
+    <string name="mb_tg_h1n">Normalmente o Wi-Fi de casa: os dois conectados a ele. Sem Wi-Fi — um toca em «Hotspot», o outro escolhe em «Escolher Wi-Fi».</string>
     <string name="mb_tg_h2">2. Os dois abrem o jogo</string>
     <string name="mb_tg_h2n">O mesmo jogo. No menu dele — multijogador (pode ser «Bluetooth», «Ad Hoc», «Wireless»).</string>
     <string name="mb_tg_h3">3. Um — «Criar», o outro — «Procurar»</string>

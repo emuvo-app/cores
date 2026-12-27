@@ -26,7 +26,7 @@
     <string name="mb_pl2_stream_o1">Ouvrez Emuvo → + → « Rejoindre un jeu »</string>
     <string name="mb_pl2_stream_o2">Choisissez ce jeu et saisissez le PIN</string>
     <string name="mb_pl2_pad_how">Comment connecter</string>
-    <string name="mb_pl2_pad_s1">Maintenez le bouton d’appairage jusqu’à ce que le voyant clignote</string>
+    <string name="mb_pl2_pad_s1">Maintenez le bouton d’association jusqu’à ce que le voyant clignote</string>
     <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — le bouton sur la tranche supérieure · autres : voir la notice</string>
     <string name="mb_pl2_pad_s2">Touchez-la dans la liste</string>
     <string name="mb_pl2_pad_s3">C\'est fait — la manette devient le joueur suivant</string>

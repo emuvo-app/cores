@@ -13,7 +13,7 @@
     <string name="mb_pl2_pin_for_other">दूसरे फ़ोन के लिए PIN</string>
     <string name="mb_pl2_h_other">दूसरे फ़ोन पर</string>
     <string name="mb_pl2_net_o1">वही गेम खोलें</string>
-    <string name="mb_pl2_net_o2">⋮ → खिलाड़ी → नेटवर्क गेम → जुड़ें</string>
+    <string name="mb_pl2_net_o2">⋮ → खिलाड़ी → नेटवर्क गेम → शामिल हों</string>
     <string name="mb_pl2_net_o3">यह फ़ोन चुनें या PIN डालें</string>
     <string name="mb_pl2_net_host_n">आप खिलाड़ी 1 हैं</string>
     <string name="mb_pl2_net_join_n">आप खिलाड़ी 2 हैं</string>

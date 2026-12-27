@@ -12,11 +12,11 @@
     <string name="mb_tune_pressed">Lenyomva</string>
     <string name="mb_tune_not_pressed">Nincs lenyomva</string>
     <string name="mb_pad_setup_standard">↺ Alapértelmezett</string>
-    <string name="mb_gpx_title">GAMEPAD</string>
-    <string name="mb_gp_hint_off">Kapcsold be a gamepadet, és csatlakoztasd Bluetoothon vagy kábellel — az Emuvo magától megtalálja</string>
+    <string name="mb_gpx_title">KONTROLLER</string>
+    <string name="mb_gp_hint_off">Kapcsold be a kontrollert, és csatlakoztasd Bluetoothon vagy kábellel — az Emuvo magától megtalálja</string>
     <string name="mb_gp_hint_on">Csatlakozva · a(z) %1$s gombjai már be vannak állítva</string>
-    <string name="mb_gp_setup_sub">A gamepad melyik gombja a(z) %1$s melyik gombja</string>
-    <string name="mb_gp_tune_off">Csatlakoztatott gamepaddel érhető el</string>
+    <string name="mb_gp_setup_sub">A kontroller melyik gombja a(z) %1$s melyik gombja</string>
+    <string name="mb_gp_tune_off">Csatlakoztatott kontrollerrel érhető el</string>
     <string name="mb_pe_hidden_keys">Rejtett gombok</string>
     <string name="mb_nav_sections">Szakaszok</string>
     <string name="mb_stream_pin_busy">Túl sok hibás PIN a játékot futtató telefonon. Próbáld újra %1$d mp múlva.</string>
@@ -38,7 +38,7 @@
     <string name="mb_ss_on_tv">Játék a tévén</string>
     <string name="mb_ss_title">Második képernyő (HDMI, Miracast)</string>
     <string name="mb_ss_full">Teljes képernyős játék a tévén</string>
-    <string name="mb_ss_full_note">A játék fekete sávok nélkül megy a tévén, a telefon a gamepad.</string>
+    <string name="mb_ss_full_note">A játék fekete sávok nélkül megy a tévén, a telefon a kontroller.</string>
     <string name="mb_ss_mirror">A telefon képernyőjének tükrözése</string>
     <string name="mb_ss_mirror_note">Mint eddig: a tévé azt mutatja, amit a telefon.</string>
     <string name="mb_ss_ask">Kérdezzen csatlakozáskor</string>
@@ -46,6 +46,6 @@
     <string name="mb_ss_play_full">Játék teljes képernyőn</string>
     <string name="mb_ss_no">Nem</string>
     <string name="mb_eng_missing">%1$s: ebből a verzióból hiányzik a játékképernyő.</string>
-    <string name="mb_eng_no_picture">A játék nem mutat képet. Menü → Hiba jelentése.</string>
+    <string name="mb_eng_no_picture">A játék nem mutat képet. Menü → Probléma jelentése.</string>
     <string name="mb_eng_no_states">Ez az emulátor nem tudja menteni a játék állását: ments magában a játékban.</string>
 </resources>

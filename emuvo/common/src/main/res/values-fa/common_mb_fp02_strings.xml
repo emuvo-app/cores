@@ -27,13 +27,13 @@
     <string name="mb_fp2_macro_clear">حذف ماکرو</string>
     <string name="mb_fp2_combo_mod">دکمهٔ میان‌بر</string>
     <string name="mb_fp2_hk_quick_save">ذخیرهٔ سریع</string>
-    <string name="mb_fp2_hk_quick_load">بارگذاری سریع</string>
-    <string name="mb_fp2_hk_screenshot">نماگرفت</string>
+    <string name="mb_fp2_hk_quick_load">بارگیری سریع</string>
+    <string name="mb_fp2_hk_screenshot">اسکرین‌شات</string>
     <string name="mb_fp2_hk_swap_screens">جابه‌جایی صفحه‌ها</string>
     <string name="mb_fp2_hk_toggle_pad">نمایش / پنهان کردن کنترل‌ها</string>
     <string name="mb_fp2_hk_rewind">برگرداندن</string>
     <string name="mb_fp2_short_save">ذخیره</string>
-    <string name="mb_fp2_short_load">بارگذاری</string>
+    <string name="mb_fp2_short_load">بارگیری</string>
     <string name="mb_fp2_net_off">Turbo و ماکروها در بازی شبکه‌ای خاموش‌اند</string>
     <string name="mb_fp2_rewind_too_big">برگرداندن برای این بازی خاموش است: وضعیت آن برای حافظهٔ انتخاب‌شده خیلی بزرگ است</string>
     <string name="mb_fp2_rewind_net">برگرداندن در بازی شبکه‌ای خاموش است</string>
@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d ث</string>
     <string name="mb_fp2_mb">%1$d مگابایت</string>
     <string name="mb_fp2_java_speed_na">سرعت این بازی قابل تغییر نیست: آماده‌سازی آن برای این کار ممکن نشد</string>
-    <string name="mb_fp2_java_speed_note">دکمه‌ای از دسته که روی تندتر یا کندتر تنظیم شده (کنترل‌ها) آن را روشن و خاموش می‌کند: زمان خود بازی با این سرعت می‌گذرد</string>
+    <string name="mb_fp2_java_speed_note">دکمه‌ای از دسته که روی «تند کردن» یا «کند کردن» تنظیم شده (کنترل‌ها) آن را روشن و خاموش می‌کند: زمان خود بازی با این سرعت می‌گذرد</string>
 </resources>

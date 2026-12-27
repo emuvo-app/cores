@@ -4,7 +4,7 @@
     <string name="mb_rp_count">Mga manlalaro sa larong ito: %1$d</string>
     <string name="mb_rp_tap_on">Kusang mag-o-on ang %1$s</string>
     <string name="mb_rp_tap_off">Hindi kailangan ang %1$s</string>
-    <string name="mb_rp_tap_two">dalawang × %1$s</string>
+    <string name="mb_rp_tap_two">dalawa × %1$s</string>
     <string name="mb_rp_auto">Awtomatiko, ayon sa listahan ng mga laro</string>
     <string name="mb_rp_phone_note">Isang pahina sa browser, gamit ang QR code</string>
     <string name="mb_rp_stream_note">Larawan at tunog sa ibang telepono</string>

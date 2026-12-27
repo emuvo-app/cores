@@ -26,8 +26,8 @@
     <string name="mb_fp2_on_screen">ସ୍କ୍ରିନ୍ ବଟନ୍</string>
     <string name="mb_fp2_macro_clear">ମାକ୍ରୋ ଡିଲିଟ୍ କରନ୍ତୁ</string>
     <string name="mb_fp2_combo_mod">ହଟକି ବଟନ୍</string>
-    <string name="mb_fp2_hk_quick_save">ଶୀଘ୍ର ସେଭ୍</string>
-    <string name="mb_fp2_hk_quick_load">ଶୀଘ୍ର ଲୋଡ୍</string>
+    <string name="mb_fp2_hk_quick_save">କ୍ୱିକ୍ ସେଭ୍</string>
+    <string name="mb_fp2_hk_quick_load">କ୍ୱିକ୍ ଲୋଡ୍</string>
     <string name="mb_fp2_hk_screenshot">ସ୍କ୍ରିନସଟ୍</string>
     <string name="mb_fp2_hk_swap_screens">ସ୍କ୍ରିନ୍ ବଦଳାନ୍ତୁ</string>
     <string name="mb_fp2_hk_toggle_pad">ନିୟନ୍ତ୍ରଣ ଦେଖାନ୍ତୁ / ଲୁଚାନ୍ତୁ</string>
@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d ସେ</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">ଏହି ଗେମ୍‌ର ଗତି ବଦଳାଯାଇପାରିବ ନାହିଁ: ଏଥିପାଇଁ ଏହାକୁ ପ୍ରସ୍ତୁତ କରିହେଲା ନାହିଁ</string>
-    <string name="mb_fp2_java_speed_note">ଦ୍ରୁତ କିମ୍ବା ଧୀର ଭାବେ ସେଟ୍ ହୋଇଥିବା ଗେମପ୍ୟାଡ ବଟନ୍ (ନିୟନ୍ତ୍ରଣ) ଏହାକୁ ଚାଲୁ ଓ ବନ୍ଦ କରେ: ଗେମ୍‌ର ନିଜ ସମୟ ଏହି ଗତିରେ ଚାଲେ</string>
+    <string name="mb_fp2_java_speed_note">«ଦ୍ରୁତ କରିବା» କିମ୍ବା «ଧୀର କରିବା» ଭାବେ ସେଟ୍ ହୋଇଥିବା ଗେମପ୍ୟାଡ ବଟନ୍ (ନିୟନ୍ତ୍ରଣ) ଏହାକୁ ଚାଲୁ ଓ ବନ୍ଦ କରେ: ଗେମ୍‌ର ନିଜ ସମୟ ଏହି ଗତିରେ ଚାଲେ</string>
 </resources>

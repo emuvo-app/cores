@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- the texts added after the 48-language translation (owner 2026-12-25: all 48 languages) -->
 <resources>
-    <string name="mb_rewind_end">Verder terug kan nie</string>
+    <string name="mb_rewind_end">Kan nie verder teruggaan nie</string>
     <string name="mb_tune_how">Hoe dit werk</string>
     <string name="mb_tune_inverse">Omgekeer</string>
     <string name="mb_tune_lr">⇄ Links-regs</string>
@@ -12,11 +12,11 @@
     <string name="mb_tune_pressed">Ingedruk</string>
     <string name="mb_tune_not_pressed">Nie ingedruk nie</string>
     <string name="mb_pad_setup_standard">↺ Verstek</string>
-    <string name="mb_gpx_title">SPELBEHEERDER</string>
-    <string name="mb_gp_hint_off">Skakel die spelbeheerder aan en koppel dit met Bluetooth of ’n kabel — Emuvo vind dit self</string>
+    <string name="mb_gpx_title">SPEELBEHEERDER</string>
+    <string name="mb_gp_hint_off">Skakel die speelbeheerder aan en koppel dit met Bluetooth of ’n kabel — Emuvo vind dit self</string>
     <string name="mb_gp_hint_on">Gekoppel · %1$s se knoppies is reeds gestel</string>
-    <string name="mb_gp_setup_sub">Watter knoppie van die spelbeheerder is watter %1$s-knoppie</string>
-    <string name="mb_gp_tune_off">Beskikbaar wanneer ’n spelbeheerder gekoppel is</string>
+    <string name="mb_gp_setup_sub">Watter knoppie van die speelbeheerder is watter %1$s-knoppie</string>
+    <string name="mb_gp_tune_off">Beskikbaar wanneer ’n speelbeheerder gekoppel is</string>
     <string name="mb_pe_hidden_keys">Versteekte knoppies</string>
     <string name="mb_nav_sections">Afdelings</string>
     <string name="mb_stream_pin_busy">Te veel verkeerde PIN’s op die speletjiefoon. Probeer weer oor %1$d s.</string>
@@ -38,7 +38,7 @@
     <string name="mb_ss_on_tv">Speletjie op die TV</string>
     <string name="mb_ss_title">Tweede skerm (HDMI, Miracast)</string>
     <string name="mb_ss_full">Speletjie volskerm op die TV</string>
-    <string name="mb_ss_full_note">Die speletjie is op die TV sonder swart stroke, die foon is die spelbeheerder.</string>
+    <string name="mb_ss_full_note">Die speletjie is op die TV sonder swart stroke, die foon is die speelbeheerder.</string>
     <string name="mb_ss_mirror">Weerspieël die foonskerm</string>
     <string name="mb_ss_mirror_note">Soos voorheen: die TV wys wat die foon wys.</string>
     <string name="mb_ss_ask">Vra wanneer gekoppel</string>

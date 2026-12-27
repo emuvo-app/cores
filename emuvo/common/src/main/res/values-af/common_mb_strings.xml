@@ -40,7 +40,7 @@
     <string name="mb_pad_dpad_up">Rigtingknoppie ↑</string>
     <string name="mb_state_none">Niks is in hierdie gleuf gestoor nie</string>
     <string name="mb_pad_key_dpad">Rigtingknoppie %1$s</string>
-    <string name="mb_phone_how">1. Koppel die ander foon aan dieselfde Wi-Fi as hierdie een, of aan hierdie foon se hotspot (geen internet nodig nie).\n2. Skandeer die QR-kode met sy kamera, of maak hierdie adres in sy blaaier oop:\n%1$s\n3. Hou dit sywaarts. Elke foon neem die volgende vrye spelerplek.</string>
+    <string name="mb_phone_how">1. Koppel die ander foon aan dieselfde Wi-Fi as hierdie een, of aan hierdie foon se warmkol (geen internet nodig nie).\n2. Skandeer die QR-kode met sy kamera, of maak hierdie adres in sy blaaier oop:\n%1$s\n3. Hou dit sywaarts. Elke foon neem die volgende vrye spelerplek.</string>
     <!-- MASTER-04 pack af: machine-prepared, needs review by a native speaker -->
     <string name="mb_coreopts_off">Af</string>
     <string name="mb_coreopts_restart_now">Sommige veranderde instellings werk eers nadat die speletjie weer begin is. Herbegin nou? Jou plek word gestoor.</string>
@@ -55,7 +55,7 @@
     <string name="mb_players_menu">Spelers</string>
     <string name="mb_players_closed">Gesluit (verhoog die aantal spelers)</string>
     <string name="mb_err_gl">Hierdie toestel se grafika (OpenGL ES 3) word nie deur hierdie emulator ondersteun nie.</string>
-    <string name="mb_phone_no_network">Hierdie foon is nie op ’n Wi-Fi-netwerk nie. Koppel aan Wi-Fi of skakel die hotspot aan, en maak dit dan weer oop.</string>
+    <string name="mb_phone_no_network">Hierdie foon is nie op ’n Wi-Fi-netwerk nie. Koppel aan Wi-Fi of skakel die warmkol aan, en maak dit dan weer oop.</string>
     <string name="mb_players_note">Tik op ’n speler om die plek aan ’n ander speelbeheerder te gee (spelers op albei plekke ruil om). Druk ’n knoppie op ’n speelbeheerder om te sien watter speler dit is. ’n Speelbeheerder wat terugkom, kry sy ou plek as dit vry is.</string>
     <string name="mb_phone_connect">Koppel ’n foon as speelbeheerder</string>
     <string name="mb_cannot_start">Kan nie die speletjie begin nie</string>

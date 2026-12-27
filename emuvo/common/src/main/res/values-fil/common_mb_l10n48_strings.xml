@@ -19,9 +19,9 @@
     <string name="mb_gp_tune_off">Magagamit kapag may nakakonektang gamepad</string>
     <string name="mb_pe_hidden_keys">Mga nakatagong button</string>
     <string name="mb_nav_sections">Mga seksyon</string>
-    <string name="mb_stream_pin_busy">Masyadong maraming maling PIN sa teleponong may laro. Subukan ulit sa loob ng %1$d s.</string>
+    <string name="mb_stream_pin_busy">Masyadong maraming maling PIN sa teleponong may laro. Subukan ulit pagkalipas ng %1$d s.</string>
     <string name="mb_save_no_space_progress">Kulang ang espasyo: hindi na-save ang progreso ng laro. Magbakante ng espasyo sa device.</string>
-    <string name="mb_stream_pin_locked">Masyadong maraming maling PIN sa teleponong may laro. Subukan ulit sa loob ng %1$s</string>
+    <string name="mb_stream_pin_locked">Masyadong maraming maling PIN sa teleponong may laro. Subukan ulit pagkalipas ng %1$s</string>
     <string name="mb_stream_q_res">Resolusyon</string>
     <string name="mb_stream_q_done">Tapos na</string>
     <string name="mb_stream_q_fast_note">mas kaunting antala</string>
@@ -47,5 +47,5 @@
     <string name="mb_ss_no">Hindi</string>
     <string name="mb_eng_missing">%1$s: wala sa bersyong ito ang screen ng laro.</string>
     <string name="mb_eng_no_picture">Walang larawang ipinapakita ang laro. Menu → Mag-ulat ng problema.</string>
-    <string name="mb_eng_no_states">Hindi kayang i-save ng emulator na ito ang estado: mag-save sa loob ng laro.</string>
+    <string name="mb_eng_no_states">Hindi kayang i-save ng emulator na ito ang estado ng laro: mag-save sa loob ng laro.</string>
 </resources>

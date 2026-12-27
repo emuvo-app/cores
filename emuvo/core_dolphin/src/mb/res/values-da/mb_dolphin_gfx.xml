@@ -7,6 +7,6 @@
     <string name="mb_dolphin_gfx_continue">Fortsæt alligevel</string>
     <string name="mb_dolphin_gfx_fix">Slå Dual Core fra og genstart</string>
     <string name="mb_dolphin_gfx_off">“Dual Core” er slået fra for dette spil</string>
-    <string name="mb_dolphin_gfx_off_note">Spillet starter igen. Dine spillagringer og pladser bevares.</string>
+    <string name="mb_dolphin_gfx_off_note">Spillet starter igen. Dine gemte spil og pladser bevares.</string>
     <string name="mb_dolphin_gfx_done">“Dual Core” er slået fra for %1$s · kan slås til i “Spilindstillinger”</string>
 </resources>

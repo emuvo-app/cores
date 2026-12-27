@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d s</string>
     <string name="mb_fp2_mb">%1$d Mt</string>
     <string name="mb_fp2_java_speed_na">Tämän pelin nopeutta ei voi muuttaa: sitä ei voitu valmistella siihen</string>
-    <string name="mb_fp2_java_speed_note">Peliohjaimen painike, joka on asetettu Nopeuta- tai Hidasta-toiminnolle (Ohjaimet), kytkee sen päälle ja pois: pelin oma aika kulkee tällä nopeudella</string>
+    <string name="mb_fp2_java_speed_note">Peliohjaimen painike, joka on asetettu Nopeutus- tai Hidastus-toiminnolle (Ohjaimet), kytkee sen päälle ja pois: pelin oma aika kulkee tällä nopeudella</string>
 </resources>

@@ -2,7 +2,7 @@
 <resources>
     <!-- MASTER-04 pack tr: machine-prepared, needs review by a native speaker -->
     <string name="mb_pw_who">Kim oynuyor · %1$d</string>
-    <string name="mb_pw_you">Oyuncu 1 · sen</string>
+    <string name="mb_pw_you">Oyuncu 1 · siz</string>
     <string name="mb_pw_touch">Ekran düğmeleri</string>
     <string name="mb_pw_src_pad">%1$s · oyun kumandası</string>
     <string name="mb_pw_src_stream">%1$s · yayın</string>

@@ -29,7 +29,7 @@
     <string name="mb_adhoc_title">Mrežna igra</string>
     <string name="mb_adhoc_state_host">Ovaj telefon je domaćin. Drugi telefon: Emuvo → ista igra → ⋮ → «Mrežna igra» → «Pridruži se» (ovaj telefon: %1$s)</string>
     <string name="mb_adhoc_state_join">Pridružen telefonu %1$s</string>
-    <string name="mb_adhoc_state_off">Isklj.: igra se igra sama</string>
+    <string name="mb_adhoc_state_off">Isklj.: samostalna igra</string>
     <string name="mb_adhoc_note">Za PSP igre s načinom za dvoje (ad-hoc): oba telefona na istom Wi-Fiju ili žarišnoj točki jednog, ista igra na oba. Zatim u izborniku same igre odaberite način za dvoje. Igra se ponovno pokreće od mjesta gdje jest.</string>
     <string name="mb_adhoc_host">Budi domaćin</string>
     <string name="mb_adhoc_join">Pridruži se</string>

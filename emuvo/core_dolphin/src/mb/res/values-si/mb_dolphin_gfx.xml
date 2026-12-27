@@ -7,6 +7,6 @@
     <string name="mb_dolphin_gfx_continue">එසේම දිගටම</string>
     <string name="mb_dolphin_gfx_fix">Dual Core අක්‍රිය කර නැවත අරඹන්න</string>
     <string name="mb_dolphin_gfx_off">මෙම ක්‍රීඩාවට «Dual Core» අක්‍රියයි</string>
-    <string name="mb_dolphin_gfx_off_note">ක්‍රීඩාව නැවත ආරම්භ වේ. ක්‍රීඩා සුරැකීම් සහ ඔබේ ස්ලොට් ඇත.</string>
-    <string name="mb_dolphin_gfx_done">%1$s සඳහා «Dual Core» අක්‍රියයි · «ක්‍රීඩා සැකසුම්» හි සක්‍රිය කළ හැක</string>
+    <string name="mb_dolphin_gfx_off_note">ක්‍රීඩාව නැවත ආරම්භ වේ. ක්‍රීඩා සුරැකීම් සහ ඔබේ ස්ලොට් රැකේ.</string>
+    <string name="mb_dolphin_gfx_done">%1$s සඳහා «Dual Core» අක්‍රියයි · «ක්‍රීඩා සැකසීම්» හි සක්‍රිය කළ හැක</string>
 </resources>

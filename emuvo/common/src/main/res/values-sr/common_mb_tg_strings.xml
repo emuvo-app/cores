@@ -17,8 +17,8 @@
     <string name="mb_tg_pic_multi">Више играча</string>
     <string name="mb_tg_pic_create">Направи</string>
     <string name="mb_tg_pic_find">Пронађи</string>
-    <string name="mb_tg_sub_java">Java · Bluetooth преко Wi-Fi</string>
-    <string name="mb_tg_sub_psp">PSP · Ad Hoc преко Wi-Fi</string>
+    <string name="mb_tg_sub_java">Java · Bluetooth преко Wi-Fi-ја</string>
+    <string name="mb_tg_sub_psp">PSP · Ad Hoc преко Wi-Fi-ја</string>
     <string name="mb_tg_same_file">Иста датотека игре на оба телефона.</string>
     <string name="mb_tg_here">На мрежи · иста игра</string>
     <string name="mb_tg_appear">Појавиће се овде сами</string>

@@ -305,6 +305,7 @@ public class MbFlycastActivity extends BaseGLActivity {
 		if (gameId != null) app.emuvo.common.PlayingMarker.set(this, gameId, true);
 		// one Dreamcast game screen at a time: a launch waits until a closing one is gone
 		EngineSession.FLYCAST.opened(this);
+		statsWanted = true;
 		handler.postDelayed(stats, 500);
 	}
 
@@ -1612,6 +1613,23 @@ public class MbFlycastActivity extends BaseGLActivity {
 		} catch (Throwable t) {
 			return "";
 		}
+	}
+
+	private boolean statsWanted;
+
+	@Override
+	protected void onStart() {
+		super.onStart();
+		if (statsWanted) {
+			handler.removeCallbacks(stats);
+			handler.postDelayed(stats, 500);
+		}
+	}
+
+	@Override
+	protected void onStop() {
+		handler.removeCallbacks(stats); // out of sight: nothing to look at
+		super.onStop();
 	}
 
 	/** Every 0.5 s: Flycast's menus open or closed, the game ended in Flycast; logs (debug builds). */

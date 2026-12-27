@@ -12,5 +12,5 @@
     <string name="mb_hap_no_strength">Hierdie foon kan nie die sterkte verander nie</string>
     <string name="mb_hap_rumble">Vibrasiesterkte in speletjies</string>
     <string name="mb_hap_rumble_note">Foon- en speelbeheerdermotors, vir elke konsole met vibrasie</string>
-    <string name="mb_hap_rumble_note_pad">Spelbeheerdermotors; hierdie foon se motor het een sterkte</string>
+    <string name="mb_hap_rumble_note_pad">Speelbeheerdermotors; hierdie foon se motor het een sterkte</string>
 </resources>

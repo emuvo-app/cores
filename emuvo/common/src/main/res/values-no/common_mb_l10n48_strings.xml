@@ -12,11 +12,11 @@
     <string name="mb_tune_pressed">Trykket inn</string>
     <string name="mb_tune_not_pressed">Ikke trykket inn</string>
     <string name="mb_pad_setup_standard">↺ Standard</string>
-    <string name="mb_gpx_title">SPILLKONTROLL</string>
-    <string name="mb_gp_hint_off">Slå på spillkontrollen og koble den til med Bluetooth eller kabel — Emuvo finner den selv</string>
+    <string name="mb_gpx_title">SPILLKONTROLLER</string>
+    <string name="mb_gp_hint_off">Slå på spillkontrolleren og koble den til med Bluetooth eller kabel — Emuvo finner den selv</string>
     <string name="mb_gp_hint_on">Tilkoblet · knappene for %1$s er allerede satt</string>
-    <string name="mb_gp_setup_sub">Hvilken knapp på spillkontrollen som er hvilken %1$s-knapp</string>
-    <string name="mb_gp_tune_off">Tilgjengelig når en spillkontroll er tilkoblet</string>
+    <string name="mb_gp_setup_sub">Hvilken knapp på spillkontrolleren som er hvilken %1$s-knapp</string>
+    <string name="mb_gp_tune_off">Tilgjengelig når en spillkontroller er tilkoblet</string>
     <string name="mb_pe_hidden_keys">Skjulte knapper</string>
     <string name="mb_nav_sections">Deler</string>
     <string name="mb_stream_pin_busy">For mange feil PIN-koder på spilltelefonen. Prøv igjen om %1$d s.</string>
@@ -38,7 +38,7 @@
     <string name="mb_ss_on_tv">Spill på TV-en</string>
     <string name="mb_ss_title">Andre skjerm (HDMI, Miracast)</string>
     <string name="mb_ss_full">Spill i fullskjerm på TV-en</string>
-    <string name="mb_ss_full_note">Spillet er på TV-en uten svarte striper, og telefonen er spillkontroll.</string>
+    <string name="mb_ss_full_note">Spillet er på TV-en uten svarte striper, og telefonen er spillkontroller.</string>
     <string name="mb_ss_mirror">Speil telefonskjermen</string>
     <string name="mb_ss_mirror_note">Som før: TV-en viser det telefonen viser.</string>
     <string name="mb_ss_ask">Spør ved tilkobling</string>

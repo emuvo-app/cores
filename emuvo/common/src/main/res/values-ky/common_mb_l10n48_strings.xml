@@ -8,10 +8,10 @@
     <string name="mb_tune_ud">⇅ Өйдө-ылдый</string>
     <string name="mb_tune_left">Сол стик</string>
     <string name="mb_tune_right">Оң стик</string>
-    <string name="mb_tune_trigger_label">Курок</string>
+    <string name="mb_tune_trigger_label">Триггер</string>
     <string name="mb_tune_pressed">Басылган</string>
     <string name="mb_tune_not_pressed">Басылган эмес</string>
-    <string name="mb_pad_setup_standard">↺ Стандарттуу</string>
+    <string name="mb_pad_setup_standard">↺ Стандарттык</string>
     <string name="mb_gpx_title">ГЕЙМПАД</string>
     <string name="mb_gp_hint_off">Геймпадды күйгүзүп, Bluetooth же кабель менен туташтырыңыз — Emuvo аны өзү табат</string>
     <string name="mb_gp_hint_on">Туташты · %1$s баскычтары коюлуп калган</string>
@@ -46,6 +46,6 @@
     <string name="mb_ss_play_full">Толук экранда ойноо</string>
     <string name="mb_ss_no">Жок</string>
     <string name="mb_eng_missing">%1$s: бул версияда оюн экраны жок.</string>
-    <string name="mb_eng_no_picture">Оюн сүрөт көрсөтпөй жатат. Меню → Көйгөй жөнүндө билдирүү.</string>
+    <string name="mb_eng_no_picture">Оюн сүрөт көрсөтпөй жатат. Меню → Көйгөй тууралуу билдирүү.</string>
     <string name="mb_eng_no_states">Бул эмулятор оюндун абалын сактай албайт: оюндун өзүндө сактаңыз.</string>
 </resources>

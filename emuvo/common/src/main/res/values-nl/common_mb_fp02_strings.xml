@@ -37,7 +37,7 @@
     <string name="mb_fp2_net_off">Turbo en macro\'s staan uit in een netwerkspel</string>
     <string name="mb_fp2_rewind_too_big">Terugspoelen staat uit voor deze game: de status is te groot voor het gekozen geheugen</string>
     <string name="mb_fp2_rewind_net">Terugspoelen staat uit in een netwerkspel</string>
-    <string name="mb_fp2_rewind_note">Houd de knop Terugspoelen ingedrukt (op het scherm, op een gamepad of als sneltoets) om de game terug te zetten. Alleen in het geheugen: saves en slots worden niet aangeraakt</string>
+    <string name="mb_fp2_rewind_note">Houd de knop Terugspoelen ingedrukt (op het scherm, op een gamepad of als sneltoets) om de game terug te spoelen. Alleen in het geheugen: saves en slots worden niet aangeraakt</string>
     <string name="mb_fp2_rewind_len">Terugspoelduur</string>
     <string name="mb_fp2_rewind_mem">Geheugen voor terugspoelen</string>
     <string name="mb_fp2_rewind_mem_note">Meer geheugen bewaart meer stappen; kies op een zwakke telefoon minder</string>

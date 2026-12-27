@@ -8,7 +8,7 @@
     <string name="mb_tune_ud">⇅ Omhoog-omlaag</string>
     <string name="mb_tune_left">Linkerstick</string>
     <string name="mb_tune_right">Rechterstick</string>
-    <string name="mb_tune_trigger_label">Trekker</string>
+    <string name="mb_tune_trigger_label">Trigger</string>
     <string name="mb_tune_pressed">Ingedrukt</string>
     <string name="mb_tune_not_pressed">Niet ingedrukt</string>
     <string name="mb_pad_setup_standard">↺ Standaard</string>

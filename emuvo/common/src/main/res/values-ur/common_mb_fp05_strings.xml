@@ -18,7 +18,7 @@
     <string name="mb_prof_count">محفوظ: %1$d</string>
     <string name="mb_prof_note">لے آؤٹس، بٹن، ٹربو / میکرو / ہاٹ کیز، اسٹکس، وائبریشن، تھیم: کسی کنسول، گیم یا گیم پیڈ کے لیے</string>
     <string name="mb_prof_create">موجودہ ترتیبات سے نیا پروفائل</string>
-    <string name="mb_prof_import">فائل سے درآمد کریں</string>
+    <string name="mb_prof_import">فائل سے امپورٹ کریں</string>
     <string name="mb_prof_scope_game">گیم: %1$s</string>
     <string name="mb_prof_scope_pad">گیم پیڈ: %1$s</string>
     <string name="mb_prof_new_platform">تمام %1$s گیمز</string>
@@ -32,7 +32,7 @@
     <string name="mb_prof_apply">لاگو کریں</string>
     <string name="mb_prof_rename">نام تبدیل کریں</string>
     <string name="mb_prof_copy">کاپی کریں</string>
-    <string name="mb_prof_export">فائل میں برآمد کریں</string>
+    <string name="mb_prof_export">فائل میں ایکسپورٹ کریں</string>
     <string name="mb_prof_delete">حذف کریں</string>
     <string name="mb_prof_delete_q">«%1$s» حذف کریں؟</string>
     <string name="mb_prof_delete_note">صرف پروفائل حذف ہوگا؛ استعمال ہونے والی ترتیبات ویسی ہی رہیں گی۔</string>
@@ -44,11 +44,11 @@
     <string name="mb_prof_game_only">گیم پروفائل اسی گیم کے کنٹرولز سے لاگو ہوتا ہے</string>
     <string name="mb_prof_other_console">یہ پروفائل %1$s کے لیے ہے</string>
     <string name="mb_prof_no_picker">فائل منتخب کرنے کے لیے کوئی فائل مینیجر نہیں</string>
-    <string name="mb_prof_exported">پروفائل برآمد ہو گیا</string>
+    <string name="mb_prof_exported">پروفائل ایکسپورٹ ہو گیا</string>
     <string name="mb_prof_bad_file">درست Emuvo پروفائل نہیں (%1$s): کچھ تبدیل نہیں ہوا</string>
-    <string name="mb_prof_imported">پروفائل درآمد ہو گیا: %1$s</string>
+    <string name="mb_prof_imported">پروفائل امپورٹ ہو گیا: %1$s</string>
     <string name="mb_prof_exists">«%1$s» پہلے سے موجود ہے</string>
-    <string name="mb_prof_exists_note">اسے درآمد شدہ سے بدلیں یا دونوں رکھیں؟</string>
+    <string name="mb_prof_exists_note">اسے امپورٹ شدہ سے بدلیں یا دونوں رکھیں؟</string>
     <string name="mb_prof_replace">بدلیں</string>
     <string name="mb_prof_keep_both">دونوں رکھیں</string>
     <string name="mb_room_ask">%1$s شامل ہونا چاہتا ہے</string>

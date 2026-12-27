@@ -37,12 +37,12 @@
     <string name="mb_fp2_net_off">Turbo والماكرو متوقفان في اللعب عبر الشبكة</string>
     <string name="mb_fp2_rewind_too_big">الترجيع متوقف لهذه اللعبة: حالتها كبيرة جدًا بالنسبة للذاكرة المحددة</string>
     <string name="mb_fp2_rewind_net">الترجيع متوقف في اللعب عبر الشبكة</string>
-    <string name="mb_fp2_rewind_note">اضغط مطولًا على زر الترجيع (على الشاشة أو وحدة التحكم أو كاختصار) لإرجاع اللعبة. في الذاكرة فقط: لا تُمسّ عمليات الحفظ والخانات</string>
+    <string name="mb_fp2_rewind_note">اضغط مطولًا على زر الترجيع (على الشاشة أو ذراع التحكم أو كاختصار) لإرجاع اللعبة. في الذاكرة فقط: لا تُمسّ عمليات الحفظ والخانات</string>
     <string name="mb_fp2_rewind_len">مدة الإرجاع</string>
     <string name="mb_fp2_rewind_mem">ذاكرة الترجيع</string>
     <string name="mb_fp2_rewind_mem_note">ذاكرة أكبر تحفظ خطوات أكثر؛ اختر أقل على هاتف ضعيف</string>
     <string name="mb_fp2_seconds">%1$d ث</string>
     <string name="mb_fp2_mb">%1$d ميغابايت</string>
     <string name="mb_fp2_java_speed_na">لا يمكن تغيير سرعة هذه اللعبة: تعذّر تجهيزها لذلك</string>
-    <string name="mb_fp2_java_speed_note">زر وحدة تحكم معيّن على التسريع أو الإبطاء (التحكم) يشغّلها ويوقفها: يمر وقت اللعبة الخاص بهذه السرعة</string>
+    <string name="mb_fp2_java_speed_note">زر ذراع تحكم معيّن على التسريع أو الإبطاء (التحكم) يشغّلها ويوقفها: يمر وقت اللعبة الخاص بهذه السرعة</string>
 </resources>

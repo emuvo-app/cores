@@ -13,7 +13,7 @@
     <string name="mb_pl2_pin_for_other">PIN pro druhý telefon</string>
     <string name="mb_pl2_h_other">Na druhém telefonu</string>
     <string name="mb_pl2_net_o1">Otevřete stejnou hru</string>
-    <string name="mb_pl2_net_o2">⋮ → Hráči → Síťová hra → Připojit se</string>
+    <string name="mb_pl2_net_o2">⋮ → Hráči → Síťová hra → Připojit</string>
     <string name="mb_pl2_net_o3">Vyberte tento telefon nebo zadejte PIN</string>
     <string name="mb_pl2_net_host_n">Jste hráč 1</string>
     <string name="mb_pl2_net_join_n">Jste hráč 2</string>

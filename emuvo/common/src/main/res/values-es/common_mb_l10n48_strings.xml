@@ -40,12 +40,12 @@
     <string name="mb_ss_full">Juego a pantalla completa en la TV</string>
     <string name="mb_ss_full_note">El juego está en la TV sin barras negras y el teléfono es el mando.</string>
     <string name="mb_ss_mirror">Duplicar la pantalla del teléfono</string>
-    <string name="mb_ss_mirror_note">Como ahora: la TV muestra lo mismo que el teléfono.</string>
+    <string name="mb_ss_mirror_note">Como antes: la TV muestra lo mismo que el teléfono.</string>
     <string name="mb_ss_ask">Preguntar al conectar</string>
     <string name="mb_ss_connected">TV conectada</string>
     <string name="mb_ss_play_full">Jugar a pantalla completa</string>
     <string name="mb_ss_no">No</string>
     <string name="mb_eng_missing">%1$s: falta la pantalla del juego en esta versión.</string>
-    <string name="mb_eng_no_picture">El juego no muestra imagen. Menú → Informar de un problema.</string>
+    <string name="mb_eng_no_picture">El juego no muestra imagen. Menú → Informar un problema.</string>
     <string name="mb_eng_no_states">Este emulador no puede guardar el estado: guarda dentro del juego.</string>
 </resources>

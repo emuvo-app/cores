@@ -9,9 +9,9 @@
     <string name="mb_fp2_off">Av</string>
     <string name="mb_fp2_on">På</string>
     <string name="mb_fp2_turbo_hold">Mens den holdes · %1$d/s</string>
-    <string name="mb_fp2_turbo_toggle">Trykk på / av · %1$d/s</string>
+    <string name="mb_fp2_turbo_toggle">På / av med ett trykk · %1$d/s</string>
     <string name="mb_fp2_turbo_hold_m">Mens den holdes</string>
-    <string name="mb_fp2_turbo_toggle_m">Trykk på / trykk av</string>
+    <string name="mb_fp2_turbo_toggle_m">På / av med ett trykk</string>
     <string name="mb_fp2_rate">Trykk per sekund</string>
     <string name="mb_fp2_rate_n">%1$d per sekund</string>
     <string name="mb_fp2_macro_n">Makro %1$d</string>
@@ -26,8 +26,8 @@
     <string name="mb_fp2_on_screen">Knapp på skjermen</string>
     <string name="mb_fp2_macro_clear">Slett makroen</string>
     <string name="mb_fp2_combo_mod">Hurtigtastknapp</string>
-    <string name="mb_fp2_hk_quick_save">Hurtiglagring</string>
-    <string name="mb_fp2_hk_quick_load">Hurtiglasting</string>
+    <string name="mb_fp2_hk_quick_save">Hurtiglagre</string>
+    <string name="mb_fp2_hk_quick_load">Hurtiglast</string>
     <string name="mb_fp2_hk_screenshot">Skjermbilde</string>
     <string name="mb_fp2_hk_swap_screens">Bytt skjermer</string>
     <string name="mb_fp2_hk_toggle_pad">Vis / skjul kontroller</string>

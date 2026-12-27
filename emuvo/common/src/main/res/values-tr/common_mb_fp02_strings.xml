@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d sn</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">Bu oyunun hızı değiştirilemez: buna hazırlanamadı</string>
-    <string name="mb_fp2_java_speed_note">Hızlandır veya Yavaşlat olarak ayarlanan bir kumanda düğmesi (Kontroller) bunu açıp kapatır: oyunun kendi zamanı bu hızda akar</string>
+    <string name="mb_fp2_java_speed_note">Hızlandırma veya Yavaşlatma olarak ayarlanan bir kumanda düğmesi (Kontroller) bunu açıp kapatır: oyunun kendi zamanı bu hızda akar</string>
 </resources>

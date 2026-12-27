@@ -6,8 +6,8 @@
     <string name="mb_tune_inverse">Invertito</string>
     <string name="mb_tune_lr">⇄ Sinistra-destra</string>
     <string name="mb_tune_ud">⇅ Su-giù</string>
-    <string name="mb_tune_left">Levetta sinistra</string>
-    <string name="mb_tune_right">Levetta destra</string>
+    <string name="mb_tune_left">Stick sinistro</string>
+    <string name="mb_tune_right">Stick destro</string>
     <string name="mb_tune_trigger_label">Grilletto</string>
     <string name="mb_tune_pressed">Premuto</string>
     <string name="mb_tune_not_pressed">Non premuto</string>

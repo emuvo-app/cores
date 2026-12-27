@@ -13,6 +13,6 @@
     <string name="mb_skin_both">দুই দিকই</string>
     <string name="mb_skin_hide_pad">গেমপ্যাড সংযুক্ত থাকলে স্ক্রিন কন্ট্রোলার লুকান</string>
     <string name="mb_skin_apply">প্রয়োগ করুন</string>
-    <string name="mb_skin_reset">মানক</string>
+    <string name="mb_skin_reset">স্ট্যান্ডার্ড</string>
     <string name="mb_skin_applied">থিম: %1$s</string>
 </resources>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="mb_armsx2_no_engine">“BIOS ile” PS2 motoru bu sürümde yok.</string>
+    <string name="mb_armsx2_no_engine">ARMSX2 PS2 emülatörü bu sürümde yok.</string>
     <string name="mb_armsx2_game_missing">Oyun dosyası bulunamıyor.</string>
     <string name="mb_armsx2_boot_failed">Oyun başlatılamadı: %1$s</string>
     <string name="mb_armsx2_state_save_failed">Kaydedilemedi</string>

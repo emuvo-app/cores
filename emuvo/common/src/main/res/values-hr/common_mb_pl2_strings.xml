@@ -9,7 +9,7 @@
     <string name="mb_pl2_qr_s3">Držite ga vodoravno — postaje sljedeći igrač</string>
     <string name="mb_pl2_qr_browser">ili otvorite adresu u pregledniku</string>
     <string name="mb_pl2_room">Slobodnih mjesta: %1$d od %2$d · otvoreno još %3$d min</string>
-    <string name="mb_pl2_wifi">Postavke Wi-Fi-ja</string>
+    <string name="mb_pl2_wifi">Postavke Wi-Fija</string>
     <string name="mb_pl2_pin_for_other">PIN za drugi telefon</string>
     <string name="mb_pl2_h_other">Na drugom telefonu</string>
     <string name="mb_pl2_net_o1">Otvorite istu igru</string>

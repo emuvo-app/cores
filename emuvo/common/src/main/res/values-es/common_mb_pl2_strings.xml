@@ -4,7 +4,7 @@
     <string name="mb_pl2_tap_player">Toca un jugador para elegir su mando o teléfono</string>
     <string name="mb_pl2_pad_note">Bluetooth o USB</string>
     <string name="mb_pl2_qr_s1">Conecta el segundo teléfono a la misma Wi-Fi</string>
-    <string name="mb_pl2_qr_s1n">o a la zona Wi-Fi de este teléfono; no hace falta internet</string>
+    <string name="mb_pl2_qr_s1n">o al punto de acceso de este teléfono; no hace falta internet</string>
     <string name="mb_pl2_qr_s2">Escanea el código QR con su cámara</string>
     <string name="mb_pl2_qr_s3">Sujétalo en horizontal: será el siguiente jugador</string>
     <string name="mb_pl2_qr_browser">o abre la dirección en un navegador</string>
@@ -19,7 +19,7 @@
     <string name="mb_pl2_net_join_n">Eres el jugador 2</string>
     <string name="mb_pl2_h_need">Qué necesitas</string>
     <string name="mb_pl2_need_wifi">Ambos teléfonos en la misma Wi-Fi</string>
-    <string name="mb_pl2_need_wifi_n">o uno comparte su zona Wi-Fi</string>
+    <string name="mb_pl2_need_wifi_n">o uno comparte su punto de acceso</string>
     <string name="mb_pl2_need_file">El mismo archivo del juego en ambos teléfonos</string>
     <string name="mb_pl2_need_roles">Uno crea la partida y el otro se une</string>
     <string name="mb_pl2_need_roles_n">El juego empezará de nuevo en ambos teléfonos</string>

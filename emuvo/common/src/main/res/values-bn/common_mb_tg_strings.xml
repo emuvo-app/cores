@@ -23,7 +23,7 @@
     <string name="mb_tg_here">নেটওয়ার্কে · একই গেম</string>
     <string name="mb_tg_appear">এখানে নিজে থেকে দেখা যাবে</string>
     <string name="mb_tg_s2">অন্যজন একই গেম খোলে</string>
-    <string name="mb_tg_s2n">সে বাঁ দিকে নিজে থেকে দেখা যাবে</string>
+    <string name="mb_tg_s2n">তাকে বাঁ দিকে নিজে থেকেই দেখা যাবে</string>
     <string name="mb_tg_s2_done">%1$s এখানে</string>
     <string name="mb_tg_s3">গেমের নিজের মেনুতে — মাল্টিপ্লেয়ার</string>
     <string name="mb_tg_s3n_java">একজন — «তৈরি», অন্যজন — «খুঁজুন»</string>

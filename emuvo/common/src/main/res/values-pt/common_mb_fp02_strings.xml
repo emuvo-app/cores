@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d s</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">A velocidade deste jogo não pode mudar: não foi possível prepará-lo para isso</string>
-    <string name="mb_fp2_java_speed_note">Um botão do comando definido como Acelerar ou Desacelerar (Controlos) liga e desliga isso: o tempo do próprio jogo corre nessa velocidade</string>
+    <string name="mb_fp2_java_speed_note">Um botão do comando definido como Acelerar ou Abrandar (Controlos) liga e desliga isso: o tempo do próprio jogo corre nessa velocidade</string>
 </resources>

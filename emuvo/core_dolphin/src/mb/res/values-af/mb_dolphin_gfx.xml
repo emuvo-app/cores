@@ -7,6 +7,6 @@
     <string name="mb_dolphin_gfx_continue">Gaan steeds voort</string>
     <string name="mb_dolphin_gfx_fix">Skakel Dual Core af en herbegin</string>
     <string name="mb_dolphin_gfx_off">“Dual Core” is af vir hierdie speletjie</string>
-    <string name="mb_dolphin_gfx_off_note">Die speletjie begin weer. Jou speletjie-stoorplekke en gleuwe bly.</string>
+    <string name="mb_dolphin_gfx_off_note">Die speletjie begin weer. Jou stoorlêers en gleuwe bly.</string>
     <string name="mb_dolphin_gfx_done">“Dual Core” is af vir %1$s · skakel aan in “Speletjie-instellings”</string>
 </resources>

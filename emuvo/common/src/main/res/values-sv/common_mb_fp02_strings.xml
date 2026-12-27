@@ -9,9 +9,9 @@
     <string name="mb_fp2_off">Av</string>
     <string name="mb_fp2_on">På</string>
     <string name="mb_fp2_turbo_hold">Medan nedhållen · %1$d/s</string>
-    <string name="mb_fp2_turbo_toggle">Tryck på / av · %1$d/s</string>
+    <string name="mb_fp2_turbo_toggle">På / av med ett tryck · %1$d/s</string>
     <string name="mb_fp2_turbo_hold_m">Medan nedhållen</string>
-    <string name="mb_fp2_turbo_toggle_m">Tryck på / tryck av</string>
+    <string name="mb_fp2_turbo_toggle_m">På / av med ett tryck</string>
     <string name="mb_fp2_rate">Tryck per sekund</string>
     <string name="mb_fp2_rate_n">%1$d per sekund</string>
     <string name="mb_fp2_macro_n">Makro %1$d</string>
@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d s</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">Hastigheten i det här spelet kan inte ändras: det kunde inte förberedas för det</string>
-    <string name="mb_fp2_java_speed_note">En handkontrollsknapp inställd på Snabba upp eller Sakta ned (Kontroller) slår på och av den: spelets egen tid går i denna hastighet</string>
+    <string name="mb_fp2_java_speed_note">En handkontrollsknapp inställd på Snabba upp eller Sakta ner (Kontroller) slår på och av den: spelets egen tid går i denna hastighet</string>
 </resources>

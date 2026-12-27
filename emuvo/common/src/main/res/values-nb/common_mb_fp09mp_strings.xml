@@ -7,7 +7,7 @@
     <string name="mb_net_manual_note">Hvis telefonen ikke er i listen</string>
     <string name="mb_net_none_h">Hvis ingen er der</string>
     <string name="mb_net_none_s1">Trykk på «%1$s» på den andre telefonen</string>
-    <string name="mb_net_none_s2n">Eller til wifi-sonen på en av telefonene</string>
+    <string name="mb_net_none_s2n">Eller til Wi-Fi-sonen på en av telefonene</string>
     <string name="mb_net_cancel_game">Avbryt spillet</string>
     <string name="mb_net_back_to_game">Tilbake til spillet</string>
 </resources>

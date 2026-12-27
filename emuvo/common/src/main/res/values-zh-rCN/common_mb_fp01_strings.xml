@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- FEATURE PACK 01 (save protection, Safe Mode) -->
 <resources>
-    <string name="mb_fp_locked_title">槽位 %1$d 已锁定</string>
-    <string name="mb_fp_locked_note">此存档受到保护，不会被覆盖。请选择其他槽位，或在确实要替换时解除锁定。</string>
+    <string name="mb_fp_locked_title">存档位 %1$d 已锁定</string>
+    <string name="mb_fp_locked_note">此存档受到保护，不会被覆盖。请选择其他存档位，或在确实要替换时解除锁定。</string>
     <string name="mb_fp_unlock_save">解除锁定并保存</string>
-    <string name="mb_fp_other_slot">其他槽位</string>
-    <string name="mb_fp_locked_short">此槽位已锁定</string>
-    <string name="mb_fp_no_copy_title">此槽位没有备份</string>
+    <string name="mb_fp_other_slot">其他存档位</string>
+    <string name="mb_fp_locked_short">此存档位已锁定</string>
+    <string name="mb_fp_no_copy_title">此存档位没有备份</string>
     <string name="mb_fp_no_copy_space">可用空间不足，无法保留当前存档用于撤销。仍要保存吗？当前存档将被永久替换。</string>
     <string name="mb_fp_no_copy_error">无法复制当前存档用于撤销。仍要保存吗？当前存档将被永久替换。</string>
     <string name="mb_fp_save_anyway">仍要保存</string>
-    <string name="mb_fp_undo_save">撤销保存（槽位 %1$d）</string>
-    <string name="mb_fp_undo_save_done">槽位 %1$d：已恢复之前的存档</string>
+    <string name="mb_fp_undo_save">撤销保存（存档位 %1$d）</string>
+    <string name="mb_fp_undo_save_done">存档位 %1$d：已恢复之前的存档</string>
     <string name="mb_fp_undo_load">撤销读取（回到原来的位置）</string>
     <string name="mb_fp_undo_load_done">游戏已回到读取之前的时刻</string>
     <string name="mb_fp_undo_failed">无法撤销</string>
-    <string name="mb_fp_other_engine">此槽位由其他模拟器（%1$s）保存，无法在此读取</string>
+    <string name="mb_fp_other_engine">此存档位由其他模拟器（%1$s）保存，无法在此读取</string>
     <string name="mb_fp_loaded_no_undo">已读取（无法撤销：未能保留还原点）</string>
     <string name="mb_fp_no_restore_point">将无法撤销读取：未能保留还原点</string>
     <string name="mb_fp_safe_on">安全模式：本次不使用此游戏的设置</string>
-    <string name="mb_fp_slots_title">槽位中的存档</string>
+    <string name="mb_fp_slots_title">存档位中的存档</string>
     <string name="mb_fp_slot_resume">继续点</string>
-    <string name="mb_fp_slots_none">槽位中还没有存档</string>
-    <string name="mb_fp_slots_java">Java 游戏自行保存数据（没有槽位）</string>
+    <string name="mb_fp_slots_none">存档位中还没有存档</string>
+    <string name="mb_fp_slots_java">Java 游戏自行保存数据（没有存档位）</string>
     <string name="mb_fp_act_rename">重命名</string>
     <string name="mb_fp_act_lock">锁定</string>
     <string name="mb_fp_act_unlock">解除锁定</string>
@@ -31,8 +31,8 @@
     <string name="mb_fp_trash_title">已删除的存档</string>
     <string name="mb_fp_trash_restore">恢复</string>
     <string name="mb_fp_done">完成</string>
-    <string name="mb_fp_locked_cannot_delete">槽位已锁定：请先解除锁定</string>
-    <string name="mb_fp_restore_occupied">槽位又被占用：请先删除该存档</string>
+    <string name="mb_fp_locked_cannot_delete">存档位已锁定：请先解除锁定</string>
+    <string name="mb_fp_restore_occupied">存档位又被占用：请先删除该存档</string>
     <string name="mb_fp_no_space">可用空间不足：未做任何更改</string>
     <string name="mb_fp_failed">无法完成：未做任何更改</string>
     <string name="mb_fp_label_hint">存档名称</string>
@@ -50,5 +50,5 @@
     <string name="mb_fp_safe_keep_confirm">要重置此游戏自己的画面和模拟器设置吗？</string>
     <string name="mb_fp_safe_keep_done">此游戏现在使用安全设置</string>
     <string name="mb_fp_reset">重置</string>
-    <string name="mb_fp_import_slots_full">三个槽位都已占用：请先在“存档”中删除一个（未替换任何内容）</string>
+    <string name="mb_fp_import_slots_full">三个存档位都已占用：请先在“存档”中删除一个（未替换任何内容）</string>
 </resources>

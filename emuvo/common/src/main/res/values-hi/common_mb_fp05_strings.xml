@@ -7,10 +7,10 @@
     <string name="mb_tune_deadzone">डेड ज़ोन</string>
     <string name="mb_tune_sens">संवेदनशीलता</string>
     <string name="mb_tune_trigger">ट्रिगर यहाँ से दबा माना जाए</string>
-    <string name="mb_tune_inv_lx">बायाँ स्टिक उलटें: बाएँ / दाएँ</string>
-    <string name="mb_tune_inv_ly">बायाँ स्टिक उलटें: ऊपर / नीचे</string>
-    <string name="mb_tune_inv_rx">दायाँ स्टिक उलटें: बाएँ / दाएँ</string>
-    <string name="mb_tune_inv_ry">दायाँ स्टिक उलटें: ऊपर / नीचे</string>
+    <string name="mb_tune_inv_lx">बाईं स्टिक उलटें: बाएँ / दाएँ</string>
+    <string name="mb_tune_inv_ly">बाईं स्टिक उलटें: ऊपर / नीचे</string>
+    <string name="mb_tune_inv_rx">दाईं स्टिक उलटें: बाएँ / दाएँ</string>
+    <string name="mb_tune_inv_ry">दाईं स्टिक उलटें: ऊपर / नीचे</string>
     <string name="mb_tune_save">सेव करें</string>
     <string name="mb_tune_standard">मानक</string>
     <string name="mb_prof_header">प्रोफ़ाइल</string>

@@ -26,7 +26,7 @@
     <string name="mb_prof_new_console">시스템 전체</string>
     <string name="mb_prof_new_pad">게임패드: %1$s</string>
     <string name="mb_prof_name">프로필 이름</string>
-    <string name="mb_prof_name_taken">‘%1$s’이라는 프로필이 이미 있습니다</string>
+    <string name="mb_prof_name_taken">‘%1$s’(이)라는 프로필이 이미 있습니다</string>
     <string name="mb_prof_created">프로필 저장됨: %1$s</string>
     <string name="mb_prof_failed">프로필을 저장하거나 적용할 수 없습니다</string>
     <string name="mb_prof_apply">적용</string>

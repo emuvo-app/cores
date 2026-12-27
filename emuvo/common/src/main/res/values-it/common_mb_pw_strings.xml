@@ -13,7 +13,7 @@
     <string name="mb_pw_free_n">Altri %1$d di %2$d</string>
     <string name="mb_pw_over">Spettatori senza posto: %1$d</string>
     <string name="mb_pw_over_n">Tutti i %1$d posti occupati</string>
-    <string name="mb_pw_ways">Giocare insieme</string>
+    <string name="mb_pw_ways">Come giocare insieme</string>
     <string name="mb_pw_pads_n">Connessi: %1$d</string>
     <string name="mb_pw_watching">Spettatori: %1$d · ognuno il suo giocatore</string>
     <string name="mb_pw_watching_some">Spettatori: %1$d · giocano: %2$d</string>

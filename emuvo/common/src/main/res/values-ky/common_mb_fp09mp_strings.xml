@@ -7,7 +7,7 @@
     <string name="mb_net_manual_note">Телефон тизмеде жок болсо</string>
     <string name="mb_net_none_h">Эч ким жок болсо</string>
     <string name="mb_net_none_s1">Экинчи телефондо «%1$s» баскычын басыңыз</string>
-    <string name="mb_net_none_s2n">Же телефондордун биринин кирүү түйүнүнө</string>
+    <string name="mb_net_none_s2n">Же телефондордун биринин кирүү чекитине</string>
     <string name="mb_net_cancel_game">Оюнду жокко чыгаруу</string>
     <string name="mb_net_back_to_game">Оюнга кайтуу</string>
 </resources>

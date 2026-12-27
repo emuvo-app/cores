@@ -41,7 +41,7 @@
     <string name="mb_prof_applied">Toegepas: %1$s</string>
     <string name="mb_prof_applied_part">Toegepas: %1$s (die opsies van \'n ander emulator is uitgelaat)</string>
     <string name="mb_prof_no_pad">Koppel eers die speelbeheerder</string>
-    <string name="mb_prof_game_only">’n Speletjieprofiel word vanuit daardie speletjie se Beheer toegepas</string>
+    <string name="mb_prof_game_only">’n Speletjieprofiel word vanuit daardie speletjie se Kontroles toegepas</string>
     <string name="mb_prof_other_console">Hierdie profiel is vir %1$s</string>
     <string name="mb_prof_no_picker">Geen lêerbestuurder om ’n lêer te kies nie</string>
     <string name="mb_prof_exported">Profiel uitgevoer</string>
@@ -52,7 +52,7 @@
     <string name="mb_prof_replace">Vervang</string>
     <string name="mb_prof_keep_both">Hou albei</string>
     <string name="mb_room_ask">%1$s wil aansluit</string>
-    <string name="mb_room_ask_note">Vry plekke: %1$d van %2$d. Laat hierdie foon in?</string>
+    <string name="mb_room_ask_note">Vrye plekke: %1$d van %2$d. Laat hierdie foon in?</string>
     <string name="mb_room_allow">Laat in</string>
     <string name="mb_room_deny">Moenie inlaat nie</string>
     <string name="mb_room_info">Kamer «%1$s»: vry %2$d van %3$d. Nuwe fone kan vir %4$d min. aansluit.</string>

@@ -326,7 +326,7 @@ public class MbN64Activity extends android.app.Activity implements SurfaceHolder
 			// (owner, 2026-12-13) the first start's check of the picture runs silent behind the loading screen
 			pictureOkBefore = gameId != null && app.emuvo.common.N64Picture.pictureOk(getApplicationContext(), gameId);
 			mutedForWatch = watchingPicture();
-			N64Retro.nativeSetVolume(mutedForWatch ? 0 : gameVolume());
+			N64Retro.nativeSetVolume(mutedForWatch || !focusOk ? 0 : gameVolume());
 			startRequested = true;
 			log("n64 core options " + java.util.Arrays.toString(coreOptions()));
 			if (!N64Retro.nativeStart(system.getAbsolutePath(), gamePath, coreOptions())) {
@@ -513,8 +513,12 @@ public class MbN64Activity extends android.app.Activity implements SurfaceHolder
 			if (leaving || isFinishing() || resumeChecked || resumeQueued) return;
 			boolean ready = N64Retro.nativeRunning() && N64Retro.nativeFrames() >= RESUME_AFTER_FRAMES;
 			if (!ready) {
+				// paused or out of sight: this time does not count (the point was never loaded nor written again)
+				boolean held = menuPaused || backgrounded;
+				long step = held ? 2000 : 500;
+				if (held) resumeDeadline += step;
 				if (android.os.SystemClock.uptimeMillis() < resumeDeadline) {
-					handler.postDelayed(this, 500);
+					handler.postDelayed(this, step);
 				} else {
 					log("n64 core resume not checked (no frames)");
 				}
@@ -1191,6 +1195,13 @@ public class MbN64Activity extends android.app.Activity implements SurfaceHolder
 	@Override
 	protected void onResume() {
 		super.onResume();
+		if (N64Retro.loaded && gameVolume() > 0) {
+			if (focus == null) focus = new app.emuvo.common.GameAudioFocus(this, on -> {
+				focusOk = on;
+				N64Retro.nativeSetVolume(on && !mutedForWatch ? gameVolume() : 0);
+			});
+			focus.take();
+		}
 		// Settings → the console → Graphics → «Формат экрана: С заполнением» (EngineFill)
 		app.emuvo.common.EngineFill.attach(this, app.emuvo.common.Platform.N64);
 		// portrait: the picture right below the see-through strip under the camera (owner 2026-12-16)
@@ -1218,6 +1229,7 @@ public class MbN64Activity extends android.app.Activity implements SurfaceHolder
 
 	@Override
 	protected void onPause() {
+		if (focus != null) focus.leave();
 		releaseAll();
 		PadRumble.stopAll(this);
 		super.onPause();
@@ -1325,7 +1337,10 @@ public class MbN64Activity extends android.app.Activity implements SurfaceHolder
 	/** this start went on from the last session's resume point: never started over by the watch */
 	private volatile boolean resumedFromPoint;
 	/** the game sound is held back while the picture is watched (the loading screen shows) */
-	private boolean mutedForWatch;
+	private volatile boolean mutedForWatch;
+	/** another app's music stops for the game, a call silences it (as in the other systems) */
+	private volatile boolean focusOk = true;
+	private app.emuvo.common.GameAudioFocus focus;
 
 	private int gameVolume() {
 		return getIntent().getIntExtra(app.emuvo.common.GameExtras.VOLUME, 100);
@@ -1352,7 +1367,7 @@ public class MbN64Activity extends android.app.Activity implements SurfaceHolder
 		} else {
 			log("n64 picture watch over without a coloured frame: sound on");
 		}
-		N64Retro.nativeSetVolume(gameVolume());
+		N64Retro.nativeSetVolume(focusOk ? gameVolume() : 0);
 	}
 
 	/** the picture is still being decided: frame buffer emulation on, no coloured pixel yet, at most 30 s */

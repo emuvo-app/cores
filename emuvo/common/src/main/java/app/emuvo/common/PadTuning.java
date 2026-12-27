@@ -33,7 +33,7 @@ public final class PadTuning {
 
 	private static final PadTuning NONE = new PadTuning(0, 1, 0.5f, false, false, false, false);
 	private static final Map<String, PadTuning> cache = new HashMap<>();
-	private static long cacheStamp = -1;
+	private static long cacheStamp = -1, checkedAt;
 
 	public PadTuning(float deadZone, float sensitivity, float trigger, boolean invLX, boolean invLY, boolean invRX, boolean invRY) {
 		this.deadZone = clamp(deadZone, 0, DZ_MAX);
@@ -78,11 +78,15 @@ public final class PadTuning {
 	}
 
 	public static synchronized PadTuning of(Context c, String key) {
+		long now = android.os.SystemClock.uptimeMillis();
 		File f = file(c);
-		long stamp = f.isFile() ? f.lastModified() ^ f.length() : 0;
-		if (stamp != cacheStamp) {
-			cache.clear();
-			cacheStamp = stamp;
+		if (cacheStamp == -1 || now - checkedAt > 1000) { // (asked at every movement of a stick)
+			checkedAt = now;
+			long stamp = f.isFile() ? f.lastModified() ^ f.length() : 0;
+			if (stamp != cacheStamp) {
+				cache.clear();
+				cacheStamp = stamp;
+			}
 		}
 		PadTuning t = cache.get(key);
 		if (t == null) {

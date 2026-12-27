@@ -38,7 +38,7 @@
     <string name="mb_fp2_rewind_too_big">Cofanie jest wyłączone dla tej gry: jej stan jest za duży dla wybranej pamięci</string>
     <string name="mb_fp2_rewind_net">Cofanie jest wyłączone w grze sieciowej</string>
     <string name="mb_fp2_rewind_note">Przytrzymaj przycisk Cofanie (na ekranie, na gamepadzie lub jako skrót), aby cofnąć grę. Tylko w pamięci: zapisy i sloty nie są zmieniane</string>
-    <string name="mb_fp2_rewind_len">Długość przewijania</string>
+    <string name="mb_fp2_rewind_len">Długość cofania</string>
     <string name="mb_fp2_rewind_mem">Pamięć na cofanie</string>
     <string name="mb_fp2_rewind_mem_note">Więcej pamięci zachowuje więcej kroków; na słabym telefonie wybierz mniej</string>
     <string name="mb_fp2_seconds">%1$d s</string>

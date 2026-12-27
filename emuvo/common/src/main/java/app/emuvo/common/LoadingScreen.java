@@ -822,7 +822,7 @@ public final class LoadingScreen {
 			// it is made); the watch below is still needed: Dolphin sets its own mode («never») in onResume, while
 			// the loading screen is up, and the strip by the camera came back black (owner's phone, GameCube/Wii)
 			cutoutBefore = wl.layoutInDisplayCutoutMode;
-			wl.layoutInDisplayCutoutMode = android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+			wl.layoutInDisplayCutoutMode = SystemBars.cutoutMode();
 			a.getWindow().setAttributes(wl);
 			// a game screen that sets its own mode while it starts (Dolphin in onResume): that
 			// mode is the one given back, the loading screen keeps the strip covered meanwhile
@@ -842,9 +842,9 @@ public final class LoadingScreen {
 		if (gone || cutoutBefore < 0) return;
 		android.view.WindowManager.LayoutParams wl = activity.getWindow().getAttributes();
 		int mode = wl.layoutInDisplayCutoutMode;
-		if (mode == android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES) return;
+		if (mode == SystemBars.cutoutMode()) return;
 		cutoutBefore = mode;
-		wl.layoutInDisplayCutoutMode = android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+		wl.layoutInDisplayCutoutMode = SystemBars.cutoutMode();
 		activity.getWindow().setAttributes(wl);
 	}
 
@@ -857,7 +857,7 @@ public final class LoadingScreen {
 			if (keepCutout != null) root.getViewTreeObserver().removeOnGlobalLayoutListener(keepCutout);
 			android.view.WindowManager.LayoutParams wl = activity.getWindow().getAttributes();
 			// the game screen chose another mode meanwhile (Dolphin's own setting): it stays
-			if (wl.layoutInDisplayCutoutMode == android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES) {
+			if (wl.layoutInDisplayCutoutMode == SystemBars.cutoutMode()) {
 				wl.layoutInDisplayCutoutMode = cutoutBefore;
 				activity.getWindow().setAttributes(wl);
 			}

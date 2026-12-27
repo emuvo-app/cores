@@ -6,7 +6,7 @@
     <string name="mb_tune_title">Stiklar va triggerlar · %1$s</string>
     <string name="mb_tune_deadzone">Oʻlik zona</string>
     <string name="mb_tune_sens">Sezgirlik</string>
-    <string name="mb_tune_trigger">Trigger bosilgan deb hisoblanadi</string>
+    <string name="mb_tune_trigger">Trigger shu nuqtadan bosilgan deb hisoblanadi</string>
     <string name="mb_tune_inv_lx">Chap stikni teskari qilish: chap / oʻng</string>
     <string name="mb_tune_inv_ly">Chap stikni teskari qilish: yuqori / past</string>
     <string name="mb_tune_inv_rx">Oʻng stikni teskari qilish: chap / oʻng</string>

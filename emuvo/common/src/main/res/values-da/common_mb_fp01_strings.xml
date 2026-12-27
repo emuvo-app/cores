@@ -38,7 +38,7 @@
     <string name="mb_fp_label_hint">Gemningens navn</string>
     <string name="mb_fp_slot_locked_note">Låst: kan indlæses og eksporteres, ikke overskrives eller slettes</string>
     <string name="mb_fp_import_locked">Låste gemninger blev ikke erstattet: %1$d</string>
-    <string name="mb_fp_delete_locked">Spillet har låste gemninger: de bevares. Lås dem op under Gemninger for at slette dem.</string>
+    <string name="mb_fp_delete_locked">Spillet har låste gemninger: de bevares. Lås dem op under Gemte spil for at slette dem.</string>
     <string name="mb_fp_safe_failed_title">Spillet startede ikke sidste gang</string>
     <string name="mb_fp_safe_failed_note">Det lukkede under start. Du kan starte det én gang med sikre indstillinger: dine indstillinger, gemninger, BIOS og spillet ændres ikke.</string>
     <string name="mb_fp_safe_failed_again">Også den sikre start mislykkedes: årsagen er nok ikke indstillingerne. Rapportér problemet, så det kan undersøges.</string>
@@ -50,5 +50,5 @@
     <string name="mb_fp_safe_keep_confirm">Nulstil spillets egne billed- og emulatorindstillinger?</string>
     <string name="mb_fp_safe_keep_done">De sikre indstillinger gælder nu for spillet</string>
     <string name="mb_fp_reset">Nulstil</string>
-    <string name="mb_fp_import_slots_full">Alle tre pladser er optaget: slet én under Gemninger først (intet blev erstattet)</string>
+    <string name="mb_fp_import_slots_full">Alle tre pladser er optaget: slet én under Gemte spil først (intet blev erstattet)</string>
 </resources>

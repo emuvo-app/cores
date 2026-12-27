@@ -2,7 +2,7 @@
 <!-- «Телефон как геймпад», one window (owner, 2026-12-14 00:19) -->
 <resources>
     <string name="mb_ph_aim">Usmjerite kameru drugog telefona</string>
-    <string name="mb_ph_nowifi">Nema Wi-Fi</string>
+    <string name="mb_ph_nowifi">Nema Wi-Fija</string>
     <string name="mb_ph_nowifi_n">Spojite se na Wi-Fi ili uključite žarišnu točku — QR kod pojavit će se sam</string>
     <string name="mb_ph_open_wifi">Otvori Wi-Fi</string>
     <string name="mb_ph_wifi">Isti Wi-Fi</string>

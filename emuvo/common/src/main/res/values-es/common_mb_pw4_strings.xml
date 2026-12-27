@@ -23,5 +23,5 @@
     <string name="mb_pw_tap_to_connect">Toca para conectar</string>
     <string name="mb_pw_qr">Código QR</string>
     <string name="mb_pw_connected_n">Conectados · %1$d</string>
-    <string name="mb_pad_pair_failed_short">No se pudo conectar. Pon el control en modo de emparejamiento y vuelve a intentarlo.</string>
+    <string name="mb_pad_pair_failed_short">No se pudo conectar. Pon el mando en modo de emparejamiento y vuelve a intentarlo.</string>
 </resources>

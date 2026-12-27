@@ -3,8 +3,8 @@
 <resources>
     <string name="mb_pw_free_slot">Ledig · tryck</string>
     <string name="mb_pw_pick_hint">Tryck på en plats till vänster för att välja vem som spelar den</string>
-    <string name="mb_pw_slot_how">Spelare %1$d · hur ansluta</string>
-    <string name="mb_pw_slot_one">Spelare 1 · vad spela med</string>
+    <string name="mb_pw_slot_how">Spelare %1$d · så ansluter du</string>
+    <string name="mb_pw_slot_one">Spelare 1 · vad du spelar med</string>
     <string name="mb_pw_touch_way">Skärmknappar</string>
     <string name="mb_pw_touch_note">Spela på den här telefonens skärm</string>
     <string name="mb_pw_pad_way">Handkontroll</string>

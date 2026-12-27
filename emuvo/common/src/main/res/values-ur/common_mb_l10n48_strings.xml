@@ -8,7 +8,7 @@
     <string name="mb_tune_ud">⇅ اوپر-نیچے</string>
     <string name="mb_tune_left">بائیں اسٹک</string>
     <string name="mb_tune_right">دائیں اسٹک</string>
-    <string name="mb_tune_trigger_label">ٹریگر</string>
+    <string name="mb_tune_trigger_label">ٹرگر</string>
     <string name="mb_tune_pressed">دبا ہوا</string>
     <string name="mb_tune_not_pressed">دبا ہوا نہیں</string>
     <string name="mb_pad_setup_standard">↺ ڈیفالٹ</string>
@@ -29,12 +29,12 @@
     <string name="mb_stream_q_sum">%1$s · 60 fps · %2$d Mbit/s · تاخیر ≈ %3$d ms</string>
     <string name="mb_stream_weak">کمزور نیٹ ورک: فی الحال %1$s</string>
     <string name="mb_stream_weak30">کمزور نیٹ ورک: فی الحال %1$s · 30 fps</string>
-    <string name="mb_stream_split">گیم اسکرین کو کیسے تقسیم کرتی ہے</string>
+    <string name="mb_stream_split">گیم اسکرین کو کیسے تقسیم کرتا ہے</string>
     <string name="mb_stream_show">دکھائیں</string>
     <string name="mb_stream_fill">بھریں</string>
     <string name="mb_stream_fit">فٹ کریں</string>
     <string name="mb_stream_part_n">حصہ %1$d</string>
-    <string name="mb_stream_split_found">لگتا ہے گیم اسکرین کو یوں تقسیم کرتی ہے — جانچ لیں</string>
+    <string name="mb_stream_split_found">لگتا ہے گیم اسکرین کو یوں تقسیم کرتا ہے — جانچ لیں</string>
     <string name="mb_ss_on_tv">ٹی وی پر گیم</string>
     <string name="mb_ss_title">دوسری اسکرین (HDMI، Miracast)</string>
     <string name="mb_ss_full">ٹی وی پر پوری اسکرین گیم</string>
@@ -46,6 +46,6 @@
     <string name="mb_ss_play_full">پوری اسکرین پر کھیلیں</string>
     <string name="mb_ss_no">نہیں</string>
     <string name="mb_eng_missing">%1$s: اس ورژن میں گیم کی اسکرین نہیں ہے۔</string>
-    <string name="mb_eng_no_picture">گیم تصویر نہیں دکھا رہی۔ مینو ← مسئلے کی اطلاع دیں۔</string>
+    <string name="mb_eng_no_picture">گیم تصویر نہیں دکھا رہا۔ مینو ← مسئلے کی اطلاع دیں۔</string>
     <string name="mb_eng_no_states">یہ ایمولیٹر گیم کی حالت محفوظ نہیں کر سکتا: گیم کے اندر محفوظ کریں۔</string>
 </resources>

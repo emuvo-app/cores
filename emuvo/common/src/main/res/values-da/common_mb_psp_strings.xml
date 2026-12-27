@@ -4,9 +4,9 @@
     <string name="mb_psp_who">Hvem spiller</string>
     <string name="mb_psp_this_phone">Denne telefon · %1$s</string>
     <string name="mb_psp_off_line">Netværksspil er slået fra</string>
-    <string name="mb_psp_need_wifi">Wi-Fi kræves</string>
+    <string name="mb_psp_need_wifi">Wi-fi kræves</string>
     <string name="mb_psp_off">Fra</string>
-    <string name="mb_psp_no_wifi">Intet Wi-Fi</string>
+    <string name="mb_psp_no_wifi">Intet wi-fi</string>
     <string name="mb_psp_created_by">Oprettet af %1$s</string>
     <string name="mb_psp_connected">Forbundet</string>
     <string name="mb_psp_waiting_at">Venter · adresse %1$s</string>

@@ -285,7 +285,13 @@ public final class SystemBars {
 		return f.lastModified();
 	}
 
+	/** the time before which a Java game's own orientation had given way to the general setting (OrientationStamp) */
+	public static long javaOrientationSince(android.content.Context c) {
+		return OrientationStamp.javaSince(c.getApplicationContext().getFilesDir());
+	}
+
 	public static void orientationChosenNow(android.content.Context c) {
+		javaOrientationSince(c); // kept before the general setting's time moves on
 		java.io.File f = new java.io.File(c.getApplicationContext().getFilesDir(), "mb_orientation_at");
 		try {
 			//noinspection ResultOfMethodCallIgnored
@@ -330,6 +336,26 @@ public final class SystemBars {
 	}
 
 	/**
+	 * The window over the camera cutout. (owner 2026-12-21, Poco in landscape: a strip at the camera) Android 11+: ALWAYS, on
+	 * any edge; short edges on Android 9-10 only, which have nothing else (Google Play, 2026-12-25: that mode is no longer
+	 * supported on Android 15; the one place that names it).
+	 */
+	@android.annotation.TargetApi(28)
+	public static int cutoutMode() {
+		return Build.VERSION.SDK_INT >= 30 ? android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
+				: android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
+	}
+
+	public static void underCutout(Window w) {
+		if (w == null || Build.VERSION.SDK_INT < 28) return;
+		android.view.WindowManager.LayoutParams lp = w.getAttributes();
+		int want = cutoutMode();
+		if (lp.layoutInDisplayCutoutMode == want) return;
+		lp.layoutInDisplayCutoutMode = want;
+		w.setAttributes(lp);
+	}
+
+	/**
 	 * Every screen over the whole display, the camera cutout's edge too (owner, 2026-12-01: a strip
 	 * stayed at the top on some screens, not on others). The window reaches under the cutout
 	 * (short edges); a screen that keeps its content out of the cutout (BaseActivity, the settings)
@@ -338,17 +364,7 @@ public final class SystemBars {
 	 */
 	private static void fullUnderCutout(android.app.Activity a) {
 		Window w = a.getWindow();
-		if (Build.VERSION.SDK_INT >= 28) {
-			android.view.WindowManager.LayoutParams lp = w.getAttributes();
-			// (owner 2026-12-21, Poco in landscape: a strip at the camera) Android 11+: ALWAYS (the window takes the cutout on
-			// any edge), short edges before
-			int want = Build.VERSION.SDK_INT >= 30 ? android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
-					: android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
-			if (lp.layoutInDisplayCutoutMode != want) {
-				lp.layoutInDisplayCutoutMode = want;
-				w.setAttributes(lp);
-			}
-		}
+		underCutout(w);
 		View decor = w.getDecorView();
 		decor.getViewTreeObserver().addOnGlobalLayoutListener(new android.view.ViewTreeObserver.OnGlobalLayoutListener() {
 			/** the page background the window's was last taken from (once per page background) */
@@ -560,12 +576,17 @@ public final class SystemBars {
 		if (!a.getPackageName().equals(MbApplication.processName())) return;
 		View decor = a.getWindow().getDecorView();
 		final int len = Math.round(28 * a.getResources().getDisplayMetrics().density);
-		final long[] last = {0};
+		final boolean[] first = {true};
+		final Runnable work = () -> soften(decor, len);
 		decor.getViewTreeObserver().addOnGlobalLayoutListener(() -> {
-			long now = android.os.SystemClock.uptimeMillis();
-			if (now - last[0] < 400) return;
-			last[0] = now;
-			soften(decor, len);
+			if (first[0]) {
+				first[0] = false;
+				work.run();
+				return;
+			}
+			// (2026-12-25) once the screen has come to rest, not in the middle of a movement: it goes through every view
+			decor.removeCallbacks(work);
+			decor.postDelayed(work, 350);
 		});
 	}
 
@@ -602,7 +623,19 @@ public final class SystemBars {
 	}
 
 	/** {@code v} is of the class {@code name} or of one made from it (by name: this module does not link them) */
+	/** the answers by class: asked for every view of the screen */
+	private static final java.util.HashMap<String, Boolean> IS_A = new java.util.HashMap<>();
+
 	private static boolean isA(View v, String name) {
+		String key = v.getClass().getName() + '>' + name;
+		synchronized (IS_A) {
+			Boolean b = IS_A.get(key);
+			if (b == null) IS_A.put(key, b = isAnew(v, name));
+			return b;
+		}
+	}
+
+	private static boolean isAnew(View v, String name) {
 		for (Class<?> c = v.getClass(); c != null && c != View.class; c = c.getSuperclass())
 			if (c.getName().equals(name)) return true;
 		return false;
@@ -633,7 +666,17 @@ public final class SystemBars {
 				applyOrientation(a);
 				watchKeyboard(decor);
 				// FP06 §2: «Вибрация» off — no touch feedback from any view of this screen (views added later too)
-				decor.getViewTreeObserver().addOnGlobalLayoutListener(() -> Haptics.quietTree(decor));
+				// (2026-12-25) not with every frame of a movement that lays the screen out: at once, then again when it is over
+				final long[] quietAt = {0};
+				final Runnable quiet = () -> {
+					quietAt[0] = android.os.SystemClock.uptimeMillis();
+					Haptics.quietTree(decor);
+				};
+				decor.getViewTreeObserver().addOnGlobalLayoutListener(() -> {
+					decor.removeCallbacks(quiet);
+					if (android.os.SystemClock.uptimeMillis() - quietAt[0] > 300) quiet.run();
+					else decor.postDelayed(quiet, 300);
+				});
 				// every screen (a game, its settings, Управление…) opens with a soft fade and settle
 				// (owner, 2026-11-29: animations everywhere); not when rebuilt (a turn of the phone)
 				if (b == null && Motion.on(a)) a.overridePendingTransition(R.anim.mb_screen_in, R.anim.mb_screen_stay);

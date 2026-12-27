@@ -8,7 +8,7 @@
     <string name="mb_pw_src_most">ที่ในเกม: %1$d — ไม่มีในรายการ ใช้สูงสุดของเครื่อง</string>
     <string name="mb_pw_give">ผู้เล่น %1$d · %2$s — สละที่</string>
     <string name="mb_pw_becomes">จะเป็นผู้เล่น %1$d</string>
-    <string name="mb_pw_take">%1$s — เข้าแทนที่</string>
+    <string name="mb_pw_take">%1$s — เข้าประจำที่</string>
     <string name="mb_pw_instead">แทนผู้เล่น %1$d</string>
     <string name="mb_pw_will_wait">%1$s จะรอ</string>
 </resources>

@@ -41,11 +41,6 @@ public final class Orientation {
 		return LANDSCAPE;
 	}
 
-	/** the general setting is the player's own choice, not the default: only then a Java game's shape gives way to it */
-	public static boolean chosen(Context c) {
-		return Prefs.of(c).contains(SystemBars.PREF_ORIENTATION);
-	}
-
 	/** once, in the main process: Emuvo was here before the new default — what it had without a choice stays */
 	static void keepForOld(Context c) {
 		final String done = "mb_orientation_default";
@@ -301,6 +296,13 @@ public final class Orientation {
 				stopFollowing(x);
 			}
 		});
+	}
+
+	/** Автоповорот from now on, starting as the screen stands (not as an earlier screen was left). */
+	public static void applyAutoHere(Activity a) {
+		if (HELD.containsKey(a)) return;
+		if (!FOLLOWING.containsKey(a)) remember(a, current(a));
+		apply(a, AUTO);
 	}
 
 	/** An app screen (library, settings, store…): the general setting. */

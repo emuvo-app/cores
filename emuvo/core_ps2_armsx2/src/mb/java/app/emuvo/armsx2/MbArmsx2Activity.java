@@ -378,7 +378,7 @@ public class MbArmsx2Activity extends AppCompatActivity implements SurfaceHolder
 			if (leaving) return;
 			log("ps2 core start " + (gamePath != null ? "file" : "folder uri"));
 			// «Звук игры» and «Громкость» (owner, 2026-12-12; GraphicsSettings.engineVolume, at launch)
-			Ps2Retro.nativeSetVolume(getIntent().getIntExtra(app.emuvo.common.GameExtras.VOLUME, 100));
+			Ps2Retro.nativeSetVolume(focusOk ? gameVolume() : 0);
 			startRequested = true;
 			if (!Ps2Retro.nativeStart(system.getAbsolutePath(), target, MbArmsx2Setup.options(userOptions))) {
 				error = getString(R.string.mb_armsx2_boot_failed, "busy");
@@ -1241,9 +1241,24 @@ public class MbArmsx2Activity extends AppCompatActivity implements SurfaceHolder
 	/** «Пульт ТВ»: the paired phone's gamepad is set up once per screen */
 	private boolean remoteAttached;
 
+	/** another app's music stops for the game, a call silences it (as in the other systems) */
+	private volatile boolean focusOk = true;
+	private app.emuvo.common.GameAudioFocus focus;
+
+	private int gameVolume() {
+		return getIntent().getIntExtra(app.emuvo.common.GameExtras.VOLUME, 100);
+	}
+
 	@Override
 	protected void onResume() {
 		super.onResume();
+		if (Ps2Retro.loaded && gameVolume() > 0) {
+			if (focus == null) focus = new app.emuvo.common.GameAudioFocus(this, on -> {
+				focusOk = on;
+				Ps2Retro.nativeSetVolume(on ? gameVolume() : 0);
+			});
+			focus.take();
+		}
 		// Settings → the console → Graphics → «Формат экрана: С заполнением» (EngineFill)
 		app.emuvo.common.EngineFill.attach(this, app.emuvo.common.Platform.PS2);
 		// portrait: the picture right below the see-through strip under the camera (owner 2026-12-16)
@@ -1271,6 +1286,7 @@ public class MbArmsx2Activity extends AppCompatActivity implements SurfaceHolder
 
 	@Override
 	protected void onPause() {
+		if (focus != null) focus.leave();
 		releaseAll();
 		PadRumble.stopAll(this);
 		super.onPause();

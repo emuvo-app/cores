@@ -59,6 +59,7 @@ public final class CoreOptionTexts {
 		if (code.equals("iw")) code = "he";
 		if (code.equals("in")) code = "id";
 		if (code.equals("no")) code = "nb";
+		if (code.equals("fil")) code = "tl"; // Filipino: its table has the older code
 		if (code.equals("en") || code.isEmpty()) return "";
 		// Chinese and Portuguese have a table per script / country (zh-CN, zh-TW, pt, pt-BR)
 		if (code.equals("zh")) {

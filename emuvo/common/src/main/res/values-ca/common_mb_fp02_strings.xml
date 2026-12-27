@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d s</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">La velocitat d\'aquest joc no pot canviar: no s\'ha pogut preparar per a això</string>
-    <string name="mb_fp2_java_speed_note">Un botó del comandament configurat com a Accelera o Alenteix (Controls) l\'activa i la desactiva: el temps propi del joc passa a aquesta velocitat</string>
+    <string name="mb_fp2_java_speed_note">Un botó del comandament configurat com a Acceleració o Alentiment (Controls) l\'activa i la desactiva: el temps propi del joc passa a aquesta velocitat</string>
 </resources>

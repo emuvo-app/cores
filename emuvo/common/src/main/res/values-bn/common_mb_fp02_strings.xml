@@ -26,8 +26,8 @@
     <string name="mb_fp2_on_screen">স্ক্রিন বোতাম</string>
     <string name="mb_fp2_macro_clear">ম্যাক্রো মুছুন</string>
     <string name="mb_fp2_combo_mod">হটকি বোতাম</string>
-    <string name="mb_fp2_hk_quick_save">দ্রুত সেভ</string>
-    <string name="mb_fp2_hk_quick_load">দ্রুত লোড</string>
+    <string name="mb_fp2_hk_quick_save">কুইক সেভ</string>
+    <string name="mb_fp2_hk_quick_load">কুইক লোড</string>
     <string name="mb_fp2_hk_screenshot">স্ক্রিনশট</string>
     <string name="mb_fp2_hk_swap_screens">স্ক্রিন অদলবদল করুন</string>
     <string name="mb_fp2_hk_toggle_pad">নিয়ন্ত্রণ দেখান / লুকান</string>
@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d সে</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">এই গেমের গতি বদলানো যাবে না: এর জন্য প্রস্তুত করা যায়নি</string>
-    <string name="mb_fp2_java_speed_note">দ্রুত বা ধীর হিসেবে সেট করা গেমপ্যাড বোতাম (নিয়ন্ত্রণ) এটি চালু ও বন্ধ করে: গেমের নিজস্ব সময় এই গতিতে চলে</string>
+    <string name="mb_fp2_java_speed_note">«গতি বাড়ানো» বা «গতি কমানো» হিসেবে সেট করা গেমপ্যাড বোতাম (নিয়ন্ত্রণ) এটি চালু ও বন্ধ করে: গেমের নিজস্ব সময় এই গতিতে চলে</string>
 </resources>

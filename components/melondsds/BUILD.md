@@ -6,7 +6,7 @@ same paths as in Emuvo's repository, so `emuvo/` is the "open tree" the steps be
 (`CORES_WORK=../upstream-src`). Emuvo's modifications are listed in `patches/PATCHES.tsv`.
 
 
-Source tree of Emuvo: commit 4ddc7e7c952f3f4e5034843ee3a6af1ec974264d, app versionName 0.2.1 / versionCode 6, edition prod.
+Source tree of Emuvo: commit 9a932695cf1bbc083d101f5b1285e23a348aec45, app versionName 0.2.2 / versionCode 7, edition prod.
 NDS; no Emuvo patch; CMake fetches further dependencies at configure time (see MISSING).
 
 Status: **MISSING upstream tree**.

@@ -46,6 +46,6 @@
     <string name="mb_ss_play_full">Chơi toàn màn hình</string>
     <string name="mb_ss_no">Không</string>
     <string name="mb_eng_missing">%1$s: bản này thiếu màn hình trò chơi.</string>
-    <string name="mb_eng_no_picture">Trò chơi không hiện hình. Menu → Báo lỗi.</string>
+    <string name="mb_eng_no_picture">Trò chơi không hiện hình. Menu → Báo cáo sự cố.</string>
     <string name="mb_eng_no_states">Trình giả lập này không lưu được trạng thái: hãy lưu ngay trong trò chơi.</string>
 </resources>

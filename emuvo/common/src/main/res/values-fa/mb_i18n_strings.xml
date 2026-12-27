@@ -16,7 +16,7 @@
     <string name="mb_state_confirm_load_note">آنچه از زمان آن ذخیره بازی کرده‌اید از دست می‌رود.</string>
     <string name="mb_state_confirm_load_yes">بارگیری</string>
     <string name="mb_state_confirm_never">دیگر نپرس</string>
-    <string name="mb_state_confirm_never_note">ذخیره و بارگذاری دیگر سؤال نمی‌پرسند. برای برگرداندن سؤال: تنظیمات ← ذخیره‌ها و فایل‌ها ← تأیید بازنویسی و بارگیری ذخیره‌ها.</string>
+    <string name="mb_state_confirm_never_note">ذخیره و بارگیری دیگر سؤال نمی‌پرسند. برای برگرداندن سؤال: تنظیمات ← ذخیره‌ها و فایل‌ها ← تأیید بازنویسی و بارگیری ذخیره‌ها.</string>
     <string name="mb_shot_saved">اسکرین‌شات ذخیره شد: %1$s</string>
     <string name="mb_shot_failed">گرفتن اسکرین‌شات ممکن نشد</string>
     <string name="mb_playeng_load_failed">بارگیری ممکن نشد: هنوز ذخیره سریعی نیست، یا مربوط به بازی دیگری است</string>

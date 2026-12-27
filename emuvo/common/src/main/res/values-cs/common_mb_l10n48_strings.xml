@@ -19,9 +19,9 @@
     <string name="mb_gp_tune_off">Dostupné, když je připojen gamepad</string>
     <string name="mb_pe_hidden_keys">Skrytá tlačítka</string>
     <string name="mb_nav_sections">Sekce</string>
-    <string name="mb_stream_pin_busy">Příliš mnoho chybných PINů na telefonu s hrou. Zkuste to znovu za %1$d s.</string>
+    <string name="mb_stream_pin_busy">Příliš mnoho chybných PINů na telefonu se hrou. Zkuste to znovu za %1$d s.</string>
     <string name="mb_save_no_space_progress">Málo místa: postup ve hře nebyl uložen. Uvolněte místo v zařízení.</string>
-    <string name="mb_stream_pin_locked">Příliš mnoho chybných PINů na telefonu s hrou. Zkuste to znovu za %1$s</string>
+    <string name="mb_stream_pin_locked">Příliš mnoho chybných PINů na telefonu se hrou. Zkuste to znovu za %1$s</string>
     <string name="mb_stream_q_res">Rozlišení</string>
     <string name="mb_stream_q_done">Hotovo</string>
     <string name="mb_stream_q_fast_note">menší zpoždění</string>

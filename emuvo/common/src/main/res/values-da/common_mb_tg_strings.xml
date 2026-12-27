@@ -23,7 +23,7 @@
     <string name="mb_tg_here">På netværket · samme spil</string>
     <string name="mb_tg_appear">Dukker op her af sig selv</string>
     <string name="mb_tg_s2">Den anden åbner det samme spil</string>
-    <string name="mb_tg_s2n">Han dukker op til venstre af sig selv</string>
+    <string name="mb_tg_s2n">Den anden dukker op til venstre af sig selv</string>
     <string name="mb_tg_s2_done">%1$s er her</string>
     <string name="mb_tg_s3">I spillets egen menu — multiplayer</string>
     <string name="mb_tg_s3n_java">Den ene — «Opret», den anden — «Find»</string>

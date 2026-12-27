@@ -28,7 +28,7 @@
     <string name="mb_pl2_pad_how">طريقة التوصيل</string>
     <string name="mb_pl2_pad_s1">اضغط مطولًا على زر الاقتران حتى يومض المؤشر</string>
     <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — الزر على الحافة العلوية · غيرها — راجع الدليل</string>
-    <string name="mb_pl2_pad_s2">المسها في القائمة</string>
+    <string name="mb_pl2_pad_s2">المسه في القائمة</string>
     <string name="mb_pl2_pad_s3">تم — يصبح ذراع التحكم اللاعب التالي</string>
-    <string name="mb_pl2_pad_usb">تتصل ذراع التحكم عبر USB تلقائيًا</string>
+    <string name="mb_pl2_pad_usb">يتصل ذراع التحكم عبر USB تلقائيًا</string>
 </resources>

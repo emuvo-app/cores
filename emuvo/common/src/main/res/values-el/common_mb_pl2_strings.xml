@@ -13,7 +13,7 @@
     <string name="mb_pl2_pin_for_other">PIN για το δεύτερο τηλέφωνο</string>
     <string name="mb_pl2_h_other">Στο άλλο τηλέφωνο</string>
     <string name="mb_pl2_net_o1">Ανοίξτε το ίδιο παιχνίδι</string>
-    <string name="mb_pl2_net_o2">⋮ → Παίκτες → Δικτυακό παιχνίδι → Συμμετοχή</string>
+    <string name="mb_pl2_net_o2">⋮ → Παίκτες → Παιχνίδι μέσω δικτύου → Συμμετοχή</string>
     <string name="mb_pl2_net_o3">Επιλέξτε αυτό το τηλέφωνο ή εισαγάγετε το PIN</string>
     <string name="mb_pl2_net_host_n">Είστε ο παίκτης 1</string>
     <string name="mb_pl2_net_join_n">Είστε ο παίκτης 2</string>

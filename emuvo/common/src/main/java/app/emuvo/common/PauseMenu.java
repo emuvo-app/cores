@@ -1966,13 +1966,7 @@ public final class PauseMenu {
 	 */
 	static void centreOnDisplay(Window w) {
 		if (w == null || android.os.Build.VERSION.SDK_INT < 28) return;
-		android.view.WindowManager.LayoutParams lp = w.getAttributes();
-		int want = android.os.Build.VERSION.SDK_INT >= 30 ? android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS
-				: android.view.WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES;
-		if (lp.layoutInDisplayCutoutMode != want) {
-			lp.layoutInDisplayCutoutMode = want;
-			w.setAttributes(lp);
-		}
+		SystemBars.underCutout(w);
 	}
 
 	/** A line icon in the menu's light grey. */

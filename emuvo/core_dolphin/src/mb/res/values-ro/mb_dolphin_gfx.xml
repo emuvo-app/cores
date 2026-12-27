@@ -7,6 +7,6 @@
     <string name="mb_dolphin_gfx_continue">Continuă oricum</string>
     <string name="mb_dolphin_gfx_fix">Dezactivează Dual Core și repornește</string>
     <string name="mb_dolphin_gfx_off">„Dual Core” este dezactivat pentru acest joc</string>
-    <string name="mb_dolphin_gfx_off_note">Jocul pornește din nou. Salvările jocului și sloturile tale rămân.</string>
+    <string name="mb_dolphin_gfx_off_note">Jocul pornește din nou. Salvările jocului și sloturile dvs. rămân.</string>
     <string name="mb_dolphin_gfx_done">„Dual Core” dezactivat pentru %1$s · se activează din „Setările jocului”</string>
 </resources>

@@ -7,10 +7,10 @@
     <string name="mb_tg_help_title">둘이 함께 하는 법</string>
     <string name="mb_tg_h1">1. 둘이 같은 Wi-Fi</string>
     <string name="mb_tg_h1n">보통 집 Wi-Fi: 둘 다 거기에 연결. Wi-Fi가 없으면 한 명이 «핫스팟»을 누르고, 다른 한 명이 «Wi-Fi 선택»에서 그것을 고릅니다.</string>
-    <string name="mb_tg_h2">2. 둘 다 게임을 연다</string>
+    <string name="mb_tg_h2">2. 둘 다 게임 열기</string>
     <string name="mb_tg_h2n">같은 게임. 그 메뉴에서 멀티플레이(«Bluetooth», «Ad Hoc», «Wireless» 등).</string>
     <string name="mb_tg_h3">3. 한 명은 «만들기», 다른 한 명은 «찾기»</string>
-    <string name="mb_tg_h3n">게임 자체 메뉴에서(«서버» / «클라이언트», «Host» / «Join» 등). 친구가 «플레이어» 왼쪽에 나타납니다.</string>
+    <string name="mb_tg_h3n">게임 자체 메뉴에서(«서버» / «클라이언트», «Host» / «Join» 등). 친구가 왼쪽 «플레이어»에 나타납니다.</string>
     <string name="mb_tg_ok">알겠어요</string>
     <string name="mb_tg_you">나</string>
     <string name="mb_tg_friend">친구</string>
@@ -22,7 +22,7 @@
     <string name="mb_tg_same_file">두 휴대폰에 같은 게임 파일.</string>
     <string name="mb_tg_here">네트워크에 있음 · 같은 게임</string>
     <string name="mb_tg_appear">여기에 저절로 나타납니다</string>
-    <string name="mb_tg_s2">다른 한 명이 같은 게임을 연다</string>
+    <string name="mb_tg_s2">다른 한 명이 같은 게임을 엽니다</string>
     <string name="mb_tg_s2n">왼쪽에 저절로 나타납니다</string>
     <string name="mb_tg_s2_done">%1$s 있음</string>
     <string name="mb_tg_s3">게임 자체 메뉴에서 멀티플레이</string>

@@ -2,7 +2,7 @@
 <resources>
     <!-- MASTER-04 pack ro: machine-prepared, needs review by a native speaker -->
     <string name="mb_pw_who">Cine joacă · %1$d</string>
-    <string name="mb_pw_you">Jucătorul 1 · tu</string>
+    <string name="mb_pw_you">Jucătorul 1 · dvs.</string>
     <string name="mb_pw_touch">Butoane pe ecran</string>
     <string name="mb_pw_src_pad">%1$s · controller</string>
     <string name="mb_pw_src_stream">%1$s · transmisie</string>

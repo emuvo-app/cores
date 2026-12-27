@@ -21,9 +21,9 @@
     <string name="mb_tg_sub_psp">PSP · Ad Hoc lewat Wi-Fi</string>
     <string name="mb_tg_same_file">File game yang sama di kedua ponsel.</string>
     <string name="mb_tg_here">Di jaringan · game yang sama</string>
-    <string name="mb_tg_appear">Akan muncul di sini sendiri</string>
+    <string name="mb_tg_appear">Akan muncul sendiri di sini</string>
     <string name="mb_tg_s2">Yang lain membuka game yang sama</string>
-    <string name="mb_tg_s2n">Dia akan muncul di kiri sendiri</string>
+    <string name="mb_tg_s2n">Dia akan muncul sendiri di kiri</string>
     <string name="mb_tg_s2_done">%1$s ada di sini</string>
     <string name="mb_tg_s3">Di menu game itu sendiri — multipemain</string>
     <string name="mb_tg_s3n_java">Satu — «Buat», yang lain — «Cari»</string>

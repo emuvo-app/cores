@@ -1,11 +1,11 @@
-# Emuvo 0.2.1-6: open-source components
+# Emuvo 0.2.2-7: open-source components
 
 | | |
 |---|---|
-| App version | versionName 0.2.1, versionCode 6 |
+| App version | versionName 0.2.2, versionCode 7 |
 | Edition | prod |
-| Emuvo source commit | `4ddc7e7c952f3f4e5034843ee3a6af1ec974264d` |
-| Tag | `release/0.2.1-6` |
+| Emuvo source commit | `9a932695cf1bbc083d101f5b1285e23a348aec45` |
+| Tag | `release/0.2.2-7` |
 
 | Component | Licences | Upstream | Commit | Status |
 |---|---|---|---|---|

@@ -42,7 +42,7 @@
     <string name="mb_ss_mirror">Zrkadliť obrazovku telefónu</string>
     <string name="mb_ss_mirror_note">Ako predtým: televízor ukazuje to, čo telefón.</string>
     <string name="mb_ss_ask">Opýtať sa pri pripojení</string>
-    <string name="mb_ss_connected">TV pripojený</string>
+    <string name="mb_ss_connected">TV pripojená</string>
     <string name="mb_ss_play_full">Hrať na celú obrazovku</string>
     <string name="mb_ss_no">Nie</string>
     <string name="mb_eng_missing">%1$s: v tejto verzii chýba herná obrazovka.</string>

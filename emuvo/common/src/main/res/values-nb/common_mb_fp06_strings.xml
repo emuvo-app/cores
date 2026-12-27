@@ -11,6 +11,6 @@
     <string name="mb_hap_strong">Sterk</string>
     <string name="mb_hap_no_strength">Denne telefonen kan ikke endre styrken</string>
     <string name="mb_hap_rumble">Vibrasjonsstyrke i spill</string>
-    <string name="mb_hap_rumble_note">Motorer i telefon og spillkontroll, for hver konsoll med vibrasjon</string>
-    <string name="mb_hap_rumble_note_pad">Motorer i spillkontrollen; telefonens motor har én styrke</string>
+    <string name="mb_hap_rumble_note">Motorer i telefon og spillkontroller, for hver konsoll med vibrasjon</string>
+    <string name="mb_hap_rumble_note_pad">Motorer i spillkontrolleren; telefonens motor har én styrke</string>
 </resources>

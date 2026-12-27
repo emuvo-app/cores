@@ -3,7 +3,7 @@
 <resources>
     <string name="mb_hap_header">कंपन</string>
     <string name="mb_hap_master">कंपन</string>
-    <string name="mb_hap_master_note">बंद: कुछ भी नहीं कांपेगा — बटन, गेम, गेमपैड</string>
+    <string name="mb_hap_master_note">बंद: कुछ भी नहीं काँपेगा — बटन, गेम, गेमपैड</string>
     <string name="mb_hap_buttons">स्क्रीन पर बटन</string>
     <string name="mb_hap_button_strength">बटन कंपन की तीव्रता</string>
     <string name="mb_hap_light">हल्का</string>

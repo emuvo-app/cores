@@ -35,7 +35,7 @@
     <string name="mb_fp_no_space">ප්‍රමාණවත් ඉඩ නැත: කිසිවක් වෙනස් නොකළා</string>
     <string name="mb_fp_failed">කළ නොහැකි විය: කිසිවක් වෙනස් නොකළා</string>
     <string name="mb_fp_label_hint">සුරැකීමේ නම</string>
-    <string name="mb_fp_slot_locked_note">අගුළු දමා ඇත: පූරණය සහ නිර්යාත කළ හැක, උඩින් ලිවීම හෝ මැකීම කළ නොහැක</string>
+    <string name="mb_fp_slot_locked_note">අගුළු දමා ඇත: පූරණය සහ අපනයනය කළ හැක, උඩින් ලිවීම හෝ මැකීම කළ නොහැක</string>
     <string name="mb_fp_import_locked">අගුළු දැමූ සුරැකීම් ප්‍රතිස්ථාපනය නොකළා: %1$d</string>
     <string name="mb_fp_delete_locked">මෙම ක්‍රීඩාවට අගුළු දැමූ සුරැකීම් ඇත: ඒවා තබා ඇත. මැකීමට සුරැකීම් තුළ අගුළු හරින්න.</string>
     <string name="mb_fp_safe_failed_title">ක්‍රීඩාව පසුගිය වතාවේ ආරම්භ නොවීය</string>

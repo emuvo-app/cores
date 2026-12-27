@@ -1298,9 +1298,11 @@ public class MbPspActivity extends PpssppActivity implements MbBridge.Listener {
 	 * again from where it is (its resume point), once. A change is made only when seen twice in a row, never in the
 	 * first seconds after a start, and never while the game is being stopped.
 	 */
+	private boolean visible;
 	private final Runnable adhocAuto = new Runnable() {
 		@Override
 		public void run() {
+			if (!visible) return; // onStart starts it again (it went on in the background and was found by other phones)
 			handler.postDelayed(this, ADHOC_AUTO_MS);
 			app.emuvo.common.LanPresence.refresh();
 			if (!gameRunning || closing) return;
@@ -1581,7 +1583,7 @@ public class MbPspActivity extends PpssppActivity implements MbBridge.Listener {
 		registerAdhocHost(); // hosting two phones over Wi-Fi: found by the other phone
 		// (owner, 2026-12-13 21:32) the other phones with this game on the Wi-Fi see this one at once, and Emuvo itself
 		// decides which phone runs the game's ad-hoc server
-		app.emuvo.common.LanPresence.start(this, "psp", presenceKey(id), adhocRole());
+		if (visible) app.emuvo.common.LanPresence.start(this, "psp", presenceKey(id), adhocRole());
 		adhocSince = android.os.SystemClock.elapsedRealtime();
 		handler.removeCallbacks(adhocAuto);
 		handler.postDelayed(adhocAuto, ADHOC_AUTO_MS);
@@ -1652,12 +1654,19 @@ public class MbPspActivity extends PpssppActivity implements MbBridge.Listener {
 	@Override
 	protected void onStart() {
 		super.onStart();
+		visible = true;
+		if (gameRunning) {
+			handler.removeCallbacks(adhocAuto);
+			handler.postDelayed(adhocAuto, ADHOC_AUTO_MS);
+		}
 		if (gameRunning) app.emuvo.common.LanPresence.start(this, "psp", presenceKey(null),
 				adhocServerNow == null || adhocServerNow.equals(app.emuvo.common.PspAdhoc.localAddress()) ? adhocRole() : "join " + adhocServerNow);
 	}
 
 	@Override
 	protected void onStop() {
+		visible = false;
+		handler.removeCallbacks(adhocAuto);
 		if (!isChangingConfigurations()) app.emuvo.common.LanPresence.stop();
 		super.onStop();
 	}

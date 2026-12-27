@@ -16,6 +16,6 @@
     <string name="mb_rp_link_gba">Link-kabel</string>
     <string name="mb_rp_link_nds">DS trådløst</string>
     <string name="mb_rp_link_on">Pågår · konsoller koblet sammen</string>
-    <string name="mb_rp_link_off">Opptil %1$d telefoner på ett wifi</string>
+    <string name="mb_rp_link_off">Opptil %1$d telefoner på ett Wi-Fi</string>
     <string name="mb_rp_one_each">%1$s: én spiller per konsoll</string>
 </resources>

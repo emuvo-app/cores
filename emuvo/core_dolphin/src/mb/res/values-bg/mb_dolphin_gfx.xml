@@ -7,6 +7,6 @@
     <string name="mb_dolphin_gfx_continue">Продължи така</string>
     <string name="mb_dolphin_gfx_fix">Изключи Dual Core и рестартирай</string>
     <string name="mb_dolphin_gfx_off">«Dual Core» е изключен за тази игра</string>
-    <string name="mb_dolphin_gfx_off_note">Играта започва отначало. Записите на играта и слотовете ви са запазени.</string>
+    <string name="mb_dolphin_gfx_off_note">Играта се стартира отново. Записите на играта и слотовете ви са запазени.</string>
     <string name="mb_dolphin_gfx_done">«Dual Core» е изключен за %1$s · може да се включи в «Настройки на играта»</string>
 </resources>

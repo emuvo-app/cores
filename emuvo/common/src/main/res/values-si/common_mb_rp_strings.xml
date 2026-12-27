@@ -6,7 +6,7 @@
     <string name="mb_rp_tap_off">%1$s අවශ්‍ය නැත</string>
     <string name="mb_rp_tap_two">දෙක × %1$s</string>
     <string name="mb_rp_auto">ස්වයංක්‍රීය, ක්‍රීඩා ලැයිස්තුවට අනුව</string>
-    <string name="mb_rp_phone_note">බ්‍රව්සරයේ පිටුවක්, QR කේතයෙන්</string>
+    <string name="mb_rp_phone_note">බ්‍රවුසරයේ පිටුවක්, QR කේතයෙන්</string>
     <string name="mb_rp_stream_note">රූපය සහ ශබ්දය අනෙක් දුරකථනවලට</string>
     <string name="mb_rp_watching">නරඹයි: %1$d · එක් එක් අයට තම ක්‍රීඩකයා, ශබ්දය සමඟ</string>
     <string name="mb_rp_stream_only">නරඹයි: %1$d · රූපය සහ ශබ්දය පමණි</string>

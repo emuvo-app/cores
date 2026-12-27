@@ -22,7 +22,7 @@
     <string name="mb_stream_pin_busy">ଗେମ ଫୋନରେ ବହୁତ ଭୁଲ PIN। %1$d ସେକେଣ୍ଡ ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
     <string name="mb_save_no_space_progress">ସ୍ଥାନ କମ: ଗେମର ଅଗ୍ରଗତି ସେଭ ହେଲା ନାହିଁ। ଡିଭାଇସରେ ସ୍ଥାନ ଖାଲି କରନ୍ତୁ।</string>
     <string name="mb_stream_pin_locked">ଗେମ ଫୋନରେ ବହୁତ ଭୁଲ PIN। ପୁଣି ଚେଷ୍ଟା: %1$s ପରେ</string>
-    <string name="mb_stream_q_res">ରିଜୋଲ୍ୟୁସନ</string>
+    <string name="mb_stream_q_res">ରେଜୋଲ୍ୟୁସନ୍</string>
     <string name="mb_stream_q_done">ହୋଇଗଲା</string>
     <string name="mb_stream_q_fast_note">କମ ବିଳମ୍ବ</string>
     <string name="mb_stream_q_high_note">ଭଲ ଛବି</string>

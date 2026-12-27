@@ -12,7 +12,7 @@
     <string name="mb_psp_waiting_at">බලා සිටිමු · ලිපිනය %1$s</string>
     <string name="mb_psp_joined_to">%1$s වෙත සම්බන්ධයි</string>
     <string name="mb_psp_others">වෙනත් දුරකථන</string>
-    <string name="mb_psp_hint">ක්‍රීඩකයන් ගණන ක්‍රීඩාවම තීරණය කරයි (PSP: 16 දක්වා).</string>
+    <string name="mb_psp_hint">ක්‍රීඩකයින් ගණන ක්‍රීඩාවම තීරණය කරයි (PSP: 16 දක්වා).</string>
     <string name="mb_psp_created_at">සෑදුවා · ලිපිනය %1$s</string>
     <string name="mb_psp_way">ජාල ක්‍රීඩාව (Ad Hoc)</string>
     <string name="mb_psp_s2">එකක් ක්‍රීඩාව සාදයි</string>
@@ -20,7 +20,7 @@
     <string name="mb_psp_s2n">ක්‍රීඩාව නැවත ආරම්භ වේ, ප්‍රගතිය රැඳේ</string>
     <string name="mb_psp_create">සාදන්න</string>
     <string name="mb_psp_s3">අනෙක් අය එක්වේ</string>
-    <string name="mb_psp_s3_host">අනෙක් දුරකථනවල: ක්‍රීඩකයන් → එක්වන්න</string>
+    <string name="mb_psp_s3_host">අනෙක් දුරකථනවල: ක්‍රීඩකයින් → එක්වන්න</string>
     <string name="mb_psp_s3n">ක්‍රීඩාව ඇති දුරකථන ලැයිස්තුව ඉබේම පෙනේ</string>
     <string name="mb_psp_s4">ක්‍රීඩාවේම මෙනුවේ බහු ක්‍රීඩක</string>
     <string name="mb_psp_s4n">Ad Hoc / «බහු ක්‍රීඩක» — එක් එක් ක්‍රීඩාව වෙනස් ලෙස නම් කරයි</string>

@@ -6,7 +6,7 @@
     <string name="mb_pw_net_create_note">Jy is speler 1, die ander sluit aan</string>
     <string name="mb_pw_net_join_note">By die foon wat die speletjie geskep het</string>
     <string name="mb_pw_net_s1">Koppel aan dieselfde Wi-Fi-netwerk</string>
-    <string name="mb_pw_net_s1n">Albei fone op een netwerk of hotspot</string>
+    <string name="mb_pw_net_s1n">Albei fone op een netwerk of warmkol</string>
     <string name="mb_pw_net_s2">Dieselfde speletjielêer op albei fone</string>
     <string name="mb_pw_net_s2n">Anders kan hulle nie koppel nie</string>
     <string name="mb_pw_net_s3">Een skep, die ander sluit aan</string>
@@ -19,7 +19,7 @@
     <string name="mb_pw_bt_on">Aan</string>
     <string name="mb_pw_bt_off">Af</string>
     <string name="mb_pw_appears_left">Verskyn vanself links</string>
-    <string name="mb_pw_none_yet">Nog niemand</string>
+    <string name="mb_pw_none_yet">Nog niemand nie</string>
     <string name="mb_pw_tap_to_connect">Tik om te koppel</string>
     <string name="mb_pw_qr">QR-kode</string>
     <string name="mb_pw_connected_n">Gekoppel · %1$d</string>

@@ -8,12 +8,12 @@
     <string name="mb_pl2_qr_s2">Leia o código QR com a câmara dele</string>
     <string name="mb_pl2_qr_s3">Segure-o na horizontal — passa a ser o próximo jogador</string>
     <string name="mb_pl2_qr_browser">ou abra o endereço no navegador</string>
-    <string name="mb_pl2_room">Vagas livres: %1$d de %2$d · aberto por mais %3$d min</string>
+    <string name="mb_pl2_room">Lugares livres: %1$d de %2$d · aberto por mais %3$d min</string>
     <string name="mb_pl2_wifi">Definições de Wi-Fi</string>
     <string name="mb_pl2_pin_for_other">PIN para o segundo telemóvel</string>
     <string name="mb_pl2_h_other">No outro telemóvel</string>
     <string name="mb_pl2_net_o1">Abra o mesmo jogo</string>
-    <string name="mb_pl2_net_o2">⋮ → Jogadores → Jogo em rede → Entrar</string>
+    <string name="mb_pl2_net_o2">⋮ → Jogadores → Jogo em rede → Juntar-se</string>
     <string name="mb_pl2_net_o3">Escolha este telemóvel ou introduza o PIN</string>
     <string name="mb_pl2_net_host_n">É o jogador 1</string>
     <string name="mb_pl2_net_join_n">É o jogador 2</string>

@@ -8,7 +8,7 @@
     <string name="mb_tune_ud">⇅ Tepa-past</string>
     <string name="mb_tune_left">Chap stik</string>
     <string name="mb_tune_right">O‘ng stik</string>
-    <string name="mb_tune_trigger_label">Tepki</string>
+    <string name="mb_tune_trigger_label">Trigger</string>
     <string name="mb_tune_pressed">Bosilgan</string>
     <string name="mb_tune_not_pressed">Bosilmagan</string>
     <string name="mb_pad_setup_standard">↺ Standart</string>
@@ -22,7 +22,7 @@
     <string name="mb_stream_pin_busy">O‘yin telefonida noto‘g‘ri PIN juda ko‘p kiritildi. %1$d soniyadan keyin urinib ko‘ring.</string>
     <string name="mb_save_no_space_progress">Joy yetarli emas: o‘yindagi natija saqlanmadi. Qurilmada joy bo‘shating.</string>
     <string name="mb_stream_pin_locked">O‘yin telefonida noto‘g‘ri PIN juda ko‘p kiritildi. Qayta urinish: %1$s dan keyin</string>
-    <string name="mb_stream_q_res">Ruxsat</string>
+    <string name="mb_stream_q_res">Oʻlcham</string>
     <string name="mb_stream_q_done">Tayyor</string>
     <string name="mb_stream_q_fast_note">kechikish kamroq</string>
     <string name="mb_stream_q_high_note">tasvir yaxshiroq</string>

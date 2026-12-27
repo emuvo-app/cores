@@ -19,7 +19,7 @@
     <string name="mb_state_confirm_never_note">Opslaan en laden vragen het niet meer. Vraag weer aanzetten: Instellingen → Opslagen en bestanden → Overschrijven en laden van opslagen bevestigen.</string>
     <string name="mb_shot_saved">Screenshot opgeslagen: %1$s</string>
     <string name="mb_shot_failed">Kon geen screenshot maken</string>
-    <string name="mb_playeng_load_failed">Kon niet laden: nog geen snelle save, of hij is van een andere game</string>
+    <string name="mb_playeng_load_failed">Kon niet laden: nog geen snelle opslag, of hij is van een andere game</string>
     <string name="mb_playeng_loaded">Geladen</string>
     <string name="mb_playeng_not_started">De game wordt nog gestart</string>
     <string name="mb_playeng_boot_failed">De PS2-emulator kon deze game niet starten: %1$s</string>

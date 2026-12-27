@@ -16,7 +16,7 @@
     <string name="mb_prof_header">設定檔</string>
     <string name="mb_prof_title">操作設定檔</string>
     <string name="mb_prof_count">已儲存：%1$d</string>
-    <string name="mb_prof_note">佈局、按鍵、連發 / 巨集 / 快捷鍵、搖桿、震動、主題：用於某個主機、遊戲或手把</string>
+    <string name="mb_prof_note">配置、按鍵、連發 / 巨集 / 快捷鍵、搖桿、震動、主題：用於某個主機、遊戲或手把</string>
     <string name="mb_prof_create">用目前設定建立設定檔</string>
     <string name="mb_prof_import">從檔案匯入</string>
     <string name="mb_prof_scope_game">遊戲：%1$s</string>

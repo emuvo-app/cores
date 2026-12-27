@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d से</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">इस गेम की गति नहीं बदल सकती: इसे इसके लिए तैयार नहीं किया जा सका</string>
-    <string name="mb_fp2_java_speed_note">तेज़ या धीमा पर सेट किया गया गेमपैड बटन (नियंत्रण) इसे चालू और बंद करता है: गेम का अपना समय इसी गति से चलता है</string>
+    <string name="mb_fp2_java_speed_note">«तेज़ करें» या «धीमा करें» पर सेट किया गया गेमपैड बटन (नियंत्रण) इसे चालू और बंद करता है: गेम का अपना समय इसी गति से चलता है</string>
 </resources>

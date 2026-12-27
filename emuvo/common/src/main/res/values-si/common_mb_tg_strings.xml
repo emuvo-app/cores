@@ -10,7 +10,7 @@
     <string name="mb_tg_h2">2. දෙදෙනාම ක්‍රීඩාව විවෘත කරයි</string>
     <string name="mb_tg_h2n">එකම ක්‍රීඩාව. එහි මෙනුවේ — බහු ක්‍රීඩක («Bluetooth», «Ad Hoc», «Wireless» විය හැක).</string>
     <string name="mb_tg_h3">3. එක් අයෙක් — «සාදන්න», අනෙකා — «සොයන්න»</string>
-    <string name="mb_tg_h3n">ක්‍රීඩාවේම මෙනුවේ («සේවාදායකය» / «සේවාලාභියා», «Host» / «Join» විය හැක). මිතුරා «ක්‍රීඩකයන්» හි වම් පැත්තේ පෙනේ.</string>
+    <string name="mb_tg_h3n">ක්‍රීඩාවේම මෙනුවේ («සේවාදායකය» / «සේවාලාභියා», «Host» / «Join» විය හැක). මිතුරා «ක්‍රීඩකයින්» හි වම් පැත්තේ පෙනේ.</string>
     <string name="mb_tg_ok">තේරුණා</string>
     <string name="mb_tg_you">ඔබ</string>
     <string name="mb_tg_friend">මිතුරා</string>
@@ -23,7 +23,7 @@
     <string name="mb_tg_here">ජාලයේ · එකම ක්‍රීඩාව</string>
     <string name="mb_tg_appear">මෙහි ඉබේ පෙනේ</string>
     <string name="mb_tg_s2">අනෙකා එකම ක්‍රීඩාව විවෘත කරයි</string>
-    <string name="mb_tg_s2n">ඔහු වම් පැත්තේ ඉබේ පෙනේ</string>
+    <string name="mb_tg_s2n">එම අය වම් පැත්තේ ඉබේ පෙනේ</string>
     <string name="mb_tg_s2_done">%1$s මෙහි</string>
     <string name="mb_tg_s3">ක්‍රීඩාවේම මෙනුවේ — බහු ක්‍රීඩක</string>
     <string name="mb_tg_s3n_java">එක් අයෙක් — «සාදන්න», අනෙකා — «සොයන්න»</string>

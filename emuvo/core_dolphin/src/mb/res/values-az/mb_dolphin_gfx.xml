@@ -8,5 +8,5 @@
     <string name="mb_dolphin_gfx_fix">Dual Core-u söndür və yenidən başlat</string>
     <string name="mb_dolphin_gfx_off">Bu oyun üçün «Dual Core» söndürüldü</string>
     <string name="mb_dolphin_gfx_off_note">Oyun yenidən başlayır. Oyun yaddaşları və slotlarınız yerindədir.</string>
-    <string name="mb_dolphin_gfx_done">%1$s üçün «Dual Core» sönülüdür · «Oyun ayarları»nda yandırmaq olar</string>
+    <string name="mb_dolphin_gfx_done">%1$s üçün «Dual Core» söndürülüb · «Oyun ayarları»nda yandırmaq olar</string>
 </resources>

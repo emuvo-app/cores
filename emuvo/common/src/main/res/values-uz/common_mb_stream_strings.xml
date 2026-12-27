@@ -33,7 +33,7 @@
     <string name="mb_adhoc_note">Ikki kishilik rejimi (ad-hoc) bor PSP oʻyinlari uchun: ikkala telefon bir xil Wi-Fi’da yoki biridagi hotspotda, ikkalasida bir xil oʻyin, soʻng oʻyinning oʻz menyusida ikki kishilik rejimni tanlang. Oʻyin oʻsha joydan qayta boshlanadi.</string>
     <string name="mb_adhoc_host">Xost boʻlish</string>
     <string name="mb_adhoc_join">Qoʻshilish</string>
-    <string name="mb_adhoc_off">Oʻchiq</string>
+    <string name="mb_adhoc_off">Oʻchirish</string>
     <string name="mb_adhoc_searching">Xost telefon qidirilmoqda…</string>
     <string name="mb_adhoc_found">PSP oʻyinini xostlayotgan telefonlar</string>
     <string name="mb_net_title">Ikki telefon, har birida oʻyin</string>

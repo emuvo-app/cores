@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Emuvo UI in this language (machine translation, reviewed by checks: placeholders, tags) -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="mb_armsx2_no_engine">Bu versiyada “BIOS bilan” PS2 dvigateli yoʻq.</string>
+    <string name="mb_armsx2_no_engine">Bu versiyada ARMSX2 PS2 emulyatori yoʻq.</string>
     <string name="mb_armsx2_game_missing">Oʻyin fayli topilmayapti.</string>
     <string name="mb_armsx2_boot_failed">Oʻyinni ishga tushirib boʻlmadi: %1$s</string>
     <string name="mb_armsx2_state_save_failed">Saqlab boʻlmadi</string>

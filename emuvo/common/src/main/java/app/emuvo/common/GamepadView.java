@@ -1205,11 +1205,12 @@ public class GamepadView extends View {
 			buttons.add(new Button(start, startKey, GROUP_CENTER, x, 0, 0xFF3A3F47, 0.6f, true));
 			x += 2.6f;
 		}
-		if (fast) {
-			buttons.add(new Button(FAST_LABEL, KEY_FAST_FORWARD, GROUP_CENTER, x, 0, 0xFF3A3F47, 0.6f, true));
+		// (owner 2026-12-26 00:09, on every emulator, as Java since 2026-12-24) slower on the left, faster on the right
+		if (slow) {
+			buttons.add(new Button(SLOW_LABEL, KEY_SLOW_MOTION, GROUP_CENTER, x, 0, 0xFF3A3F47, 0.6f, true));
 			x += 2.6f;
 		}
-		if (slow) buttons.add(new Button(SLOW_LABEL, KEY_SLOW_MOTION, GROUP_CENTER, x, 0, 0xFF3A3F47, 0.6f, true));
+		if (fast) buttons.add(new Button(FAST_LABEL, KEY_FAST_FORWARD, GROUP_CENTER, x, 0, 0xFF3A3F47, 0.6f, true));
 	}
 
 	/** The game screen can fast-forward (setFastForwardSupported), so the » button may be shown. */

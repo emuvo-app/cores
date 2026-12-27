@@ -13,7 +13,7 @@
     <string name="mb_pl2_pin_for_other">PIN per al segon telèfon</string>
     <string name="mb_pl2_h_other">A l\'altre telèfon</string>
     <string name="mb_pl2_net_o1">Obre el mateix joc</string>
-    <string name="mb_pl2_net_o2">⋮ → Jugadors → Joc en xarxa → Uneix-t\'hi</string>
+    <string name="mb_pl2_net_o2">⋮ → Jugadors → Joc en xarxa → Uneix-te</string>
     <string name="mb_pl2_net_o3">Tria aquest telèfon o introdueix el PIN</string>
     <string name="mb_pl2_net_host_n">Ets el jugador 1</string>
     <string name="mb_pl2_net_join_n">Ets el jugador 2</string>
@@ -26,7 +26,7 @@
     <string name="mb_pl2_stream_o1">Obre Emuvo → + → «Uneix-te a un joc»</string>
     <string name="mb_pl2_stream_o2">Tria aquest joc i introdueix el PIN</string>
     <string name="mb_pl2_pad_how">Com connectar</string>
-    <string name="mb_pl2_pad_s1">Mantén premut el botó d’emparellament fins que el llum parpellegi</string>
+    <string name="mb_pl2_pad_s1">Mantén premut el botó de vinculació fins que el llum parpellegi</string>
     <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — el botó de la vora superior · altres — consulta el manual</string>
     <string name="mb_pl2_pad_s2">Toca\'l a la llista</string>
     <string name="mb_pl2_pad_s3">Fet: el comandament serà el jugador següent</string>

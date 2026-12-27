@@ -52,7 +52,7 @@
     <string name="mb_prof_replace">Substituir</string>
     <string name="mb_prof_keep_both">Manter os dois</string>
     <string name="mb_room_ask">%1$s quer entrar</string>
-    <string name="mb_room_ask_note">Vagas livres: %1$d de %2$d. Deixar este telemóvel entrar?</string>
+    <string name="mb_room_ask_note">Lugares livres: %1$d de %2$d. Deixar este telemóvel entrar?</string>
     <string name="mb_room_allow">Deixar entrar</string>
     <string name="mb_room_deny">Não deixar entrar</string>
     <string name="mb_room_info">Sala «%1$s»: livres %2$d de %3$d. Novos telemóveis podem entrar por %4$d min.</string>

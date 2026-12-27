@@ -12,11 +12,11 @@
     <string name="mb_tune_pressed">Pritisnut</string>
     <string name="mb_tune_not_pressed">Nije pritisnut</string>
     <string name="mb_pad_setup_standard">↺ Zadano</string>
-    <string name="mb_gpx_title">GAMEPAD</string>
-    <string name="mb_gp_hint_off">Uključite gamepad i povežite ga Bluetoothom ili kabelom — Emuvo će ga sam pronaći</string>
+    <string name="mb_gpx_title">KONTROLER</string>
+    <string name="mb_gp_hint_off">Uključite kontroler i povežite ga Bluetoothom ili kabelom — Emuvo će ga sam pronaći</string>
     <string name="mb_gp_hint_on">Povezano · tipke za %1$s već su postavljene</string>
-    <string name="mb_gp_setup_sub">Koja je tipka gamepada koja tipka za %1$s</string>
-    <string name="mb_gp_tune_off">Dostupno kad je gamepad povezan</string>
+    <string name="mb_gp_setup_sub">Koja je tipka kontrolera koja tipka za %1$s</string>
+    <string name="mb_gp_tune_off">Dostupno kad je kontroler povezan</string>
     <string name="mb_pe_hidden_keys">Skrivene tipke</string>
     <string name="mb_nav_sections">Odjeljci</string>
     <string name="mb_stream_pin_busy">Previše pogrešnih PIN-ova na telefonu s igrom. Pokušajte ponovno za %1$d s.</string>
@@ -38,7 +38,7 @@
     <string name="mb_ss_on_tv">Igra na TV-u</string>
     <string name="mb_ss_title">Drugi zaslon (HDMI, Miracast)</string>
     <string name="mb_ss_full">Igra preko cijelog zaslona na TV-u</string>
-    <string name="mb_ss_full_note">Igra je na TV-u bez crnih traka, a telefon je gamepad.</string>
+    <string name="mb_ss_full_note">Igra je na TV-u bez crnih traka, a telefon je kontroler.</string>
     <string name="mb_ss_mirror">Zrcali zaslon telefona</string>
     <string name="mb_ss_mirror_note">Kao i prije: TV prikazuje ono što i telefon.</string>
     <string name="mb_ss_ask">Pitaj pri povezivanju</string>

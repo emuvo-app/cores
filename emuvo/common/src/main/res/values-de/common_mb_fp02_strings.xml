@@ -4,14 +4,14 @@
     <string name="mb_fp2_turbo">Turbo</string>
     <string name="mb_fp2_macros">Makros</string>
     <string name="mb_fp2_combos">Hotkey-Kombinationen</string>
-    <string name="mb_fp2_combo_hint">Bei gehaltener Hotkey-Taste führt eine Taste ihre Aktion aus statt des Spieldrucks</string>
+    <string name="mb_fp2_combo_hint">Bei gehaltener Hotkey-Taste führt eine Taste ihre Aktion aus, statt im Spiel gedrückt zu werden</string>
     <string name="mb_fp2_screen_actions">Aktionstasten auf dem Bildschirm</string>
     <string name="mb_fp2_off">Aus</string>
     <string name="mb_fp2_on">An</string>
     <string name="mb_fp2_turbo_hold">Solange gedrückt · %1$d/s</string>
     <string name="mb_fp2_turbo_toggle">Ein / aus per Druck · %1$d/s</string>
     <string name="mb_fp2_turbo_hold_m">Solange gedrückt</string>
-    <string name="mb_fp2_turbo_toggle_m">Drücken an / drücken aus</string>
+    <string name="mb_fp2_turbo_toggle_m">Ein / aus per Druck</string>
     <string name="mb_fp2_rate">Drücke pro Sekunde</string>
     <string name="mb_fp2_rate_n">%1$d pro Sekunde</string>
     <string name="mb_fp2_macro_n">Makro %1$d</string>
@@ -37,7 +37,7 @@
     <string name="mb_fp2_net_off">Turbo und Makros sind im Netzwerkspiel aus</string>
     <string name="mb_fp2_rewind_too_big">Zurückspulen ist für dieses Spiel aus: Sein Zustand ist zu groß für den gewählten Speicher</string>
     <string name="mb_fp2_rewind_net">Zurückspulen ist im Netzwerkspiel aus</string>
-    <string name="mb_fp2_rewind_note">Halte die Zurückspulen-Taste (auf dem Bildschirm, am Gamepad oder als Hotkey), um das Spiel zurückzusetzen. Nur im Arbeitsspeicher: Spielstände und Slots werden nicht berührt</string>
+    <string name="mb_fp2_rewind_note">Halte die Zurückspulen-Taste (auf dem Bildschirm, am Gamepad oder als Hotkey), um das Spiel zurückzuspulen. Nur im Arbeitsspeicher: Spielstände und Slots werden nicht berührt</string>
     <string name="mb_fp2_rewind_len">Rückspul-Dauer</string>
     <string name="mb_fp2_rewind_mem">Speicher für Zurückspulen</string>
     <string name="mb_fp2_rewind_mem_note">Mehr Speicher behält mehr Schritte; auf einem schwachen Telefon weniger wählen</string>

@@ -46,6 +46,6 @@
     <string name="mb_ss_play_full">Tam ekranda oyna</string>
     <string name="mb_ss_no">Yox</string>
     <string name="mb_eng_missing">%1$s: bu versiyada oyun ekranı yoxdur.</string>
-    <string name="mb_eng_no_picture">Oyun görüntü göstərmir. Menyu → Problem bildir.</string>
+    <string name="mb_eng_no_picture">Oyun görüntü göstərmir. Menyu → Problem barədə bildir.</string>
     <string name="mb_eng_no_states">Bu emulyator oyunun vəziyyətini saxlaya bilmir: oyunun özündə saxlayın.</string>
 </resources>

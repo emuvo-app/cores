@@ -32,7 +32,7 @@
     <string name="mb_prof_apply">යොදන්න</string>
     <string name="mb_prof_rename">නම වෙනස් කරන්න</string>
     <string name="mb_prof_copy">පිටපත් කරන්න</string>
-    <string name="mb_prof_export">ගොනුවකට නිර්යාත කරන්න</string>
+    <string name="mb_prof_export">ගොනුවකට අපනයනය කරන්න</string>
     <string name="mb_prof_delete">මකන්න</string>
     <string name="mb_prof_delete_q">«%1$s» මකන්නද?</string>
     <string name="mb_prof_delete_note">පැතිකඩ පමණක් මැකේ; භාවිතයේ ඇති සැකසීම් එලෙසම පවතී.</string>
@@ -44,7 +44,7 @@
     <string name="mb_prof_game_only">ක්‍රීඩා පැතිකඩක් එම ක්‍රීඩාවේ පාලන වෙතින් යෙදේ</string>
     <string name="mb_prof_other_console">මෙම පැතිකඩ %1$s සඳහායි</string>
     <string name="mb_prof_no_picker">ගොනුවක් තේරීමට ගොනු කළමනාකරුවෙක් නැත</string>
-    <string name="mb_prof_exported">පැතිකඩ නිර්යාත කළා</string>
+    <string name="mb_prof_exported">පැතිකඩ අපනයනය කළා</string>
     <string name="mb_prof_bad_file">වලංගු Emuvo පැතිකඩක් නොවේ (%1$s): කිසිවක් වෙනස් නොකළා</string>
     <string name="mb_prof_imported">පැතිකඩ ආයාත කළා: %1$s</string>
     <string name="mb_prof_exists">«%1$s» දැනටමත් මෙහි ඇත</string>

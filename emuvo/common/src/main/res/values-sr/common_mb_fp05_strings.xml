@@ -41,7 +41,7 @@
     <string name="mb_prof_applied">Примењено: %1$s</string>
     <string name="mb_prof_applied_part">Примењено: %1$s (опције другог емулатора су изостављене)</string>
     <string name="mb_prof_no_pad">Прво повежите контролер</string>
-    <string name="mb_prof_game_only">Профил игре примењује се из Управљања те игре</string>
+    <string name="mb_prof_game_only">Профил игре примењује се из одељка Контроле те игре</string>
     <string name="mb_prof_other_console">Овај профил је за %1$s</string>
     <string name="mb_prof_no_picker">Нема менаџера датотека за избор датотеке</string>
     <string name="mb_prof_exported">Профил извезен</string>

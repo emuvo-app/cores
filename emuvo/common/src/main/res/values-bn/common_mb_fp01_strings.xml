@@ -21,7 +21,7 @@
     <string name="mb_fp_slots_title">স্লটে সেভ</string>
     <string name="mb_fp_slot_resume">চালিয়ে যাওয়ার পয়েন্ট</string>
     <string name="mb_fp_slots_none">স্লটে এখনও কোনো সেভ নেই</string>
-    <string name="mb_fp_slots_java">জাভা গেম নিজেদের রেকর্ড রাখে (সেভ স্লট নেই)</string>
+    <string name="mb_fp_slots_java">Java গেম নিজেদের রেকর্ড রাখে (সেভ স্লট নেই)</string>
     <string name="mb_fp_act_rename">নাম বদলান</string>
     <string name="mb_fp_act_lock">লক করুন</string>
     <string name="mb_fp_act_unlock">আনলক করুন</string>

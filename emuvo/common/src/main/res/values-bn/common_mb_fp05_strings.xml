@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="mb_tune_row">স্টিক ও ট্রিগার</string>
-    <string name="mb_tune_row_standard">মানক</string>
+    <string name="mb_tune_row_standard">স্ট্যান্ডার্ড</string>
     <string name="mb_tune_row_own">এই গেমপ্যাডের নিজস্ব সেটিংস</string>
     <string name="mb_tune_title">স্টিক ও ট্রিগার · %1$s</string>
     <string name="mb_tune_deadzone">ডেড জোন</string>
@@ -12,7 +12,7 @@
     <string name="mb_tune_inv_rx">ডান স্টিক উল্টান: বাঁ / ডান</string>
     <string name="mb_tune_inv_ry">ডান স্টিক উল্টান: উপর / নিচ</string>
     <string name="mb_tune_save">সেভ করুন</string>
-    <string name="mb_tune_standard">মানক</string>
+    <string name="mb_tune_standard">স্ট্যান্ডার্ড</string>
     <string name="mb_prof_header">প্রোফাইল</string>
     <string name="mb_prof_title">নিয়ন্ত্রণ প্রোফাইল</string>
     <string name="mb_prof_count">সেভ করা: %1$d</string>

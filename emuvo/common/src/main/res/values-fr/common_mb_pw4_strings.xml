@@ -23,5 +23,5 @@
     <string name="mb_pw_tap_to_connect">Touchez pour connecter</string>
     <string name="mb_pw_qr">QR code</string>
     <string name="mb_pw_connected_n">Connectés · %1$d</string>
-    <string name="mb_pad_pair_failed_short">Échec de la connexion. Mettez la manette en mode appairage et réessayez.</string>
+    <string name="mb_pad_pair_failed_short">Échec de la connexion. Mettez la manette en mode d\'association et réessayez.</string>
 </resources>

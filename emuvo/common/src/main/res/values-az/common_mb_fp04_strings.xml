@@ -2,7 +2,7 @@
 <resources>
     <string name="mb_skin_menu">Mövzu</string>
     <string name="mb_skin_title">Pult mövzusu · %1$s</string>
-    <string name="mb_skin_default">Defolt (Emuvo)</string>
+    <string name="mb_skin_default">Standart (Emuvo)</string>
     <string name="mb_skin_classic">Klassik</string>
     <string name="mb_skin_retro">Retro</string>
     <string name="mb_skin_modern">Müasir</string>

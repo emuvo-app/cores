@@ -36,7 +36,7 @@
     <string name="mb_wii_mode">কন্ট্রোলার</string>
     <string name="mb_flycast_no_state">এই স্লটে কিছু সংরক্ষিত নেই</string>
     <string name="mb_state_failed">এই স্লট লোড করা যায়নি। অন্য স্লট বেছে নিন।</string>
-    <string name="mb_core_options">ইমুলেটর সেটিংস</string>
+    <string name="mb_core_options">এমুলেটর সেটিংস</string>
     <string name="mb_wii_nunchuk">Wii Remote + Nunchuk</string>
     <string name="mb_pad_dpad_right">ডি-প্যাড →</string>
     <string name="mb_pad_dpad_left">ডি-প্যাড ←</string>
@@ -75,7 +75,7 @@
     <string name="mb_err_maybe_bios">এই সিস্টেমের কিছু গেমে BIOS লাগে: আপনারটি এখানে যোগ করুন: সেটিংস → গেম সিস্টেম → এই সিস্টেম → সিস্টেম → BIOS।</string>
     <string name="mb_players_count">খেলোয়াড়ের সংখ্যা</string>
     <string name="mb_players_title">খেলোয়াড়</string>
-    <string name="mb_err_load_game">ইমুলেটর %1$s খুলতে পারেনি। ফাইলটি হয়তো ক্ষতিগ্রস্ত বা %2$s গেম নয়। অন্য একটি কপি যোগ করে দেখুন।</string>
+    <string name="mb_err_load_game">এমুলেটর %1$s খুলতে পারেনি। ফাইলটি হয়তো ক্ষতিগ্রস্ত বা %2$s গেম নয়। অন্য একটি কপি যোগ করে দেখুন।</string>
     <string name="mb_players_pressed">বোতাম পরীক্ষা: %1$s</string>
     <string name="mb_players_joined">খেলোয়াড় %1$d: %2$s</string>
     <string name="mb_players_free">খালি জায়গা</string>
@@ -83,12 +83,12 @@
     <string name="mb_gfx_later">পরে</string>
     <string name="mb_players_menu">খেলোয়াড়</string>
     <string name="mb_players_closed">বন্ধ (খেলোয়াড়ের সংখ্যা বাড়ান)</string>
-    <string name="mb_err_gl">এই ডিভাইসের গ্রাফিক্স (OpenGL ES 3) এই ইমুলেটর সমর্থন করে না।</string>
+    <string name="mb_err_gl">এই ডিভাইসের গ্রাফিক্স (OpenGL ES 3) এই এমুলেটর সমর্থন করে না।</string>
     <string name="mb_phone_no_network">এই ফোনটি কোনো Wi-Fi নেটওয়ার্কে নেই। Wi-Fi-তে সংযোগ করুন বা হটস্পট চালু করুন, তারপর আবার এটি খুলুন।</string>
     <string name="mb_players_note">জায়গাটি অন্য গেমপ্যাডকে দিতে একজন খেলোয়াড়ে চাপুন (দুই জায়গার খেলোয়াড় অদলবদল হয়)। কোন খেলোয়াড় তা দেখতে গেমপ্যাডে একটি বোতাম চাপুন। ফিরে আসা গেমপ্যাড খালি থাকলে তার পুরোনো জায়গা পায়।</string>
     <string name="mb_phone_connect">ফোনকে গেমপ্যাড হিসেবে সংযুক্ত করুন</string>
     <string name="mb_cannot_start">গেম চালু করা যাচ্ছে না</string>
-    <string name="mb_err_generic">ইমুলেটর একটি ত্রুটিতে থেমে গেছে (কোড %1$d)।</string>
+    <string name="mb_err_generic">এমুলেটর একটি ত্রুটিতে থেমে গেছে (কোড %1$d)।</string>
     <string name="mb_players_connected">সংযুক্ত: %1$s</string>
     <string name="mb_phone_connect_note">অন্য ফোন দিয়ে QR কোড স্ক্যান করুন: কোনো অ্যাপ লাগবে না</string>
     <string name="mb_gfx_restart">রিস্টার্ট</string>
@@ -98,7 +98,7 @@
     <string name="mb_phone_count">সংযুক্ত ফোন: %1$d</string>
     <string name="mb_players_player">খেলোয়াড় %1$d</string>
     <string name="mb_gfx_restart_now">নতুন রেজোলিউশন বা অনুপাতের জন্য গেম আবার চালু করতে হবে। এখনই রিস্টার্ট করবেন? আপনার অবস্থান সংরক্ষিত আছে।</string>
-    <string name="mb_err_load_library">এই ডিভাইসে ইমুলেটর %1$s লোড করা যায়নি।</string>
+    <string name="mb_err_load_library">এই ডিভাইসে এমুলেটর %1$s লোড করা যায়নি।</string>
     <string name="mb_players_left">খেলোয়াড় %1$d: গেমপ্যাড বিচ্ছিন্ন</string>
     <string name="mb_phone_failed">ফোন গেমপ্যাড সার্ভার চালু করা যায়নি। Wi-Fi সংযোগ যাচাই করে আবার চেষ্টা করুন।</string>
     <string name="mb_players_touch">এই ফোনের টাচ বোতাম</string>
@@ -110,7 +110,7 @@
     <string name="mb_flycast_error_other">একটি ত্রুটির কারণে Dreamcast গেম থেমে গেছে। আবার চালু করে দেখুন; আবার হলে সমস্যার রিপোর্ট পাঠান।</string>
     <string name="mb_loading_opening">গেম খোলা হচ্ছে…</string>
     <string name="mb_loading_step_file">ফাইল যাচাই হয়েছে</string>
-    <string name="mb_loading_step_engine">ইমুলেটর চালু হচ্ছে</string>
+    <string name="mb_loading_step_engine">এমুলেটর চালু হচ্ছে</string>
     <string name="mb_loading_step_game">গেম</string>
     <string name="mb_pe_scheme">স্কিম %d</string>
     <string name="mb_pe_rename">স্কিমের নাম</string>

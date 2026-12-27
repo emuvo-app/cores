@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Norwegian (no): copied from the Bokmål (nb) pack, machine-prepared, for native review -->
 <resources>
-    <string name="mb_dolphin_no_state">Ingen lagring i denne plassen</string>
+    <string name="mb_dolphin_no_state">Ingen lagring på denne plassen</string>
     <string name="mb_dolphin_menu">Meny</string>
     <string name="mb_dolphin_game_missing">Spillfilen ble ikke funnet</string>
     <string name="mb_dolphin_alert_title">Kan ikke starte spillet</string>

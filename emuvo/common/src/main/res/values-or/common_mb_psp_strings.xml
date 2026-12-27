@@ -3,7 +3,7 @@
 <resources>
     <string name="mb_psp_who">କିଏ ଖେଳୁଛି</string>
     <string name="mb_psp_this_phone">ଏହି ଫୋନ୍ · %1$s</string>
-    <string name="mb_psp_off_line">ନେଟୱର୍କରେ ଖେଳ ବନ୍ଦ ଅଛି</string>
+    <string name="mb_psp_off_line">ନେଟୱାର୍କରେ ଖେଳ ବନ୍ଦ ଅଛି</string>
     <string name="mb_psp_need_wifi">Wi-Fi ଦରକାର</string>
     <string name="mb_psp_off">ବନ୍ଦ</string>
     <string name="mb_psp_no_wifi">Wi-Fi ନାହିଁ</string>
@@ -14,7 +14,7 @@
     <string name="mb_psp_others">ଅନ୍ୟ ଫୋନ୍</string>
     <string name="mb_psp_hint">କେତେ ଖେଳାଳି — ଗେମ୍ ନିଜେ ସ୍ଥିର କରେ (PSP: 16 ପର୍ଯ୍ୟନ୍ତ)।</string>
     <string name="mb_psp_created_at">ତିଆରି · ଠିକଣା %1$s</string>
-    <string name="mb_psp_way">ନେଟୱର୍କ ଖେଳ (Ad Hoc)</string>
+    <string name="mb_psp_way">ନେଟୱାର୍କ ଖେଳ (Ad Hoc)</string>
     <string name="mb_psp_s2">ଜଣେ ଗେମ୍ ତିଆରି କରେ</string>
     <string name="mb_psp_s2_me">ଆପଣ ତିଆରି କଲେ · ଗେମ୍ ସେହି ସ୍ଥାନରୁ ଚାଲିଲା</string>
     <string name="mb_psp_s2n">ଗେମ୍ ପୁଣି ଆରମ୍ଭ ହେବ, ପ୍ରଗତି ରହିବ</string>

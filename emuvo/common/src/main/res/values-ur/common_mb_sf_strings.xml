@@ -11,6 +11,6 @@
     <string name="mb_sf_full_note">تصویر پورا گیم ایریا بھرتی ہے؛ وائیڈ ویو کے بغیر یہ کھنچ جاتی ہے۔</string>
     <string name="mb_wide">وائیڈ ویو</string>
     <string name="mb_wide_note">تصویر کھینچے بغیر دیکھنے کا دائرہ بڑھاتا ہے</string>
-    <string name="mb_wide_unsupported">معاون نہیں</string>
+    <string name="mb_wide_unsupported">سپورٹ نہیں</string>
     <string name="mb_wide_original">«اصل» کے ساتھ دستیاب نہیں</string>
 </resources>

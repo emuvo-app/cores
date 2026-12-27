@@ -82,8 +82,8 @@
     <string name="mb_pad_pair_done">Listo</string>
     <string name="mb_players_slots">Jugadores y mandos</string>
     <string name="mb_players_slots_note">Qué mando es cada jugador; segundo teléfono; juego en red</string>
-    <string name="mb_stream_corner_note">Envía la imagen del juego a un segundo teléfono y jugad juntos</string>
-    <string name="mb_net_corner_note">Jugad juntos en dos teléfonos</string>
+    <string name="mb_stream_corner_note">Envía la imagen del juego a un segundo teléfono para jugar juntos</string>
+    <string name="mb_net_corner_note">Jugar juntos en dos teléfonos</string>
     <string name="mb_link_corner_note">Como un cable link entre dos consolas</string>
     <string name="mb_adhoc_corner_note">El modo para dos jugadores del propio juego por Wi-Fi</string>
     <string name="mb_on_short">activado</string>

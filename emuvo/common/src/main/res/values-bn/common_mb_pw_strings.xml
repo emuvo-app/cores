@@ -14,7 +14,7 @@
     <string name="mb_pw_free_n">%2$dটির মধ্যে আরও %1$dটি</string>
     <string name="mb_pw_over">জায়গা ছাড়া দেখছে: %1$d</string>
     <string name="mb_pw_over_n">সব %1$dটি জায়গা ভরা</string>
-    <string name="mb_pw_ways">একসাথে খেলুন</string>
+    <string name="mb_pw_ways">কীভাবে একসাথে খেলবেন</string>
     <string name="mb_pw_pads_n">সংযুক্ত: %1$d</string>
     <string name="mb_pw_watching">দেখছে: %1$d · প্রত্যেকের নিজের খেলোয়াড়</string>
     <string name="mb_pw_watching_some">দেখছে: %1$d · খেলছে: %2$d</string>

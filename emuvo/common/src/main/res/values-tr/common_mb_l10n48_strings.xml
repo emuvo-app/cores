@@ -12,11 +12,11 @@
     <string name="mb_tune_pressed">Basılı</string>
     <string name="mb_tune_not_pressed">Basılı değil</string>
     <string name="mb_pad_setup_standard">↺ Varsayılan</string>
-    <string name="mb_gpx_title">OYUN KOLU</string>
-    <string name="mb_gp_hint_off">Oyun kolunu açın, Bluetooth veya kabloyla bağlayın — Emuvo onu kendisi bulur</string>
+    <string name="mb_gpx_title">OYUN KUMANDASI</string>
+    <string name="mb_gp_hint_off">Oyun kumandasını açın, Bluetooth veya kabloyla bağlayın — Emuvo onu kendisi bulur</string>
     <string name="mb_gp_hint_on">Bağlandı · %1$s tuşları zaten ayarlı</string>
-    <string name="mb_gp_setup_sub">Oyun kolundaki hangi tuş, hangi %1$s tuşu</string>
-    <string name="mb_gp_tune_off">Oyun kolu bağlıyken kullanılabilir</string>
+    <string name="mb_gp_setup_sub">Oyun kumandasındaki hangi tuş, hangi %1$s tuşu</string>
+    <string name="mb_gp_tune_off">Oyun kumandası bağlıyken kullanılabilir</string>
     <string name="mb_pe_hidden_keys">Gizli tuşlar</string>
     <string name="mb_nav_sections">Bölümler</string>
     <string name="mb_stream_pin_busy">Oyunun olduğu telefonda çok fazla yanlış PIN. %1$d sn sonra yeniden deneyin.</string>
@@ -38,7 +38,7 @@
     <string name="mb_ss_on_tv">TV’de oyun</string>
     <string name="mb_ss_title">İkinci ekran (HDMI, Miracast)</string>
     <string name="mb_ss_full">Oyun TV’de tam ekran</string>
-    <string name="mb_ss_full_note">Oyun siyah şeritler olmadan TV’de, telefon ise oyun kolu.</string>
+    <string name="mb_ss_full_note">Oyun siyah şeritler olmadan TV’de, telefon ise oyun kumandası.</string>
     <string name="mb_ss_mirror">Telefon ekranını yansıt</string>
     <string name="mb_ss_mirror_note">Eskisi gibi: TV, telefonda ne varsa onu gösterir.</string>
     <string name="mb_ss_ask">Bağlanınca sor</string>

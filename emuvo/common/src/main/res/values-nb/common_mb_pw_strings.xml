@@ -4,9 +4,9 @@
     <string name="mb_pw_who">Hvem spiller · %1$d</string>
     <string name="mb_pw_you">Spiller 1 · deg</string>
     <string name="mb_pw_touch">Knapper på skjermen</string>
-    <string name="mb_pw_src_pad">%1$s · spillkontroll</string>
+    <string name="mb_pw_src_pad">%1$s · spillkontroller</string>
     <string name="mb_pw_src_stream">%1$s · sending</string>
-    <string name="mb_pw_src_phone">%1$s · telefon som spillkontroll</string>
+    <string name="mb_pw_src_phone">%1$s · telefon som spillkontroller</string>
     <string name="mb_pw_src_net">%1$s · nettverksspill</string>
     <string name="mb_pw_src_via">Via %1$s</string>
     <string name="mb_pw_phone_n">Telefon %1$d</string>

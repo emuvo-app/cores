@@ -23,7 +23,7 @@
     <string name="mb_tg_here">På nettet · samme spill</string>
     <string name="mb_tg_appear">Dukker opp her av seg selv</string>
     <string name="mb_tg_s2">Den andre åpner det samme spillet</string>
-    <string name="mb_tg_s2n">Han dukker opp til venstre av seg selv</string>
+    <string name="mb_tg_s2n">Den andre dukker opp til venstre av seg selv</string>
     <string name="mb_tg_s2_done">%1$s er her</string>
     <string name="mb_tg_s3">I spillets egen meny — flerspiller</string>
     <string name="mb_tg_s3n_java">Den ene — «Opprett», den andre — «Finn»</string>

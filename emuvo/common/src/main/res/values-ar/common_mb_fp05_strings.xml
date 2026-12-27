@@ -2,7 +2,7 @@
 <resources>
     <string name="mb_tune_row">العصي والأزرار الخلفية</string>
     <string name="mb_tune_row_standard">قياسي</string>
-    <string name="mb_tune_row_own">إعدادات خاصة بوحدة التحكم هذه</string>
+    <string name="mb_tune_row_own">إعدادات خاصة بذراع التحكم هذا</string>
     <string name="mb_tune_title">العصي والأزرار الخلفية · %1$s</string>
     <string name="mb_tune_deadzone">المنطقة الميتة</string>
     <string name="mb_tune_sens">الحساسية</string>
@@ -16,15 +16,15 @@
     <string name="mb_prof_header">الملفات الشخصية</string>
     <string name="mb_prof_title">ملفات التحكم الشخصية</string>
     <string name="mb_prof_count">المحفوظة: %1$d</string>
-    <string name="mb_prof_note">التخطيطات، الأزرار، Turbo / الماكرو / الاختصارات، العصي، الاهتزاز، السمة: لجهاز أو لعبة أو وحدة تحكم</string>
+    <string name="mb_prof_note">التخطيطات، الأزرار، Turbo / الماكرو / الاختصارات، العصي، الاهتزاز، السمة: لجهاز أو لعبة أو ذراع تحكم</string>
     <string name="mb_prof_create">ملف شخصي جديد من الإعدادات الحالية</string>
     <string name="mb_prof_import">استيراد من ملف</string>
     <string name="mb_prof_scope_game">لعبة: %1$s</string>
-    <string name="mb_prof_scope_pad">وحدة تحكم: %1$s</string>
+    <string name="mb_prof_scope_pad">ذراع التحكم: %1$s</string>
     <string name="mb_prof_new_platform">كل ألعاب %1$s</string>
     <string name="mb_prof_new_game">هذه اللعبة فقط</string>
     <string name="mb_prof_new_console">النظام كله</string>
-    <string name="mb_prof_new_pad">وحدة تحكم: %1$s</string>
+    <string name="mb_prof_new_pad">ذراع التحكم: %1$s</string>
     <string name="mb_prof_name">اسم الملف الشخصي</string>
     <string name="mb_prof_name_taken">يوجد ملف شخصي باسم «%1$s» بالفعل</string>
     <string name="mb_prof_created">تم حفظ الملف الشخصي: %1$s</string>
@@ -40,7 +40,7 @@
     <string name="mb_prof_apply_note">تُحفظ الإعدادات الحالية كملف شخصي «← الاسم» حتى تتمكن من العودة.</string>
     <string name="mb_prof_applied">تم التطبيق: %1$s</string>
     <string name="mb_prof_applied_part">طُبّق: %1$s (تُركت خيارات محاكٍ آخر)</string>
-    <string name="mb_prof_no_pad">وصّل وحدة التحكم أولًا</string>
+    <string name="mb_prof_no_pad">وصّل ذراع التحكم أولًا</string>
     <string name="mb_prof_game_only">يُطبَّق ملف اللعبة الشخصي من إعدادات التحكم الخاصة بتلك اللعبة</string>
     <string name="mb_prof_other_console">هذا الملف الشخصي مخصص لـ %1$s</string>
     <string name="mb_prof_no_picker">لا يوجد مدير ملفات لاختيار ملف</string>

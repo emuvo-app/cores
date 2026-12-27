@@ -38,7 +38,7 @@
     <string name="mb_fp2_rewind_too_big">Bu oʻyin uchun orqaga qaytarish oʻchiq: uning holati tanlangan xotira uchun juda katta</string>
     <string name="mb_fp2_rewind_net">Tarmoq oʻyinida orqaga qaytarish oʻchiq</string>
     <string name="mb_fp2_rewind_note">Oʻyinni orqaga qaytarish uchun Orqaga qaytarish tugmasini (ekranda, geympadda yoki tezkor tugma sifatida) bosib turing. Faqat xotirada: saqlanmalar va slotlarga tegilmaydi</string>
-    <string name="mb_fp2_rewind_len">Orqaga aylantirish davomiyligi</string>
+    <string name="mb_fp2_rewind_len">Orqaga qaytarish davomiyligi</string>
     <string name="mb_fp2_rewind_mem">Orqaga qaytarish uchun xotira</string>
     <string name="mb_fp2_rewind_mem_note">Koʻproq xotira koʻproq qadamni saqlaydi; zaif telefonda kamroq tanlang</string>
     <string name="mb_fp2_seconds">%1$d s</string>

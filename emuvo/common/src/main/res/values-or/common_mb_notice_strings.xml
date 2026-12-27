@@ -5,7 +5,7 @@
     <string name="mb_notice_no">ନା</string>
     <string name="mb_notice_saved_slot">ସ୍ଲଟ୍ %1$d ରେ ସେଭ୍ ହେଲା</string>
     <string name="mb_notice_loaded_slot">ସ୍ଲଟ୍ %1$d ଲୋଡ୍ ହେଲା</string>
-    <string name="mb_notice_save_failed">ସ୍ଲଟ୍ %1$d ରେ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="mb_notice_save_failed">ସ୍ଲଟ୍ %1$d ରେ ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ। ଅନ୍ୟ ସ୍ଲଟ୍ ଚେଷ୍ଟା କରନ୍ତୁ।</string>
     <string name="mb_ff_off">ବନ୍ଦ</string>
     <string name="mb_ff_on">ଦ୍ରୁତ ଆଗକୁ %1$s</string>
     <string name="mb_state_confirm_save">ସ୍ଲଟ୍ %1$d ଓଭରରାଇଟ୍ କରିବେ?</string>

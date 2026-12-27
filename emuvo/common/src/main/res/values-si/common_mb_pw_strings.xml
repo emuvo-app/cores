@@ -14,7 +14,7 @@
     <string name="mb_pw_free_n">%2$d න් තවත් %1$d</string>
     <string name="mb_pw_over">ස්ථානයක් නැතිව නරඹයි: %1$d</string>
     <string name="mb_pw_over_n">ස්ථාන %1$d ම පිරී ඇත</string>
-    <string name="mb_pw_ways">එක්ව ක්‍රීඩා කරන්න</string>
+    <string name="mb_pw_ways">එක්ව ක්‍රීඩා කරන්නේ කෙසේද</string>
     <string name="mb_pw_pads_n">සම්බන්ධයි: %1$d</string>
     <string name="mb_pw_watching">නරඹයි: %1$d · එක් එක් අයට තම ක්‍රීඩකයා</string>
     <string name="mb_pw_watching_some">නරඹයි: %1$d · ක්‍රීඩා කරයි: %2$d</string>

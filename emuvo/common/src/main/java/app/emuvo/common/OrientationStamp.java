@@ -16,6 +16,7 @@ import java.io.IOException;
  */
 public final class OrientationStamp {
 	static final String GENERAL = "mb_orientation_at";
+	static final String JAVA_SINCE = "mb_java_orient_since";
 
 	private OrientationStamp() {
 	}
@@ -26,6 +27,25 @@ public final class OrientationStamp {
 		try {
 			//noinspection ResultOfMethodCallIgnored
 			if (!f.exists()) f.createNewFile();
+		} catch (IOException | RuntimeException ignored) {
+		}
+		return f.lastModified();
+	}
+
+	/**
+	 * (owner 2026-12-25 21:49) the general setting's time when the Java games got a setting of their own, kept from then
+	 * on: a game's own choice older than it had given way already; later changes of the general one do not reach the games
+	 */
+	public static long javaSince(File filesDir) {
+		File f = new File(filesDir, JAVA_SINCE);
+		try {
+			if (!f.exists()) {
+				long general = generalAt(filesDir);
+				//noinspection ResultOfMethodCallIgnored
+				f.createNewFile();
+				if (general > 0) //noinspection ResultOfMethodCallIgnored
+					f.setLastModified(general);
+			}
 		} catch (IOException | RuntimeException ignored) {
 		}
 		return f.lastModified();

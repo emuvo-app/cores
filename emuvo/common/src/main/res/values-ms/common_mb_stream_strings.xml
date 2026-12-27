@@ -7,7 +7,7 @@
     <string name="mb_stream_running">Skrin permainan ditunjukkan pada telefon lain</string>
     <string name="mb_stream_off">Mati</string>
     <string name="mb_stream_on">Hidup · PIN %1$s</string>
-    <string name="mb_stream_note">Telefon lain melihat permainan dan bermain sebagai pemain seterusnya: Wi-Fi yang sama atau hotspot telefon ini, Emuvo pada kedua-duanya</string>
+    <string name="mb_stream_note">Telefon lain melihat permainan dan bermain sebagai pemain seterusnya: Wi-Fi yang sama atau tempat liputan telefon ini, Emuvo pada kedua-duanya</string>
     <string name="mb_stream_how">Pada telefon lain: Emuvo → + → «Sertai permainan», pilih permainan ini dan masukkan PIN:\n\n%1$s</string>
     <string name="mb_stream_stop">Henti</string>
     <string name="mb_stream_viewer_on">%1$s menyertai dengan skrin</string>
@@ -30,14 +30,14 @@
     <string name="mb_adhoc_state_host">Telefon ini ialah hos. Telefon lain: Emuvo → permainan yang sama → ⋮ → «Permainan rangkaian» → «Sertai» (telefon ini: %1$s)</string>
     <string name="mb_adhoc_state_join">Menyertai telefon %1$s</string>
     <string name="mb_adhoc_state_off">Mati: permainan dimainkan sendirian</string>
-    <string name="mb_adhoc_note">Untuk permainan PSP dengan mod dua pemain (ad-hoc): kedua-dua telefon pada Wi-Fi yang sama atau hotspot salah satunya, permainan yang sama pada kedua-duanya. Kemudian dalam menu permainan itu sendiri pilih mod dua pemain. Permainan bermula semula dari tempat ia berada.</string>
+    <string name="mb_adhoc_note">Untuk permainan PSP dengan mod dua pemain (ad-hoc): kedua-dua telefon pada Wi-Fi yang sama atau tempat liputan salah satunya, permainan yang sama pada kedua-duanya. Kemudian dalam menu permainan itu sendiri pilih mod dua pemain. Permainan bermula semula dari tempat ia berada.</string>
     <string name="mb_adhoc_host">Hos</string>
     <string name="mb_adhoc_join">Sertai</string>
     <string name="mb_adhoc_off">Matikan</string>
     <string name="mb_adhoc_searching">Mencari telefon yang menjadi hos…</string>
     <string name="mb_adhoc_found">Telefon yang menjadi hos permainan PSP</string>
     <string name="mb_net_title">Dua telefon, masing-masing dengan permainan</string>
-    <string name="mb_net_note">Kedua-dua telefon mempunyai fail permainan yang sama dan memainkannya pada skrin masing-masing; satu mencipta, satu lagi menyertai sebagai pemain 2. Wi-Fi yang sama atau hotspot satu telefon.</string>
+    <string name="mb_net_note">Kedua-dua telefon mempunyai fail permainan yang sama dan memainkannya pada skrin masing-masing; satu mencipta, satu lagi menyertai sebagai pemain 2. Wi-Fi yang sama atau tempat liputan satu telefon.</string>
     <string name="mb_net_how">Pada telefon lain: buka permainan yang sama → ⋮ → Pemain → «Dua telefon, masing-masing dengan permainan» → Sertai, dan masukkan PIN:\n\n%1$s</string>
     <string name="mb_net_waiting">Menunggu · PIN %1$s</string>
     <string name="mb_net_connecting">Menyambung…</string>
@@ -56,9 +56,9 @@
     <string name="mb_net_leave">Keluar</string>
     <string name="mb_net_how_engine">Pada telefon lain: buka permainan yang sama → ⋮ → Pemain → Permainan rangkaian → Sertai, pilih telefon ini (atau masukkan %1$s). Setelah bersambung, permainan bermula semula pada kedua-dua telefon.</string>
     <string name="mb_net_no_states">Tidak semasa bermain dalam rangkaian</string>
-    <string name="mb_net_note_restart">Fail permainan yang sama pada kedua-dua telefon, Wi-Fi yang sama (atau hotspot satu telefon). Cipta di sini, kemudian Sertai pada telefon lain: permainan bermula dari awal pada kedua-duanya, telefon ini ialah pemain 1.</string>
+    <string name="mb_net_note_restart">Fail permainan yang sama pada kedua-dua telefon, Wi-Fi yang sama (atau tempat liputan satu telefon). Cipta di sini, kemudian Sertai pada telefon lain: permainan bermula dari awal pada kedua-duanya, telefon ini ialah pemain 1.</string>
     <string name="mb_link_on">Dipautkan dengan telefon lain (seperti konsol dahulu). Dalam permainan pilih mod dua pemainnya sendiri.</string>
-    <string name="mb_link_note">Fail permainan yang sama pada kedua-dua telefon, Wi-Fi yang sama (atau hotspot satu telefon). Seperti konsol dipautkan dengan kabel atau wayarles: Cipta di sini, Sertai pada telefon lain, kemudian pilih mod dua pemain dalam permainan itu sendiri. Permainan diteruskan dari tempat ia berada.</string>
+    <string name="mb_link_note">Fail permainan yang sama pada kedua-dua telefon, Wi-Fi yang sama (atau tempat liputan satu telefon). Seperti konsol dipautkan dengan kabel atau wayarles: Cipta di sini, Sertai pada telefon lain, kemudian pilih mod dua pemain dalam permainan itu sendiri. Permainan diteruskan dari tempat ia berada.</string>
     <string name="mb_link_waiting">Menunggu telefon lain. Padanya: buka permainan yang sama → ⋮ → «Permainan rangkaian» → «Sertai» (telefon ini: %1$s).</string>
     <string name="mb_link_gba_note">Dipautkan dengan kabel seperti dua GBA (pertukaran dan pertarungan Pokémon, Advance Wars…): permainan bermula semula dengan emulator gpSP, yang mempunyai kabel pautan. Fail permainan yang sama pada kedua-dua telefon, satu Wi-Fi. Kemudian gunakan menu pautan permainan itu sendiri.</string>
     <string name="mb_pad_pair">Sambungkan gamepad</string>

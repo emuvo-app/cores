@@ -33,7 +33,7 @@
     <string name="mb_adhoc_note">ଦୁଇ ଖେଳାଳି ମୋଡ୍ (ad-hoc) ଥିବା PSP ଗେମ୍ ପାଇଁ: ଦୁଇ ଫୋନ୍ ସମାନ Wi-Fi ରେ କିମ୍ବା ଗୋଟିକର ହଟସ୍ପଟରେ, ଦୁଇଟିରେ ସମାନ ଗେମ୍, ତା’ପରେ ଗେମର ନିଜ ମେନୁରେ ଦୁଇ ଖେଳାଳି ମୋଡ୍ ବାଛନ୍ତୁ। ଗେମ୍ ସେହି ସ୍ଥାନରୁ ପୁନଃଆରମ୍ଭ ହୁଏ।</string>
     <string name="mb_adhoc_host">ହୋଷ୍ଟ ହୁଅନ୍ତୁ</string>
     <string name="mb_adhoc_join">ଯୋଗ ଦିଅନ୍ତୁ</string>
-    <string name="mb_adhoc_off">ବନ୍ଦ</string>
+    <string name="mb_adhoc_off">ବନ୍ଦ କରନ୍ତୁ</string>
     <string name="mb_adhoc_searching">ହୋଷ୍ଟ ଫୋନ୍ ଖୋଜୁଛି…</string>
     <string name="mb_adhoc_found">PSP ଗେମ୍ ହୋଷ୍ଟ କରୁଥିବା ଫୋନ୍</string>
     <string name="mb_net_title">ଦୁଇଟି ଫୋନ୍, ପ୍ରତ୍ୟେକରେ ଗେମ୍</string>
@@ -55,7 +55,7 @@
     <string name="mb_net_waiting_ip">ଅନ୍ୟ ଫୋନ୍ ପାଇଁ ଅପେକ୍ଷା (ଏହି ଫୋନ୍: %1$s)</string>
     <string name="mb_net_leave">ଛାଡ଼ନ୍ତୁ</string>
     <string name="mb_net_how_engine">ଅନ୍ୟ ଫୋନରେ: ସେହି ଗେମ ଖୋଲନ୍ତୁ → ⋮ → ଖେଳାଳି → ନେଟୱାର୍କ ଗେମ୍ → ଯୋଗ ଦିଅନ୍ତୁ, ଏହି ଫୋନ ବାଛନ୍ତୁ (କିମ୍ବା %1$s ଲେଖନ୍ତୁ)। ସଂଯୋଗ ହେଲେ ଦୁଇ ଫୋନରେ ଗେମ ପୁଣି ଆରମ୍ଭ ହେବ।</string>
-    <string name="mb_net_no_states">ନେଟୱର୍କରେ ଖେଳିବା ବେଳେ ଉପଲବ୍ଧ ନୁହେଁ</string>
+    <string name="mb_net_no_states">ନେଟୱାର୍କରେ ଖେଳିବା ବେଳେ ଉପଲବ୍ଧ ନୁହେଁ</string>
     <string name="mb_net_note_restart">ଦୁଇ ଫୋନରେ ସମାନ ଗେମ୍ ଫାଇଲ୍, ସମାନ Wi-Fi (କିମ୍ବା ଗୋଟିଏ ଫୋନର ହଟସ୍ପଟ୍)। ଏଠାରେ ତିଆରି କରନ୍ତୁ, ଅନ୍ୟ ଫୋନରେ ଯୋଗ ଦିଅନ୍ତୁ: ଗେମ୍ ଦୁଇଟିରେ ଆରମ୍ଭରୁ ଚାଲେ। ଏହି ଫୋନ୍ ଖେଳାଳି 1।</string>
     <string name="mb_link_on">ଅନ୍ୟ ଫୋନ୍ ସହ ସଂଯୁକ୍ତ (ପୁରୁଣା କନସୋଲ୍ ପରି)। ଗେମରେ ଏହାର ନିଜ ଦୁଇ ଖେଳାଳି ମୋଡ୍ ବାଛନ୍ତୁ।</string>
     <string name="mb_link_note">ଦୁଇ ଫୋନରେ ସମାନ ଗେମ୍ ଫାଇଲ୍, ସମାନ Wi-Fi (କିମ୍ବା ଗୋଟିଏ ଫୋନର ହଟସ୍ପଟ୍)। କନସୋଲ୍ କେବୁଲ୍ କିମ୍ବା ୱାୟାରଲେସ୍ ଦ୍ୱାରା ସଂଯୁକ୍ତ ହେଲା ପରି: ଏଠାରେ ତିଆରି କରନ୍ତୁ, ଅନ୍ୟ ଫୋନରେ ଯୋଗ ଦିଅନ୍ତୁ, ତା’ପରେ ଗେମରେ ଦୁଇ ଖେଳାଳି ମୋଡ୍ ବାଛନ୍ତୁ। ଗେମ୍ ସେହି ସ୍ଥାନରୁ ଜାରି ରହେ।</string>
@@ -81,7 +81,7 @@
     <string name="mb_pad_pair_permission">Emuvo ଗେମପ୍ୟାଡ୍ ଖୋଜିପାରିବା ପାଇଁ «ନିକଟସ୍ଥ ଡିଭାଇସ୍» ଅନୁମତି ଦିଅନ୍ତୁ</string>
     <string name="mb_pad_pair_done">ହୋଇଗଲା</string>
     <string name="mb_players_slots">ଖେଳାଳି ଓ ଗେମପ୍ୟାଡ୍</string>
-    <string name="mb_players_slots_note">କେଉଁ ଗେମପ୍ୟାଡ୍ କେଉଁ ଖେଳାଳି, ଦ୍ୱିତୀୟ ଫୋନ୍, ନେଟୱର୍କ ଖେଳ</string>
+    <string name="mb_players_slots_note">କେଉଁ ଗେମପ୍ୟାଡ୍ କେଉଁ ଖେଳାଳି, ଦ୍ୱିତୀୟ ଫୋନ୍, ନେଟୱାର୍କ ଖେଳ</string>
     <string name="mb_stream_corner_note">ଗେମ୍‌ର ଛବି ଦ୍ୱିତୀୟ ଫୋନକୁ ପଠାଇ ଏକାଠି ଖେଳନ୍ତୁ</string>
     <string name="mb_net_corner_note">ଦୁଇଟି ଫୋନରେ ଏକାଠି ଖେଳନ୍ତୁ</string>
     <string name="mb_link_corner_note">ଦୁଇଟି କନସୋଲ୍ ମଧ୍ୟରେ ଲିଙ୍କ କେବୁଲ୍ ପରି</string>

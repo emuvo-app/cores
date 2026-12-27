@@ -38,7 +38,7 @@
     <string name="mb_fp_label_hint">Saqlash nomi</string>
     <string name="mb_fp_slot_locked_note">Qulflangan: yuklash va eksport qilish mumkin, ustidan yozish va oʻchirish mumkin emas</string>
     <string name="mb_fp_import_locked">Qulflangan saqlashlar almashtirilmadi: %1$d</string>
-    <string name="mb_fp_delete_locked">Oʻyinda qulflangan saqlashlar bor: ular qoldirildi. Oʻchirish uchun Saqlashlar boʻlimida qulfni oching.</string>
+    <string name="mb_fp_delete_locked">Oʻyinda qulflangan saqlashlar bor: ular qoldirildi. Oʻchirish uchun Saqlanmalar boʻlimida qulfni oching.</string>
     <string name="mb_fp_safe_failed_title">Oʻyin oʻtgan safar ishga tushmadi</string>
     <string name="mb_fp_safe_failed_note">U ishga tushayotganda yopildi. Uni bir marta xavfsiz sozlamalar bilan ishga tushirishingiz mumkin: sozlamalar, saqlashlar, BIOS va oʻyin oʻzgarmaydi.</string>
     <string name="mb_fp_safe_failed_again">Xavfsiz ishga tushirish ham muvaffaqiyatsiz: sabab, ehtimol, sozlamalarda emas. Tekshirilishi uchun muammo haqida xabar bering.</string>

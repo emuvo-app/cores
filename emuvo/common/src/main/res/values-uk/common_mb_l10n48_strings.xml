@@ -8,7 +8,7 @@
     <string name="mb_tune_ud">⇅ Верх-низ</string>
     <string name="mb_tune_left">Лівий стік</string>
     <string name="mb_tune_right">Правий стік</string>
-    <string name="mb_tune_trigger_label">Курок</string>
+    <string name="mb_tune_trigger_label">Тригер</string>
     <string name="mb_tune_pressed">Натиснуто</string>
     <string name="mb_tune_not_pressed">Не натиснуто</string>
     <string name="mb_pad_setup_standard">↺ Стандартне</string>
@@ -22,7 +22,7 @@
     <string name="mb_stream_pin_busy">Забагато неправильних PIN на телефоні з грою. Повторіть через %1$d с.</string>
     <string name="mb_save_no_space_progress">Мало місця: прогрес гри не збережено. Звільніть місце на пристрої.</string>
     <string name="mb_stream_pin_locked">Забагато неправильних PIN на телефоні з грою. Повторіть через %1$s</string>
-    <string name="mb_stream_q_res">Роздільна здатність</string>
+    <string name="mb_stream_q_res">Роздільність</string>
     <string name="mb_stream_q_done">Готово</string>
     <string name="mb_stream_q_fast_note">менша затримка</string>
     <string name="mb_stream_q_high_note">краща картинка</string>

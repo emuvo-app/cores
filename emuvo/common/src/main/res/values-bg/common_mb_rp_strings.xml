@@ -16,6 +16,6 @@
     <string name="mb_rp_link_gba">Link кабел</string>
     <string name="mb_rp_link_nds">Безжична връзка DS</string>
     <string name="mb_rp_link_on">Тече · конзолите са свързани</string>
-    <string name="mb_rp_link_off">До %1$d телефона в една Wi-Fi</string>
+    <string name="mb_rp_link_off">До %1$d телефона в една Wi-Fi мрежа</string>
     <string name="mb_rp_one_each">%1$s: един играч на конзола</string>
 </resources>

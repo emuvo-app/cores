@@ -14,7 +14,7 @@
     <string name="mb_pw_free_n">%1$d más de %2$d</string>
     <string name="mb_pw_over">Mirando sin plaza: %1$d</string>
     <string name="mb_pw_over_n">Las %1$d plazas ocupadas</string>
-    <string name="mb_pw_ways">Jugar juntos</string>
+    <string name="mb_pw_ways">Cómo jugar juntos</string>
     <string name="mb_pw_pads_n">Conectados: %1$d</string>
     <string name="mb_pw_watching">Mirando: %1$d · cada uno su jugador</string>
     <string name="mb_pw_watching_some">Mirando: %1$d · juegan: %2$d</string>

@@ -12,7 +12,7 @@
     <string name="mb_fp_undo_save">سیو واپس لیں (سلاٹ %1$d)</string>
     <string name="mb_fp_undo_save_done">سلاٹ %1$d: پچھلا سیو واپس آ گیا</string>
     <string name="mb_fp_undo_load">لوڈ واپس لیں (جہاں تھے وہاں واپس)</string>
-    <string name="mb_fp_undo_load_done">گیم لوڈ سے پہلے والی جگہ پر واپس آ گئی</string>
+    <string name="mb_fp_undo_load_done">گیم لوڈ سے پہلے والی جگہ پر واپس آ گیا</string>
     <string name="mb_fp_undo_failed">واپس نہیں لیا جا سکا</string>
     <string name="mb_fp_other_engine">یہ سلاٹ کسی اور ایمولیٹر (%1$s) نے سیو کیا: یہاں لوڈ نہیں ہو سکتا</string>
     <string name="mb_fp_loaded_no_undo">لوڈ ہو گیا (واپسی ممکن نہیں: بحالی پوائنٹ نہیں رکھا جا سکا)</string>
@@ -21,7 +21,7 @@
     <string name="mb_fp_slots_title">سلاٹس میں سیوز</string>
     <string name="mb_fp_slot_resume">جاری رکھنے کا پوائنٹ</string>
     <string name="mb_fp_slots_none">سلاٹس میں ابھی کوئی سیو نہیں</string>
-    <string name="mb_fp_slots_java">جاوا گیمز اپنے ریکارڈ خود رکھتی ہیں (سیو سلاٹس نہیں)</string>
+    <string name="mb_fp_slots_java">Java گیمز اپنے ریکارڈ خود رکھتے ہیں (سیو سلاٹس نہیں)</string>
     <string name="mb_fp_act_rename">نام تبدیل کریں</string>
     <string name="mb_fp_act_lock">لاک کریں</string>
     <string name="mb_fp_act_unlock">ان لاک کریں</string>
@@ -35,11 +35,11 @@
     <string name="mb_fp_no_space">کافی خالی جگہ نہیں: کچھ تبدیل نہیں ہوا</string>
     <string name="mb_fp_failed">نہیں ہو سکا: کچھ تبدیل نہیں ہوا</string>
     <string name="mb_fp_label_hint">سیو کا نام</string>
-    <string name="mb_fp_slot_locked_note">لاک: لوڈ اور برآمد ہو سکتا ہے، اوور رائٹ یا حذف نہیں</string>
+    <string name="mb_fp_slot_locked_note">لاک: لوڈ اور ایکسپورٹ ہو سکتا ہے، اوور رائٹ یا حذف نہیں</string>
     <string name="mb_fp_import_locked">لاک شدہ سیوز تبدیل نہیں کیے گئے: %1$d</string>
     <string name="mb_fp_delete_locked">اس گیم میں لاک شدہ سیوز ہیں: انہیں رکھا گیا ہے۔ حذف کرنے کے لیے سیوز میں ان لاک کریں۔</string>
-    <string name="mb_fp_safe_failed_title">گیم پچھلی بار شروع نہیں ہوئی</string>
-    <string name="mb_fp_safe_failed_note">یہ شروع ہوتے وقت بند ہو گئی تھی۔ آپ اسے ایک بار محفوظ ترتیبات کے ساتھ شروع کر سکتے ہیں: آپ کی ترتیبات، سیوز، BIOS اور گیم تبدیل نہیں ہوتے۔</string>
+    <string name="mb_fp_safe_failed_title">گیم پچھلی بار شروع نہیں ہوا</string>
+    <string name="mb_fp_safe_failed_note">یہ شروع ہوتے وقت بند ہو گیا تھا۔ آپ اسے ایک بار محفوظ ترتیبات کے ساتھ شروع کر سکتے ہیں: آپ کی ترتیبات، سیوز، BIOS اور گیم تبدیل نہیں ہوتے۔</string>
     <string name="mb_fp_safe_failed_again">محفوظ آغاز بھی ناکام رہا: وجہ غالباً ترتیبات میں نہیں ہے۔ براہِ کرم جانچ کے لیے مسئلے کی اطلاع دیں۔</string>
     <string name="mb_fp_safe_start">محفوظ آغاز</string>
     <string name="mb_fp_normal_start">عام آغاز</string>

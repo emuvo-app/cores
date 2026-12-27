@@ -16,6 +16,6 @@
     <string name="mb_rp_link_gba">Kabel Link</string>
     <string name="mb_rp_link_nds">Łączność bezprzewodowa DS</string>
     <string name="mb_rp_link_on">Trwa · konsole połączone</string>
-    <string name="mb_rp_link_off">Do %1$d telefonów w jednej Wi-Fi</string>
+    <string name="mb_rp_link_off">Do %1$d telefonów w jednej sieci Wi-Fi</string>
     <string name="mb_rp_one_each">%1$s: jeden gracz na konsolę</string>
 </resources>

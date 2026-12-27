@@ -93,7 +93,7 @@
     <string name="mb_bt_search_note">Gamepady, slúchadlá, reproduktory: každé zariadenie v okolí; ťuknutím ho spárujete</string>
     <string name="mb_bt_paired">Spárované</string>
     <string name="mb_bt_connected">Pripojené</string>
-    <string name="mb_bt_permission">Povoľte Bluetooth, aby boli vidieť spárované zariadenia: ťuknite na «Hľadať zariadenia»</string>
+    <string name="mb_bt_permission">Povoľte Bluetooth, aby bolo vidieť spárované zariadenia: ťuknite na «Hľadať zariadenia»</string>
     <string name="mb_players_slots_note2">Ktorý gamepad alebo telefón-gamepad patrí ktorému hráčovi</string>
     <string name="mb_pl_close">Zavrieť</string>
     <string name="mb_pl_pads_on">Pripojené: %1$d</string>

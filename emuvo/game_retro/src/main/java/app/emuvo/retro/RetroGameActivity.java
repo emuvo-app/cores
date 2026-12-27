@@ -295,9 +295,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 		FlowLiveDataConversions.asLiveData(retroView.getRumbleEvents()).observe(this, ev ->
 				PadRumble.rumble(this, ev.getPort(), ev.getStrengthWeak(), ev.getStrengthStrong()));
 		frameEvents = FlowLiveDataConversions.asLiveData(retroView.getGLRetroEvents());
-		frameEvents.observe(this, ev -> {
-			if (ev instanceof GLRetroView.GLRetroEvents.FrameRendered) onFrame();
-		});
+		frameEvents.observe(this, frameObserver);
 
 		gamepad = new GamepadView(this);
 		// speed-up 1,5×–4× and slow-down 0,75×–0,25× (UI-45: LibretroDroid's runs per frame, libmbgl's pacing)
@@ -724,6 +722,34 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 		fail(msg);
 	}
 
+	private boolean framesWatched = true;
+	private final androidx.lifecycle.Observer<GLRetroView.GLRetroEvents> frameObserver = ev -> {
+		if (ev instanceof GLRetroView.GLRetroEvents.FrameRendered) onFrame();
+	};
+
+	/** each frame is told to the main thread (touches are handled there) only while something needs it */
+	private void watchFrames() {
+		netLook();
+		if (frameEvents == null || firstFrame) return;
+		boolean fps = settings.perfFps != null ? settings.perfFps : PerfOverlay.fps(this);
+		boolean want = BuildConfig.DEBUG || fps || rewindAllowed();
+		if (want == framesWatched) return;
+		framesWatched = want;
+		if (want) frameEvents.observe(this, frameObserver);
+		else frameEvents.removeObserver(frameObserver);
+	}
+
+	/** a game over the network or the link cable began or ended: no speed buttons, no rewinding meanwhile */
+	private boolean netLook() {
+		boolean netNow = net != null || linkCore != null;
+		if (netNow != rewindNet) {
+			rewindNet = netNow;
+			if (gamepad != null) gamepad.setNetSession(netNow);
+			if (netNow && rewindBuf != null) rewindBuf.clear();
+		}
+		return netNow;
+	}
+
 	private void onFrame() {
 		frames++;
 		rewindFrame();
@@ -789,7 +815,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 			}
 			// release builds only needed the first frame: no main-thread call per frame any more
 			// (still needed for the FPS of the performance overlay)
-			if (!BuildConfig.DEBUG && perf == null && frameEvents != null) frameEvents.removeObservers(this);
+			watchFrames();
 			// the pause menu was opened while the game loaded (pauseEmulation waited for this)
 			if ((pauseMenu != null && pauseMenu.isHeld()) || (gamepad != null && gamepad.isEditMode())) pauseEmulation();
 		} else if (BuildConfig.DEBUG && frames % 300 == 0) {
@@ -1161,8 +1187,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 					// the TV went (cable out, Miracast ended): the picture's surface is gone with it. The game is kept
 					// (state and save written) and this screen starts again on the phone
 					log("second screen removed: the game comes back to the phone");
-					saveSram(false);
-					saveAutoState(false);
+					// (written by recreate()'s onPause, the game's thread at rest: read here, the core was read while it ran)
 					tvScreen = null;
 					app.emuvo.common.AudioRelay.stop(RetroGameActivity.this);
 					recreate();
@@ -1242,8 +1267,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 				if (!yes) return;
 				// the picture cannot move while it is drawn: the game is kept and this screen starts again — the
 				// new one finds the TV and goes there at once
-				saveSram(false);
-				saveAutoState(false);
+				// (state and save: written by recreate()'s onPause, with the game's thread at rest)
 				app.emuvo.common.SecondScreen.setMode(this, app.emuvo.common.SecondScreen.FULL);
 				recreate();
 			});
@@ -1264,6 +1288,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 
 	@Override
 	protected void onDestroy() {
+		statsHandler.removeCallbacks(redrawEnd);
 		if (tvListener != null) {
 			android.hardware.display.DisplayManager dm = (android.hardware.display.DisplayManager) getSystemService(DISPLAY_SERVICE);
 			if (dm != null) dm.unregisterDisplayListener(tvListener);
@@ -1537,15 +1562,21 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 	 */
 	private void redrawWhilePaused() {
 		if (retroView == null || !emulationPaused || firstFrame || GlShim.usesOpenGl(platform)) return;
-		final int speed = retroView.getFrameSpeed();
+		statsHandler.removeCallbacks(redrawEnd);
 		retroView.setFrameSpeed(0);
 		retroView.onResume();
-		retroView.postDelayed(() -> {
-			if (retroView == null) return;
-			if (emulationPaused) retroView.onPause();
-			retroView.setFrameSpeed(speed);
-			log("picture drawn again while paused (" + retroView.getWidth() + "x" + retroView.getHeight() + ")");
-		}, 150);
+		statsHandler.postDelayed(redrawEnd, 150);
+	}
+
+	/** (2026-12-26) the speed in force again, never a speed read here: a second redraw within the 150 ms read the first one's
+	 * 0, and the game stood still after «Продолжить» */
+	private final Runnable redrawEnd = this::endRedraw;
+
+	private void endRedraw() {
+		if (retroView == null) return;
+		if (emulationPaused) retroView.onPause();
+		applySpeed();
+		log("picture drawn again while paused (" + retroView.getWidth() + "x" + retroView.getHeight() + ")");
 	}
 
 	/**
@@ -1642,6 +1673,14 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 	 */
 	private void saveAutoState(boolean onEmulationThread, boolean later) {
 		if (retroView == null || failed || firstFrame || coreReleased) return;
+		if (linkCore != null) {
+			// the link cable's core (gpSP) writes another kind of state: the usual core could not read it at the next start.
+			// The old point is put aside: it holds the battery save from before the link (a trade would be undone)
+			File old = autoStateFile();
+			//noinspection ResultOfMethodCallIgnored
+			if (old.isFile()) old.renameTo(new File(old.getPath() + ".before-link"));
+			return;
+		}
 		try {
 			byte[] st = retroView.serializeState(onEmulationThread);
 			if (st != null && st.length > 0) {
@@ -2413,6 +2452,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 				try {
 					// (owner, 2026-12-13) as many phones and players as the game has (several players on a phone too)
 					net = NetplaySession.serve(this, netHost, h, game.title, Math.max(2, effectivePlayers()));
+					netLook();
 					log("net: hosting pin " + net.pin + " hash " + h);
 					netPinDialog = netWindow();
 				} catch (java.io.IOException e) {
@@ -2546,6 +2586,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 	void joinNet(String address, int port, String pin) {
 		stopNet();
 		net = NetplaySession.join(netHost, gameHash(), address, port, pin, android.os.Build.MODEL);
+		netLook();
 		log("net: joining " + address + ":" + port);
 		if (playersDialog != null) playersDialog.refresh();
 	}
@@ -2565,6 +2606,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 		if (net != null) {
 			net.close();
 			net = null;
+			netLook();
 			if (nativePaused || emulationPaused) {
 				// the game phone's menu had paused this phone's game
 			}
@@ -2719,6 +2761,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 						: getString(R.string.mb_stream_lost));
 				net.close();
 				net = null;
+				netLook();
 				if (emulationPaused && (pauseMenu == null || !pauseMenu.isHeld())) resumeEmulation();
 			} else {
 				app.emuvo.common.MbNotice.show(RetroGameActivity.this, R.string.mb_net_left);
@@ -4591,12 +4634,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 
 	/** Every frame: a state into the buffer every few frames; while rewinding, the next older state back. */
 	private void rewindFrame() {
-		boolean netNow = net != null || linkCore != null;
-		if (netNow != rewindNet) {
-			rewindNet = netNow;
-			if (gamepad != null) gamepad.setNetSession(netNow);
-			if (netNow && rewindBuf != null) rewindBuf.clear();
-		}
+		boolean netNow = netLook();
 		if (!rewindAllowed() || !settings.rewind || netNow || firstFrame || coreReleased || retroView == null || failed) return;
 		if (rewinding) {
 			byte[] st = rewindBuf != null ? rewindBuf.pop() : null;
@@ -4913,6 +4951,7 @@ public class RetroGameActivity extends AppCompatActivity implements GamepadView.
 			settings.perfFps = now.perfFps;
 			settings.perfBattery = now.perfBattery;
 			settings.perfTemp = now.perfTemp;
+			watchFrames();
 			app.emuvo.common.GameScope.use(this, settings);
 		}
 		// the game's settings ask about a restart themselves on this screen (picture, core options)

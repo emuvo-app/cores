@@ -29,7 +29,7 @@
     <string name="mb_adhoc_title">Gra sieciowa</string>
     <string name="mb_adhoc_state_host">Ten telefon jest gospodarzem. Drugi telefon: Emuvo → ta sama gra → ⋮ → «Gra sieciowa» → «Dołącz» (ten telefon: %1$s)</string>
     <string name="mb_adhoc_state_join">Dołączono do telefonu %1$s</string>
-    <string name="mb_adhoc_state_off">Wyłączone: gra działa sama</string>
+    <string name="mb_adhoc_state_off">Wyłączone: gra samodzielna</string>
     <string name="mb_adhoc_note">Dla gier PSP z trybem dla dwóch graczy (ad-hoc): oba telefony w tej samej sieci Wi-Fi lub na hotspocie jednego z nich, ta sama gra na obu. Potem w menu samej gry wybierz tryb dla dwóch graczy. Gra uruchomi się ponownie od miejsca, w którym jest.</string>
     <string name="mb_adhoc_host">Gospodarz</string>
     <string name="mb_adhoc_join">Dołącz</string>
@@ -78,7 +78,7 @@
     <string name="mb_pad_pair_bt_off">Bluetooth jest wyłączony</string>
     <string name="mb_pad_pair_bt_on">Włącz Bluetooth</string>
     <string name="mb_pad_pair_no_bt">Ten telefon nie ma Bluetooth</string>
-    <string name="mb_pad_pair_permission">Zezwól na «Urządzenia w pobliżu», by Emuvo mogło szukać padów</string>
+    <string name="mb_pad_pair_permission">Zezwól na «Urządzenia w pobliżu», by Emuvo mógł szukać padów</string>
     <string name="mb_pad_pair_done">Gotowe</string>
     <string name="mb_players_slots">Gracze i pady</string>
     <string name="mb_players_slots_note">Który pad należy do którego gracza; drugi telefon; gra w sieci</string>

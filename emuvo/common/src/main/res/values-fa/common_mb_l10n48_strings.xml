@@ -6,8 +6,8 @@
     <string name="mb_tune_inverse">برعکس</string>
     <string name="mb_tune_lr">⇄ چپ-راست</string>
     <string name="mb_tune_ud">⇅ بالا-پایین</string>
-    <string name="mb_tune_left">دستهٔ چپ</string>
-    <string name="mb_tune_right">دستهٔ راست</string>
+    <string name="mb_tune_left">استیک چپ</string>
+    <string name="mb_tune_right">استیک راست</string>
     <string name="mb_tune_trigger_label">ماشه</string>
     <string name="mb_tune_pressed">فشرده</string>
     <string name="mb_tune_not_pressed">فشرده نشده</string>
@@ -19,9 +19,9 @@
     <string name="mb_gp_tune_off">وقتی دستهٔ بازی وصل باشد در دسترس است</string>
     <string name="mb_pe_hidden_keys">دکمه‌های پنهان</string>
     <string name="mb_nav_sections">بخش‌ها</string>
-    <string name="mb_stream_pin_busy">پین اشتباه بیش از حد روی تلفن بازی. %1$d ثانیهٔ دیگر امتحان کنید.</string>
+    <string name="mb_stream_pin_busy">PIN اشتباه بیش از حد روی تلفن بازی. %1$d ثانیهٔ دیگر امتحان کنید.</string>
     <string name="mb_save_no_space_progress">فضا کافی نیست: پیشرفت بازی ذخیره نشد. در دستگاه فضا خالی کنید.</string>
-    <string name="mb_stream_pin_locked">پین اشتباه بیش از حد روی تلفن بازی. تلاش دوباره پس از %1$s</string>
+    <string name="mb_stream_pin_locked">PIN اشتباه بیش از حد روی تلفن بازی. تلاش دوباره پس از %1$s</string>
     <string name="mb_stream_q_res">وضوح</string>
     <string name="mb_stream_q_done">انجام شد</string>
     <string name="mb_stream_q_fast_note">تأخیر کمتر</string>

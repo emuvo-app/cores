@@ -5,6 +5,6 @@
     <string name="mb_dolphin_menu">Меню</string>
     <string name="mb_dolphin_game_missing">Файл гри не знайдено</string>
     <string name="mb_dolphin_alert_title">Неможливо запустити гру</string>
-    <string name="mb_dolphin_bad_disc">Цей файл не є диском GameCube або Wii чи пошкоджений. Скопіюйте гру знову з власного диска.</string>
+    <string name="mb_dolphin_bad_disc">Цей файл не є диском GameCube чи Wii, або він пошкоджений. Скопіюйте гру знову з власного диска.</string>
     <string name="mb_dolphin_stereo_vulkan">Стереоскопія може не працювати з OpenGL на графічному чипі цього телефона. Рекомендовано Vulkan (Відеобекенд).</string>
 </resources>

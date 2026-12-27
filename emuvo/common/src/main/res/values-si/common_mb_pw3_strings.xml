@@ -2,7 +2,7 @@
 <!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
 <resources>
     <string name="mb_pw_free_slot">හිස් · තට්ටු කරන්න</string>
-    <string name="mb_pw_pick_hint">කවුද ක්‍රීඩා කරන්නේ තෝරන්න වම් පස ස්ථානයක් තට්ටු කරන්න</string>
+    <string name="mb_pw_pick_hint">ක්‍රීඩා කරන්නේ කවුදැයි තේරීමට වම් පස ස්ථානයක් තට්ටු කරන්න</string>
     <string name="mb_pw_slot_how">ක්‍රීඩක %1$d · සම්බන්ධ කරන්නේ කෙසේද</string>
     <string name="mb_pw_slot_one">ක්‍රීඩක 1 · කුමකින් ක්‍රීඩා කරන්නද</string>
     <string name="mb_pw_touch_way">තිර බොත්තම්</string>

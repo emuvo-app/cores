@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- «Игроки» and its windows (PlayersUi; owner 2026-12-11 21:48, players-full.html) -->
 <resources>
-    <string name="mb_pl2_tap_player">ଖେଳାଳିଙ୍କ ଗେମପ୍ୟାଡ ବା ଫୋନ ବାଛିବାକୁ ତାଙ୍କ ଉପରେ ଟ୍ୟାପ କରନ୍ତୁ</string>
+    <string name="mb_pl2_tap_player">ଖେଳାଳିଙ୍କ ଗେମପ୍ୟାଡ ବା ଫୋନ ବାଛିବାକୁ ତାଙ୍କ ଉପରେ ଟାପ କରନ୍ତୁ</string>
     <string name="mb_pl2_pad_note">Bluetooth ବା USB</string>
     <string name="mb_pl2_qr_s1">ଦ୍ୱିତୀୟ ଫୋନକୁ ସେହି Wi-Fi ସହ ଯୋଡ଼ନ୍ତୁ</string>
     <string name="mb_pl2_qr_s1n">ବା ଏହି ଫୋନର ହଟସ୍ପଟ ସହ — ଇଣ୍ଟରନେଟ ଦରକାର ନାହିଁ</string>
@@ -28,7 +28,7 @@
     <string name="mb_pl2_pad_how">କିପରି ଯୋଡ଼ିବେ</string>
     <string name="mb_pl2_pad_s1">ଆଲୋକ ଟିମିଟିମି ହେବା ପର୍ଯ୍ୟନ୍ତ ପେୟାରିଂ ବଟନ ଦବାଇ ରଖନ୍ତୁ</string>
     <string name="mb_pl2_pad_s1n">PlayStation — PS + Share/Create · Xbox, Switch Pro — ଉପର ଧାରର ବଟନ · ଅନ୍ୟ — ନିର୍ଦ୍ଦେଶିକା ଦେଖନ୍ତୁ</string>
-    <string name="mb_pl2_pad_s2">ତାଲିକାରେ ଏହା ଉପରେ ଟ୍ୟାପ କରନ୍ତୁ</string>
+    <string name="mb_pl2_pad_s2">ତାଲିକାରେ ଏହା ଉପରେ ଟାପ କରନ୍ତୁ</string>
     <string name="mb_pl2_pad_s3">ହୋଇଗଲା — ଗେମପ୍ୟାଡ ପରବର୍ତ୍ତୀ ଖେଳାଳି ହେବ</string>
     <string name="mb_pl2_pad_usb">USB ଗେମପ୍ୟାଡ ନିଜେ ସଂଯୋଗ ହୁଏ</string>
 </resources>

@@ -5,10 +5,12 @@ common/LICENSE
 common/build.gradle
 common/proguard-common.pro
 common/src/main/AndroidManifest.xml
+common/src/main/assets/core_options_i18n/af.json
 common/src/main/assets/core_options_i18n/ar.json
 common/src/main/assets/core_options_i18n/az.json
 common/src/main/assets/core_options_i18n/bg.json
 common/src/main/assets/core_options_i18n/bn.json
+common/src/main/assets/core_options_i18n/ca.json
 common/src/main/assets/core_options_i18n/cs.json
 common/src/main/assets/core_options_i18n/da.json
 common/src/main/assets/core_options_i18n/de.json
@@ -30,11 +32,13 @@ common/src/main/assets/core_options_i18n/ky.json
 common/src/main/assets/core_options_i18n/ms.json
 common/src/main/assets/core_options_i18n/nb.json
 common/src/main/assets/core_options_i18n/nl.json
+common/src/main/assets/core_options_i18n/or.json
 common/src/main/assets/core_options_i18n/pl.json
 common/src/main/assets/core_options_i18n/pt-BR.json
 common/src/main/assets/core_options_i18n/pt.json
 common/src/main/assets/core_options_i18n/ro.json
 common/src/main/assets/core_options_i18n/ru.json
+common/src/main/assets/core_options_i18n/si.json
 common/src/main/assets/core_options_i18n/sk.json
 common/src/main/assets/core_options_i18n/sr.json
 common/src/main/assets/core_options_i18n/sv.json
@@ -70,6 +74,7 @@ common/src/main/java/app/emuvo/common/EngineFill.java
 common/src/main/java/app/emuvo/common/EngineMenu.java
 common/src/main/java/app/emuvo/common/EngineSession.java
 common/src/main/java/app/emuvo/common/FreshStart.java
+common/src/main/java/app/emuvo/common/GameAudioFocus.java
 common/src/main/java/app/emuvo/common/GameExtras.java
 common/src/main/java/app/emuvo/common/GameHistory.java
 common/src/main/java/app/emuvo/common/GameNightMode.java

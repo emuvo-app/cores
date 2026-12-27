@@ -497,6 +497,11 @@ public class MbDolphinActivity extends EmulationActivity {
 		@Override
 		public void run() {
 			if (!resumePending || stopping || closing || isFinishing()) return;
+			if (!hasWindowFocus() || menuHeld()) { // paused or out of sight: this time does not count
+				resumeDeadline += 500;
+				handler.postDelayed(this, 500);
+				return;
+			}
 			// not while the screen is about to turn (started in portrait, the game screen wants
 			// landscape): the screen is recreated then and Dolphin's video thread, presenting the
 			// loaded state, met the old, released surface (SIGSEGV in ANativeWindow_setBuffersGeometry,

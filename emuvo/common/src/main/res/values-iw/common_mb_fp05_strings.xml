@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="mb_tune_row">ג׳ויסטיקים והדקים</string>
+    <string name="mb_tune_row">סטיקים והדקים</string>
     <string name="mb_tune_row_standard">רגיל</string>
     <string name="mb_tune_row_own">הגדרות משלו לבקר המשחק הזה</string>
-    <string name="mb_tune_title">ג׳ויסטיקים והדקים · %1$s</string>
+    <string name="mb_tune_title">סטיקים והדקים · %1$s</string>
     <string name="mb_tune_deadzone">אזור מת</string>
     <string name="mb_tune_sens">רגישות</string>
     <string name="mb_tune_trigger">ההדק נחשב לחוץ החל מ־</string>
-    <string name="mb_tune_inv_lx">היפוך ג׳ויסטיק שמאלי: שמאל / ימין</string>
-    <string name="mb_tune_inv_ly">היפוך ג׳ויסטיק שמאלי: למעלה / למטה</string>
-    <string name="mb_tune_inv_rx">היפוך ג׳ויסטיק ימני: שמאל / ימין</string>
-    <string name="mb_tune_inv_ry">היפוך ג׳ויסטיק ימני: למעלה / למטה</string>
+    <string name="mb_tune_inv_lx">היפוך סטיק שמאלי: שמאל / ימין</string>
+    <string name="mb_tune_inv_ly">היפוך סטיק שמאלי: למעלה / למטה</string>
+    <string name="mb_tune_inv_rx">היפוך סטיק ימני: שמאל / ימין</string>
+    <string name="mb_tune_inv_ry">היפוך סטיק ימני: למעלה / למטה</string>
     <string name="mb_tune_save">שמירה</string>
     <string name="mb_tune_standard">רגיל</string>
     <string name="mb_prof_header">פרופילים</string>
     <string name="mb_prof_title">פרופילי שליטה</string>
     <string name="mb_prof_count">שמורים: %1$d</string>
-    <string name="mb_prof_note">פריסות, כפתורים, Turbo / מאקרו / קיצורים, ג׳ויסטיקים, רטט, ערכת נושא: לקונסולה, למשחק או לבקר משחק</string>
+    <string name="mb_prof_note">פריסות, כפתורים, Turbo / מאקרו / קיצורים, סטיקים, רטט, ערכת נושא: לקונסולה, למשחק או לבקר משחק</string>
     <string name="mb_prof_create">פרופיל חדש מההגדרות הנוכחיות</string>
     <string name="mb_prof_import">ייבוא מקובץ</string>
     <string name="mb_prof_scope_game">משחק: %1$s</string>

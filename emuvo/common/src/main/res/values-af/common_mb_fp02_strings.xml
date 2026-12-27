@@ -9,9 +9,9 @@
     <string name="mb_fp2_off">Af</string>
     <string name="mb_fp2_on">Aan</string>
     <string name="mb_fp2_turbo_hold">Terwyl gehou · %1$d/s</string>
-    <string name="mb_fp2_turbo_toggle">Druk aan / af · %1$d/s</string>
+    <string name="mb_fp2_turbo_toggle">Aan / af met ’n druk · %1$d/s</string>
     <string name="mb_fp2_turbo_hold_m">Terwyl gehou</string>
-    <string name="mb_fp2_turbo_toggle_m">Druk aan / druk af</string>
+    <string name="mb_fp2_turbo_toggle_m">Aan / af met ’n druk</string>
     <string name="mb_fp2_rate">Drukke per sekonde</string>
     <string name="mb_fp2_rate_n">%1$d per sekonde</string>
     <string name="mb_fp2_macro_n">Makro %1$d</string>
@@ -30,7 +30,7 @@
     <string name="mb_fp2_hk_quick_load">Vinnige laai</string>
     <string name="mb_fp2_hk_screenshot">Skermskoot</string>
     <string name="mb_fp2_hk_swap_screens">Ruil skerms om</string>
-    <string name="mb_fp2_hk_toggle_pad">Wys / versteek beheer</string>
+    <string name="mb_fp2_hk_toggle_pad">Wys / versteek kontroles</string>
     <string name="mb_fp2_hk_rewind">Spoel terug</string>
     <string name="mb_fp2_short_save">Stoor</string>
     <string name="mb_fp2_short_load">Laai</string>
@@ -44,5 +44,5 @@
     <string name="mb_fp2_seconds">%1$d s</string>
     <string name="mb_fp2_mb">%1$d MB</string>
     <string name="mb_fp2_java_speed_na">Die spoed van hierdie speletjie kan nie verander nie: dit kon nie daarvoor voorberei word nie</string>
-    <string name="mb_fp2_java_speed_note">’n Speelbeheerderknoppie wat op Versnel of Vertraag gestel is (Beheer) skakel dit aan en af: die speletjie se eie tyd loop teen hierdie spoed</string>
+    <string name="mb_fp2_java_speed_note">’n Speelbeheerderknoppie wat op Versnelling of Vertraging gestel is (Kontroles) skakel dit aan en af: die speletjie se eie tyd loop teen hierdie spoed</string>
 </resources>

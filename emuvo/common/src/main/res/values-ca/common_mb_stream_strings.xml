@@ -59,7 +59,7 @@
     <string name="mb_net_note_restart">El mateix fitxer del joc als dos telèfons, la mateixa Wi-Fi (o el punt d\'accés d\'un telèfon). Crea aquí, uneix-te a l\'altre telèfon: el joc comença des del principi als dos. Aquest telèfon és el jugador 1.</string>
     <string name="mb_link_on">Connectat a l\'altre telèfon (com les consoles d\'abans). Tria el mode per a dos del joc dins del joc.</string>
     <string name="mb_link_note">El mateix fitxer del joc als dos telèfons, la mateixa Wi-Fi (o el punt d\'accés d\'un telèfon). Com quan les consoles es connectaven amb cable o sense fil: crea aquí, uneix-te a l\'altre telèfon i tria el mode per a dos al mateix joc. El joc continua des del mateix punt.</string>
-    <string name="mb_link_waiting">Esperant l\'altre telèfon. En aquest: obre el mateix joc → ⋮ → «Joc en xarxa» → «Uneix-te» (aquest telèfon: %1$s)</string>
+    <string name="mb_link_waiting">Esperant l\'altre telèfon. En aquest: obre el mateix joc → ⋮ → «Joc en xarxa» → «Uneix-te» (aquest telèfon: %1$s).</string>
     <string name="mb_link_gba_note">Un cable com entre dues GBA (intercanvis i combats a Pokémon, Advance Wars…): el joc es reinicia a l\'emulador gpSP amb cable d\'enllaç. El mateix fitxer del joc als dos telèfons, una Wi-Fi; després fes servir el menú d\'enllaç del joc.</string>
     <string name="mb_pad_pair">Connecta un comandament</string>
     <string name="mb_pad_pair_note">Juga amb un comandament físic</string>

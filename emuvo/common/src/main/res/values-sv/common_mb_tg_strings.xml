@@ -23,7 +23,7 @@
     <string name="mb_tg_here">I nätverket · samma spel</string>
     <string name="mb_tg_appear">Dyker upp här av sig själva</string>
     <string name="mb_tg_s2">Den andra öppnar samma spel</string>
-    <string name="mb_tg_s2n">Han dyker upp till vänster av sig själv</string>
+    <string name="mb_tg_s2n">Den andra dyker upp till vänster av sig själv</string>
     <string name="mb_tg_s2_done">%1$s är här</string>
     <string name="mb_tg_s3">I spelets egen meny — flerspelare</string>
     <string name="mb_tg_s3n_java">Den ena — «Skapa», den andra — «Sök»</string>

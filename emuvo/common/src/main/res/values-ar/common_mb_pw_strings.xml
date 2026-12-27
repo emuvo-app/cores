@@ -2,7 +2,7 @@
 <resources>
     <!-- MASTER-04 pack ar: machine-prepared, needs review by a native speaker -->
     <string name="mb_pw_who">من يلعب · %1$d</string>
-    <string name="mb_pw_you">اللاعب ١ · أنت</string>
+    <string name="mb_pw_you">اللاعب 1 · أنت</string>
     <string name="mb_pw_touch">أزرار الشاشة</string>
     <string name="mb_pw_src_pad">%1$s · ذراع تحكم</string>
     <string name="mb_pw_src_stream">%1$s · بث</string>

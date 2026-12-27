@@ -23,5 +23,5 @@
     <string name="mb_pw_tap_to_connect">Toca per connectar</string>
     <string name="mb_pw_qr">Codi QR</string>
     <string name="mb_pw_connected_n">Connectats · %1$d</string>
-    <string name="mb_pad_pair_failed_short">No s\'ha pogut connectar. Posa el comandament en mode d\'aparellament i torna-ho a provar.</string>
+    <string name="mb_pad_pair_failed_short">No s\'ha pogut connectar. Posa el comandament en mode de vinculació i torna-ho a provar.</string>
 </resources>

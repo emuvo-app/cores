@@ -18,7 +18,7 @@
     <string name="mb_pw_bt">Bluetooth</string>
     <string name="mb_pw_bt_on">Aktif</string>
     <string name="mb_pw_bt_off">Nonaktif</string>
-    <string name="mb_pw_appears_left">Akan muncul di kiri sendiri</string>
+    <string name="mb_pw_appears_left">Akan muncul sendiri di kiri</string>
     <string name="mb_pw_none_yet">Belum ada</string>
     <string name="mb_pw_tap_to_connect">Ketuk untuk menghubungkan</string>
     <string name="mb_pw_qr">Kode QR</string>

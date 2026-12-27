@@ -29,7 +29,7 @@
     <string name="mb_adhoc_title">Мрежна игра</string>
     <string name="mb_adhoc_state_host">Овај телефон је домаћин. Други телефон: Emuvo → иста игра → ⋮ → «Мрежна игра» → «Придружи се» (овај телефон: %1$s)</string>
     <string name="mb_adhoc_state_join">Придружен телефону %1$s</string>
-    <string name="mb_adhoc_state_off">Искљ.: игра се игра сама</string>
+    <string name="mb_adhoc_state_off">Искљ.: самостална игра</string>
     <string name="mb_adhoc_note">За PSP игре са режимом за двоје (ad-hoc): оба телефона на истом Wi-Fi-ју или хотспоту једног, иста игра на оба. Затим у менију саме игре изаберите режим за двоје. Игра се поново покреће од места где јесте.</string>
     <string name="mb_adhoc_host">Буди домаћин</string>
     <string name="mb_adhoc_join">Придружи се</string>
@@ -51,7 +51,7 @@
     <string name="mb_net_going">Игра се наставља</string>
     <string name="mb_net_corner">Мрежна игра</string>
     <string name="mb_net_corner_on">Мрежна игра · укљ.</string>
-    <string name="mb_net_failed">Повезивање са другим телефоном није успело</string>
+    <string name="mb_net_failed">Повезивање са другим телефоном није успело. Проверите да ли су оба уређаја на истој Wi-Fi мрежи.</string>
     <string name="mb_net_waiting_ip">Чекање другог телефона (овај телефон: %1$s)</string>
     <string name="mb_net_leave">Напусти</string>
     <string name="mb_net_how_engine">На другом телефону: отворите исту игру → ⋮ → Играчи → Мрежна игра → Придружи се, изаберите овај телефон (или унесите %1$s). Када се повеже, игра почиње поново на оба телефона.</string>

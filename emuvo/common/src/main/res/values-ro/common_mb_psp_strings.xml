@@ -16,11 +16,11 @@
     <string name="mb_psp_created_at">Creat · adresa %1$s</string>
     <string name="mb_psp_way">Joc în rețea (Ad Hoc)</string>
     <string name="mb_psp_s2">Unul creează jocul</string>
-    <string name="mb_psp_s2_me">Creat de tine · jocul a continuat din același loc</string>
+    <string name="mb_psp_s2_me">Creat de dvs. · jocul a continuat din același loc</string>
     <string name="mb_psp_s2n">Jocul repornește, progresul rămâne</string>
     <string name="mb_psp_create">Creează</string>
     <string name="mb_psp_s3">Ceilalți se alătură</string>
-    <string name="mb_psp_s3_host">Pe celelalte telefoane: Jucători → Alătură-te</string>
+    <string name="mb_psp_s3_host">Pe celelalte telefoane: Jucători → Alăturați-vă</string>
     <string name="mb_psp_s3n">Lista telefoanelor cu jocul apare singură</string>
     <string name="mb_psp_s4">Multiplayer în meniul jocului</string>
     <string name="mb_psp_s4n">Ad Hoc / «Multiplayer» — fiecare joc îl numește altfel</string>

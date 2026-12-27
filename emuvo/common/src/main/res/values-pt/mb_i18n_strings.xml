@@ -72,7 +72,7 @@
     <string name="mb_phone_how">1. Ligue o outro telemóvel à mesma rede Wi-Fi que este, ou à zona Wi-Fi deste telemóvel (não precisa de internet).\n2. Leia o código QR com a câmara dele, ou abra este endereço no navegador dele:\n%1$s\n3. Segure-o na horizontal. Cada telemóvel ocupa o lugar de jogador livre seguinte.</string>
     <string name="mb_coreopts_off">Desativado</string>
     <string name="mb_coreopts_restart_now">Algumas definições alteradas só funcionam depois de iniciar o jogo de novo. Reiniciar agora? O seu progresso é guardado.</string>
-    <string name="mb_err_maybe_bios">Alguns jogos deste sistema precisam de uma BIOS: adicione a sua em Definições → Sistemas de jogo → este sistema → Sistema → BIOS.</string>
+    <string name="mb_err_maybe_bios">Alguns jogos deste sistema precisam de um BIOS: adicione o seu em Definições → Sistemas de jogo → este sistema → Sistema → BIOS.</string>
     <string name="mb_players_count">Número de jogadores</string>
     <string name="mb_players_title">Jogadores</string>
     <string name="mb_err_load_game">O emulador não conseguiu abrir %1$s. O ficheiro pode estar danificado ou não ser um jogo de %2$s. Experimente adicionar outra cópia.</string>
@@ -106,7 +106,7 @@
     <string name="mb_phone_name">%1$s (telemóvel)</string>
     <string name="mb_flycast_error_title">Não é possível iniciar o jogo</string>
     <string name="mb_flycast_error_disc">Este ficheiro não é um disco de Dreamcast ou está danificado. Copie o jogo de novo a partir do seu próprio disco.</string>
-    <string name="mb_flycast_error_bios">O ficheiro BIOS da Dreamcast está em falta ou danificado. Adicione a BIOS da sua própria consola: Definições → Sistemas de jogo → Dreamcast → Sistema → BIOS.</string>
+    <string name="mb_flycast_error_bios">O ficheiro BIOS da Dreamcast está em falta ou danificado. Adicione o BIOS da sua própria consola: Definições → Sistemas de jogo → Dreamcast → Sistema → BIOS.</string>
     <string name="mb_flycast_error_other">O jogo de Dreamcast parou devido a um erro. Tente iniciá-lo de novo; se voltar a acontecer, envie um relatório do problema.</string>
     <string name="mb_loading_opening">A abrir o jogo…</string>
     <string name="mb_loading_step_file">Ficheiro verificado</string>

@@ -26,7 +26,7 @@
     <string name="mb_fp_act_rename">إعادة تسمية</string>
     <string name="mb_fp_act_lock">قفل</string>
     <string name="mb_fp_act_unlock">فتح القفل</string>
-    <string name="mb_fp_act_previous">استعادة الإصدار السابق</string>
+    <string name="mb_fp_act_previous">استعادة النسخة السابقة</string>
     <string name="mb_fp_act_delete">حذف (قابل للاستعادة)</string>
     <string name="mb_fp_trash_title">الحفظ المحذوف</string>
     <string name="mb_fp_trash_restore">استعادة</string>

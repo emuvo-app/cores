@@ -18,7 +18,7 @@
     <string name="mb_gp_setup_sub">Кой бутон на геймпада кой бутон на %1$s е</string>
     <string name="mb_gp_tune_off">Достъпно, когато е свързан геймпад</string>
     <string name="mb_pe_hidden_keys">Скрити бутони</string>
-    <string name="mb_nav_sections">Раздели</string>
+    <string name="mb_nav_sections">Секции</string>
     <string name="mb_stream_pin_busy">Твърде много грешни PIN на телефона с играта. Опитайте пак след %1$d с.</string>
     <string name="mb_save_no_space_progress">Няма достатъчно място: напредъкът в играта не е запазен. Освободете място на устройството.</string>
     <string name="mb_stream_pin_locked">Твърде много грешни PIN на телефона с играта. Опитайте пак след %1$s</string>
@@ -46,6 +46,6 @@
     <string name="mb_ss_play_full">Играй на цял екран</string>
     <string name="mb_ss_no">Не</string>
     <string name="mb_eng_missing">%1$s: в тази версия липсва екранът на играта.</string>
-    <string name="mb_eng_no_picture">Играта не показва картина. Меню → Съобщи за проблем.</string>
+    <string name="mb_eng_no_picture">Играта не показва картина. Меню → Докладвай проблем.</string>
     <string name="mb_eng_no_states">Този емулатор не може да запази състоянието: запазвайте в самата игра.</string>
 </resources>

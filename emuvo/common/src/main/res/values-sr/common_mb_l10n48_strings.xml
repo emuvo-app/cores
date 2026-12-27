@@ -12,11 +12,11 @@
     <string name="mb_tune_pressed">Притиснут</string>
     <string name="mb_tune_not_pressed">Није притиснут</string>
     <string name="mb_pad_setup_standard">↺ Подразумевано</string>
-    <string name="mb_gpx_title">ГЕЈМПАД</string>
-    <string name="mb_gp_hint_off">Укључите гејмпад и повежите га преко Bluetooth-а или каблом — Emuvo ће га сам наћи</string>
+    <string name="mb_gpx_title">КОНТРОЛЕР</string>
+    <string name="mb_gp_hint_off">Укључите контролер и повежите га преко Bluetooth-а или каблом — Emuvo ће га сам наћи</string>
     <string name="mb_gp_hint_on">Повезан · дугмад за %1$s су већ подешена</string>
-    <string name="mb_gp_setup_sub">Које дугме гејмпада је које дугме за %1$s</string>
-    <string name="mb_gp_tune_off">Доступно када је гејмпад повезан</string>
+    <string name="mb_gp_setup_sub">Које дугме контролера је које дугме за %1$s</string>
+    <string name="mb_gp_tune_off">Доступно када је контролер повезан</string>
     <string name="mb_pe_hidden_keys">Скривена дугмад</string>
     <string name="mb_nav_sections">Одељци</string>
     <string name="mb_stream_pin_busy">Превише погрешних PIN-ова на телефону са игром. Покушајте поново за %1$d с.</string>
@@ -38,7 +38,7 @@
     <string name="mb_ss_on_tv">Игра на ТВ-у</string>
     <string name="mb_ss_title">Други екран (HDMI, Miracast)</string>
     <string name="mb_ss_full">Игра преко целог екрана на ТВ-у</string>
-    <string name="mb_ss_full_note">Игра је на ТВ-у без црних трака, а телефон је гејмпад.</string>
+    <string name="mb_ss_full_note">Игра је на ТВ-у без црних трака, а телефон је контролер.</string>
     <string name="mb_ss_mirror">Пресликај екран телефона</string>
     <string name="mb_ss_mirror_note">Као и до сада: ТВ приказује оно што и телефон.</string>
     <string name="mb_ss_ask">Питај при повезивању</string>

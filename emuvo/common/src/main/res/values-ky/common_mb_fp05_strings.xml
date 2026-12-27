@@ -6,7 +6,7 @@
     <string name="mb_tune_title">Стиктер жана триггерлер · %1$s</string>
     <string name="mb_tune_deadzone">Өлүк аймак</string>
     <string name="mb_tune_sens">Сезгичтик</string>
-    <string name="mb_tune_trigger">Триггер басылды деп эсептелет</string>
+    <string name="mb_tune_trigger">Триггер ушул чектен басылды деп эсептелет</string>
     <string name="mb_tune_inv_lx">Сол стикти тескери кылуу: солго / оңго</string>
     <string name="mb_tune_inv_ly">Сол стикти тескери кылуу: өйдө / ылдый</string>
     <string name="mb_tune_inv_rx">Оң стикти тескери кылуу: солго / оңго</string>

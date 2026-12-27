@@ -17,13 +17,13 @@
     <string name="mb_stream_manual">Ünvanı daxil edin</string>
     <string name="mb_stream_pin">PIN</string>
     <string name="mb_stream_pin_note">Oyun telefonunda göstərilən dörd rəqəm</string>
-    <string name="mb_stream_connecting">%1$s ilə qoşulur…</string>
+    <string name="mb_stream_connecting">%1$s cihazına qoşulur…</string>
     <string name="mb_stream_wrong_pin">PIN səhvdir və ya oyun göstərilmir</string>
-    <string name="mb_stream_connected">Bağlandı: %1$s</string>
+    <string name="mb_stream_connected">Qoşuldu: %1$s</string>
     <string name="mb_stream_lost">Oyun telefonu ilə bağlantı kəsildi</string>
-    <string name="mb_stream_again">Yenidən bağlan</string>
+    <string name="mb_stream_again">Yenidən qoşul</string>
     <string name="mb_stream_leave">Ayrıl</string>
-    <string name="mb_stream_move_buttons">Düymələri yerdəyiş</string>
+    <string name="mb_stream_move_buttons">Düymələrin yerini dəyiş</string>
     <string name="mb_stream_join">Oyuna qoşul</string>
     <string name="mb_add_games">Oyunlar əlavə et</string>
     <string name="mb_adhoc_title">Şəbəkə oyunu</string>
@@ -87,7 +87,7 @@
     <string name="mb_link_corner_note">İki konsol arasındakı link kabeli kimi</string>
     <string name="mb_adhoc_corner_note">Oyunun öz iki nəfərlik rejimi Wi-Fi üzərindən</string>
     <string name="mb_on_short">açıq</string>
-    <string name="mb_off_short">sönük</string>
+    <string name="mb_off_short">söndürülüb</string>
     <string name="mb_bt_header">Bluetooth cihazları</string>
     <string name="mb_bt_search">Cihaz axtar</string>
     <string name="mb_bt_search_note">Geympadlar, qulaqlıqlar, dinamiklər: yaxındakı hər cihaz; cütləşmək üçün birinə toxunun</string>

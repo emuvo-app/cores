@@ -17,7 +17,7 @@
     <string name="mb_pw_near">Mövcud geympadlar</string>
     <string name="mb_pw_bt">Bluetooth</string>
     <string name="mb_pw_bt_on">Açıq</string>
-    <string name="mb_pw_bt_off">Bağlı</string>
+    <string name="mb_pw_bt_off">Söndürülüb</string>
     <string name="mb_pw_appears_left">Solda özü görünəcək</string>
     <string name="mb_pw_none_yet">Hələ heç kim</string>
     <string name="mb_pw_tap_to_connect">Qoşmaq üçün toxunun</string>

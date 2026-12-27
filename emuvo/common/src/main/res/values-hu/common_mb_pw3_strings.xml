@@ -2,7 +2,7 @@
 <!-- «Игроки»: choosing a place and how it is played (owner, 2026-12-13 18:01) -->
 <resources>
     <string name="mb_pw_free_slot">Szabad · koppints</string>
-    <string name="mb_pw_pick_hint">Koppints balra egy helyre, és válaszd ki, ki játssza</string>
+    <string name="mb_pw_pick_hint">Koppints a bal oldalon egy helyre, és válaszd ki, ki játssza</string>
     <string name="mb_pw_slot_how">%1$d. játékos · csatlakoztatás</string>
     <string name="mb_pw_slot_one">1. játékos · mivel játsszon</string>
     <string name="mb_pw_touch_way">Képernyőgombok</string>

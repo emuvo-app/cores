@@ -148,8 +148,7 @@ class EmulationFragment : Fragment(), SurfaceHolder.Callback {
                 if (loadPreviousTemporaryState && netplaySession?.isLaunching != true) {
                     val paths = requireNotNull(gamePaths) { "Cannot start emulation without any game paths" }
                     NativeLibrary.Run(paths, riivolution, temporaryStateFilePath, true)
-                }
-                if (launchSystemMenu) {
+                } else if (launchSystemMenu) { // Emuvo: else — the game was started a second time when it was left
                     NativeLibrary.RunSystemMenu()
                 } else if (netplaySession?.isLaunching == true) {
                     val paths = requireNotNull(gamePaths) { "Cannot start emulation without any game paths" }

@@ -4,7 +4,7 @@
     <string name="mb_pw_free_slot">Ledig · tryk</string>
     <string name="mb_pw_pick_hint">Tryk på en plads til venstre for at vælge, hvem der spiller den</string>
     <string name="mb_pw_slot_how">Spiller %1$d · hvordan tilsluttes</string>
-    <string name="mb_pw_slot_one">Spiller 1 · hvad spilles med</string>
+    <string name="mb_pw_slot_one">Spiller 1 · hvad du spiller med</string>
     <string name="mb_pw_touch_way">Skærmknapper</string>
     <string name="mb_pw_touch_note">Spil på denne telefons skærm</string>
     <string name="mb_pw_pad_way">Controller</string>
