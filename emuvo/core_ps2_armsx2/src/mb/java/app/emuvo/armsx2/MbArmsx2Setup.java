@@ -27,6 +27,8 @@ import app.emuvo.common.EngineDirs;
 final class MbArmsx2Setup {
 	/** the core's resources in the module's assets (tools/cores/build-cores.sh, place-cores.sh) */
 	private static final String ASSETS = "armsx2/resources";
+	/** the Turnip driver in the module's assets (tools/ps2front/build-ps2front.sh, the CI pipeline) */
+	private static final String TURNIP = "armsx2/turnip";
 	private static final String MARKER = ".mb-install";
 	/** A PS2 BIOS ROM is 4 MB; smaller files in the folder are the engine's .nvm / .mec. */
 	private static final long BIOS_MIN_BYTES = 1024 * 1024;
@@ -58,6 +60,35 @@ final class MbArmsx2Setup {
 		writeFile(marker, want);
 		MbArmsx2Activity.log("ps2 core resources " + n + " files in "
 				+ (android.os.SystemClock.uptimeMillis() - start) + " ms");
+	}
+
+	/**
+	 * The open Turnip driver for Adreno phones (tools/ps2front/turnip) and its two hook libraries, copied
+	 * into the app's private storage: a driver is opened by path, and Emuvo's libraries stay inside the
+	 * APK. Whether it is used is the frontend's decision (mbps2.cpp). Null: not in this build, no 64-bit
+	 * Android 10, or no space.
+	 */
+	private static File prepareTurnip(Context c) {
+		if (android.os.Build.VERSION.SDK_INT < 29) return null;
+		try {
+			String want = readAsset(c.getAssets(), TURNIP + "/version").trim();
+			if (want.isEmpty()) return null;
+			File dir = new File(c.getNoBackupFilesDir(), "ps2-turnip");
+			File marker = new File(dir, "version");
+			if (want.equals(readFile(marker))) return dir;
+			//noinspection ResultOfMethodCallIgnored
+			new File(dir, "tries").delete(); // another driver: judged anew
+			//noinspection ResultOfMethodCallIgnored
+			marker.delete();
+			for (String f : new String[]{"libhook_impl.so", "libmain_hook.so", "libvulkan_freedreno.so"}) {
+				copyAssets(c.getAssets(), TURNIP + "/" + f, new File(dir, f));
+			}
+			writeFile(marker, want);
+			return dir;
+		} catch (IOException e) {
+			MbArmsx2Activity.log("ps2 turnip: " + e.getMessage());
+			return null;
+		}
 	}
 
 	private static int copyAssets(AssetManager am, String path, File dest) throws IOException {
@@ -119,19 +150,25 @@ final class MbArmsx2Setup {
 	 * PlayStation 2 and the game's own). The renderer stays Vulkan: Emuvo's frontend presents
 	 * only Vulkan.
 	 */
-	static String[] options(String[] user) {
+	static String[] options(Context c, String[] user) {
 		java.util.LinkedHashMap<String, String> o = new java.util.LinkedHashMap<>();
 		o.put("armsx2_renderer", "Vulkan");
 		o.put("armsx2_upscale", "1x");
-		o.put("armsx2_mtvu", "enabled");
 		o.put("armsx2_fast_boot", "enabled");
 		o.put("armsx2_show_fps", "disabled");
 		if (user != null) {
 			for (int i = 0; i + 1 < user.length; i += 2) {
 				if (user[i] == null || user[i + 1] == null || user[i].equals("armsx2_renderer") || user[i].equals("armsx2_show_fps")) continue;
+				if (user[i].equals("armsx2_mtvu")) {
+					// ARMSX2 3.1: a choice of three; on is what the core decides by itself, off stays off
+					o.put("armsx2_vu1_thread", user[i + 1].equals("disabled") ? "off" : "auto");
+					continue;
+				}
 				o.put(user[i], user[i + 1]);
 			}
 		}
+		File turnip = prepareTurnip(c);
+		if (turnip != null) o.put("mb_turnip_dir", turnip.getAbsolutePath()); // for Emuvo's frontend, not the core
 		String[] out = new String[o.size() * 2];
 		int n = 0;
 		for (java.util.Map.Entry<String, String> e : o.entrySet()) {

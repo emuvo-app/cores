@@ -6,7 +6,7 @@ same paths as in Emuvo's repository, so `emuvo/` is the "open tree" the steps be
 (`CORES_WORK=../upstream-src`). Emuvo's modifications are listed in `patches/PATCHES.tsv`.
 
 
-Source tree of Emuvo: commit 9a932695cf1bbc083d101f5b1285e23a348aec45, app versionName 0.2.2 / versionCode 7, edition prod.
+Source tree of Emuvo: commit f0bd8240a1fb936cba92338a27f4488088b7173f, app versionName 0.2.3 / versionCode 8, edition prod.
 FFmpeg (atrac3/atrac3p decoders only, LGPL build) for the PSP previews: libmbffmpeg.so (shared, when tools/atrac/lgpl exists) or linked statically into libmbatrac.so.
 
 Status: **MISSING upstream tree**.

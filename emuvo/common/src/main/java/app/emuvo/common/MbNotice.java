@@ -342,6 +342,11 @@ public final class MbNotice {
 		}, left);
 	}
 
+	/** Takes away the notice shown now, if any: a card comes to its place. Main thread. */
+	public static void clear() {
+		if (shown != null) drop(shown);
+	}
+
 	private static void unwatch(Shown s) {
 		if (s.watched != null && s.focus != null) {
 			android.view.ViewTreeObserver o = s.watched.getViewTreeObserver();

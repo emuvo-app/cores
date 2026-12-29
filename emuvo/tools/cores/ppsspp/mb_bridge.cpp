@@ -119,7 +119,7 @@ void DoStateOp(bool save, int slot) {
 		StateResult(op, slot, false);
 		return;
 	}
-	auto callback = [op, slot](SaveState::Status status, std::string_view message) {
+	auto callback = [op, slot](SaveState::Status status, std::string_view message, std::string_view metadata) {
 		if (status == SaveState::Status::FAILURE)
 			MBTEST("psp engine state-%s message: %.*s", op, (int)message.size(), message.data());
 		StateResult(op, slot, status != SaveState::Status::FAILURE);
@@ -295,9 +295,9 @@ public:
 		// Keeps PPSSPP's animated background screen from being drawn behind us.
 		return ScreenRenderRole::MUST_BE_FIRST;
 	}
-	bool UnsyncTouch(const TouchInput &touch) override { return false; }
-	bool UnsyncKey(const KeyInput &key) override { return false; }
-	void UnsyncAxis(const AxisInput *axes, size_t count) override {}
+	bool touch(const TouchInput &touch) override { return false; }
+	bool key(const KeyInput &key) override { return false; }
+	void axis(const AxisInput &axis) override {}
 	const char *tag() const override { return "MbStopped"; }
 
 private:
@@ -338,7 +338,7 @@ void MbBridge_OnGameStarted() {
 	g_vblanks = 0;
 	MBTEST("psp engine backend %s", GetGPUBackend() == GPUBackend::VULKAN ? "Vulkan" : "OpenGL");
 	MBTEST("psp engine game %s", id.c_str());
-	// which engine this APK runs (built from tag v1.20.4 = commit fa50bb1, tools/cores/cores.lock)
+	// which engine this APK runs (tag v2.0.2 = commit facf1f4, tools/cores/cores.lock)
 	MBTEST("psp engine version PPSSPP %s", PPSSPP_GIT_VERSION);
 	CallJava(MB_GAME_STARTED, id, 0, true);
 	// The render size is known after the first frames (see MbBridge_OnEmuFrame).
@@ -444,16 +444,16 @@ extern "C" JNIEXPORT void JNICALL Java_org_ppsspp_ppsspp_MbBridge_setSpeed(JNIEn
 		static int savedLimit = -1, savedVolume = -1;
 		if (changed) {
 			if (savedLimit < 0) {
-				savedLimit = g_Config.iFpsLimit1;
+				savedLimit = g_Config.iAltSpeedPercent1;
 				savedVolume = g_Config.iGameVolume;
 			}
-			g_Config.iFpsLimit1 = std::max(1, 60 * percent / 100);
+			g_Config.iAltSpeedPercent1 = percent;
 			g_Config.iGameVolume = 0;
 			PSP_CoreParameter().fpsLimit = FPSLimit::CUSTOM1;
 		} else {
 			PSP_CoreParameter().fpsLimit = FPSLimit::NORMAL;
 			if (savedLimit >= 0) {
-				g_Config.iFpsLimit1 = savedLimit;
+				g_Config.iAltSpeedPercent1 = savedLimit;
 				g_Config.iGameVolume = savedVolume;
 				savedLimit = savedVolume = -1;
 			}

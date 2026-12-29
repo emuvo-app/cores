@@ -29,5 +29,12 @@ public final class MbAlert {
 			GamepadKeys.wrap(d);
 			return d;
 		}
+
+		/** The screen may be gone when a background check ends (Play Console, 0.2.0: BadTokenException): not shown then. */
+		@Override
+		public androidx.appcompat.app.AlertDialog show() {
+			if (!ScreenAlive.of(getContext())) return create();
+			return super.show();
+		}
 	}
 }

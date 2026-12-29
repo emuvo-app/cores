@@ -20,6 +20,25 @@ ST=( "$HERE"/soundtouch/source/{AAFilter,FIFOSampleBuffer,FIRFilter,InterpolateC
 # arcade do not)
 CXX="$BIN/aarch64-linux-android$API-clang++"; VARIANTS="mbps2:0 mbn64:1 mbarcade:2 mbvita:3"
 if [ "${PS2FRONT_ABI:-arm64-v8a}" = armeabi-v7a ]; then CXX="$BIN/armv7a-linux-androideabi$API-clang++"; VARIANTS="mbn64:1 mbarcade:2"; fi  # (2026-12-21) + the compact MAME's frontend
+# PS2 on Turnip (mbps2.cpp MB_TURNIP): libadrenotools (adrenotools/, BSD-2-Clause) linked into libmbps2.so, its two
+# hook libraries and the driver (turnip/, Mesa, MIT) as files of the module's assets ($OUT/ps2-turnip), which the
+# game screen copies into the app's own storage (Emuvo's libraries stay inside the APK, a driver needs a path)
+AD="$HERE/adrenotools"; ADSRC=()
+if [ "${PS2FRONT_ABI:-arm64-v8a}" = arm64-v8a ]; then
+  ADSRC=( -I"$AD/include" -I"$AD/lib/linkernsbypass" "$AD/src/driver.cpp" "$AD"/lib/linkernsbypass/{android_linker_ns,elf_soname_patcher}.cpp )
+  T="$OUT/ps2-turnip"; rm -rf "$T"; mkdir -p "$T"
+  Z="$HERE/turnip/turnip-axfl3-012-android.zip"
+  echo "ae055b9936da6292eccdfe3d0b03e35f37ebe0b5916045637835d84d5358eee6  $Z" | shasum -a 256 -c - >&2
+  unzip -oq "$Z" libvulkan_freedreno.so -d "$T"
+  "$CXX" -shared -fPIC -O2 -std=c++17 -fvisibility=hidden -I"$AD/include" -I"$AD/lib/linkernsbypass" -o "$T/libhook_impl.so" \
+    "$AD/src/hook/hook_impl.cpp" "$AD"/lib/linkernsbypass/{android_linker_ns,elf_soname_patcher}.cpp \
+    -static-libstdc++ -landroid -llog -ldl -Wl,-soname,libhook_impl.so -Wl,-z,max-page-size=16384
+  "${CXX%++}" -shared -fPIC -O2 -fvisibility=hidden -I"$AD/include" -o "$T/libmain_hook.so" "$AD/src/hook/main_hook.c" \
+    -L"$T" -lhook_impl -Wl,-soname,libmain_hook.so -Wl,-z,global -Wl,-z,max-page-size=16384
+  for f in "$T"/*.so; do "$BIN/llvm-strip" --strip-unneeded "$f"; done
+  echo "turnip-axfl3-012 $(shasum -a 256 "$T"/*.so | shasum -a 256 | cut -c1-16)" > "$T/version"
+  ls -la "$T" >&2
+fi
 for v in $VARIANTS; do
   name=${v%%:*}; n64=${v##*:}
   extra=()
@@ -27,6 +46,7 @@ for v in $VARIANTS; do
     extra=( -I"$HERE/soundtouch/include" -I"$HERE/soundtouch/source" -DSOUNDTOUCH_FLOAT_SAMPLES
       -DST_NO_EXCEPTION_HANDLING -DSOUNDTOUCH_USE_NEON "${ST[@]}" )
   fi
+  [ "$n64" != 0 ] || extra+=( "${ADSRC[@]}" )
   "$CXX" -shared -fPIC -O2 -std=c++17 -fvisibility=hidden -Wall \
     -Wno-missing-field-initializers -DMB_N64=$((n64 == 1 || n64 == 2)) -DMB_ARCADE=$((n64 == 2)) -DMB_VITA=$((n64 == 3)) -I"$HERE" -o "$OUT/lib$name.so" "$HERE/mbps2.cpp" ${extra[@]+"${extra[@]}"} \
     -static-libstdc++ -lvulkan -lEGL -lGLESv3 -laaudio -landroid -llog -ldl \

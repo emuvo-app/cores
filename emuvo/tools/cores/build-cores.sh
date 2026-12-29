@@ -138,13 +138,13 @@ build_dolphin_engine() { # src
   local out="$OUT/dolphin-android"
   # start from upstream's files (the source dir is cached between runs; the patch renames files)
   git -C "$src" reset -q --hard HEAD
-  git -C "$src" clean -fdq -- Source/Android
+  git -C "$src" clean -fdq -- Source   # (2026-12-29) all of Source: the patch adds files outside Source/Android too
   git -C "$src" apply "$mb/dolphin-mb.patch" || { echo "!! dolphin_engine: dolphin-mb.patch did not apply" >&2; return 1; }
   cmake -S "$src" -B "$src/build-android" -G Ninja \
     -DCMAKE_TOOLCHAIN_FILE="$dndk/build/cmake/android.toolchain.cmake" -DANDROID_ABI=$ABI \
     -DANDROID_PLATFORM=android-24 -DCMAKE_BUILD_TYPE=Release -DANDROID_STL=c++_static \
     -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON -DENABLE_TESTS=OFF -DENABLE_ANALYTICS=OFF \
-    -DENCODE_FRAMEDUMPS=OFF >&2
+    -DENCODE_FRAMEDUMPS=OFF -DENABLE_LTO=ON >&2
   cmake --build "$src/build-android" --target main --parallel >&2 \
     || { echo "!! dolphin_engine: build failed (an older library must not be taken)" >&2; return 1; }
   # custom GPU driver hooks (Dolphin's Graphics > GPU driver); optional
@@ -1311,7 +1311,11 @@ EOF
       # own Vulkan frontend libmbps2.so (tools/ps2front). ARMSX2's script builds its static Android
       # dependencies (png, jpeg, zstd, lz4, webp, SDL3, freetype, plutosvg, curl without TLS,
       # libpcap, shaderc) into a prefix; API 28 is its minimum.
-      local deps="$WORK/armsx2-deps-$commit"
+      # (2026-12-28) kept by that script's own content: an update of ARMSX2 that does not touch it builds them once
+      local deps="$WORK/armsx2-deps-$(git -C "$src" hash-object .github/workflows/scripts/android/build-dependencies.sh | cut -c1-12)"
+      if [ ! -e "$deps" ] && [ -d "$WORK/armsx2-deps-378e6bce00345886eb3f42851f8d8c8e7c29a99f" ] && [ "${deps##*-}" = 3d1ddf2dddd1 ]; then
+        ln -s armsx2-deps-378e6bce00345886eb3f42851f8d8c8e7c29a99f "$deps"
+      fi
       if [ ! -f "$deps/lib/libshaderc_combined.a" ]; then
         rm -rf "$deps" "$WORK/armsx2-depsbuild"; mkdir -p "$deps" "$WORK/armsx2-depsbuild"
         (cd "$WORK/armsx2-depsbuild" && ANDROID_NDK="$NDK" ANDROID_ABI=$ABI ANDROID_API=28 \
@@ -1325,8 +1329,8 @@ EOF
       git -C "$src" apply "$ROOT/tools/cores/armsx2/armsx2-libretro-mb.patch" \
         || { echo "!! armsx2: armsx2-libretro-mb.patch did not apply" >&2; return 1; }
       # flags follow upstream's linux_build_libretro.yml (no Qt/SDL frontends, no X11/Wayland),
-      # Release with LTO and -O3 like ARMSX2's own Android build; the OpenGL renderer stays built
-      # (the Android sources need it) but the frontend only grants Vulkan; 4 KB pages
+      # Release with LTO and -O3 like ARMSX2's own Android build (3.1 reads the page size, 4 or 16 KB, at run time); the OpenGL renderer stays built
+      # (the Android sources need it) but the frontend only grants Vulkan
       # PGO as in ARMSX2's Play Store build (platforms/android/tools/build-play-aab.sh: -Parmsx2.pgo=
       # optimize with the profile it keeps in platforms/android/pgo, NDK 29): the profile recorded on
       # phones from ARMSX2's own core is applied to the same core sources here, with the flags its
@@ -1344,7 +1348,7 @@ EOF
           -DENABLE_LIBRETRO=ON -DENABLE_QT_UI=OFF -DENABLE_SDL_FRONTEND=OFF -DENABLE_GSRUNNER=OFF \
           -DENABLE_TESTS=OFF -DENABLE_RECOMPILER_TEST_HOOKS=OFF -DENABLE_SETCAP=OFF -DUSE_BACKTRACE=OFF \
           -DX11_API=OFF -DWAYLAND_API=OFF -DUSE_VULKAN=ON -DCMAKE_DISABLE_PRECOMPILE_HEADERS=ON \
-          -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=ON -DLTO_PCSX2_CORE=ON -DARMSX2_ANDROID_HOST_PAGE_SIZE=0x1000 \
+          -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=ON -DLTO_PCSX2_CORE=ON \
           -DCMAKE_C_FLAGS="-O3 $1" -DCMAKE_CXX_FLAGS="-O3 $1" -DCMAKE_SHARED_LINKER_FLAGS="$2"
       }
       so=""

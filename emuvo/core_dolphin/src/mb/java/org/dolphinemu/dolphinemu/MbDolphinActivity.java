@@ -267,6 +267,7 @@ public class MbDolphinActivity extends EmulationActivity {
 				&& !app.emuvo.common.FreshStart.take(this, gameId)
 				: savedInstanceState.getBoolean(STATE_RESUME_PENDING, false);
 		resumeChecked = !resumePending;
+		firstScreen = savedInstanceState == null;
 		// the phone turned with the pause menu open: Android made this screen anew (Dolphin's
 		// screen is not kept over a turn) and the old one closed the menu; it comes back here
 		reopenMenu = savedInstanceState != null && savedInstanceState.getBoolean(STATE_MENU_OPEN, false);
@@ -324,6 +325,7 @@ public class MbDolphinActivity extends EmulationActivity {
 			handler.postDelayed(() -> app.emuvo.common.MbNotice.toast(this, getString(R.string.mb_dolphin_gfx_done, name), true), 2500);
 		}
 		log("dolphin engine game " + id + (MbBridge.isWii() ? " wii" : " gc"));
+		if (framesFrom < 0 && firstScreen) framesFrom = frames();
 		pinGameThreadsSoon();
 		// Dolphin reports no frame to Emuvo: the game has booted when its title is known; its
 		// first picture follows a moment later
@@ -491,6 +493,45 @@ public class MbDolphinActivity extends EmulationActivity {
 
 	/** the resume point is being loaded (off the main thread); Back waits for it */
 	private volatile boolean resumeLoading;
+
+	// (owner 2026-12-29, Resident Evil GameCube) a resume point kept while the game stood still stands still
+	// again at every start: such a point is not written, and one already on the phone is put aside.
+	/** frames drawn when the game was started or its resume point loaded (Dolphin's count, MbGetFrames) */
+	private int framesFrom = -1;
+	/** not a screen Android made anew over a running game (that one has drawn already) */
+	private boolean firstScreen;
+	private static final long STUCK_MS = 30_000;
+
+	private static int frames() {
+		try {
+			return NativeLibrary.MbGetFrames();
+		} catch (Throwable t) {
+			return -1; // an engine library from before MbGetFrames: never judged
+		}
+	}
+
+	/** false: nothing was drawn since the start or the resume (3: the load itself shows a picture) */
+	private boolean drewSince() {
+		int n = frames();
+		return n < 0 || framesFrom < 0 || n - framesFrom >= 3;
+	}
+
+	/** The loaded resume point draws nothing for {@link #STUCK_MS} of play: the game starts from its beginning. */
+	private void watchResumed(long played) {
+		if (stopping || closing || isFinishing() || drewSince()) return;
+		if (played >= STUCK_MS) {
+			log("dolphin engine resume point stands still: put aside, start from the beginning");
+			File f = autoStateFile();
+			// kept beside the others, not deleted; a point stuck the same way before gives its place
+			if (f == null || !f.renameTo(new File(f.getPath() + ".stuck"))) return;
+			savesChanged();
+			restart = true;
+			exitToLibrary();
+			return;
+		}
+		boolean counts = hasWindowFocus() && !menuHeld();
+		handler.postDelayed(() -> watchResumed(counts ? played + 500 : played), 500);
+	}
 	private boolean menuAfterResume;
 
 	private final Runnable resumeCheck = new Runnable() {
@@ -537,6 +578,10 @@ public class MbDolphinActivity extends EmulationActivity {
 				handler.post(() -> {
 					resumeLoading = false;
 					if (isFinishing()) return;
+					if (loaded) {
+						framesFrom = frames();
+						watchResumed(0);
+					}
 					app.emuvo.common.MbNotice.show(MbDolphinActivity.this, loaded ? app.emuvo.common.R.string.mb_resumed
 							: app.emuvo.common.R.string.mb_state_failed);
 					if (menuAfterResume) {
@@ -573,6 +618,11 @@ public class MbDolphinActivity extends EmulationActivity {
 	 * Dolphin's save tasks), then {@code then} runs on the main thread (may be null).
 	 */
 	private void autoSave(String why, Runnable then) {
+		if (!drewSince()) {
+			log("dolphin engine autosave " + why + " skipped (nothing drawn)");
+			if (then != null) handler.post(then);
+			return;
+		}
 		final long wall = System.currentTimeMillis();
 		final long t = android.os.SystemClock.uptimeMillis();
 		try {
@@ -602,13 +652,17 @@ public class MbDolphinActivity extends EmulationActivity {
 		}
 	}
 
-	/** Start over: the running game's resume point is deleted (StateSaves/&lt;game id&gt;.s09). */
-	private void deleteAutoState() {
+	private File autoStateFile() {
 		String dir = MbBridge.userDirectory;
 		String id = MbBridge.gameId();
-		if (dir == null || id.isEmpty()) return;
-		File f = new File(dir, "StateSaves/" + id + String.format(java.util.Locale.ROOT, ".s%02d", AUTO_SLOT));
-		if (f.delete()) {
+		if (dir == null || id.isEmpty()) return null;
+		return new File(dir, "StateSaves/" + id + String.format(java.util.Locale.ROOT, ".s%02d", AUTO_SLOT));
+	}
+
+	/** Start over: the running game's resume point is deleted (StateSaves/&lt;game id&gt;.s09). */
+	private void deleteAutoState() {
+		File f = autoStateFile();
+		if (f != null && f.delete()) {
 			log("dolphin engine resume point deleted");
 			savesChanged();
 		}
@@ -1847,6 +1901,9 @@ public class MbDolphinActivity extends EmulationActivity {
 					case "speed": { int pc = i.getIntExtra("percent", 100); runOnUiThread(() -> { if (pad != null) pad.speedForTest(pc); }); break; }
 					case "rate": { float f = 0; try { f = NativeLibrary.MbGetFps(); } catch (Throwable ignored) { } log("dolphin rate fps " + f); break; }
 					case "menu": runOnUiThread(() -> showMenu()); break;
+					// (tools/ci/play-crashes.sh) the game draws on while Android has taken the window away
+					case "blindrun": new Thread(() -> { NativeLibrary.UnPauseEmulation(); log("dolphin blind run, surface " + NativeLibrary.HasSurface()); }).start(); break;
+					case "blindstop": new Thread(() -> { NativeLibrary.PauseEmulation(false); log("dolphin blind stop"); }).start(); break;
 					default:
 				}
 			}

@@ -147,6 +147,13 @@
 #ifndef MB_PRESENT
 #define MB_PRESENT 0
 #endif
+// PS2 (2026-12-28): on Qualcomm Adreno phones the game may run on the open Turnip driver Emuvo carries
+// (tools/ps2front/turnip) instead of the phone's own, inside this process only (libadrenotools)
+#define MB_TURNIP (!MB_N64 && !MB_VITA)
+#if MB_TURNIP
+#include <adrenotools/driver.h>
+#include <sys/system_properties.h>
+#endif
 #ifndef MB_CORE_TAG
 #define MB_CORE_TAG (MB_N64 ? "MbN64Core" : "MbPs2Core")
 #endif
@@ -1279,6 +1286,111 @@ const char* vkResultName(VkResult r) {
 	}
 }
 
+// the Vulkan entry point in use: the phone's, or Turnip's (the core gets everything through it too)
+PFN_vkGetInstanceProcAddr g_gipa = vkGetInstanceProcAddr;
+template <typename F>
+F vkFn(VkInstance instance, const char* name) {
+	return reinterpret_cast<F>(g_gipa(instance, name));
+}
+
+#if MB_TURNIP
+// Turnip in use this time: the file that counts its starts that showed no picture yet (one byte each),
+// removed after the first pictures. Two in a row (a crash inside the driver): the phone's driver from then on.
+std::string g_turnipTries;
+int g_turnipFrames = 0;
+constexpr int TURNIP_GOOD_FRAMES = 60;
+
+/** An Adreno 600-899 by the phone's own driver (Turnip's range), its name in {@code name}. */
+bool turnipGpu(std::string& name) {
+	VkApplicationInfo ai{VK_STRUCTURE_TYPE_APPLICATION_INFO};
+	ai.apiVersion = VK_API_VERSION_1_1;
+	VkInstanceCreateInfo ici{VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO};
+	ici.pApplicationInfo = &ai;
+	VkInstance inst = VK_NULL_HANDLE;
+	if (vkCreateInstance(&ici, nullptr, &inst) != VK_SUCCESS) return false;
+	uint32_t n = 1;
+	VkPhysicalDevice gpu = VK_NULL_HANDLE;
+	vkEnumeratePhysicalDevices(inst, &n, &gpu);
+	VkPhysicalDeviceProperties p{};
+	if (n && gpu) vkGetPhysicalDeviceProperties(gpu, &p);
+	vkDestroyInstance(inst, nullptr);
+	name = p.deviceName;
+	size_t at = name.find("Adreno");
+	if (p.vendorID != 0x5143 || at == std::string::npos) return false;
+	at = name.find_first_of("0123456789", at);
+	int model = at == std::string::npos ? 0 : atoi(name.c_str() + at);
+	return model >= 600 && model < 900;
+}
+
+/** Turnip's vkGetInstanceProcAddr, or null: the phone's driver stays. {@code dir}: the driver and the hooks. */
+PFN_vkGetInstanceProcAddr openTurnip(std::string dir) {
+	static PFN_vkGetInstanceProcAddr opened = nullptr; // one per process, never closed
+	char prop[PROP_VALUE_MAX] = "";
+	__system_property_get("debug.emuvo.ps2.driver", prop);
+	if (std::strcmp(prop, "system") == 0) {
+		LOGI("driver: the phone's (debug.emuvo.ps2.driver)");
+		return nullptr;
+	}
+	if (dir.empty() || android_get_device_api_level() < 29) return nullptr;
+	if (dir.back() != '/') dir.push_back('/');
+	std::string gpu;
+	if (!turnipGpu(gpu)) {
+		LOGI("driver: the phone's (%s)", gpu.c_str());
+		return nullptr;
+	}
+	std::string tries = dir + "tries";
+	struct stat st{};
+	if (stat(tries.c_str(), &st) == 0 && st.st_size >= 2) {
+		LOGW("driver: the phone's (Turnip showed no picture twice)");
+		return nullptr;
+	}
+	if (FILE* f = fopen(tries.c_str(), "ab")) {
+		fputc('1', f);
+		fclose(f);
+	}
+	g_turnipTries = tries;
+	g_turnipFrames = 0;
+	if (!opened) {
+		void* lib = adrenotools_open_libvulkan(RTLD_NOW, ADRENOTOOLS_DRIVER_CUSTOM, nullptr, dir.c_str(), dir.c_str(),
+			"libvulkan_freedreno.so", nullptr, nullptr);
+		if (lib) opened = reinterpret_cast<PFN_vkGetInstanceProcAddr>(dlsym(lib, "vkGetInstanceProcAddr"));
+		if (!opened) LOGW("driver: Turnip did not open (%s)", dlerror());
+	}
+	return opened;
+}
+
+/** The first pictures are shown, or the game ended by itself: this driver is good here. */
+void turnipGood() {
+	if (g_turnipTries.empty()) return;
+	unlink(g_turnipTries.c_str());
+	g_turnipTries.clear();
+}
+#endif
+
+/** The instance and its first GPU through g_gipa; false: neither is left. */
+bool makeInstance(const VkInstanceCreateInfo& ici, std::string& error) {
+	auto create = vkFn<PFN_vkCreateInstance>(VK_NULL_HANDLE, "vkCreateInstance");
+	VkResult r = create ? create(&ici, nullptr, &vk.instance) : VK_ERROR_INITIALIZATION_FAILED;
+	if (r != VK_SUCCESS) {
+		vk.instance = VK_NULL_HANDLE;
+		error = std::string("vkCreateInstance: ") + vkResultName(r);
+		return false;
+	}
+	auto enumerate = vkFn<PFN_vkEnumeratePhysicalDevices>(vk.instance, "vkEnumeratePhysicalDevices");
+	uint32_t n = 0;
+	enumerate(vk.instance, &n, nullptr);
+	if (n == 0) {
+		error = "no Vulkan GPU";
+		vkFn<PFN_vkDestroyInstance>(vk.instance, "vkDestroyInstance")(vk.instance, nullptr);
+		vk.instance = VK_NULL_HANDLE;
+		return false;
+	}
+	std::vector<VkPhysicalDevice> gpus(n);
+	enumerate(vk.instance, &n, gpus.data());
+	vk.gpu = gpus[0];
+	return true;
+}
+
 /** Instance + the core's device (negotiation) + our command buffers. Emulation thread. */
 bool initVulkan(std::string& error) {
 	const VkApplicationInfo* app = nullptr;
@@ -1302,20 +1414,26 @@ bool initVulkan(std::string& error) {
 	ici.pApplicationInfo = &appInfo;
 	ici.enabledExtensionCount = 2;
 	ici.ppEnabledExtensionNames = exts;
-	VkResult r = vkCreateInstance(&ici, nullptr, &vk.instance);
-	if (r != VK_SUCCESS) {
-		error = std::string("vkCreateInstance: ") + vkResultName(r);
-		return false;
+	g_gipa = vkGetInstanceProcAddr;
+#if MB_TURNIP
+	{
+		std::string dir;
+		{
+			std::lock_guard<std::mutex> l(g_optionsMx);
+			auto it = g_options.find("mb_turnip_dir");
+			if (it != g_options.end()) dir = it->second;
+		}
+		if (auto turnip = openTurnip(dir)) {
+			g_gipa = turnip;
+			if (!makeInstance(ici, error)) {
+				LOGW("driver: Turnip gave no GPU (%s), the phone's instead", error.c_str());
+				g_gipa = vkGetInstanceProcAddr;
+				error.clear();
+			}
+		}
 	}
-	uint32_t n = 0;
-	vkEnumeratePhysicalDevices(vk.instance, &n, nullptr);
-	if (n == 0) {
-		error = "no Vulkan GPU";
-		return false;
-	}
-	std::vector<VkPhysicalDevice> gpus(n);
-	vkEnumeratePhysicalDevices(vk.instance, &n, gpus.data());
-	vk.gpu = gpus[0];
+#endif
+	if (!vk.instance && !makeInstance(ici, error)) return false;
 #if MB_N64
 	{
 		// ParaLLEl-RDP needs 8- and 16-bit storage buffers (it stops the emulation without them,
@@ -1335,7 +1453,7 @@ bool initVulkan(std::string& error) {
 	}
 #endif
 	VkPhysicalDeviceProperties props;
-	vkGetPhysicalDeviceProperties(vk.gpu, &props);
+	vkFn<PFN_vkGetPhysicalDeviceProperties>(vk.instance, "vkGetPhysicalDeviceProperties")(vk.gpu, &props);
 	LOGI("Vulkan GPU %s, API %u.%u.%u, driver %u", props.deviceName, VK_VERSION_MAJOR(props.apiVersion),
 		VK_VERSION_MINOR(props.apiVersion), VK_VERSION_PATCH(props.apiVersion), props.driverVersion);
 
@@ -1349,7 +1467,7 @@ bool initVulkan(std::string& error) {
 	// no features of its own are required by the frontend, but the pointer is read (ParaLLEl-RDP
 	// copies *required_features): an empty set, never null
 	static const VkPhysicalDeviceFeatures noFeatures{};
-	if (!g_negotiation->create_device(&ctx, vk.instance, vk.gpu, VK_NULL_HANDLE, vkGetInstanceProcAddr, devExts, 1,
+	if (!g_negotiation->create_device(&ctx, vk.instance, vk.gpu, VK_NULL_HANDLE, g_gipa, devExts, 1,
 			nullptr, 0, &noFeatures)) {
 		error = "the core could not create its Vulkan device";
 		return false;
@@ -1368,8 +1486,8 @@ bool initVulkan(std::string& error) {
 	g_iface.instance = vk.instance;
 	g_iface.gpu = vk.gpu;
 	g_iface.device = vk.device;
-	g_iface.get_device_proc_addr = vkGetDeviceProcAddr;
-	g_iface.get_instance_proc_addr = vkGetInstanceProcAddr;
+	g_iface.get_device_proc_addr = vkFn<PFN_vkGetDeviceProcAddr>(vk.instance, "vkGetDeviceProcAddr");
+	g_iface.get_instance_proc_addr = g_gipa;
 	g_iface.queue = vk.queue;
 	g_iface.queue_index = vk.queueFamily;
 	g_iface.set_image = vkSetImage;
@@ -1644,16 +1762,20 @@ void present() {
 
 void destroyVulkan() {
 	std::lock_guard<std::recursive_mutex> sl(g_surfMx);
+#if MB_TURNIP
+	if (g_started) turnipGood(); // left before the first pictures were counted: no crash
+	g_turnipTries.clear();
+#endif
 #if MB_PRESENT
 	dropPresenter();
 #endif
 	if (vk.device) {
 		// the frontend owns the negotiated device (the core's destroy_device frees its own parts)
 		if (g_negotiation && g_negotiation->destroy_device) g_negotiation->destroy_device();
-		vkDestroyDevice(vk.device, nullptr);
+		vkFn<PFN_vkDestroyDevice>(vk.instance, "vkDestroyDevice")(vk.device, nullptr);
 		vk.device = VK_NULL_HANDLE;
 	}
-	if (vk.instance) vkDestroyInstance(vk.instance, nullptr);
+	if (vk.instance) vkFn<PFN_vkDestroyInstance>(vk.instance, "vkDestroyInstance")(vk.instance, nullptr);
 	vk.instance = VK_NULL_HANDLE;
 	vk.ready = false;
 }
@@ -2334,6 +2456,9 @@ void emuMain() {
 				newFrames = static_cast<int>(n - lastPresented);
 				lastPresented = n;
 				fresh = newFrames > 0;
+#if MB_TURNIP
+				if (!g_turnipTries.empty() && (g_turnipFrames += newFrames) >= TURNIP_GOOD_FRAMES) turnipGood();
+#endif
 			}
 			bool needShow;
 			{

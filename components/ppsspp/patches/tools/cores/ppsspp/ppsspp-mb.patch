@@ -1,34 +1,11 @@
-Emuvo patch for PPSSPP v1.20.4 (fa50bb1), applied by tools/cores/build-cores.sh before
-libppsspp_jni.so is built. With org.ppsspp.ppsspp.MbBridge set up by Emuvo (embedded mode):
-- android/jni/mb_bridge.cpp (tools/cores/ppsspp/mb_bridge.cpp) is part of the ppsspp_jni target;
-- a game that ends, fails to boot or is stopped leads to a blank screen and
-  MbBridge.Listener.onGameStopped instead of PPSSPP's main menu / error dialog;
-- Back / the pause key call MbBridge.Listener.onPauseRequested instead of PPSSPP's pause screen;
-- no logo / memstick setup screen at start, no storage permission prompt;
-- MBTEST logs (first frame, frames + vblanks every 5 s, backend, state save/load);
-- PpssppActivity: assets read from the PSP module's split APK when installed from a bundle, and
-  the engine is shut down when the embedded activity finishes;
-- PpssppActivity: shader caches in MbBridge.engineCacheDir() (not the app cache dir Emuvo
-  may empty), PPSSPP's ScreenRotation not applied (Emuvo's game screen owns the orientation), system
-  bars always hidden (immersive);
-- SizeManager: the shape of the surface is not taken for a wrong orientation (Emuvo's upright PSP picture is
-  wider than high): the game screen is not made again for it;
-- graphics backend diagnostics: requested backend and the reason of a fallback to OpenGL
-  (MbBridge_NoteRequestedBackend / MbBridge_NoteBackendFallback), reported to Emuvo;
-- frame timing recorder in mb_bridge.cpp ("psp perf" lines; off unless switched on).
-- nothing of PPSSPP's own look while a game starts or restarts: black instead of its background
-  picture / floating symbols, no loading spinner of PSP symbols, no on-screen messages.
-Without MbBridge, PPSSPP behaves as upstream.
-Copyright (c) 2026 Emuvo. SPDX-License-Identifier: GPL-2.0-or-later
-
 diff --git a/CMakeLists.txt b/CMakeLists.txt
-index 910f322..31068a7 100644
+index 773b7c9..d879c88 100644
 --- a/CMakeLists.txt
 +++ b/CMakeLists.txt
-@@ -1391,6 +1391,9 @@ if(ANDROID)
- 		android/jni/AndroidAudio.h
- 		android/jni/OpenSLContext.cpp
- 		android/jni/OpenSLContext.h
+@@ -952,6 +952,9 @@ if(ANDROID)
+ 		android/jni/OboeContext.h
+ 		android/jni/PerformanceHint.cpp
+ 		android/jni/PerformanceHint.h
 +		# Emuvo: org.ppsspp.ppsspp.MbBridge (tools/cores/ppsspp/mb_bridge.cpp)
 +		android/jni/mb_bridge.cpp
 +		android/jni/mb_bridge.h
@@ -36,7 +13,7 @@ index 910f322..31068a7 100644
  	# No target
  elseif(IOS AND NOT LIBRETRO)
 diff --git a/UI/Background.cpp b/UI/Background.cpp
-index 73be05b..2e09eaa 100644
+index bdc9011..3f863a5 100644
 --- a/UI/Background.cpp
 +++ b/UI/Background.cpp
 @@ -21,6 +21,8 @@
@@ -48,7 +25,7 @@ index 73be05b..2e09eaa 100644
  
  
  #ifdef _MSC_VER
-@@ -381,6 +383,14 @@ void UIBackgroundShutdown() {
+@@ -387,6 +389,14 @@ void UIBackgroundShutdown() {
  }
  
  void DrawBackground(UIContext &dc, float alpha, Lin::Vec3 focus) {
@@ -64,19 +41,19 @@ index 73be05b..2e09eaa 100644
  		UIBackgroundInit(dc);
  		bgTextureInited = true;
 diff --git a/UI/EmuScreen.cpp b/UI/EmuScreen.cpp
-index b294842..9750cf6 100644
+index 390cd43..9f47aa6 100644
 --- a/UI/EmuScreen.cpp
 +++ b/UI/EmuScreen.cpp
-@@ -81,6 +81,8 @@ using namespace std::placeholders;
- #include "UI/GamepadEmu.h"
+@@ -84,6 +84,8 @@ using namespace std::placeholders;
  #include "UI/PauseScreen.h"
+ #include "UI/LoadStateConfirmScreen.h"
  #include "UI/MainScreen.h"
 +// Emuvo: embedded mode, see android/jni/mb_bridge.h
 +#include "android/jni/mb_bridge.h"
  #include "UI/Background.h"
  #include "UI/EmuScreen.h"
- #include "UI/DevScreens.h"
-@@ -163,6 +165,13 @@ void EmuScreen::SetPSPAnalog(int iInternalScreenRotation, int stick, float x, fl
+ #include "UI/ImposeHome.h"
+@@ -176,6 +178,13 @@ void EmuScreen::SetPSPAnalog(int iInternalScreenRotation, int stick, float x, fl
  	__CtrlSetAnalogXY(stick, x, y);
  }
  
@@ -87,10 +64,10 @@ index b294842..9750cf6 100644
 +	return new MainScreen();
 +}
 +
- EmuScreen::EmuScreen(const Path &filename)
- 	: gamePath_(filename) {
+ EmuScreen::EmuScreen(const Path &filename, const Path &mountIso, std::optional<bool> umdAutoboot)
+ 	: gamePath_(filename), mountIso_(mountIso), umdAutoboot_(umdAutoboot), imposeHome_(std::make_unique<ImposeHomeScreen>()) {
  	saveStateSlot_ = SaveState::GetCurrentSlot();
-@@ -193,7 +202,7 @@ bool EmuScreen::bootAllowStorage(const Path &filename) {
+@@ -206,7 +215,7 @@ bool EmuScreen::bootAllowStorage(const Path &filename) {
  
  	case PERMISSION_STATUS_DENIED:
  		if (!bootPending_) {
@@ -99,7 +76,16 @@ index b294842..9750cf6 100644
  		}
  		return false;
  
-@@ -446,6 +455,9 @@ void EmuScreen::bootComplete() {
+@@ -315,7 +324,7 @@ void EmuScreen::ProcessGameBoot(const Path &filename) {
+ 		case CloudFileState::Cancelled:
+ 			waitedForCloudDownload_ = false;
+ 			bootPending_ = false;
+-			screenManager()->switchScreen(new MainScreen());
++			screenManager()->switchScreen(MenuScreenOrMbStopped("restart failed"));
+ 			return;
+ 		case CloudFileState::Local:
+ 			if (waitedForCloudDownload_) {
+@@ -557,6 +566,9 @@ void EmuScreen::bootComplete() {
  
  	// Reset views in case controls are in a different place.
  	RecreateViews();
@@ -109,16 +95,7 @@ index b294842..9750cf6 100644
  }
  
  EmuScreen::~EmuScreen() {
-@@ -521,7 +533,7 @@ void EmuScreen::dialogFinished(const Screen *dialog, DialogResult result) {
- 	// DR_CANCEL/DR_BACK means clicked on "continue", DR_OK means clicked on "back to menu",
- 	// DR_YES means a message sent to PauseMenu by System_PostUIMessage.
- 	if ((result == DR_OK || quit_) && !bootPending_) {
--		screenManager()->switchScreen(new MainScreen());
-+		screenManager()->switchScreen(MenuScreenOrMbStopped("pause menu exit"));
- 		quit_ = false;
- 	} else {
- 		RecreateViews();
-@@ -566,10 +578,12 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
+@@ -667,6 +679,8 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
  		// We will push MainScreen in update().
  		if (bootPending_) {
  			WARN_LOG(Log::Loader, "Can't stop during a pending boot");
@@ -126,13 +103,17 @@ index b294842..9750cf6 100644
 +				MbBridge_RetryStopLater();  // Emuvo: stop once the boot is done
  			return;
  		}
- 		// The destructor will take care of shutting down.
--		screenManager()->switchScreen(new MainScreen());
-+		screenManager()->switchScreen(MenuScreenOrMbStopped("stop requested"));
- 	} else if (message == UIMessage::REQUEST_GAME_RESET) {
- 		if (bootPending_) {
- 			WARN_LOG(Log::Loader, "Can't reset during a pending boot");
-@@ -587,7 +601,7 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
+ 		// Give the game a chance to run its registered exit callback before tearing things down.
+@@ -674,7 +688,7 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
+ 		// sceKernelExitGame from inside the callback) flips coreState to CORE_POWERDOWN, and
+ 		// checkPowerDown() then switches us to MainScreen as usual. Pressing stop again while
+ 		// the callback is in flight, or stopping a non-running core, falls through to immediate shutdown.
+-		if (coreState == CORE_RUNNING_CPU && !__KernelIsExitCallbackPending() && __KernelInvokeRegisteredExitCallback()) {
++		if (!MbBridge_Active() && coreState == CORE_RUNNING_CPU && !__KernelIsExitCallbackPending() && __KernelInvokeRegisteredExitCallback()) {
+ 			INFO_LOG(Log::Loader, "REQUEST_GAME_STOP: running exit callback before shutdown.");
+ 		} else {
+ 			// No callback (or already in flight, or core not running) - the destructor will take care of shutting down.
+@@ -702,7 +716,7 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
  		if (!PSP_InitStart(PSP_CoreParameter())) {
  			bootPending_ = false;
  			WARN_LOG(Log::Loader, "Error resetting");
@@ -141,16 +122,16 @@ index b294842..9750cf6 100644
  			return;
  		}
  	} else if (message == UIMessage::REQUEST_GAME_BOOT) {
-@@ -675,7 +689,7 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
+@@ -800,7 +814,7 @@ void EmuScreen::sendMessage(UIMessage message, const char *value) {
  			}
  		}
  	} else if (message == UIMessage::APP_RESUMED && screenManager()->topScreen() == this) {
 -		if (System_GetPropertyInt(SYSPROP_DEVICE_TYPE) == DEVICE_TYPE_TV) {
 +		if (System_GetPropertyInt(SYSPROP_DEVICE_TYPE) == DEVICE_TYPE_TV && !MbBridge_Active()) {
- 			if (!KeyMap::IsKeyMapped(DEVICE_ID_PAD_0, VIRTKEY_PAUSE) || !KeyMap::IsKeyMapped(DEVICE_ID_PAD_1, VIRTKEY_PAUSE)) {
- 				// If it's a TV (so no built-in back button), and there's no back button mapped to a pad,
- 				// use this as the fallback way to get into the menu.
-@@ -1352,7 +1366,7 @@ void EmuScreen::CreateViews() {
+ 			// A TV has no built-in back button, so this is the fallback way to get into the menu.
+ 			// Don't do it on the first resume though, in case we launch directly into emuscreen, like from a frontend - see #18926
+ 			if (!equals(value, "first")) {
+@@ -1525,7 +1539,7 @@ void EmuScreen::CreateViews() {
  	loadingViewColor_ = loadingSpinner->AddTween(new CallbackColorTween(0x00FFFFFF, 0x00FFFFFF, 0.2f, &bezierEaseInOut));
  	loadingViewColor_->SetCallback([loadingBG, loadingSpinner](View *v, uint32_t c) {
  		loadingBG->SetColor(c & 0xFFC0C0C0);
@@ -159,7 +140,7 @@ index b294842..9750cf6 100644
  	});
  	loadingViewColor_->Persist();
  
-@@ -1469,6 +1483,14 @@ void EmuScreen::update() {
+@@ -1721,6 +1735,14 @@ void EmuScreen::update() {
  		UpdateUIState(coreState != CORE_RUNTIME_ERROR ? UISTATE_INGAME : UISTATE_EXCEPTION);
  	}
  
@@ -174,7 +155,7 @@ index b294842..9750cf6 100644
  	if (!errorMessage_.empty()) {
  		auto err = GetI18NCategory(I18NCat::ERRORS);
  		auto di = GetI18NCategory(I18NCat::DIALOG);
-@@ -1486,7 +1508,10 @@ void EmuScreen::update() {
+@@ -1749,7 +1771,10 @@ void EmuScreen::update() {
  
  	if (pauseTrigger_) {
  		pauseTrigger_ = false;
@@ -186,16 +167,18 @@ index b294842..9750cf6 100644
  	}
  
  	if (!PSP_IsInited())
-@@ -1535,7 +1560,7 @@ bool EmuScreen::checkPowerDown() {
- 	// Also for REQUEST_STOP.
- 	if (coreState == CORE_POWERDOWN && PSP_GetBootState() == BootState::Complete && !bootPending_) {
- 		INFO_LOG(Log::System, "SELF-POWERDOWN!");
--		screenManager()->switchScreen(new MainScreen());
-+		screenManager()->switchScreen(MenuScreenOrMbStopped("game exited"));
- 		return true;
+@@ -1810,8 +1835,8 @@ bool EmuScreen::checkPowerDown() {
+ 
+ void EmuScreen::leaveGame() {
+ 	// Switch screens even when exiting, so the game gets shut down the usual way.
+-	screenManager()->switchScreen(new MainScreen());
+-	if (g_Config.bPauseMenuExitsEmulator) {
++	screenManager()->switchScreen(MenuScreenOrMbStopped("game left"));
++	if (g_Config.bPauseMenuExitsEmulator && !MbBridge_Active()) {
+ 		INFO_LOG(Log::System, "Game ended, exiting (--pause-menu-exit)");
+ 		System_ExitApp();
  	}
- 	return false;
-@@ -1738,6 +1763,9 @@ ScreenRenderFlags EmuScreen::RunEmulation(bool skipBufferEffects) {
+@@ -2108,6 +2133,9 @@ ScreenRenderFlags EmuScreen::RunEmulation(bool skipBufferEffects) {
  	using namespace Draw;
  	ScreenRenderFlags flags = ScreenRenderFlags::NONE;
  
@@ -204,40 +187,40 @@ index b294842..9750cf6 100644
 +
  	g_OSD.NudgeIngameNotifications();
  
- 	const DeviceOrientation orientation = GetDeviceOrientation();
-@@ -1834,7 +1862,7 @@ ScreenRenderFlags EmuScreen::RunEmulation(bool skipBufferEffects) {
+ 	const DisplayLayoutConfig &displayLayoutConfig = GameLayoutConfig();
+@@ -2137,7 +2165,7 @@ ScreenRenderFlags EmuScreen::RunEmulation(bool skipBufferEffects) {
  			if (!PSP_InitStart(PSP_CoreParameter())) {
  				bootPending_ = false;
  				WARN_LOG(Log::Loader, "Error resetting");
 -				screenManager()->switchScreen(new MainScreen());
-+				screenManager()->switchScreen(MenuScreenOrMbStopped("savestate restart failed"));
++				screenManager()->switchScreen(MenuScreenOrMbStopped("restart failed"));
  			}
+ 			return flags;
  		}
- 	}
 diff --git a/UI/NativeApp.cpp b/UI/NativeApp.cpp
-index 4a26924..a630886 100644
+index 281ae09..279cb0a 100644
 --- a/UI/NativeApp.cpp
 +++ b/UI/NativeApp.cpp
-@@ -124,6 +124,8 @@
- #include "UI/DevScreens.h"
- #include "UI/DiscordIntegration.h"
+@@ -147,6 +147,8 @@
  #include "UI/EmuScreen.h"
+ #include "UI/FirmwareScreen.h"
+ #include "UI/DriverManagerScreen.h"
 +// Emuvo: embedded mode, see android/jni/mb_bridge.h
 +#include "android/jni/mb_bridge.h"
  #include "UI/GameInfoCache.h"
  #include "UI/GameSettingsScreen.h"
- #include "UI/DeveloperToolsScreen.h"
-@@ -290,6 +292,7 @@ static void CheckFailedGPUBackends() {
- 	g_Config.iGPUBackend = g_Config.NextValidBackend();
+ #include "UI/GPUDriverTestScreen.h"
+@@ -624,6 +626,7 @@ static void CheckFailedGPUBackends() {
+ 	}
  	if (lastBackend != g_Config.iGPUBackend) {
  		// This is the expected path.
 +		MbBridge_NoteBackendFallback("failed_last_time");  // Emuvo: diagnostics
  		std::string param = GPUBackendToString((GPUBackend)lastBackend) + " -> " + GPUBackendToString((GPUBackend)g_Config.iGPUBackend);
  		System_GraphicsBackendFailedAlert(param);
  		INFO_LOG(Log::Loader, "Failed graphics backend switched from %s (%d to %d)", param.c_str(), lastBackend, g_Config.iGPUBackend);
-@@ -713,7 +716,11 @@ void NativeInit(int argc, const char *argv[], const char *savegame_dir, const ch
+@@ -1000,7 +1003,11 @@ void NativeInit(int argc, const char *argv[], const CommandLineOptions &cmdLineO
+ 	ApplyAchievementsHostOverride();
  
- 	DEBUG_LOG(Log::System, "ScreenManager!");
  	g_screenManager = new ScreenManager();
 -	if (g_Config.memStickDirectory.empty()) {
 +	if (MbBridge_Active() && (g_Config.memStickDirectory.empty() || boot_filename.empty())) {
@@ -247,8 +230,8 @@ index 4a26924..a630886 100644
 +	} else if (g_Config.memStickDirectory.empty()) {
  		INFO_LOG(Log::System, "No memstick directory! Asking for one to be configured.");
  		g_screenManager->switchScreen(new LogoScreen(AfterLogoScreen::MEMSTICK_SCREEN_INITIAL_SETUP));
- 	} else if (gotoGameSettings) {
-@@ -751,6 +758,7 @@ void NativeInit(int argc, const char *argv[], const char *savegame_dir, const ch
+ 	} else if (cmdLineOptions.startScreen.has_value()) {
+@@ -1098,6 +1105,7 @@ void NativeInit(int argc, const char *argv[], const CommandLineOptions &cmdLineO
  
  	// We do this here, instead of in NativeInitGraphics, because the display may be reset.
  	// When it's reset we don't want to forget all our managed things.
@@ -257,7 +240,7 @@ index 4a26924..a630886 100644
  	SetGPUBackend((GPUBackend)g_Config.iGPUBackend);
  	renderCounter = 0;
 diff --git a/UI/OnScreenDisplay.cpp b/UI/OnScreenDisplay.cpp
-index 1cc1923..c6ddbf3 100644
+index 4de9653..0b379bb 100644
 --- a/UI/OnScreenDisplay.cpp
 +++ b/UI/OnScreenDisplay.cpp
 @@ -19,6 +19,8 @@
@@ -269,30 +252,30 @@ index 1cc1923..c6ddbf3 100644
  
  static inline const char *DeNull(const char *ptr) {
  	return ptr ? ptr : "";
-@@ -107,8 +109,8 @@ static void RenderLeaderboardTracker(UIContext &dc, const Bounds &bounds, const
+@@ -125,6 +127,10 @@ static void RenderLeaderboardTracker(UIContext &dc, const Bounds &bounds, const
  }
  
  void OnScreenMessagesView::Draw(UIContext &dc) {
--	if (g_TakeScreenshot) {
--		return;
-+	if (g_TakeScreenshot || MbBridge_Active()) {
++	if (MbBridge_Active()) {
 +		return;  // Emuvo: no on-screen messages of the engine; Emuvo shows its own
- 	}
- 
++	}
++
  	dc.Flush();
+ 
+ 	double now = time_now_d();
 diff --git a/android/jni/app-android.cpp b/android/jni/app-android.cpp
-index 84daae7..15d31e1 100644
+index b4a8f86..80b05c6 100644
 --- a/android/jni/app-android.cpp
 +++ b/android/jni/app-android.cpp
-@@ -107,6 +107,7 @@ struct JNIEnv {};
- #include "UI/GameInfoCache.h"
+@@ -116,6 +116,7 @@ struct JNIEnv {};
  
  #include "app-android.h"
+ #include "android/jni/PerformanceHint.h"
 +#include "mb_bridge.h"  // Emuvo
  
- bool useCPUThread = true;
+ AndroidAudioState *g_audioState;
  
-@@ -824,6 +825,8 @@ extern "C" void Java_org_ppsspp_ppsspp_NativeApp_init
+@@ -852,6 +853,8 @@ extern "C" void Java_org_ppsspp_ppsspp_NativeApp_init
  #ifdef NDEBUG
  	if (!VulkanMayBeAvailable()) {
  		// If VulkanLoader decided on no viable backend, let's force Vulkan off in release builds at least.
@@ -301,15 +284,15 @@ index 84daae7..15d31e1 100644
  		g_Config.iGPUBackend = 0;
  	}
  #endif
-@@ -848,6 +851,7 @@ extern "C" void Java_org_ppsspp_ppsspp_NativeApp_init
- 		AndroidVulkanContext *ctx = new AndroidVulkanContext();
- 		if (!ctx->InitAPI()) {
- 			INFO_LOG(Log::System, "Failed to initialize Vulkan, switching to OpenGL");
+@@ -880,6 +883,7 @@ extern "C" void Java_org_ppsspp_ppsspp_NativeApp_init
+ 				goto retry;
+ 			}
+ 			ERROR_LOG(Log::System, "Failed to initialize Vulkan, switching to OpenGL: %s", errorMessage.c_str());
 +			MbBridge_NoteBackendFallback("vulkan_init_failed");  // Emuvo: diagnostics
  			g_Config.iGPUBackend = (int)GPUBackend::OPENGL;
  			SetGPUBackend(GPUBackend::OPENGL);
- 			delete ctx;
-@@ -1228,6 +1232,8 @@ extern "C" void Java_org_ppsspp_ppsspp_NativeRenderer_displayRender(JNIEnv *env,
+ 			goto retry;
+@@ -1318,6 +1322,8 @@ extern "C" void JNICALL Java_org_ppsspp_ppsspp_NativeApp_sendRequestResult(JNIEn
  }
  
  void System_AskForPermission(SystemPermission permission) {
@@ -318,7 +301,7 @@ index 84daae7..15d31e1 100644
  	switch (permission) {
  	case SYSTEM_PERMISSION_STORAGE:
  		PushCommand("ask_permission", "storage");
-@@ -1236,6 +1242,9 @@ void System_AskForPermission(SystemPermission permission) {
+@@ -1329,6 +1335,9 @@ void System_AskForPermission(SystemPermission permission) {
  }
  
  PermissionStatus System_GetPermissionStatus(SystemPermission permission) {
@@ -329,10 +312,10 @@ index 84daae7..15d31e1 100644
  		return PERMISSION_STATUS_GRANTED;
  	} else {
 diff --git a/android/src/org/ppsspp/ppsspp/PpssppActivity.java b/android/src/org/ppsspp/ppsspp/PpssppActivity.java
-index 62caaa4..2343c61 100644
+index ca407aa..9e9a4bd 100644
 --- a/android/src/org/ppsspp/ppsspp/PpssppActivity.java
 +++ b/android/src/org/ppsspp/ppsspp/PpssppActivity.java
-@@ -485,7 +485,20 @@ public void Initialize() {
+@@ -491,9 +491,22 @@ public void Initialize() {
  			dataDir = filesDir.getAbsolutePath();
  		}
  		String apkFilePath = appInfo.sourceDir;
@@ -344,7 +327,9 @@ index 62caaa4..2343c61 100644
 +				}
 +			}
 +		}
- 		String cacheDir = getCacheDir().getAbsolutePath();
+ 		File cacheDirFile = getCacheDir();
+ 		// Can be null under the same storage conditions as getFilesDir().
+ 		String cacheDir = cacheDirFile != null ? cacheDirFile.getAbsolutePath() : null;
 +		// Emuvo: shader caches in a folder nothing else clears (Emuvo's own code may empty
 +		// its cache dir), so a game's shaders are not compiled again while it is played.
 +		if (MbBridge.isEmbedded()) {
@@ -353,7 +338,17 @@ index 62caaa4..2343c61 100644
  
  		String model = Build.MANUFACTURER + ":" + Build.MODEL;
  		String languageRegion = Locale.getDefault().getLanguage() + "_" + Locale.getDefault().getCountry();
-@@ -568,6 +581,11 @@ private void updateSustainedPerformanceMode() {
+@@ -532,7 +545,8 @@ public void Initialize() {
+ 
+ 		// Both need the config.
+ 		ContentUri.flushShortcutUris(this);
+-		ContentUri.manageUriGrants(this);
++		// Emuvo: the folder and file grants are Emuvo's own (its game folder): the engine never touches them
++		if (!MbBridge.isEmbedded()) ContentUri.manageUriGrants(this);
+ 
+ 		sendInitialGrants();
+ 
+@@ -588,6 +602,11 @@ private void updateSustainedPerformanceMode() {
  
  	@SuppressLint("SourceLockedOrientationActivity")
  	private void updateScreenRotation(String cause) {
@@ -365,42 +360,53 @@ index 62caaa4..2343c61 100644
  		if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
  			if (isInMultiWindowMode()) {
  				// Do not try to enforce rotation! This can result in re-init loops.
-@@ -619,6 +637,12 @@ private void updateScreenRotation(String cause) {
- 	}
- 
- 	private boolean useImmersive() {
+@@ -646,6 +665,12 @@ private void updateScreenRotation(String cause) {
+ 	// The setting is per orientation. During a rotation the native side still has the old one (it follows
+ 	// the surface size), so say which one we mean.
+ 	private boolean useImmersive(int orientation) {
 +		if (MbBridge.isEmbedded()) {
 +			// Emuvo: its game screen always hides the system bars; PPSSPP's portrait layout
 +			// (immersive off) showed them again on every focus change (e.g. closing Emuvo's
 +			// pause menu), resizing the game surface each time.
 +			return true;
 +		}
- 		String immersive = NativeApp.queryConfig("immersiveMode");
+ 		boolean portrait = orientation == Configuration.ORIENTATION_PORTRAIT;
+ 		String immersive = NativeApp.queryConfig(portrait ? "immersiveModePortrait" : "immersiveModeLandscape");
  		return immersive.equals("1");
- 	}
-@@ -1020,7 +1044,9 @@ protected void onDestroy() {
- 		// TODO: Can we ensure that the GL thread has stopped rendering here?
- 		// I've seen crashes that seem to indicate that sometimes it hasn't...
- 		NativeApp.audioShutdown();
--		if (shuttingDown) {
-+		// Emuvo: a finished embedded game screen always shuts the engine down, so the next
-+		// launch starts afresh (NativeApp.init with the new game).
-+		if (shuttingDown || (MbBridge.isEmbedded() && isFinishing())) {
- 			Log.i(TAG, "in onDestroy, shutting down. Calling NativeApp.shutdown().");
- 			NativeApp.shutdown();
- 			unregisterCallbacks();
-diff --git a/android/src/org/ppsspp/ppsspp/SizeManager.java b/android/src/org/ppsspp/ppsspp/SizeManager.java
-index 915a334f5a..12058146f0 100644
---- a/android/src/org/ppsspp/ppsspp/SizeManager.java
-+++ b/android/src/org/ppsspp/ppsspp/SizeManager.java
-@@ -67,7 +67,9 @@ public class SizeManager implements SurfaceHolder.Callback {
- 		int requestedOr = activity.getRequestedOrientation();
- 		boolean requestedPortrait = requestedOr == ActivityInfo.SCREEN_ORIENTATION_PORTRAIT || requestedOr == ActivityInfo.SCREEN_ORIENTATION_REVERSE_PORTRAIT;
- 		boolean detectedPortrait = pixelHeight > pixelWidth;
--		if (badOrientationCount < 3 && requestedPortrait != detectedPortrait && requestedOr != ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED && requestedOr != ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE && requestedOr != ActivityInfo.SCREEN_ORIENTATION_SENSOR) {
-+		// Emuvo: its upright game screen gives the picture a surface of the picture's own shape, wider than high: no sign of
-+		// a wrong orientation (the screen was made again after every return to the game, and the picture stayed black)
-+		if (!MbBridge.isEmbedded() && badOrientationCount < 3 && requestedPortrait != detectedPortrait && requestedOr != ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED && requestedOr != ActivityInfo.SCREEN_ORIENTATION_SENSOR_LANDSCAPE && requestedOr != ActivityInfo.SCREEN_ORIENTATION_SENSOR) {
- 			Log.e(TAG, "Bad orientation detected (w=" + pixelWidth + " h=" + pixelHeight + "! Recreating activity.");
- 			badOrientationCount++;
- 			activity.recreate();
+@@ -1095,6 +1120,7 @@ public void notifySurface(Surface surface) {
+ 	// Shows the game on a presentation display (like a TV on HDMI), if there's one, the backend can draw
+ 	// to a second surface (Vulkan) and the setting says so. Otherwise Android mirrors the phone there.
+ 	private void updateExternalDisplay() {
++		if (MbBridge.isEmbedded()) return; // Emuvo shows the game on a TV itself (SecondScreen)
+ 		Display display = null;
+ 		DisplayManager displayManager = (DisplayManager)getSystemService(Context.DISPLAY_SERVICE);
+ 		// The display we're on (in desktop windowing, that can be the external one). Not the device's main one.
+@@ -1346,7 +1372,9 @@ protected void onDestroy() {
+ 		// native state, so shutting down here would pull the audio and the graphics context out from under it.
+ 		// (recreate() is not affected, it destroys the old activity before creating the new one.)
+ 		if (checkCurrent("shutting down audio and the native side in onDestroy")) {
+-			if (shuttingDown) {
++			// Emuvo: a finished embedded game screen always shuts the engine down, so the next
++			// launch starts afresh (NativeApp.init with the new game).
++			if (shuttingDown || (MbBridge.isEmbedded() && isFinishing())) {
+ 				// TODO: Can we ensure that the GL thread has stopped rendering here?
+ 				// I've seen crashes that seem to indicate that sometimes it hasn't...
+ 				// Only now, since the audio state holds the microphone's, which the next activity needs
+@@ -1481,7 +1509,8 @@ protected void onPause() {
+ 			return;
+ 		}
+ 		Log.i(TAG, "onPause begin");
+-		if (isFinishing()) {
++		// Emuvo: also while another window is on top (its menu's ads and settings): the engine rests, as before 2.0
++		if (isFinishing() || MbBridge.isEmbedded()) {
+ 			// Gone for good. A quick relaunch creates the next activity before this one's onStop, and the
+ 			// render thread has to be free for it by then.
+ 			Log.i(TAG, "Finishing, joining render thread...");
+@@ -1508,6 +1537,7 @@ protected void onResume() {
+ 
+ 		// OK, config should be initialized, we can query for screen rotation.
+ 		updateScreenRotation("onResume");
++		if (MbBridge.isEmbedded()) startRenderLoopThread(); // Emuvo: stopped in onPause
+ 
+ 		if (mCameraHelper != null) {
+ 			mCameraHelper.resume();

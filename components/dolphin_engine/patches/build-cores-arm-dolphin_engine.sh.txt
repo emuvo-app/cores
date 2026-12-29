@@ -10,13 +10,13 @@ build_dolphin_engine() { # src
   local out="$OUT/dolphin-android"
   # start from upstream's files (the source dir is cached between runs; the patch renames files)
   git -C "$src" reset -q --hard HEAD
-  git -C "$src" clean -fdq -- Source/Android
+  git -C "$src" clean -fdq -- Source   # (2026-12-29) all of Source: the patch adds files outside Source/Android too
   git -C "$src" apply "$mb/dolphin-mb.patch" || { echo "!! dolphin_engine: dolphin-mb.patch did not apply" >&2; return 1; }
   cmake -S "$src" -B "$src/build-android" -G Ninja \
     -DCMAKE_TOOLCHAIN_FILE="$dndk/build/cmake/android.toolchain.cmake" -DANDROID_ABI=$ABI \
     -DANDROID_PLATFORM=android-24 -DCMAKE_BUILD_TYPE=Release -DANDROID_STL=c++_static \
     -DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON -DENABLE_TESTS=OFF -DENABLE_ANALYTICS=OFF \
-    -DENCODE_FRAMEDUMPS=OFF >&2
+    -DENCODE_FRAMEDUMPS=OFF -DENABLE_LTO=ON >&2
   cmake --build "$src/build-android" --target main --parallel >&2 \
     || { echo "!! dolphin_engine: build failed (an older library must not be taken)" >&2; return 1; }
   # custom GPU driver hooks (Dolphin's Graphics > GPU driver); optional

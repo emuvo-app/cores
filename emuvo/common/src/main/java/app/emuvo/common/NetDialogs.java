@@ -236,7 +236,7 @@ public final class NetDialogs {
 				int max = usable(c).height();
 				if (max > 0 && v.getHeight() > max && d.getWindow() != null) {
 					v.removeOnLayoutChangeListener(this);
-					d.getWindow().setLayout(w, max);
+					ScreenAlive.size(d.getWindow(), w, max);
 				}
 			}
 		});

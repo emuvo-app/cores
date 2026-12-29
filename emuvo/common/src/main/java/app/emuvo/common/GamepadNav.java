@@ -252,11 +252,7 @@ public final class GamepadNav {
 	 * True when used here.
 	 */
 	public boolean dispatch(KeyEvent e) {
-		if (fromPad(e) || isDpad(e.getKeyCode())) {
-			InputDevice d = e.getDevice();
-			if (d != null && fromPad(e)) playStation = d.getVendorId() == 0x054C; // Sony
-			setPadMode(true);
-		}
+		seen(e);
 		int k = e.getKeyCode();
 		if (k == KeyEvent.KEYCODE_BUTTON_L1 || k == KeyEvent.KEYCODE_BUTTON_R1) {
 			if (e.getAction() == KeyEvent.ACTION_DOWN && e.getRepeatCount() == 0) switchTab(k == KeyEvent.KEYCODE_BUTTON_R1 ? 1 : -1);
@@ -264,6 +260,24 @@ public final class GamepadNav {
 		}
 		return keys.dispatch(activity, e);
 	}
+
+	/**
+	 * The pad is in hand by this key; it is not used up. For a screen that takes its arrows itself, before {@link #dispatch}
+	 * sees them (the library: the frame never came there, only the tab's grey ground; owner's photo 2026-12-28 21:48).
+	 */
+	public void seen(KeyEvent e) {
+		if (!fromPad(e) && !isDpad(e.getKeyCode())) return;
+		InputDevice d = e.getDevice();
+		if (d != null && fromPad(e)) playStation = d.getVendorId() == 0x054C; // Sony
+		setPadMode(true);
+	}
+
+	/** told when the pad is taken in hand or put down (a touch) */
+	public void onMode(@Nullable Runnable r) {
+		onMode = r;
+	}
+
+	@Nullable private Runnable onMode;
 
 	private static boolean isDpad(int k) {
 		return k == KeyEvent.KEYCODE_DPAD_UP || k == KeyEvent.KEYCODE_DPAD_DOWN || k == KeyEvent.KEYCODE_DPAD_LEFT
@@ -282,6 +296,7 @@ public final class GamepadNav {
 		lastPad = on;
 		if (padMode == on) return;
 		padMode = on;
+		if (onMode != null) onMode.run();
 		follow(false);
 		showHints();
 	}

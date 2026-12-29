@@ -380,7 +380,7 @@ public class MbArmsx2Activity extends AppCompatActivity implements SurfaceHolder
 			// «Звук игры» and «Громкость» (owner, 2026-12-12; GraphicsSettings.engineVolume, at launch)
 			Ps2Retro.nativeSetVolume(focusOk ? gameVolume() : 0);
 			startRequested = true;
-			if (!Ps2Retro.nativeStart(system.getAbsolutePath(), target, MbArmsx2Setup.options(userOptions))) {
+			if (!Ps2Retro.nativeStart(system.getAbsolutePath(), target, MbArmsx2Setup.options(this, userOptions))) {
 				error = getString(R.string.mb_armsx2_boot_failed, "busy");
 			}
 			// the rest comes from the frontend: onStarted, onEnded

@@ -1119,7 +1119,7 @@ public final class PauseMenu {
 			Runnable size = () -> {
 				look.run();
 				android.graphics.Rect area = NetDialogs.usable(c);
-				w.setLayout(Math.min((int) (820 * den), (int) (area.width() * 0.94f)), (int) (area.height() * 0.9f));
+				ScreenAlive.size(w, Math.min((int) (820 * den), (int) (area.width() * 0.94f)), (int) (area.height() * 0.9f));
 				box.requestLayout();
 			};
 			size.run();
@@ -1290,14 +1290,14 @@ public final class PauseMenu {
 				int width = Math.min((int) (maxWidthDp * density), (int) (area.width() * 0.94f));
 				int height = (int) (area.height() * 0.9f);
 				content.setLayoutParams(clp);
-				w.setLayout(width, ViewGroup.LayoutParams.WRAP_CONTENT);
+				ScreenAlive.size(w, width, ViewGroup.LayoutParams.WRAP_CONTENT);
 				int o = c.getResources().getConfiguration().orientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE ? 1 : 0;
 				if (back && !ownSize && MENU_H[o] > 0 && MENU_H[o] <= height) {
 					// as large as the menu it came from (nothing jumps between them); the content fills it
 					LinearLayout.LayoutParams fill = new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f);
 					fill.topMargin = clp.topMargin;
 					content.setLayoutParams(fill);
-					w.setLayout(width, MENU_H[o]);
+					ScreenAlive.size(w, width, MENU_H[o]);
 					return;
 				}
 				// (owner, 2026-12-13 21:03/21:15, Samsung with large text: the bottom of «Игроки» cut off, nothing
@@ -1314,7 +1314,7 @@ public final class PauseMenu {
 						fill.topMargin = clp.topMargin;
 						v.post(() -> {
 							content.setLayoutParams(fill);
-							w.setLayout(width, height);
+							ScreenAlive.size(w, width, height);
 						});
 					}
 				};
@@ -1876,7 +1876,7 @@ public final class PauseMenu {
 						ViewGroup.LayoutParams.WRAP_CONTENT));
 				box.setLayoutParams(new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
 						ViewGroup.LayoutParams.WRAP_CONTENT));
-				w.setLayout(width, ViewGroup.LayoutParams.WRAP_CONTENT);
+				ScreenAlive.size(w, width, ViewGroup.LayoutParams.WRAP_CONTENT);
 				// too low a screen: the window keeps to it and the body scrolls under the name
 				box.post(() -> {
 					boolean landNow = activity.getResources().getConfiguration().orientation
@@ -1900,7 +1900,7 @@ public final class PauseMenu {
 						scroll.setLayoutParams(new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
 						box.setLayoutParams(new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
 								ViewGroup.LayoutParams.MATCH_PARENT));
-						w.setLayout(width, height);
+						ScreenAlive.size(w, width, height);
 					}
 					int o = activity.getResources().getConfiguration().orientation
 							== android.content.res.Configuration.ORIENTATION_LANDSCAPE ? 1 : 0;
@@ -1911,7 +1911,7 @@ public final class PauseMenu {
 						scroll.setLayoutParams(new LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, 1f));
 						box.setLayoutParams(new android.widget.FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
 								ViewGroup.LayoutParams.MATCH_PARENT));
-						w.setLayout(width, MENU_H[o]);
+						ScreenAlive.size(w, width, MENU_H[o]);
 					}
 					if (BuildConfig.DEBUG) Log.d("MBTEST", "pause menu size " + width + "x" + box.getHeight() + " of " + area.width() + "x" + area.height()
 							+ (box.getHeight() > height ? " scroll" : "") + " prem=" + prem + " slotWin=" + slotWin + " menuH=" + MENU_H[o]);

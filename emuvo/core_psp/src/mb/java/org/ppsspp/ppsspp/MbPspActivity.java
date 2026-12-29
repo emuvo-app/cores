@@ -650,7 +650,6 @@ public class MbPspActivity extends PpssppActivity implements MbBridge.Listener {
 		// over PPSSPP's surface view (its content view)
 		addContentView(overlay, new ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT,
 				ViewGroup.LayoutParams.MATCH_PARENT));
-		watchSurfaceSize();
 		app.emuvo.common.PortraitStrip.attachBeforeLayout(this, app.emuvo.common.Platform.PSP);
 		applyPadVisibility();
 		// (owner 2026-12-19 21:32 «Бәріне қос») the game's picture on the TV (HDMI, Miracast) with «Игра на весь экран телевизора»
@@ -821,13 +820,10 @@ public class MbPspActivity extends PpssppActivity implements MbBridge.Listener {
 	private int turnOrientation = -1;
 
 	/**
-	 * MANUAL-01 (owner, 2026-12-05: after a turn the PSP picture moved right, was cut at the right and
-	 * left an empty band on the left). The screen handles a turn itself (configChanges), but PPSSPP's
-	 * frontend gives its surface a FIXED buffer size (SizeManager.surfaceCreated → setFixedSize of the
-	 * backbuffer computed for the orientation it was created in) and on a configuration change only
-	 * updates the dpi — the engine kept the previous orientation's display size and buffer. Here, once the
-	 * surface view has its new size: the display parameters, the backbuffer size for the new shape, and
-	 * the surface's fixed size again, so the engine lays its picture out for the screen it now has.
+	 * MANUAL-01 and MANUAL QA 03 §2 (a turn of the phone, the picture laid out for the other orientation): since PPSSPP 2.0
+	 * its own NativeSurfaceManager measures the view again after a turn, gives the surface the new fixed size and
+	 * tells the engine the display size before the surface size; Emuvo's repairs for 1.20 are gone (they passed the
+	 * pixel format where 2.0 takes the screen's rotation).
 	 */
 	@Override
 	public void onConfigurationChanged(@androidx.annotation.NonNull android.content.res.Configuration c) {
@@ -835,91 +831,6 @@ public class MbPspActivity extends PpssppActivity implements MbBridge.Listener {
 		super.onConfigurationChanged(c);
 		turnOrientation = c.orientation;
 		log("psp config change orientation " + before + " -> " + c.orientation);
-		if (before == -1 || before == c.orientation) return;
-		android.view.SurfaceView sv = findSurface(getWindow().getDecorView());
-		if (sv == null) return;
-		sv.addOnLayoutChangeListener(new View.OnLayoutChangeListener() {
-			@Override
-			public void onLayoutChange(View v, int l, int t, int r, int b, int ol, int ot, int or, int ob) {
-				if (r - l <= 0 || b - t <= 0 || (r - l > b - t) != (turnOrientation == android.content.res.Configuration.ORIENTATION_LANDSCAPE)) return;
-				v.removeOnLayoutChangeListener(this);
-				resizeSurfaceFor(sv);
-			}
-		});
-		sv.requestLayout();
-	}
-
-	private void resizeSurfaceFor(android.view.SurfaceView sv) {
-		int w = sv.getWidth(), h = sv.getHeight();
-		android.view.Display d = getWindowManager().getDefaultDisplay();
-		NativeApp.setDisplayParameters(w, h, getResources().getConfiguration().densityDpi, d.getRefreshRate());
-		NativeApp.computeDesiredBackbufferDimensions();
-		int bw = NativeApp.getDesiredBackbufferWidth(), bh = NativeApp.getDesiredBackbufferHeight();
-		if (bw > 0 && bh > 0) sv.getHolder().setFixedSize(bw, bh);
-		else sv.getHolder().setSizeFromLayout();
-		log("psp surface turn view " + w + "x" + h + " buffer " + bw + "x" + bh);
-		// Vulkan (mq04, emulator: after the turn the landscape screen stayed black; owner: the picture kept
-		// the previous orientation's place): the size change reaches the engine, but its swapchain keeps
-		// the old window shape. The render loop is restarted for the new window — what PPSSPP itself does
-		// on pause / resume (onPause joins the loop, onResume starts it on the current surface): the game
-		// is not stopped or reloaded, only the drawing context is made again for the new size.
-		boolean vulkan;
-		try {
-			vulkan = !"true".equalsIgnoreCase(NativeApp.queryConfig("androidJavaGL"));
-		} catch (Throwable e) {
-			vulkan = false;
-		}
-		if (vulkan) {
-			sv.post(() -> {
-				if (isFinishing() || closing) return;
-				try {
-					requestExitVulkanRenderLoop();
-					startRenderLoopThread();
-					log("psp render loop restarted for the turn " + sv.getWidth() + "x" + sv.getHeight());
-				} catch (Throwable e) {
-					Log.w(TAG, "render loop restart", e);
-				}
-			});
-		}
-	}
-
-	/**
-	 * MANUAL QA 03 §2 (owner's photo: the phone upright, the PSP picture laid out for the other orientation —
-	 * pushed to one edge, cut there, a black band at the other; reproduced on his phone, q3t3: the game started
-	 * in portrait, the editor's landscape set turned it). PPSSPP's own surfaceChanged (SizeManager) calls
-	 * NativeApp.backbufferResize with the new size BEFORE it gives the engine the new display size
-	 * (setDisplayParameters): the engine's dp size — which decides its portrait / landscape display layout
-	 * (DisplayProperties.GetDeviceOrientation) — is computed from the previous orientation's display, so after a
-	 * turn the picture took the layout of the orientation it came from, until the next turn. Here, after
-	 * PPSSPP's callback (registered after it), the display size of the surface is given first and the size
-	 * again: the dp size is computed right and the engine lays its picture out for the screen it has.
-	 */
-	private void watchSurfaceSize() {
-		android.view.SurfaceView sv = findSurface(getWindow().getDecorView());
-		log("psp surface size watch " + (sv != null ? "on" : "no surface view"));
-		if (sv == null) return;
-		sv.getHolder().addCallback(new android.view.SurfaceHolder.Callback() {
-			@Override
-			public void surfaceCreated(@androidx.annotation.NonNull android.view.SurfaceHolder h) {
-			}
-
-			@Override
-			public void surfaceChanged(@androidx.annotation.NonNull android.view.SurfaceHolder h, int format, int w, int ht) {
-				if (w <= 0 || ht <= 0) return;
-				try {
-					android.view.Display d = getWindowManager().getDefaultDisplay();
-					NativeApp.setDisplayParameters(w, ht, getResources().getConfiguration().densityDpi, d.getRefreshRate());
-					NativeApp.backbufferResize(w, ht, format);
-					log("psp surface size again " + w + "x" + ht + " (display layout of this orientation)");
-				} catch (Throwable e) {
-					Log.w(TAG, "surface size", e);
-				}
-			}
-
-			@Override
-			public void surfaceDestroyed(@androidx.annotation.NonNull android.view.SurfaceHolder h) {
-			}
-		});
 	}
 
 	private static android.view.SurfaceView findSurface(View v) {

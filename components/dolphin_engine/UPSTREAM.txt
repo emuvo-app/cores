@@ -2,7 +2,7 @@ component: dolphin_engine
 kind: lock
 upstream: https://github.com/dolphin-emu/dolphin.git
 commit: f84df02055ab9610feec48e65648cac5a3c098fa
-cores.lock: https://github.com/dolphin-emu/dolphin.git             f84df02055ab9610feec48e65648cac5a3c098fa  GPL-2.0-or-later (release 2609: Android engine + dolphin-mb.patch, build 9: player 2, netplay game file, surface change kept during boot)
+cores.lock: https://github.com/dolphin-emu/dolphin.git             f84df02055ab9610feec48e65648cac5a3c098fa  GPL-2.0-or-later (release 2609: Android engine + dolphin-mb.patch, build 16: LTO, ARM64 texture decoder and six speed changes of release 2612 taken over — dcbf-only code invalidation, back-patch map per block, Adreno TEV zero workaround, far code flush, NEON vertex colours — with 2609's save states; player 2, netplay game file, surface change kept during boot, no drawing without a window, XFB marker kept off the FIFO, frame count)
 licences (archive): GPL-2.0
 note: GameCube/Wii engine libdolphinmain.so (+ hook libs) + Kotlin/res/Data/Sys; dolphin-mb.patch, trim-ui.py, replaced ui/ files
 upstream tree: MISSING (not in this repository; not downloaded)

@@ -74,7 +74,7 @@ Emulation cores (built from source, arm64-v8a) - see tools/cores/cores.lock for 
   Flycast       https://github.com/flyinghead/flycast        GPL-2.0-or-later   (module core_dc)
   ARMSX2        https://github.com/ARMSX2/ARMSX2             GPL-3.0-or-later   (module core_ps2_armsx2,
                 Production and test builds, on-demand module, process ":armsx2")
-                tag 2.9.5 (378e6bc): ARMSX2's libretro core (pcsx2-libretro, libarmsx2_libretro_android.so,
+                tag 3.1 (6812270): ARMSX2's libretro core (pcsx2-libretro, libarmsx2_libretro_android.so,
                 Vulkan) built from source, modified by Emuvo in 2026 (tools/cores/armsx2/armsx2-libretro-mb.patch:
                 5 files of pcsx2-libretro and pcsx2/GS), with ARMSX2's PGO profile, plus the PCSX2/ARMSX2 resources
                 (GameIndex.yaml, shaders, upscale, patches.zip, armsx2_overrides.yaml, Roboto-Regular).

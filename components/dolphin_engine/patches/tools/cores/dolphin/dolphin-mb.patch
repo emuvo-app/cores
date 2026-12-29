@@ -1,5 +1,5 @@
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt
-index 6b7596f..e9d0129 100644
+index 6b7596fa21..e9d0129364 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/DolphinApplication.kt
 @@ -18,7 +18,7 @@ class DolphinApplication : Application() {
@@ -56,10 +56,10 @@ index 6b7596f..e9d0129 100644
      }
  }
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt
-index b52b7b4..323d0ac 100644
+index b52b7b4fa4..b768387da8 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/NativeLibrary.kt
-@@ -369,6 +369,48 @@ object NativeLibrary {
+@@ -369,6 +369,52 @@ object NativeLibrary {
      @JvmStatic
      external fun StopEmulation()
  
@@ -74,6 +74,10 @@ index b52b7b4..323d0ac 100644
 +     */
 +    @JvmStatic
 +    external fun MbGetFps(): Float
++
++    /** Emuvo: frames drawn since the app started (a game that stands still: the number stays). */
++    @JvmStatic
++    external fun MbGetFrames(): Int
 +
 +    /** Emuvo: the game's sound for the second phone (a copy of the mix while on). */
 +    @JvmStatic
@@ -109,7 +113,7 @@ index b52b7b4..323d0ac 100644
     * Ensures that IsRunning will return true from now on until emulation exits.
     * (If this is not called, IsRunning will start returning true at some point
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt
-index 23ffe96..3895831 100644
+index 23ffe96cd6..3895831d25 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/activities/EmulationActivity.kt
 @@ -68,7 +68,7 @@ import org.dolphinemu.dolphinemu.utils.RateLimiter
@@ -140,7 +144,7 @@ index 23ffe96..3895831 100644
              // Removing the menu failed, so that means it wasn't visible. Add it.
              val fragment: Fragment = MenuFragment.newInstance()
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt
-index c5b7697..037bb38 100644
+index c5b7697de2..037bb38e01 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatListFragment.kt
 @@ -44,7 +44,7 @@ class CheatListFragment : Fragment() {
@@ -153,7 +157,7 @@ index c5b7697..037bb38 100644
              )
          binding.cheatsWarning.setBackgroundColor(color)
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt
-index 4feaa25..006709c 100644
+index 4feaa2577f..006709c247 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/cheats/ui/CheatsActivity.kt
 @@ -96,7 +96,7 @@ class CheatsActivity : AppCompatActivity(), PanelSlideListener {
@@ -166,7 +170,7 @@ index 4feaa25..006709c 100644
              )
          binding.toolbarCheats.setBackgroundColor(color)
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt
-index 6839d6f..d6211ea 100644
+index 6839d6f803..d6211ea840 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/infinitybase/ui/FigureSlotAdapter.kt
 @@ -88,7 +88,7 @@ class FigureSlotAdapter(
@@ -179,7 +183,7 @@ index 6839d6f..d6211ea 100644
                  )
              )
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt
-index 32742c7..ab0139c 100644
+index 32742c7d93..ab0139c3e4 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplayManager.kt
 @@ -17,7 +17,7 @@ object NetplayManager {
@@ -202,7 +206,7 @@ index 32742c7..ab0139c 100644
              activeSession = it
          }
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt
-index d44e70b..b3a6d24 100644
+index d44e70ba09..b3a6d2493b 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/netplay/NetplaySession.kt
 @@ -35,11 +35,14 @@ import org.dolphinemu.dolphinemu.services.GameFileCacheManager
@@ -222,7 +226,7 @@ index d44e70b..b3a6d24 100644
      @Keep
      private var netPlayClientPointer: Long = 0
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt
-index 8406fac..95e1173 100644
+index 8406fac346..95e11733cb 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/riivolution/ui/RiivolutionViewHolder.kt
 @@ -29,7 +29,7 @@ class RiivolutionViewHolder(itemView: View, private val binding: ListItemRiivolu
@@ -244,7 +248,7 @@ index 8406fac..95e1173 100644
              val choiceCount = patches.getChoiceCount(
                  item.mDiscIndex,
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt
-index 19c08b9..e2c149c 100644
+index 19c08b9a05..e2c149ce6e 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsActivity.kt
 @@ -25,7 +25,7 @@ import com.google.android.material.appbar.CollapsingToolbarLayout
@@ -275,7 +279,7 @@ index 19c08b9..e2c149c 100644
  
          val launcher = intent
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt
-index 6252350..f99d7a2 100644
+index 6252350d32..f99d7a2109 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsAdapter.kt
 @@ -307,7 +307,7 @@ class SettingsAdapter(
@@ -297,7 +301,7 @@ index 6252350..f99d7a2 100644
          )
          background!!.setColorFilter(color, PorterDuff.Mode.SRC_ATOP)
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt
-index 571fc00..b71eb1f 100644
+index 571fc00a15..b71eb1fbc5 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/SettingsDividerItemDecoration.kt
 @@ -45,7 +45,7 @@ class SettingsDividerItemDecoration(context: Context) : ItemDecoration() {
@@ -310,7 +314,7 @@ index 571fc00..b71eb1f 100644
              attrs.getColor(0, ContextCompat.getColor(context, R.color.dolphin_surfaceVariant))
          attrs.recycle()
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt
-index ab1caaf..1e4764b 100644
+index ab1caafebb..1e4764ba8d 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/settings/ui/viewholder/HeaderHyperLinkViewHolder.kt
 @@ -21,7 +21,7 @@ class HeaderHyperLinkViewHolder(
@@ -323,7 +327,7 @@ index ab1caaf..1e4764b 100644
      }
  }
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt
-index 4c23eb4..13acac7 100644
+index 4c23eb4a3c..13acac7593 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/skylanders/ui/SkylanderSlotAdapter.kt
 @@ -59,7 +59,7 @@ class SkylanderSlotAdapter(
@@ -336,7 +340,7 @@ index 4c23eb4..13acac7 100644
              )
          )
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt
-index b476326..d348b85 100644
+index b476326d50..d348b8545b 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/features/sysupdate/ui/SystemUpdateProgressBarDialogFragment.kt
 @@ -10,13 +10,13 @@ import androidx.fragment.app.DialogFragment
@@ -365,7 +369,7 @@ index b476326..d348b85 100644
  
              viewModel.progressData.observe(
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt
-index a8ef454..81c79ad 100644
+index a8ef454fc1..81c79adbf2 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/AboutDialogFragment.kt
 @@ -60,7 +60,7 @@ class AboutDialogFragment : BottomSheetDialogFragment() {
@@ -387,7 +391,7 @@ index a8ef454..81c79ad 100644
              bindingTv.revisionText.text = revision
  
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt
-index 5f171a8..6a1b01e 100644
+index 5f171a872b..6a1b01ed66 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/ConvertFragment.kt
 @@ -24,7 +24,7 @@ import com.google.android.material.textfield.MaterialAutoCompleteTextView
@@ -418,7 +422,7 @@ index 5f171a8..6a1b01e 100644
  
          val progressDialog = MaterialAlertDialogBuilder(context)
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt
-index 16059d5..44702bc 100644
+index 16059d5f4b..44702bcab3 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/CustomFilePickerFragment.kt
 @@ -38,10 +38,10 @@ class CustomFilePickerFragment : FilePickerFragment() {
@@ -435,7 +439,7 @@ index 16059d5..44702bc 100644
          }
      }
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt
-index 6bf9c7c..ba756a3 100644
+index 6bf9c7c147..ba756a3d5e 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/fragments/MenuFragment.kt
 @@ -43,7 +43,7 @@ class MenuFragment : Fragment(), View.OnClickListener {
@@ -448,7 +452,7 @@ index 6bf9c7c..ba756a3 100644
              )
              view.setBackgroundColor(color)
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt
-index 3d991fe..f8a0654 100644
+index 3d991fed1e..f8a0654144 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/overlay/InputOverlay.kt
 @@ -2,6 +2,7 @@
@@ -469,7 +473,7 @@ index 3d991fe..f8a0654 100644
      init {
          if (!preferences.getBoolean("OverlayInitV3", false))
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt
-index 761c6db..bce92a7 100644
+index 761c6dbfef..bce92a72f7 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainActivity.kt
 @@ -18,7 +18,7 @@ import com.google.android.material.appbar.AppBarLayout
@@ -500,7 +504,7 @@ index 761c6db..bce92a7 100644
  
          setInsets()
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt
-index 1e1d55d..b94300e 100644
+index 1e1d55dbd7..b94300ecc4 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/main/MainPresenter.kt
 @@ -109,7 +109,7 @@ class MainPresenter(private val mainView: MainView, private val activity: Fragme
@@ -513,7 +517,7 @@ index 1e1d55d..b94300e 100644
  
          GameFileCacheManager.getGameFiles().observe(activity) { mainView.showGames() }
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt
-index d1f8ad1..2bc98b8 100644
+index d1f8ad1f34..2bc98b8afb 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/ui/platform/PlatformGamesFragment.kt
 @@ -52,9 +52,9 @@ class PlatformGamesFragment : Fragment(), PlatformGamesView {
@@ -529,7 +533,7 @@ index d1f8ad1..2bc98b8 100644
          }
  
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt
-index 6d83254..e14c7a6 100644
+index 6d83254f83..e14c7a6a27 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/DirectoryInitialization.kt
 @@ -5,6 +5,7 @@
@@ -595,7 +599,7 @@ index 6d83254..e14c7a6 100644
                  ThemeHelper.CURRENT_THEME, ThemeHelper.DEFAULT
              )
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt
-index a123810..f653ae2 100644
+index a123810e2a..f653ae2e61 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/GCAdapter.kt
 @@ -34,7 +34,7 @@ object GCAdapter {
@@ -608,7 +612,7 @@ index a123810..f653ae2 100644
      private val hotplugCallbackLock = Any()
      private var hotplugCallbackEnabled = false
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt
-index a7eaccb..5fc7ce3 100644
+index a7eaccb349..5fc7ce396a 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/StartupHandler.kt
 @@ -2,6 +2,7 @@
@@ -638,7 +642,7 @@ index a7eaccb..5fc7ce3 100644
          prefsEditor.putLong(SESSION_TIMESTAMP, Instant.now().toEpochMilli())
          prefsEditor.apply()
 diff --git a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt
-index 8b41fc6..153866d 100644
+index 8b41fc6c55..153866d032 100644
 --- a/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt
 +++ b/Source/Android/app/src/main/java/org/dolphinemu/dolphinemu/utils/ThemeHelper.kt
 @@ -1,5 +1,6 @@
@@ -767,7 +771,7 @@ similarity index 100%
 rename from Source/Android/app/src/main/res/drawable/ic_more.xml
 rename to Source/Android/app/src/main/res/drawable/dolphin_ic_more.xml
 diff --git a/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml b/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml
-index e1a2118..e5f5d17 100644
+index e1a2118b36..e5f5d177c1 100644
 --- a/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml
 +++ b/Source/Android/app/src/main/res/layout-ldrtl/list_item_mapping.xml
 @@ -57,7 +57,7 @@
@@ -783,7 +787,7 @@ diff --git a/Source/Android/app/src/main/res/layout/activity_main.xml b/Source/A
 similarity index 98%
 rename from Source/Android/app/src/main/res/layout/activity_main.xml
 rename to Source/Android/app/src/main/res/layout/dolphin_activity_main.xml
-index 130e39d..bea57e8 100644
+index 130e39d9bb..bea57e83a5 100644
 --- a/Source/Android/app/src/main/res/layout/activity_main.xml
 +++ b/Source/Android/app/src/main/res/layout/dolphin_activity_main.xml
 @@ -55,7 +55,7 @@
@@ -804,7 +808,7 @@ similarity index 100%
 rename from Source/Android/app/src/main/res/layout/dialog_progress.xml
 rename to Source/Android/app/src/main/res/layout/dolphin_dialog_progress.xml
 diff --git a/Source/Android/app/src/main/res/layout/list_item_mapping.xml b/Source/Android/app/src/main/res/layout/list_item_mapping.xml
-index 30b9e56..db97cc0 100644
+index 30b9e56fb1..db97cc0b38 100644
 --- a/Source/Android/app/src/main/res/layout/list_item_mapping.xml
 +++ b/Source/Android/app/src/main/res/layout/list_item_mapping.xml
 @@ -57,7 +57,7 @@
@@ -817,7 +821,7 @@ index 30b9e56..db97cc0 100644
  
  </RelativeLayout>
 diff --git a/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml b/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml
-index fa74bf0..ca6add6 100644
+index fa74bf0ed7..ca6add6d95 100644
 --- a/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml
 +++ b/Source/Android/app/src/main/res/layout/list_item_nfc_figure_slot.xml
 @@ -17,7 +17,7 @@
@@ -830,7 +834,7 @@ index fa74bf0..ca6add6 100644
      <Button
          android:id="@+id/button_load_figure"
 diff --git a/Source/Android/app/src/main/res/layout/list_item_profile.xml b/Source/Android/app/src/main/res/layout/list_item_profile.xml
-index 343f3d7..bccb43d 100644
+index 343f3d7796..bccb43d322 100644
 --- a/Source/Android/app/src/main/res/layout/list_item_profile.xml
 +++ b/Source/Android/app/src/main/res/layout/list_item_profile.xml
 @@ -32,7 +32,7 @@
@@ -843,7 +847,7 @@ index 343f3d7..bccb43d 100644
          app:layout_constraintEnd_toStartOf="@id/button_load"
          app:layout_constraintStart_toEndOf="@id/text_name"
 diff --git a/Source/Android/app/src/main/res/menu/menu_game_grid.xml b/Source/Android/app/src/main/res/menu/menu_game_grid.xml
-index c52c574..1b2c578 100644
+index c52c574c44..1b2c5781cf 100644
 --- a/Source/Android/app/src/main/res/menu/menu_game_grid.xml
 +++ b/Source/Android/app/src/main/res/menu/menu_game_grid.xml
 @@ -11,7 +11,7 @@
@@ -856,7 +860,7 @@ index c52c574..1b2c578 100644
  
      <item
 diff --git a/Source/Android/jni/CMakeLists.txt b/Source/Android/jni/CMakeLists.txt
-index a3a741a..830422f 100644
+index a3a741a433..830422ff63 100644
 --- a/Source/Android/jni/CMakeLists.txt
 +++ b/Source/Android/jni/CMakeLists.txt
 @@ -39,6 +39,9 @@ add_library(main SHARED
@@ -870,7 +874,7 @@ index a3a741a..830422f 100644
  PRIVATE
    androidcommon
 diff --git a/Source/Android/jni/MainAndroid.cpp b/Source/Android/jni/MainAndroid.cpp
-index bbf6523..91d2217 100644
+index bbf65230f2..b281a9ede7 100644
 --- a/Source/Android/jni/MainAndroid.cpp
 +++ b/Source/Android/jni/MainAndroid.cpp
 @@ -22,6 +22,13 @@
@@ -931,7 +935,7 @@ index bbf6523..91d2217 100644
  bool s_game_metadata_is_valid = false;
  }  // Anonymous namespace
  
-@@ -251,6 +281,158 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_PauseEmulati
+@@ -251,6 +281,163 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_PauseEmulati
                   override_achievement_restrictions);
  }
  
@@ -1059,6 +1063,11 @@ index bbf6523..91d2217 100644
 +}
 +
 +// Emuvo: frames per second for its own performance line (Dolphin's on-screen FPS is off then)
++JNIEXPORT jint JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbGetFrames(JNIEnv*, jclass)
++{
++  return static_cast<jint>(Core::System::GetInstance().GetPerfMetrics().GetFrames());
++}
++
 +JNIEXPORT jfloat JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_MbGetFps(JNIEnv*, jclass)
 +{
 +  return static_cast<jfloat>(Core::System::GetInstance().GetPerfMetrics().GetFPS());
@@ -1090,7 +1099,7 @@ index bbf6523..91d2217 100644
  JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_StopEmulation(JNIEnv*, jclass)
  {
    Core::Stop(Core::System::GetInstance());
-@@ -441,9 +623,29 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_SurfaceChang
+@@ -441,9 +628,29 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_SurfaceChang
                                                                                     jclass,
                                                                                     jobject surf)
  {
@@ -1122,7 +1131,7 @@ index bbf6523..91d2217 100644
    if (s_surf == nullptr)
      __android_log_print(ANDROID_LOG_ERROR, DOLPHIN_TAG, "Error: Surface is null.");
  
-@@ -470,6 +672,10 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_SurfaceDestr
+@@ -470,6 +677,10 @@ JNIEXPORT void JNICALL Java_org_dolphinemu_dolphinemu_NativeLibrary_SurfaceDestr
  
    std::lock_guard surface_guard(s_surface_lock);
  
@@ -1133,7 +1142,7 @@ index bbf6523..91d2217 100644
    if (g_presenter)
      g_presenter->ChangeSurface(nullptr);
  
-@@ -576,6 +782,17 @@ static void Run(JNIEnv* env, std::unique_ptr<BootParameters>&& boot, bool riivol
+@@ -576,6 +787,17 @@ static void Run(JNIEnv* env, std::unique_ptr<BootParameters>&& boot, bool riivol
  
    s_is_booting.Clear();
    s_need_nonblocking_alert_msg = false;
@@ -1152,7 +1161,7 @@ index bbf6523..91d2217 100644
  
    while (Core::IsRunning(Core::System::GetInstance()))
 diff --git a/Source/Core/AudioCommon/Mixer.cpp b/Source/Core/AudioCommon/Mixer.cpp
-index a57b602..e160416 100644
+index a57b6024b7..e160416003 100644
 --- a/Source/Core/AudioCommon/Mixer.cpp
 +++ b/Source/Core/AudioCommon/Mixer.cpp
 @@ -4,6 +4,7 @@
@@ -1235,4 +1244,1901 @@ index a57b602..e160416 100644
 +
    return num_samples;
  }
+ 
+diff --git a/Source/Core/Common/GL/GLInterface/EGL.cpp b/Source/Core/Common/GL/GLInterface/EGL.cpp
+index a0bf6dcbab..859fcc65d1 100644
+--- a/Source/Core/Common/GL/GLInterface/EGL.cpp
++++ b/Source/Core/Common/GL/GLInterface/EGL.cpp
+@@ -289,7 +289,12 @@ std::unique_ptr<GLContext> GLContextEGL::CreateSharedContext()
+ 
+ bool GLContextEGL::CreateWindowSurface()
+ {
+-  if (!IsHeadless())
++  // Emuvo: Android takes the window away when the screen is left; a frame drawn in that moment came
++  // here without one and ANativeWindow_setBuffersGeometry(nullptr) ended the process. Without a window
++  // the context stays current without a surface until SurfaceChanged brings the next one.
++  const bool window_gone =
++      m_wsi.type == WindowSystemType::Android && m_wsi.render_surface == nullptr;
++  if (!IsHeadless() && !window_gone)
+   {
+     EGLNativeWindowType native_window = GetEGLNativeWindow(m_config);
+     m_egl_surface = eglCreateWindowSurface(m_egl_display, m_config, native_window, nullptr);
+diff --git a/Source/Core/Core/PowerPC/Interpreter/Interpreter_LoadStore.cpp b/Source/Core/Core/PowerPC/Interpreter/Interpreter_LoadStore.cpp
+index 035904930d..b237ba22c9 100644
+--- a/Source/Core/Core/PowerPC/Interpreter/Interpreter_LoadStore.cpp
++++ b/Source/Core/Core/PowerPC/Interpreter/Interpreter_LoadStore.cpp
+@@ -471,9 +471,18 @@ void Interpreter::dcbf(Interpreter& interpreter, UGeckoInstruction inst)
+   const u32 address = Helper_Get_EA_X(ppc_state, inst);
+   if (!ppc_state.m_enable_dcache)
+   {
+-    // Invalidate the JIT cache here as a heuristic to compensate for
+-    // the lack of precise L1 icache emulation in the JIT. (Portable software
+-    // should use icbi consistently, but games aren't portable.)
++    // Some games do not use `icbi` properly, and the JIT does not emulate the ICache accurately.
++    // Therefore, we use this instruction as an heuristic for invalidating the block cache. This is
++    // known to solve a crash after loading an area in games developed by Artificial Mind and
++    // Movement (Monster House, Scooby-Doo! Mystery Mayhem, Scooby-Doo! Unmasked).
++    // Note that this could cause unnecessary invalidation that would result in lengthy stutters. In
++    // the past `dcbi` and `dcbst` invalidated the block cache as well, and games like NBA Live
++    // 2005/06 or Harry Potter and the Prisoner of Azkaban are known to have suffered because of
++    // that (some games like The Last Story were fixed by making `dcbst` do nothing if it was
++    // preceded by `dcbt`/`dcbtst`).
++    // No games are known to be negatively affected with just `dcbf`, but if some were found, then
++    // this behavior would probably need to become an option.
++
+     interpreter.m_system.GetJitInterface().InvalidateICacheLine(address);
+     return;
+   }
+@@ -491,15 +500,6 @@ void Interpreter::dcbi(Interpreter& interpreter, UGeckoInstruction inst)
+   }
+ 
+   const u32 address = Helper_Get_EA_X(ppc_state, inst);
+-  if (!ppc_state.m_enable_dcache)
+-  {
+-    // Invalidate the JIT cache here as a heuristic to compensate for
+-    // the lack of precise L1 icache emulation in the JIT. (Portable software
+-    // should use icbi consistently, but games aren't portable.)
+-    interpreter.m_system.GetJitInterface().InvalidateICacheLine(address);
+-    return;
+-  }
+-
+   interpreter.m_mmu.InvalidateDCacheLine(address);
+ }
+ 
+@@ -507,15 +507,6 @@ void Interpreter::dcbst(Interpreter& interpreter, UGeckoInstruction inst)
+ {
+   auto& ppc_state = interpreter.m_ppc_state;
+   const u32 address = Helper_Get_EA_X(ppc_state, inst);
+-  if (!ppc_state.m_enable_dcache)
+-  {
+-    // Invalidate the JIT cache here as a heuristic to compensate for
+-    // the lack of precise L1 icache emulation in the JIT. (Portable software
+-    // should use icbi consistently, but games aren't portable.)
+-    interpreter.m_system.GetJitInterface().InvalidateICacheLine(address);
+-    return;
+-  }
+-
+   interpreter.m_mmu.StoreDCacheLine(address);
+ }
+ 
+diff --git a/Source/Core/Core/PowerPC/Jit64/Jit.cpp b/Source/Core/Core/PowerPC/Jit64/Jit.cpp
+index 1248b1ab01..d214668783 100644
+--- a/Source/Core/Core/PowerPC/Jit64/Jit.cpp
++++ b/Source/Core/Core/PowerPC/Jit64/Jit.cpp
+@@ -170,23 +170,25 @@ bool Jit64::BackPatch(SContext* ctx)
+   if (!IsInSpace(codePtr))
+     return false;  // this will become a regular crash real soon after this
+ 
+-  auto it = m_back_patch_info.find(codePtr);
+-  if (it == m_back_patch_info.end())
++  // Find the block
++  auto block_it = m_back_patch_info.lower_bound(codePtr);
++  if (block_it == m_back_patch_info.end())
+   {
+-    PanicAlertFmt("BackPatch: no register use entry for address {}", fmt::ptr(codePtr));
++    PanicAlertFmt("BackPatch: no block returned for address {}", fmt::ptr(codePtr));
+     return false;
+   }
+-
+-  TrampolineInfo& info = it->second;
+-
+-  u8* exceptionHandler = nullptr;
+-  if (jo.memcheck)
++  // Then find the entry
++  auto entry_it = std::ranges::find_if(block_it->second, [codePtr](auto& entry) {
++    return codePtr < entry.start + entry.len && codePtr >= entry.start;
++  });
++  if (entry_it == block_it->second.end())
+   {
+-    auto it2 = m_exception_handler_at_loc.find(codePtr);
+-    if (it2 != m_exception_handler_at_loc.end())
+-      exceptionHandler = it2->second;
++    PanicAlertFmt("BackPatch: entry for address {} not found in block", fmt::ptr(codePtr));
++    return false;
+   }
+ 
++  TrampolineInfo& entry = *entry_it;
++
+   // In the trampoline code, we jump back into the block at the beginning
+   // of the next instruction. The next instruction comes immediately
+   // after the backpatched operation, or BACKPATCH_SIZE bytes after the start
+@@ -195,21 +197,19 @@ bool Jit64::BackPatch(SContext* ctx)
+   // to insert the backpatch jump.)
+ 
+   js.generatingTrampoline = true;
+-  js.trampolineExceptionHandler = exceptionHandler;
+-  js.compilerPC = info.pc;
++  js.trampolineExceptionHandler = entry.exception_handler_at_loc;
++  js.compilerPC = entry.pc;
+ 
+   // Generate the trampoline.
+-  const u8* trampoline = trampolines.GenerateTrampoline(info);
++  const u8* trampoline = trampolines.GenerateTrampoline(entry);
+   js.generatingTrampoline = false;
+   js.trampolineExceptionHandler = nullptr;
+ 
+-  u8* start = info.start;
+-
+   // Patch the original memory operation.
+-  XEmitter emitter(start, start + info.len);
++  XEmitter emitter(entry.start, entry.start + entry.len);
+   emitter.JMP(trampoline);
+   // NOPs become dead code
+-  const u8* end = info.start + info.len;
++  const u8* end = entry.start + entry.len;
+   for (const u8* i = emitter.GetCodePtr(); i < end; ++i)
+     emitter.INT3();
+ 
+@@ -217,10 +217,10 @@ bool Jit64::BackPatch(SContext* ctx)
+   // before faulting (eg: the store+swap was not an atomic op like MOVBE), let's
+   // swap it back so that the swap can happen again (this double swap isn't ideal but
+   // only happens the first time we fault).
+-  if (info.nonAtomicSwapStoreSrc != Gen::INVALID_REG)
++  if (entry.nonAtomicSwapStoreSrc != Gen::INVALID_REG)
+   {
+-    u64* ptr = ContextRN(ctx, info.nonAtomicSwapStoreSrc);
+-    switch (info.accessSize << 3)
++    u64* ptr = ContextRN(ctx, entry.nonAtomicSwapStoreSrc);
++    switch (entry.accessSize << 3)
+     {
+     case 8:
+       // No need to swap a byte
+@@ -242,12 +242,17 @@ bool Jit64::BackPatch(SContext* ctx)
+ 
+   // This is special code to undo the LEA in SafeLoadToReg if it clobbered the address
+   // register in the case where reg_value shared the same location as opAddress.
+-  if (info.offsetAddedToAddress)
++  if (entry.offsetAddedToAddress)
+   {
+-    u64* ptr = ContextRN(ctx, info.op_arg.GetSimpleReg());
+-    *ptr = static_cast<u32>(*ptr - info.offset);
++    u64* ptr = ContextRN(ctx, entry.op_arg.GetSimpleReg());
++    *ptr = static_cast<u32>(*ptr - entry.offset);
+   }
+ 
++  // Delete the entry
++  block_it->second.erase(entry_it);
++  if (block_it->second.empty())
++    m_back_patch_info.erase(block_it);
++
+   ctx->CTX_PC = reinterpret_cast<u64>(trampoline);
+ 
+   return true;
+@@ -263,7 +268,7 @@ void Jit64::Init()
+ 
+   jo.optimizeGatherPipe = true;
+   jo.accurateSinglePrecision = true;
+-  js.fastmemLoadStore = nullptr;
++  js.fastmemLoadStore = false;
+   js.compilerPC = 0;
+ 
+   gpr.SetEmitter(this);
+@@ -321,7 +326,12 @@ void Jit64::FreeRanges()
+   // Check if any code blocks have been freed in the block cache and transfer this information to
+   // the local rangesets to allow overwriting them with new code.
+   for (const auto& [from, to] : blocks.GetRangesToFreeNear())
++  {
++    // This erase isn't just a matter of memory usage: because lookups first use lower_bound to get
++    // the entries of the currently running block, a destroyed block could interfere if left here.
++    m_back_patch_info.erase(from);
+     m_free_ranges_near.insert(from, to);
++  }
+   for (const auto& [from, to] : blocks.GetRangesToFreeFar())
+     m_free_ranges_far.insert(from, to);
+   blocks.ClearRangesToFree();
+@@ -865,6 +875,13 @@ void Jit64::Jit(u32 em_address, bool clear_cache_and_retry_on_failure)
+       b->far_begin = far_start;
+       b->far_end = far_end;
+ 
++      if (!m_back_patch_info_temp.empty())
++      {
++        // The copy from temp is intentional, to minimize allocations due to exceeded vector
++        // capacity.
++        m_back_patch_info.emplace(near_start, m_back_patch_info_temp);
++      }
++
+       blocks.FinalizeBlock(*b, jo.enableBlocklink, code_block, m_code_buffer);
+ 
+ #ifdef JIT_LOG_GENERATED_CODE
+@@ -922,6 +939,7 @@ bool Jit64::DoJit(u32 em_address, JitBlock* b, u32 nextPC)
+   js.curBlock = b;
+   js.numLoadStoreInst = 0;
+   js.numFloatingPointInst = 0;
++  m_back_patch_info_temp.clear();
+ 
+   // TODO: Test if this or AlignCode16 make a difference from GetCodePtr
+   b->normalEntry = AlignCode4();
+@@ -1003,7 +1021,7 @@ bool Jit64::DoJit(u32 em_address, JitBlock* b, u32 nextPC)
+     js.instructionsLeft = (code_block.m_num_instructions - 1) - i;
+     const GekkoOPInfo* opinfo = op.opinfo;
+     js.downcountAmount += opinfo->num_cycles;
+-    js.fastmemLoadStore = nullptr;
++    js.fastmemLoadStore = false;
+     js.fixupExceptionHandler = false;
+ 
+     if (i == (code_block.m_num_instructions - 1))
+@@ -1203,12 +1221,11 @@ bool Jit64::DoJit(u32 em_address, JitBlock* b, u32 nextPC)
+         SwitchToFarCode();
+         if (!js.fastmemLoadStore)
+         {
+-          m_exception_handler_at_loc[js.fastmemLoadStore] = nullptr;
+           SetJumpTarget(js.fixupExceptionHandler ? js.exceptionHandler : memException);
+         }
+         else
+         {
+-          m_exception_handler_at_loc[js.fastmemLoadStore] = GetWritableCodePtr();
++          m_back_patch_info_temp.back().exception_handler_at_loc = GetWritableCodePtr();
+         }
+ 
+         RCForkGuard gpr_guard = gpr.Fork();
+diff --git a/Source/Core/Core/PowerPC/Jit64/Jit.h b/Source/Core/Core/PowerPC/Jit64/Jit.h
+index da1be2db04..5495f3100a 100644
+--- a/Source/Core/Core/PowerPC/Jit64/Jit.h
++++ b/Source/Core/Core/PowerPC/Jit64/Jit.h
+@@ -253,7 +253,6 @@ public:
+   void negx(UGeckoInstruction inst);
+   void slwx(UGeckoInstruction inst);
+   void srwx(UGeckoInstruction inst);
+-  void dcbt(UGeckoInstruction inst);
+   void dcbz(UGeckoInstruction inst);
+ 
+   void subfic(UGeckoInstruction inst);
+diff --git a/Source/Core/Core/PowerPC/Jit64/Jit64_Tables.cpp b/Source/Core/Core/PowerPC/Jit64/Jit64_Tables.cpp
+index be5458bffc..fa5e723c25 100644
+--- a/Source/Core/Core/PowerPC/Jit64/Jit64_Tables.cpp
++++ b/Source/Core/Core/PowerPC/Jit64/Jit64_Tables.cpp
+@@ -199,11 +199,11 @@ constexpr std::array<Jit64OpTemplate, 107> s_table31{{
+     {824, &Jit64::srawix},  // srawix
+     {24, &Jit64::slwx},     // slwx
+ 
+-    {54, &Jit64::dcbx},        // dcbst
++    {54, &Jit64::DoNothing},   // dcbst
+     {86, &Jit64::dcbx},        // dcbf
+-    {246, &Jit64::dcbt},       // dcbtst
+-    {278, &Jit64::dcbt},       // dcbt
+-    {470, &Jit64::dcbx},       // dcbi
++    {246, &Jit64::DoNothing},  // dcbtst
++    {278, &Jit64::DoNothing},  // dcbt
++    {470, &Jit64::DoNothing},  // dcbi
+     {758, &Jit64::DoNothing},  // dcba
+     {1014, &Jit64::dcbz},      // dcbz
+ 
+diff --git a/Source/Core/Core/PowerPC/Jit64/Jit_LoadStore.cpp b/Source/Core/Core/PowerPC/Jit64/Jit_LoadStore.cpp
+index 89599f279e..8500081804 100644
+--- a/Source/Core/Core/PowerPC/Jit64/Jit_LoadStore.cpp
++++ b/Source/Core/Core/PowerPC/Jit64/Jit_LoadStore.cpp
+@@ -238,6 +238,8 @@ void Jit64::dcbx(UGeckoInstruction inst)
+   JITDISABLE(bJITLoadStoreOff);
+   FALLBACK_IF(m_accurate_cpu_cache_enabled);
+ 
++  // See Interpreter::dcbf comment on explanation of why this exists.
++
+   // Check if the next instructions match a known looping pattern:
+   // - dcbx rX
+   // - addi rX,rX,32
+@@ -400,25 +402,6 @@ void Jit64::dcbx(UGeckoInstruction inst)
+   SetJumpTarget(done);
+ }
+ 
+-void Jit64::dcbt(UGeckoInstruction inst)
+-{
+-  INSTRUCTION_START
+-  JITDISABLE(bJITLoadStoreOff);
+-
+-  // Prefetch. Since we don't emulate the data cache, we don't need to do anything.
+-
+-  // If a dcbst follows a dcbt, it probably isn't a case of dynamic code
+-  // modification, so don't bother invalidating the jit block cache.
+-  // This is important because invalidating the block cache when we don't
+-  // need to is terrible for performance.
+-  // (Invalidating the jit block cache on dcbst is a heuristic.)
+-  if (CanMergeNextInstructions(1) && js.op[1].inst.OPCD == 31 && js.op[1].inst.SUBOP10 == 54 &&
+-      js.op[1].inst.RA == inst.RA && js.op[1].inst.RB == inst.RB)
+-  {
+-    js.skipInstructions = 1;
+-  }
+-}
+-
+ // Zero cache line.
+ void Jit64::dcbz(UGeckoInstruction inst)
+ {
+diff --git a/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.cpp b/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.cpp
+index 1019aa7d0a..cde9b8cd8e 100644
+--- a/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.cpp
++++ b/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.cpp
+@@ -336,27 +336,31 @@ void EmuCodeBlock::SafeLoadToReg(X64Reg reg_value, const Gen::OpArg& opAddress,
+     MovInfo mov;
+     bool offsetAddedToAddress =
+         UnsafeLoadToReg(reg_value, opAddress, accessSize, offset, signExtend, &mov);
+-    TrampolineInfo& info = m_back_patch_info[mov.address];
+-    info.pc = js.compilerPC;
+-    info.nonAtomicSwapStoreSrc = mov.nonAtomicSwapStore ? mov.nonAtomicSwapStoreSrc : INVALID_REG;
+-    info.start = backpatchStart;
+-    info.read = true;
+-    info.op_reg = reg_value;
+-    info.op_arg = opAddress;
+-    info.offsetAddedToAddress = offsetAddedToAddress;
+-    info.accessSize = accessSize >> 3;
+-    info.offset = offset;
+-    info.registersInUse = registersInUse;
+-    info.flags = flags;
+-    info.signExtend = signExtend;
++
+     ptrdiff_t padding = BACKPATCH_SIZE - (GetCodePtr() - backpatchStart);
+     if (padding > 0)
+     {
+       NOP(padding);
+     }
+-    info.len = static_cast<u16>(GetCodePtr() - info.start);
+ 
+-    js.fastmemLoadStore = mov.address;
++    TrampolineInfo& info = m_back_patch_info_temp.emplace_back();
++    info = {
++        .start = backpatchStart,
++        .len = static_cast<u16>(GetCodePtr() - backpatchStart),
++        .flags = static_cast<u8>(flags),
++        .accessSize = static_cast<u8>(accessSize >> 3),
++        .read = true,
++        .signExtend = signExtend,
++        .offsetAddedToAddress = offsetAddedToAddress,
++        .pc = js.compilerPC,
++        .registersInUse = registersInUse,
++        .nonAtomicSwapStoreSrc = mov.nonAtomicSwapStore ? mov.nonAtomicSwapStoreSrc : INVALID_REG,
++        .offset = offset,
++        .op_reg = reg_value,
++        .op_arg = opAddress,
++    };
++
++    js.fastmemLoadStore = true;
+     return;
+   }
+ 
+@@ -509,26 +513,30 @@ void EmuCodeBlock::SafeWriteRegToReg(OpArg reg_value, X64Reg reg_addr, int acces
+     u8* backpatchStart = GetWritableCodePtr();
+     MovInfo mov;
+     UnsafeWriteRegToReg(reg_value, reg_addr, accessSize, offset, swap, &mov);
+-    TrampolineInfo& info = m_back_patch_info[mov.address];
+-    info.pc = js.compilerPC;
+-    info.nonAtomicSwapStoreSrc = mov.nonAtomicSwapStore ? mov.nonAtomicSwapStoreSrc : INVALID_REG;
+-    info.start = backpatchStart;
+-    info.read = false;
+-    info.op_arg = reg_value;
+-    info.op_reg = reg_addr;
+-    info.offsetAddedToAddress = false;
+-    info.accessSize = accessSize >> 3;
+-    info.offset = offset;
+-    info.registersInUse = registersInUse;
+-    info.flags = flags;
+-    ptrdiff_t padding = BACKPATCH_SIZE - (GetCodePtr() - backpatchStart);
++
++    const ptrdiff_t padding = BACKPATCH_SIZE - (GetCodePtr() - backpatchStart);
+     if (padding > 0)
+     {
+       NOP(padding);
+     }
+-    info.len = static_cast<u16>(GetCodePtr() - info.start);
+ 
+-    js.fastmemLoadStore = mov.address;
++    TrampolineInfo& info = m_back_patch_info_temp.emplace_back();
++    info = {
++        .start = backpatchStart,
++        .len = static_cast<u16>(GetCodePtr() - backpatchStart),
++        .flags = static_cast<u8>(flags),
++        .accessSize = static_cast<u8>(accessSize >> 3),
++        .read = false,
++        .offsetAddedToAddress = false,
++        .pc = js.compilerPC,
++        .registersInUse = registersInUse,
++        .nonAtomicSwapStoreSrc = mov.nonAtomicSwapStore ? mov.nonAtomicSwapStoreSrc : INVALID_REG,
++        .offset = offset,
++        .op_reg = reg_addr,
++        .op_arg = reg_value,
++    };
++
++    js.fastmemLoadStore = true;
+ 
+     return;
+   }
+diff --git a/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.h b/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.h
+index b53b5da67b..12805de98f 100644
+--- a/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.h
++++ b/Source/Core/Core/PowerPC/Jit64Common/EmuCodeBlock.h
+@@ -3,7 +3,8 @@
+ 
+ #pragma once
+ 
+-#include <unordered_map>
++#include <map>
++#include <vector>
+ 
+ #include "Common/BitSet.h"
+ #include "Common/CommonTypes.h"
+@@ -140,6 +141,16 @@ protected:
+   u8* m_near_code_end = nullptr;
+   bool m_near_code_write_failed = false;
+ 
+-  std::unordered_map<u8*, TrampolineInfo> m_back_patch_info;
+-  std::unordered_map<u8*, u8*> m_exception_handler_at_loc;
++  // The keys store the entry point of a block. Lookups find the currently running block through
++  // lower_bound (which is why the comparison is std::greater), and then linearly search the vector
++  // for the specific address.
++  //
++  // Because the total number of entries is in the 100s of thousands, and std::map is inefficient,
++  // this improves performance mostly by allowing to batch insert all the info for each block. (Even
++  // a better ordered map like b-trees would probably benefit.)
++  //
++  // Note that this would have had to be an ordered structure even without this optimization (to
++  // erase the entries when a block is destroyed).
++  std::map<const u8*, std::vector<TrampolineInfo>, std::greater<const u8*>> m_back_patch_info;
++  std::vector<TrampolineInfo> m_back_patch_info_temp;
+ };
+diff --git a/Source/Core/Core/PowerPC/JitArm64/Jit.cpp b/Source/Core/Core/PowerPC/JitArm64/Jit.cpp
+index aba973346d..7c5d528af2 100644
+--- a/Source/Core/Core/PowerPC/JitArm64/Jit.cpp
++++ b/Source/Core/Core/PowerPC/JitArm64/Jit.cpp
+@@ -207,12 +207,9 @@ void JitArm64::FreeRanges()
+   // the local rangesets to allow overwriting them with new code.
+   for (const auto& [from, to] : blocks.GetRangesToFreeNear())
+   {
+-    const auto first_fastmem_area = m_fault_to_handler.upper_bound(from);
+-    auto last_fastmem_area = first_fastmem_area;
+-    const auto end = m_fault_to_handler.end();
+-    while (last_fastmem_area != end && last_fastmem_area->first <= to)
+-      ++last_fastmem_area;
+-    m_fault_to_handler.erase(first_fastmem_area, last_fastmem_area);
++    // This erase isn't just a matter of memory usage: because lookups first use lower_bound to get
++    // the entries of the currently running block, a destroyed block could interfere if left here.
++    m_fault_to_handler.erase(from);
+ 
+     if (from < m_near_code_0.GetCodeEnd())
+       m_free_ranges_near_0.insert(from, to);
+@@ -1057,6 +1054,13 @@ void JitArm64::Jit(u32 em_address, bool clear_cache_and_retry_on_failure)
+       b->far_begin = far_start;
+       b->far_end = far_end;
+ 
++      if (!m_fault_to_handler_temp.empty())
++      {
++        // The copy from temp is intentional, to minimize allocations due to exceeded vector
++        // capacity.
++        m_fault_to_handler.emplace(near_start, m_fault_to_handler_temp);
++      }
++
+       blocks.FinalizeBlock(*b, jo.enableBlocklink, code_block, m_code_buffer);
+ 
+ #ifdef JIT_LOG_GENERATED_CODE
+@@ -1169,6 +1173,7 @@ bool JitArm64::DoJit(u32 em_address, JitBlock* b, u32 nextPC)
+   js.carryFlag = CarryFlag::InPPCState;
+   js.numLoadStoreInst = 0;
+   js.numFloatingPointInst = 0;
++  m_fault_to_handler_temp.clear();
+ 
+   b->normalEntry = GetWritableCodePtr();
+ 
+diff --git a/Source/Core/Core/PowerPC/JitArm64/Jit.h b/Source/Core/Core/PowerPC/JitArm64/Jit.h
+index 9c23112e1c..b4dd519011 100644
+--- a/Source/Core/Core/PowerPC/JitArm64/Jit.h
++++ b/Source/Core/Core/PowerPC/JitArm64/Jit.h
+@@ -6,6 +6,7 @@
+ #include <cstddef>
+ #include <map>
+ #include <optional>
++#include <vector>
+ 
+ #include "Common/Arm64Emitter.h"
+ #include "Common/RangeSizeSet.h"
+@@ -142,7 +143,6 @@ public:
+   void lmw(UGeckoInstruction inst);
+   void stmw(UGeckoInstruction inst);
+   void dcbx(UGeckoInstruction inst);
+-  void dcbt(UGeckoInstruction inst);
+   void dcbz(UGeckoInstruction inst);
+   void eieio(UGeckoInstruction inst);
+ 
+@@ -193,7 +193,8 @@ public:
+ protected:
+   struct FastmemArea
+   {
+-    const u8* fast_access_code;
++    u8* fast_access_start;
++    u8* fast_access_end;
+     const u8* slow_access_code;
+   };
+ 
+@@ -389,8 +390,18 @@ protected:
+   void SetFPRFIfNeeded(bool single, Arm64Gen::ARM64Reg reg);
+   void Force25BitPrecision(Arm64Gen::ARM64Reg output, Arm64Gen::ARM64Reg input);
+ 
+-  // <Fast path fault location, slow path handler location>
+-  std::map<const u8*, FastmemArea> m_fault_to_handler{};
++  // The keys store the entry point of a block. Lookups find the currently running block through
++  // lower_bound (which is why the comparison is std::greater), and then linearly search the vector
++  // for the specific address.
++  //
++  // Because the total number of entries is in the 100s of thousands, and std::map is inefficient,
++  // this improves performance mostly by allowing to batch insert all the info for each block. (Even
++  // a better ordered map like b-trees would probably benefit.)
++  //
++  // Note that this would have had to be an ordered structure even without this optimization (to
++  // erase the entries when a block is destroyed).
++  std::map<const u8*, std::vector<FastmemArea>, std::greater<const u8*>> m_fault_to_handler;
++  std::vector<FastmemArea> m_fault_to_handler_temp;
+   Arm64GPRCache gpr;
+   Arm64FPRCache fpr;
+ 
+diff --git a/Source/Core/Core/PowerPC/JitArm64/JitArm64_BackPatch.cpp b/Source/Core/Core/PowerPC/JitArm64/JitArm64_BackPatch.cpp
+index 8368a7cc91..5d4c308879 100644
+--- a/Source/Core/Core/PowerPC/JitArm64/JitArm64_BackPatch.cpp
++++ b/Source/Core/Core/PowerPC/JitArm64/JitArm64_BackPatch.cpp
+@@ -67,7 +67,7 @@ void JitArm64::EmitBackpatchRoutine(u32 flags, MemAccessMode mode, ARM64Reg RS,
+   const bool emit_slow_access = mode != MemAccessMode::AlwaysFastAccess;
+ 
+   bool in_far_code = false;
+-  const u8* fast_access_start = GetCodePtr();
++  u8* fast_access_start = GetWritableCodePtr();
+   std::optional<FixupBranch> slow_access_fixup;
+ 
+   if (emit_fast_access)
+@@ -148,7 +148,7 @@ void JitArm64::EmitBackpatchRoutine(u32 flags, MemAccessMode mode, ARM64Reg RS,
+       ByteswapAfterLoad(this, &m_float_emit, RS, RS, flags, true, false);
+     }
+   }
+-  const u8* fast_access_end = GetCodePtr();
++  u8* fast_access_end = GetWritableCodePtr();
+ 
+   if (emit_slow_access)
+   {
+@@ -161,9 +161,12 @@ void JitArm64::EmitBackpatchRoutine(u32 flags, MemAccessMode mode, ARM64Reg RS,
+ 
+       if (jo.fastmem && !emitting_routine)
+       {
+-        FastmemArea* fastmem_area = &m_fault_to_handler[fast_access_end];
+-        fastmem_area->fast_access_code = fast_access_start;
+-        fastmem_area->slow_access_code = GetCodePtr();
++        FastmemArea& fastmem_area = m_fault_to_handler_temp.emplace_back();
++        fastmem_area = {
++            .fast_access_start = fast_access_start,
++            .fast_access_end = fast_access_end,
++            .slow_access_code = GetCodePtr(),
++        };
+       }
+     }
+ 
+@@ -330,28 +333,34 @@ void JitArm64::FlushPPCStateBeforeSlowAccess(ARM64Reg temp_gpr, ARM64Reg temp_fp
+ bool JitArm64::HandleFastmemFault(SContext* ctx)
+ {
+   const u8* pc = reinterpret_cast<const u8*>(ctx->CTX_PC);
+-  auto slow_handler_iter = m_fault_to_handler.upper_bound(pc);
+ 
+-  // no fastmem area found
+-  if (slow_handler_iter == m_fault_to_handler.end())
++  // Find the block
++  auto block_it = m_fault_to_handler.lower_bound(pc);
++  if (block_it == m_fault_to_handler.end())
+     return false;
+ 
+-  const u8* fastmem_area_start = slow_handler_iter->second.fast_access_code;
+-  const u8* fastmem_area_end = slow_handler_iter->first;
+-
+-  // no overlapping fastmem area found
+-  if (pc < fastmem_area_start)
++  // Then find the entry
++  auto entry_it = std::ranges::find_if(block_it->second, [pc](auto& entry) {
++    return pc < entry.fast_access_end && pc >= entry.fast_access_start;
++  });
++  if (entry_it == block_it->second.end())
+     return false;
+ 
++  u8* fastmem_area_start = entry_it->fast_access_start;
++  u8* fastmem_area_end = entry_it->fast_access_end;
++
+   const Common::ScopedJITPageWriteAndNoExecute enable_jit_page_writes;
+-  ARM64XEmitter emitter(const_cast<u8*>(fastmem_area_start), const_cast<u8*>(fastmem_area_end));
++  ARM64XEmitter emitter(fastmem_area_start, fastmem_area_end);
+ 
+-  emitter.BL(slow_handler_iter->second.slow_access_code);
++  emitter.BL(entry_it->slow_access_code);
+ 
+   while (emitter.GetCodePtr() < fastmem_area_end)
+     emitter.NOP();
+ 
+-  m_fault_to_handler.erase(slow_handler_iter);
++  // Delete the entry
++  block_it->second.erase(entry_it);
++  if (block_it->second.empty())
++    m_fault_to_handler.erase(block_it);
+ 
+   emitter.FlushIcache();
+ 
+diff --git a/Source/Core/Core/PowerPC/JitArm64/JitArm64_LoadStore.cpp b/Source/Core/Core/PowerPC/JitArm64/JitArm64_LoadStore.cpp
+index 7e5da7a904..e2f6afa31b 100644
+--- a/Source/Core/Core/PowerPC/JitArm64/JitArm64_LoadStore.cpp
++++ b/Source/Core/Core/PowerPC/JitArm64/JitArm64_LoadStore.cpp
+@@ -706,6 +706,8 @@ void JitArm64::dcbx(UGeckoInstruction inst)
+   JITDISABLE(bJITLoadStoreOff);
+   FALLBACK_IF(m_accurate_cpu_cache_enabled);
+ 
++  // See Interpreter::dcbf comment on explanation of why this invalidates the block cache.
++
+   u32 a = inst.RA, b = inst.RB;
+ 
+   // Check if the next instructions match a known looping pattern:
+@@ -878,25 +880,6 @@ void JitArm64::dcbx(UGeckoInstruction inst)
+     gpr.Unlock(loop_counter);
+ }
+ 
+-void JitArm64::dcbt(UGeckoInstruction inst)
+-{
+-  INSTRUCTION_START
+-  JITDISABLE(bJITLoadStoreOff);
+-
+-  // Prefetch. Since we don't emulate the data cache, we don't need to do anything.
+-
+-  // If a dcbst follows a dcbt, it probably isn't a case of dynamic code
+-  // modification, so don't bother invalidating the jit block cache.
+-  // This is important because invalidating the block cache when we don't
+-  // need to is terrible for performance.
+-  // (Invalidating the jit block cache on dcbst is a heuristic.)
+-  if (CanMergeNextInstructions(1) && js.op[1].inst.OPCD == 31 && js.op[1].inst.SUBOP10 == 54 &&
+-      js.op[1].inst.RA == inst.RA && js.op[1].inst.RB == inst.RB)
+-  {
+-    js.skipInstructions = 1;
+-  }
+-}
+-
+ void JitArm64::dcbz(UGeckoInstruction inst)
+ {
+   INSTRUCTION_START
+diff --git a/Source/Core/Core/PowerPC/JitArm64/JitArm64_Tables.cpp b/Source/Core/Core/PowerPC/JitArm64/JitArm64_Tables.cpp
+index dc72083d39..438d1ffc15 100644
+--- a/Source/Core/Core/PowerPC/JitArm64/JitArm64_Tables.cpp
++++ b/Source/Core/Core/PowerPC/JitArm64/JitArm64_Tables.cpp
+@@ -199,11 +199,11 @@ constexpr std::array<JitArm64OpTemplate, 107> s_table31{{
+     {824, &JitArm64::srawix},  // srawix
+     {24, &JitArm64::slwx},     // slwx
+ 
+-    {54, &JitArm64::dcbx},        // dcbst
++    {54, &JitArm64::DoNothing},   // dcbst
+     {86, &JitArm64::dcbx},        // dcbf
+-    {246, &JitArm64::dcbt},       // dcbtst
+-    {278, &JitArm64::dcbt},       // dcbt
+-    {470, &JitArm64::dcbx},       // dcbi
++    {246, &JitArm64::DoNothing},  // dcbtst
++    {278, &JitArm64::DoNothing},  // dcbt
++    {470, &JitArm64::DoNothing},  // dcbi
+     {758, &JitArm64::DoNothing},  // dcba
+     {1014, &JitArm64::dcbz},      // dcbz
+ 
+diff --git a/Source/Core/Core/PowerPC/JitArm64/JitAsm.cpp b/Source/Core/Core/PowerPC/JitArm64/JitAsm.cpp
+index a65fd33a8f..38ecd74481 100644
+--- a/Source/Core/Core/PowerPC/JitArm64/JitAsm.cpp
++++ b/Source/Core/Core/PowerPC/JitArm64/JitAsm.cpp
+@@ -240,6 +240,7 @@ void JitArm64::GenerateAsm()
+   GenerateCommonAsm();
+ 
+   FlushIcache();
++  m_far_code.FlushIcache();
+ }
+ 
+ void JitArm64::GenerateCommonAsm()
+diff --git a/Source/Core/Core/PowerPC/JitCommon/JitBase.h b/Source/Core/Core/PowerPC/JitCommon/JitBase.h
+index 612161b492..3f16d5b00e 100644
+--- a/Source/Core/Core/PowerPC/JitCommon/JitBase.h
++++ b/Source/Core/Core/PowerPC/JitCommon/JitBase.h
+@@ -6,7 +6,6 @@
+ #include <array>
+ #include <cstddef>
+ #include <iosfwd>
+-#include <map>
+ #include <string_view>
+ #include <unordered_set>
+ #include <utility>
+@@ -99,8 +98,8 @@ protected:
+     u32 downcountAmount;
+     u32 numLoadStoreInst;
+     u32 numFloatingPointInst;
+-    // If this is set, we need to generate an exception handler for the fastmem load.
+-    u8* fastmemLoadStore;
++    // If this is true, we need to generate an exception handler for the fastmem load.
++    bool fastmemLoadStore;
+     // If this is set, a load or store already prepared a jump to the exception handler for us,
+     // so just fixup that branch instead of testing for a DSI again.
+     bool fixupExceptionHandler;
+diff --git a/Source/Core/VideoBackends/Vulkan/VKGfx.cpp b/Source/Core/VideoBackends/Vulkan/VKGfx.cpp
+index c88e422c98..a0d319d125 100644
+--- a/Source/Core/VideoBackends/Vulkan/VKGfx.cpp
++++ b/Source/Core/VideoBackends/Vulkan/VKGfx.cpp
+@@ -225,6 +225,8 @@ bool VKGfx::BindBackbuffer(const ClearColor& clear_color)
+ 
+   // Handle host window resizes.
+   CheckForSurfaceChange();
++  if (m_window_gone)
++    return false;
+   CheckForSurfaceResize();
+ 
+   // Check for exclusive fullscreen request.
+@@ -311,7 +313,7 @@ void VKGfx::PresentBackbuffer()
+   // End drawing to backbuffer
+   StateTracker::GetInstance()->EndRenderPass();
+ 
+-  if (m_swap_chain->IsCurrentImageValid())
++  if (!m_window_gone && m_swap_chain->IsCurrentImageValid())
+   {
+     // Transition the backbuffer to PRESENT_SRC to ensure all commands drawing
+     // to it have finished before present.
+@@ -367,8 +369,15 @@ void VKGfx::CheckForSurfaceChange()
+   // Clear the present failed flag, since we don't want to resize after recreating.
+   g_command_buffer_mgr->CheckLastPresentFail();
+ 
++  void* const new_window = g_presenter->GetNewSurfaceHandle();
++#ifdef __ANDROID__
++  m_window_gone = new_window == nullptr;
++  if (m_window_gone)
++    return;
++#endif
++
+   // Recreate the surface. If this fails we're in trouble.
+-  if (!m_swap_chain->RecreateSurface(g_presenter->GetNewSurfaceHandle()))
++  if (!m_swap_chain->RecreateSurface(new_window))
+     PanicAlertFmt("Failed to recreate Vulkan surface. Cannot continue.");
+ 
+   // Handle case where the dimensions are now different.
+diff --git a/Source/Core/VideoBackends/Vulkan/VKGfx.h b/Source/Core/VideoBackends/Vulkan/VKGfx.h
+index e044bf59ca..cc2158b23d 100644
+--- a/Source/Core/VideoBackends/Vulkan/VKGfx.h
++++ b/Source/Core/VideoBackends/Vulkan/VKGfx.h
+@@ -98,6 +98,8 @@ private:
+ 
+   std::unique_ptr<SwapChain> m_swap_chain;
+   float m_backbuffer_scale;
++  // Emuvo: Android took the window away; nothing is acquired or presented until there is a new one
++  bool m_window_gone = false;
+ 
+   // Keep a copy of sampler states to avoid cache lookups every draw
+   std::array<SamplerState, VideoCommon::MAX_PIXEL_SHADER_SAMPLERS> m_sampler_states = {};
+diff --git a/Source/Core/VideoCommon/CMakeLists.txt b/Source/Core/VideoCommon/CMakeLists.txt
+index 69a0968e4d..3e5942715c 100644
+--- a/Source/Core/VideoCommon/CMakeLists.txt
++++ b/Source/Core/VideoCommon/CMakeLists.txt
+@@ -258,9 +258,9 @@ if(_M_X86_64)
+   )
+ elseif(_M_ARM_64)
+   target_sources(videocommon PRIVATE
++    TextureDecoder_ARM64.cpp
+     VertexLoaderARM64.cpp
+     VertexLoaderARM64.h
+-    TextureDecoder_Generic.cpp
+   )
+ else()
+   target_sources(videocommon PRIVATE
+diff --git a/Source/Core/VideoCommon/ConstantManager.h b/Source/Core/VideoCommon/ConstantManager.h
+index 14c8732580..ec587411dc 100644
+--- a/Source/Core/VideoCommon/ConstantManager.h
++++ b/Source/Core/VideoCommon/ConstantManager.h
+@@ -33,7 +33,8 @@ struct alignas(16) PixelShaderConstants
+   float4 zslope;
+   std::array<float, 2> efbscale;  // .xy
+ 
+-  // Constants from here onwards are only used in ubershaders, other than pack2.
++  // Constants from here onwards are mainly used in ubershaders. Specialized shaders also use
++  // pack2 and konst.
+   u32 genmode;                  // .z
+   u32 alphaTest;                // .w
+   u32 fogParam3;                // .x
+diff --git a/Source/Core/VideoCommon/DriverDetails.cpp b/Source/Core/VideoCommon/DriverDetails.cpp
+index b657d7721c..3027aab154 100644
+--- a/Source/Core/VideoCommon/DriverDetails.cpp
++++ b/Source/Core/VideoCommon/DriverDetails.cpp
+@@ -161,6 +161,10 @@ constexpr BugInfo m_known_bugs[] = {
+      BUG_BROKEN_DYNAMIC_SAMPLER_INDEXING, -1.0, -1.0, true},
+     {API_VULKAN, OS_ANDROID, VENDOR_QUALCOMM, DRIVER_QUALCOMM, Family::UNKNOWN,
+      BUG_SLOW_OPTIMAL_IMAGE_TO_BUFFER_COPY, -1.0, -1.0, true},
++    {API_OPENGL, OS_ANDROID, VENDOR_QUALCOMM, DRIVER_QUALCOMM, Family::UNKNOWN,
++     BUG_BROKEN_TEV_COLOR_ZERO, 700.0, -1.0, true},
++    {API_VULKAN, OS_ANDROID, VENDOR_QUALCOMM, DRIVER_QUALCOMM, Family::UNKNOWN,
++     BUG_BROKEN_TEV_COLOR_ZERO, 0x802bc000, -1.0, true},
+     {API_VULKAN, OS_ALL, VENDOR_ATI, DRIVER_ATI, Family::UNKNOWN, BUG_BROKEN_DEPTH_CLAMP_CONTROL,
+      -1.0, -1.0, true},
+ };
+@@ -312,6 +316,7 @@ static const char* to_string(Bug bug)
+     case BUG_BROKEN_DISCARD_WITH_EARLY_Z:                return "broken-discard-with-early-z";
+     case BUG_BROKEN_DYNAMIC_SAMPLER_INDEXING:            return "broken-dynamic-sampler-indexing";
+     case BUG_SLOW_OPTIMAL_IMAGE_TO_BUFFER_COPY:          return "slow-optimal-image-to-buffer-copy";
++    case BUG_BROKEN_TEV_COLOR_ZERO:                      return "broken-tev-color-zero";
+     case BUG_BROKEN_DEPTH_CLAMP_CONTROL:                 return "broken-depth-clamp-control";
+   }
+   return "Unknown";
+diff --git a/Source/Core/VideoCommon/DriverDetails.h b/Source/Core/VideoCommon/DriverDetails.h
+index 64ed656f3f..39eb86eb59 100644
+--- a/Source/Core/VideoCommon/DriverDetails.h
++++ b/Source/Core/VideoCommon/DriverDetails.h
+@@ -344,6 +344,14 @@ enum Bug
+   // Ended Version: -1
+   BUG_SLOW_OPTIMAL_IMAGE_TO_BUFFER_COPY,
+ 
++  // BUG: Some Qualcomm Android drivers miscompile specialized TEV pixel shaders when
++  // color input A or B is Zero.
++  // Use the konst lookup table to provide 0 at runtime and avoid the miscompile.
++  // Affected devices: Qualcomm drivers on Android.
++  // Started Version: 700 (0x802bc000 for Vulkan)
++  // Ended Version: -1
++  BUG_BROKEN_TEV_COLOR_ZERO,
++
+   // BUG: Incorrect implementation of VK_EXT_depth_clamp_control causes incorrect depth values to
+   // be written to the depth buffer.
+   // Affected devices: Official AMD (RADV is unaffected)
+diff --git a/Source/Core/VideoCommon/PerformanceMetrics.cpp b/Source/Core/VideoCommon/PerformanceMetrics.cpp
+index 7ea96bd183..b852336d89 100644
+--- a/Source/Core/VideoCommon/PerformanceMetrics.cpp
++++ b/Source/Core/VideoCommon/PerformanceMetrics.cpp
+@@ -39,6 +39,7 @@ void PerformanceMetrics::Reset()
+ void PerformanceMetrics::CountFrame()
+ {
+   m_fps_counter.Count();
++  m_frames.fetch_add(1, std::memory_order_relaxed);
+ }
+ 
+ void PerformanceMetrics::CountVBlank()
+diff --git a/Source/Core/VideoCommon/PerformanceMetrics.h b/Source/Core/VideoCommon/PerformanceMetrics.h
+index 698dd4412a..038e0f7eb9 100644
+--- a/Source/Core/VideoCommon/PerformanceMetrics.h
++++ b/Source/Core/VideoCommon/PerformanceMetrics.h
+@@ -38,6 +38,8 @@ public:
+ 
+   // Getter Functions. May be called from any thread.
+   double GetFPS() const;
++  // Emuvo: frames drawn since the app started. GetFPS keeps its last value when a game stops drawing.
++  u32 GetFrames() const { return m_frames.load(std::memory_order_relaxed); }
+   double GetVPS() const;
+   double GetSpeed() const;
+   double GetMaxSpeed() const;
+@@ -49,6 +51,7 @@ public:
+   void DrawImGuiStats(const float backbuffer_scale);
+ 
+ private:
++  std::atomic<u32> m_frames{0};
+   struct FrameBufferSize
+   {
+     FrameBufferSize() : width(0), height(0) {}
+diff --git a/Source/Core/VideoCommon/PixelShaderGen.cpp b/Source/Core/VideoCommon/PixelShaderGen.cpp
+index 5ce120e9ff..669d80e317 100644
+--- a/Source/Core/VideoCommon/PixelShaderGen.cpp
++++ b/Source/Core/VideoCommon/PixelShaderGen.cpp
+@@ -1434,20 +1434,34 @@ static void WriteStage(ShaderCode& out, const pixel_shader_uid_data* uid_data, i
+   if (ac.dest >= TevOutput::Color0)
+     out.SetConstantsUsed(C_COLORS + u32(ac.dest.Value()), C_COLORS + u32(ac.dest.Value()));
+ 
++  const char* color_a = tev_c_input_table[cc.a];
++  const char* color_b = tev_c_input_table[cc.b];
++  if ((cc.a == TevColorArg::Zero || cc.b == TevColorArg::Zero) &&
++      DriverDetails::HasBug(DriverDetails::BUG_BROKEN_TEV_COLOR_ZERO))
++  {
++    // The Adreno shader compiler incorrectly optimizes the int3(0,0,0) constant, causing incorrect
++    // colors. To work around this, we trick the compiler by using konstLookup[8], which
++    // PixelShaderManager initializes to zero, to keep these inputs dependent on a uniform value.
++    // Slot 8 is safe because it is part of the invalid konst range (reads as zero on hardware).
++    // It is never written at runtime and therefore stays zero.
++    if (cc.a == TevColorArg::Zero)
++      color_a = "konstLookup[8].rgb";
++    if (cc.b == TevColorArg::Zero)
++      color_b = "konstLookup[8].rgb";
++  }
++
+   if (DriverDetails::HasBug(DriverDetails::BUG_BROKEN_VECTOR_BITWISE_AND))
+   {
+-    out.Write("\ttevin_a = int4({} & 255, {} & 255);\n", tev_c_input_table[cc.a],
+-              tev_a_input_table[ac.a]);
+-    out.Write("\ttevin_b = int4({} & 255, {} & 255);\n", tev_c_input_table[cc.b],
+-              tev_a_input_table[ac.b]);
++    out.Write("\ttevin_a = int4({} & 255, {} & 255);\n", color_a, tev_a_input_table[ac.a]);
++    out.Write("\ttevin_b = int4({} & 255, {} & 255);\n", color_b, tev_a_input_table[ac.b]);
+     out.Write("\ttevin_c = int4({} & 255, {} & 255);\n", tev_c_input_table[cc.c],
+               tev_a_input_table[ac.c]);
+   }
+   else
+   {
+-    out.Write("\ttevin_a = int4({}, {})&int4(255, 255, 255, 255);\n", tev_c_input_table[cc.a],
++    out.Write("\ttevin_a = int4({}, {})&int4(255, 255, 255, 255);\n", color_a,
+               tev_a_input_table[ac.a]);
+-    out.Write("\ttevin_b = int4({}, {})&int4(255, 255, 255, 255);\n", tev_c_input_table[cc.b],
++    out.Write("\ttevin_b = int4({}, {})&int4(255, 255, 255, 255);\n", color_b,
+               tev_a_input_table[ac.b]);
+     out.Write("\ttevin_c = int4({}, {})&int4(255, 255, 255, 255);\n", tev_c_input_table[cc.c],
+               tev_a_input_table[ac.c]);
+diff --git a/Source/Core/VideoCommon/TextureCacheBase.cpp b/Source/Core/VideoCommon/TextureCacheBase.cpp
+index 4e4567da8e..dc33270a7b 100644
+--- a/Source/Core/VideoCommon/TextureCacheBase.cpp
++++ b/Source/Core/VideoCommon/TextureCacheBase.cpp
+@@ -40,6 +40,7 @@
+ #include "VideoCommon/Assets/CustomTextureData.h"
+ #include "VideoCommon/Assets/TextureAssetUtils.h"
+ #include "VideoCommon/BPMemory.h"
++#include "VideoCommon/CommandProcessor.h"
+ #include "VideoCommon/FramebufferManager.h"
+ #include "VideoCommon/GraphicsModSystem/Runtime/FBInfo.h"
+ #include "VideoCommon/GraphicsModSystem/Runtime/GraphicsModActionData.h"
+@@ -2439,7 +2440,34 @@ void TextureCacheBase::CopyRenderTargetToTexture(
+   {
+     if (is_xfb_copy)
+     {
+-      UninitializeXFBMemory(dst, dstStride, bytes_per_row, num_blocks_y);
++      // Emuvo: Resident Evil (PAL, GBIP08) clears the screen into memory its command FIFO lies in. The
++      // marker written here in place of the picture went over commands not read yet: "Unknown Opcode 0xfe"
++      // at once after the start (Dolphin issue 12321). The FIFO's own memory is left as it is.
++      const auto& fifo = Core::System::GetInstance().GetCommandProcessor().GetFifo();
++      const u32 fifo_start = fifo.CPBase.load(std::memory_order_relaxed);
++      const u32 fifo_end = fifo.CPEnd.load(std::memory_order_relaxed) + 32;
++      if (fifo.bFF_GPReadEnable.load(std::memory_order_relaxed) && fifo_start < fifo_end &&
++          dstAddr < fifo_end && fifo_start < dstAddr + covered_range)
++      {
++        for (u32 row = 0; row < num_blocks_y; row++)
++        {
++          const u32 row_start = dstAddr + row * dstStride;
++          const u32 row_end = row_start + bytes_per_row;
++          u8* const row_ptr = dst + row * dstStride;
++          // two bytes a pixel: every part starts on an even address, so the marker's order stays
++          if (row_start < fifo_start)
++            UninitializeXFBMemory(row_ptr, 0, std::min(row_end, fifo_start) - row_start, 1);
++          if (row_end > fifo_end)
++          {
++            const u32 from = std::max(row_start, fifo_end);
++            UninitializeXFBMemory(row_ptr + (from - row_start), 0, row_end - from, 1);
++          }
++        }
++      }
++      else
++      {
++        UninitializeXFBMemory(dst, dstStride, bytes_per_row, num_blocks_y);
++      }
+     }
+     else
+     {
+diff --git a/Source/Core/VideoCommon/TextureDecoder.h b/Source/Core/VideoCommon/TextureDecoder.h
+index 2296c1bfed..e55c919529 100644
+--- a/Source/Core/VideoCommon/TextureDecoder.h
++++ b/Source/Core/VideoCommon/TextureDecoder.h
+@@ -193,12 +193,13 @@ void TexDecoder_Decode(u8* dst, const u8* src, int width, int height, TextureFor
+                        const u8* tlut, TLUTFormat tlutfmt);
+ void TexDecoder_DecodeRGBA8FromTmem(u8* dst, const u8* src_ar, const u8* src_gb, int width,
+                                     int height);
+-void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int imageWidth,
++void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int image_width_minus_1,
+                             TextureFormat texformat, std::span<const u8> tlut, TLUTFormat tlutfmt);
+ void TexDecoder_DecodeTexelRGBA8FromTmem(u8* dst, std::span<const u8> src_ar,
+-                                         std::span<const u8> src_gb, int s, int t, int imageWidth);
++                                         std::span<const u8> src_gb, int s, int t,
++                                         int image_width_minus_1);
+ void TexDecoder_DecodeTexelRGBA8FromTmem(u8* dst, const u8* src_ar, const u8* src_gb, int s, int t,
+-                                         int imageWidth);
++                                         int image_width_minus_1);
+ void TexDecoder_DecodeXFB(u8* dst, const u8* src, u32 width, u32 height, u32 stride);
+ 
+ void TexDecoder_SetTexFmtOverlayOptions(bool enable, bool center);
+diff --git a/Source/Core/VideoCommon/TextureDecoder_ARM64.cpp b/Source/Core/VideoCommon/TextureDecoder_ARM64.cpp
+new file mode 100644
+index 0000000000..a09c3013d4
+--- /dev/null
++++ b/Source/Core/VideoCommon/TextureDecoder_ARM64.cpp
+@@ -0,0 +1,599 @@
++// Copyright 2026 Dolphin Emulator Project
++// SPDX-License-Identifier: GPL-2.0-or-later
++
++#include "VideoCommon/TextureDecoder.h"
++
++#include <array>
++
++#include <arm_neon.h>
++
++#include "Common/CommonTypes.h"
++#include "Common/Inline.h"
++#include "Common/Swap.h"
++
++template <typename T>
++struct RGBA
++{
++  T r;
++  T g;
++  T b;
++  T a;
++};
++
++using RGBAx8 = RGBA<uint8x8_t>;
++using RGBAx16 = RGBA<uint8x16_t>;
++
++static DOLPHIN_FORCE_INLINE void Store8x2RGBA(u32* dst, int x, int y, int width, RGBAx16 rgba)
++{
++  // Store 2 rows containing 8 texels (32 bytes) each, for a total of 16 texels (64 bytes).
++  uint16x8_t rg[2], ba[2];
++  rg[0] = vreinterpretq_u16_u8(vzip1q_u8(rgba.r, rgba.g));
++  ba[0] = vreinterpretq_u16_u8(vzip1q_u8(rgba.b, rgba.a));
++  rg[1] = vreinterpretq_u16_u8(vzip2q_u8(rgba.r, rgba.g));
++  ba[1] = vreinterpretq_u16_u8(vzip2q_u8(rgba.b, rgba.a));
++  for (int iy = 0; iy < 2; ++iy)
++  {
++    uint16x8x2_t values{vzip1q_u16(rg[iy], ba[iy]), vzip2q_u16(rg[iy], ba[iy])};
++    vst1q_u16_x2(reinterpret_cast<u16*>(dst + (y + iy) * width + x), values);
++  }
++}
++
++static DOLPHIN_FORCE_INLINE void Store4x4RGBA(u32* dst, int x, int y, int width, RGBAx16 rgba)
++{
++  // Store 4 rows containing 4 texels (16 bytes) each, for a total of 16 texels (64 bytes).
++  uint16x8_t rg_0 = vreinterpretq_u16_u8(vzip1q_u8(rgba.r, rgba.g));
++  uint16x8_t rg_1 = vreinterpretq_u16_u8(vzip2q_u8(rgba.r, rgba.g));
++  uint16x8_t ba_0 = vreinterpretq_u16_u8(vzip1q_u8(rgba.b, rgba.a));
++  uint16x8_t ba_1 = vreinterpretq_u16_u8(vzip2q_u8(rgba.b, rgba.a));
++  vst1q_u16(reinterpret_cast<u16*>(dst + (y + 0) * width + x), vzip1q_u16(rg_0, ba_0));
++  vst1q_u16(reinterpret_cast<u16*>(dst + (y + 1) * width + x), vzip2q_u16(rg_0, ba_0));
++  vst1q_u16(reinterpret_cast<u16*>(dst + (y + 2) * width + x), vzip1q_u16(rg_1, ba_1));
++  vst1q_u16(reinterpret_cast<u16*>(dst + (y + 3) * width + x), vzip2q_u16(rg_1, ba_1));
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_I4(u32* dst, const u8* src, int width,
++                                                          int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 8)
++  {
++    for (int x = 0, yStep = (y / 8) * Wsteps8; x < width; x += 8, yStep++)
++    {
++      uint8x16x2_t i4 = vld1q_u8_x2(src + 32 * yStep);
++      for (int i = 0, iy = 0; i < 2; i++, iy += 4)
++      {
++        // TODO: vluti4q_laneq_u8 should be faster, but it requires an optional extension
++        uint8x16_t i8_even = vsriq_n_u8(i4.val[i], i4.val[i], 4);
++        uint8x16_t i8_odd = vsliq_n_u8(i4.val[i], i4.val[i], 4);
++        uint8x16x2_t i8 = vzipq_u8(i8_even, i8_odd);
++        Store8x2RGBA(dst, x, y + iy + 0, width, {i8.val[0], i8.val[0], i8.val[0], i8.val[0]});
++        Store8x2RGBA(dst, x, y + iy + 2, width, {i8.val[1], i8.val[1], i8.val[1], i8.val[1]});
++      }
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_I8(u32* dst, const u8* src, int width,
++                                                          int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps8; x < width; x += 8, yStep++)
++    {
++      uint8x16x2_t i8 = vld1q_u8_x2(src + 32 * yStep);
++      for (int i = 0, iy = 0; i < 2; i++, iy += 2)
++        Store8x2RGBA(dst, x, y + iy, width, {i8.val[i], i8.val[i], i8.val[i], i8.val[i]});
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_IA4(u32* dst, const u8* src, int width,
++                                                           int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps8; x < width; x += 8, yStep++)
++    {
++      uint8x16x2_t ia4 = vld1q_u8_x2(src + 32 * yStep);
++      for (int i = 0, iy = 0; i < 2; i++, iy += 2)
++      {
++        uint8x16_t a8 = vsriq_n_u8(ia4.val[i], ia4.val[i], 4);
++        uint8x16_t i8 = vsliq_n_u8(ia4.val[i], ia4.val[i], 4);
++        Store8x2RGBA(dst, x, y + iy + 0, width, {i8, i8, i8, a8});
++      }
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE RGBAx16 Decode_IA8(uint8x16x2_t ia)
++{
++  return {ia.val[1], ia.val[1], ia.val[1], ia.val[0]};
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_IA8(u32* dst, const u8* src, int width,
++                                                           int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps4; x < width; x += 4, yStep++)
++    {
++      uint8x16x2_t ia = vld2q_u8(src + 32 * yStep);
++      Store4x4RGBA(dst, x, y, width, Decode_IA8(ia));
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE RGBAx8 Decode_RGB565(uint16x8_t rgb565, uint16x8_t rgb565_byteswapped)
++{
++  // rgb565 contains gggbbbbb rrrrrggg, rgb565_byteswapped contains rrrrrggg gggbbbbb.
++  //
++  // We're assuming that rgb565_byteswapped is derived from rgb565 and that reading from rgb565
++  // therefore leads to a shorter critical path than reading from rgb565_byteswapped. If it wasn't
++  // for that, this function would only need rgb565_byteswapped as a parameter.
++  uint8x8_t r5 = vmovn_u16(rgb565);
++  uint8x8_t r8 = vsri_n_u8(r5, r5, 5);
++  uint8x8_t g6 = vshrn_n_u16(rgb565_byteswapped, 3);
++  uint8x8_t g8 = vsri_n_u8(g6, g6, 6);
++  uint8x8_t b5 = vshrn_n_u16(rgb565, 5);
++  uint8x8_t b8 = vsri_n_u8(b5, b5, 5);
++  uint8x8_t a8 = vdup_n_u8(0xFF);
++  return {r8, g8, b8, a8};
++}
++
++static DOLPHIN_FORCE_INLINE RGBAx16 Decode_RGB565(uint8x16x2_t rgb565)
++{
++  // rgb565.val[0] contains rrrrrggg, rgb565.val[1] contains gggbbbbb.
++  uint8x16_t r5 = rgb565.val[0];
++  uint8x16_t r8 = vsriq_n_u8(r5, r5, 5);
++  uint8x16_t g6 = vsriq_n_u8(vshlq_n_u8(rgb565.val[0], 5), rgb565.val[1], 3);
++  uint8x16_t g8 = vsriq_n_u8(g6, g6, 6);
++  uint8x16_t b5 = vshlq_n_u8(rgb565.val[1], 3);
++  uint8x16_t b8 = vsriq_n_u8(b5, b5, 5);
++  uint8x16_t a8 = vdupq_n_u8(0xFF);
++  return {r8, g8, b8, a8};
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_RGB565(u32* dst, const u8* src, int width,
++                                                              int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps4; x < width; x += 4, yStep++)
++    {
++      uint8x16x2_t rgb565 = vld2q_u8(src + 32 * yStep);
++      Store4x4RGBA(dst, x, y, width, Decode_RGB565(rgb565));
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE RGBAx16 Decode_RGB5A3(uint8x16x2_t rgb5a3)
++{
++  // Case with alpha:    rgb5a3.val[0] contains 0aaarrrr, rgb5a3.val[1] contains ggggbbbb
++  // Case without alpha: rgb5a3.val[0] contains 1rrrrrgg, rgb5a3.val[1] contains gggbbbbb
++  uint8x16_t r8_with_alpha = vsliq_n_u8(rgb5a3.val[0], rgb5a3.val[0], 4);
++  uint8x16_t g8_with_alpha = vsriq_n_u8(rgb5a3.val[1], rgb5a3.val[1], 4);
++  uint8x16_t b8_with_alpha = vsliq_n_u8(rgb5a3.val[1], rgb5a3.val[1], 4);
++  uint8x16_t a3_with_alpha = vshlq_n_u8(rgb5a3.val[0], 1);
++  uint8x16_t a6_with_alpha = vsriq_n_u8(a3_with_alpha, a3_with_alpha, 3);
++  uint8x16_t a8_with_alpha = vsriq_n_u8(a6_with_alpha, a6_with_alpha, 6);
++
++  uint8x16_t r5_without_alpha = vshlq_n_u8(rgb5a3.val[0], 1);
++  uint8x16_t r8_without_alpha = vsriq_n_u8(r5_without_alpha, r5_without_alpha, 5);
++  uint8x16_t g5_without_alpha = vsriq_n_u8(vshlq_n_u8(rgb5a3.val[0], 6), rgb5a3.val[1], 2);
++  uint8x16_t g8_without_alpha = vsriq_n_u8(g5_without_alpha, g5_without_alpha, 5);
++  uint8x16_t b5_without_alpha = vshlq_n_u8(rgb5a3.val[1], 3);
++  uint8x16_t b8_without_alpha = vsriq_n_u8(b5_without_alpha, b5_without_alpha, 5);
++
++  uint8x16_t is_without_alpha = vcltzq_s8(vreinterpretq_s8_u8(rgb5a3.val[0]));
++  uint8x16_t r8 = vbslq_u8(is_without_alpha, r8_without_alpha, r8_with_alpha);
++  uint8x16_t g8 = vbslq_u8(is_without_alpha, g8_without_alpha, g8_with_alpha);
++  uint8x16_t b8 = vbslq_u8(is_without_alpha, b8_without_alpha, b8_with_alpha);
++  uint8x16_t a8 = vorrq_u8(is_without_alpha, a8_with_alpha);
++
++  return {r8, g8, b8, a8};
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_RGB5A3(u32* dst, const u8* src, int width,
++                                                              int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps4; x < width; x += 4, yStep++)
++    {
++      uint8x16x2_t rgb5a3 = vld2q_u8(src + 32 * yStep);
++      Store4x4RGBA(dst, x, y, width, Decode_RGB5A3(rgb5a3));
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_RGBA8(u32* dst, const u8* src, int width,
++                                                             int height, int Wsteps4, int Wsteps8)
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps4; x < width; x += 4, yStep++)
++    {
++      // The input texels are split up into AR and GB components where all AR components come
++      // grouped up first in 32 bytes followed by the GB components in 32 bytes.
++      uint8x16x2_t ar = vld2q_u8(src + 64 * yStep);
++      uint8x16x2_t gb = vld2q_u8(src + 64 * yStep + 32);
++      Store4x4RGBA(dst, x, y, width, {ar.val[1], gb.val[0], gb.val[1], ar.val[0]});
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_C4(u32* dst, const u8* src, int width,
++                                                          int height, int Wsteps4, int Wsteps8,
++                                                          RGBAx16 palette)
++{
++  uint8x16_t low_mask = vdupq_n_u8(0x0F);
++
++  for (int y = 0; y < height; y += 8)
++  {
++    for (int x = 0, yStep = (y / 8) * Wsteps8; x < width; x += 8, yStep++)
++    {
++      uint8x16x2_t c4 = vld1q_u8_x2(src + 32 * yStep);
++      for (int i = 0, iy = 0; i < 2; i++, iy += 4)
++      {
++        // TODO: vluti4q_laneq_u8 should be faster, but it requires an optional extension
++        uint8x16_t c8_even = vshrq_n_u8(c4.val[i], 4);
++        uint8x16_t c8_odd = vandq_u8(c4.val[i], low_mask);
++
++        uint8x16x2_t c8 = vzipq_u8(c8_even, c8_odd);
++
++        RGBAx16 rgba_0 = {vqtbl1q_u8(palette.r, c8.val[0]), vqtbl1q_u8(palette.g, c8.val[0]),
++                          vqtbl1q_u8(palette.b, c8.val[0]), vqtbl1q_u8(palette.a, c8.val[0])};
++        RGBAx16 rgba_1 = {vqtbl1q_u8(palette.r, c8.val[1]), vqtbl1q_u8(palette.g, c8.val[1]),
++                          vqtbl1q_u8(palette.b, c8.val[1]), vqtbl1q_u8(palette.a, c8.val[1])};
++
++        Store8x2RGBA(dst, x, y + iy + 0, width, rgba_0);
++        Store8x2RGBA(dst, x, y + iy + 2, width, rgba_1);
++      }
++    }
++  }
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_C8(u32* dst, const u8* src, int width,
++                                                          int height, int Wsteps4, int Wsteps8,
++                                                          const u8* tlut,
++                                                          RGBAx16 (*decoder_function)(uint8x16x2_t))
++{
++  // The current approach is about twice as fast as the TBL+TBX+TBX+TBX approach
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps8; x < width; x += 8, yStep++)
++    {
++      for (int iy = 0, xStep = 4 * yStep; iy < 4; iy += 2, xStep += 2)
++      {
++        const u8* src2 = src + 8 * xStep;
++        const u16* tlut2 = reinterpret_cast<const u16*>(tlut);
++
++        const auto read_four_texels = [](const u16* tlut_, const u8* src_) {
++          // No gather instruction, so we have to read each value one by one...
++          // TODO: Newer CPUs could use SVE gather instructions
++          u16 a = tlut_[src_[0]];
++          u16 b = tlut_[src_[1]];
++          u16 c = tlut_[src_[2]];
++          u16 d = tlut_[src_[3]];
++          u32 ab = (static_cast<u32>(b) << 16) | a;
++          u32 cd = (static_cast<u32>(d) << 16) | c;
++          return (static_cast<u64>(cd) << 32) | ab;
++        };
++
++        // We use the biggest possible GPR -> FPR moves, which are 64-bit
++        uint64x1_t a = vdup_n_u64(read_four_texels(tlut2, src2 + 0));
++        uint64x1_t b = vdup_n_u64(read_four_texels(tlut2, src2 + 4));
++        uint64x1_t c = vdup_n_u64(read_four_texels(tlut2, src2 + 8));
++        uint64x1_t d = vdup_n_u64(read_four_texels(tlut2, src2 + 12));
++
++        uint64x2_t ab = vcombine_u64(a, b);
++        uint64x2_t cd = vcombine_u64(c, d);
++
++        uint8x16x2_t abcd = vuzpq_u8(vreinterpretq_u8_u64(ab), vreinterpretq_u8_u64(cd));
++        Store8x2RGBA(dst, x, y + iy + 0, width, decoder_function(abcd));
++      }
++    }
++  }
++}
++
++template <bool VectorLoads>
++static DOLPHIN_FORCE_INLINE void
++TexDecoder_DecodeImpl_C14X2(u32* dst, const u8* src, int width, int height, int Wsteps4,
++                            int Wsteps8, const u8* tlut, RGBAx16 (*decoder_function)(uint8x16x2_t))
++{
++  for (int y = 0; y < height; y += 4)
++  {
++    for (int x = 0, yStep = (y / 4) * Wsteps4; x < width; x += 4, yStep++)
++    {
++      const u16* src2 = reinterpret_cast<const u16*>(src + 32 * yStep);
++      const u16* tlut2 = reinterpret_cast<const u16*>(tlut);
++
++      // For C14X2 specifically: Reading src with vector loads is slightly faster for IA8 and RGB565
++      // but significantly slower for RGB5A3 (tested on Snapdragon 6 Gen 3), so we let the caller
++      // choose whether to use vector loads. (For C8, src vector loads are slower in all cases.)
++      uint64x1_t a, b, c, d;
++      if constexpr (VectorLoads)
++      {
++        uint16x8x2_t tlut_offsets = vld1q_u16_x2(src2);
++        for (uint16x8_t& vec : tlut_offsets.val)
++          vec = vreinterpretq_u16_u8(vrev16q_u8(vreinterpretq_u8_u16(vec)));
++
++        constexpr auto read_four_texels = [](const u16* tlut_, u64 offsets) {
++          // No gather instruction, so we have to read each value one by one...
++          // TODO: Newer CPUs could use SVE gather instructions
++          u16 a_ = tlut_[(offsets >> 0) & 0x3FFF];
++          u16 b_ = tlut_[(offsets >> 16) & 0x3FFF];
++          u16 c_ = tlut_[(offsets >> 32) & 0x3FFF];
++          u16 d_ = tlut_[(offsets >> 48) & 0x3FFF];
++          u32 ab = (static_cast<u32>(b_) << 16) | a_;
++          u32 cd = (static_cast<u32>(d_) << 16) | c_;
++          return (static_cast<u64>(cd) << 32) | ab;
++        };
++
++        // We use the biggest possible GPR <-> FPR moves, which are 64-bit
++        a = vdup_n_u64(
++            read_four_texels(tlut2, vgetq_lane_u64(vreinterpretq_u64_u16(tlut_offsets.val[0]), 0)));
++        b = vdup_n_u64(
++            read_four_texels(tlut2, vgetq_lane_u64(vreinterpretq_u64_u16(tlut_offsets.val[0]), 1)));
++        c = vdup_n_u64(
++            read_four_texels(tlut2, vgetq_lane_u64(vreinterpretq_u64_u16(tlut_offsets.val[1]), 0)));
++        d = vdup_n_u64(
++            read_four_texels(tlut2, vgetq_lane_u64(vreinterpretq_u64_u16(tlut_offsets.val[1]), 1)));
++      }
++      else
++      {
++        const auto read_four_texels = [](const u16* tlut_, const u16* src_) {
++          u16 a_ = tlut_[Common::swap16(src_[0]) & 0x3FFF];
++          u16 b_ = tlut_[Common::swap16(src_[1]) & 0x3FFF];
++          u16 c_ = tlut_[Common::swap16(src_[2]) & 0x3FFF];
++          u16 d_ = tlut_[Common::swap16(src_[3]) & 0x3FFF];
++          u32 ab = (static_cast<u32>(b_) << 16) | a_;
++          u32 cd = (static_cast<u32>(d_) << 16) | c_;
++          return (static_cast<u64>(cd) << 32) | ab;
++        };
++
++        // We use the biggest possible GPR -> FPR moves, which are 64-bit
++        a = vdup_n_u64(read_four_texels(tlut2, src2 + 0));
++        b = vdup_n_u64(read_four_texels(tlut2, src2 + 4));
++        c = vdup_n_u64(read_four_texels(tlut2, src2 + 8));
++        d = vdup_n_u64(read_four_texels(tlut2, src2 + 12));
++      }
++
++      uint64x2_t ab = vcombine_u64(a, b);
++      uint64x2_t cd = vcombine_u64(c, d);
++
++      uint8x16x2_t abcd = vuzpq_u8(vreinterpretq_u8_u64(ab), vreinterpretq_u8_u64(cd));
++      Store4x4RGBA(dst, x, y, width, decoder_function(abcd));
++    }
++  }
++}
++
++static constexpr std::array<u32, 256> GenerateUnpack2BitTable()
++{
++  std::array<u32, 256> table;
++
++  u32 index = 0;
++  for (u32 i = 0; i < 4; ++i)
++    for (u32 j = 0; j < 4; ++j)
++      for (u32 k = 0; k < 4; ++k)
++        for (u32 l = 0; l < 4; ++l)
++          table[index++] = (l << 24) | (k << 16) | (j << 8) | i;
++
++  return table;
++}
++
++static DOLPHIN_FORCE_INLINE void TexDecoder_DecodeImpl_CMPR(u32* dst, const u8* src, int width,
++                                                            int height, int Wsteps4, int Wsteps8)
++{
++  static constexpr std::array<u32, 256> unpack_2bit_table = GenerateUnpack2BitTable();
++  std::array<u32, 16> unpacked_indices;
++
++  uint8x8_t dxt_blend_factors_0 = vreinterpret_u8_u16(vdup_n_u16(0x0305));
++  uint8x8_t dxt_blend_factors_1 = vreinterpret_u8_u16(vdup_n_u16(0x0503));
++
++  for (int y = 0; y < height; y += 8)
++  {
++    for (int x = 0, yStep = (y / 8) * Wsteps8; x < width; x += 8, yStep++)
++    {
++      // Load four blocks at once
++
++      const u32* src2 = reinterpret_cast<const u32*>(src + 32 * yStep);
++      uint32x4x2_t values = vld2q_u32(src2);
++      uint16x8_t rgb565 = vreinterpretq_u16_u32(values.val[0]);
++
++      // Unpack colors 0 and 1
++
++      uint16x8_t rgb565_byteswapped =
++          vreinterpretq_u16_u8(vrev16q_u8(vreinterpretq_u8_u16(rgb565)));
++      RGBAx8 color_0_1 = Decode_RGB565(rgb565, rgb565_byteswapped);
++
++      // Calculate colors 2 and 3
++
++      const auto dxt_blend = [](uint8x8_t input, uint8x8_t factors) {
++        return vshrn_n_u16(vpaddq_u16(vmull_u8(input, factors), vdupq_n_u16(0)), 3);
++      };
++
++      const auto average_blend = [](uint8x8_t input) {
++        return vshrn_n_u16(vcombine_u16(vpaddl_u8(input), vdup_n_u16(0)), 1);
++      };
++
++      uint8x8_t first_case_r_2 = dxt_blend(color_0_1.r, dxt_blend_factors_0);
++      uint8x8_t first_case_g_2 = dxt_blend(color_0_1.g, dxt_blend_factors_0);
++      uint8x8_t first_case_b_2 = dxt_blend(color_0_1.b, dxt_blend_factors_0);
++
++      uint8x8_t first_case_r_3 = dxt_blend(color_0_1.r, dxt_blend_factors_1);
++      uint8x8_t first_case_g_3 = dxt_blend(color_0_1.g, dxt_blend_factors_1);
++      uint8x8_t first_case_b_3 = dxt_blend(color_0_1.b, dxt_blend_factors_1);
++
++      uint8x8_t first_case_r_2_3 = vzip1_u8(first_case_r_2, first_case_r_3);
++      uint8x8_t first_case_g_2_3 = vzip1_u8(first_case_g_2, first_case_g_3);
++      uint8x8_t first_case_b_2_3 = vzip1_u8(first_case_b_2, first_case_b_3);
++
++      uint8x8_t second_case_r_2 = average_blend(color_0_1.r);
++      uint8x8_t second_case_g_2 = average_blend(color_0_1.g);
++      uint8x8_t second_case_b_2 = average_blend(color_0_1.b);
++
++      uint8x8_t second_case_r_2_3 = vzip1_u8(second_case_r_2, second_case_r_2);
++      uint8x8_t second_case_g_2_3 = vzip1_u8(second_case_g_2, second_case_g_2);
++      uint8x8_t second_case_b_2_3 = vzip1_u8(second_case_b_2, second_case_b_2);
++
++      uint16x4_t rgb565_0 = vget_low_u16(vuzp1q_u16(rgb565_byteswapped, vdupq_n_u16(0)));
++      uint16x4_t rgb565_1 = vget_low_u16(vuzp2q_u16(rgb565_byteswapped, vdupq_n_u16(0)));
++      uint16x4_t color_0_is_bigger = vcgt_u16(rgb565_0, rgb565_1);
++
++      uint8x8_t r_2_3 =
++          vbsl_u8(vreinterpret_u8_u16(color_0_is_bigger), first_case_r_2_3, second_case_r_2_3);
++      uint8x8_t g_2_3 =
++          vbsl_u8(vreinterpret_u8_u16(color_0_is_bigger), first_case_g_2_3, second_case_g_2_3);
++      uint8x8_t b_2_3 =
++          vbsl_u8(vreinterpret_u8_u16(color_0_is_bigger), first_case_b_2_3, second_case_b_2_3);
++      // a_2 is always FF, a_3 is FF iff color 0 is bigger
++      uint8x8_t a_2_3 = vreinterpret_u8_u16(vorr_u16(color_0_is_bigger, vdup_n_u16(0x00FF)));
++
++      // Put all four colors together
++
++      const auto zip_colors = [](uint8x8_t color_0_1_, uint8x8_t color_2_3_) {
++        return vreinterpretq_u8_u16(
++            vzip1q_u16(vreinterpretq_u16_u8(vcombine_u8(color_0_1_, vdup_n_u8(0))),
++                       vreinterpretq_u16_u8(vcombine_u8(color_2_3_, vdup_n_u8(0)))));
++      };
++
++      RGBAx16 color{
++          zip_colors(color_0_1.r, r_2_3),
++          zip_colors(color_0_1.g, g_2_3),
++          zip_colors(color_0_1.b, b_2_3),
++          zip_colors(color_0_1.a, a_2_3),
++      };
++
++      // Unpack the indices so each one takes up one byte. We could do this entirely using SIMD,
++      // but doing it using GPR units lets us offload the already busy FPR units.
++      //
++      // We rearrange the lines so every line from the first block is next to a line from the second
++      // block, and every line from the third block is next to a line from the fourth block.
++      // This lets us write 8 texels at a time to dst instead of just 4.
++      //
++      // TODO: vluti2q_laneq_u8 might be faster, but it requires an optional extension
++
++      u32 first_block_indices = src2[1];
++      u32 second_block_indices = src2[3];
++      for (size_t i = 0; i < 4; ++i)
++      {
++        unpacked_indices[i * 2 + 0] = unpack_2bit_table[(first_block_indices >> i * 8) & 0xFF];
++        unpacked_indices[i * 2 + 1] =
++            unpack_2bit_table[(second_block_indices >> i * 8) & 0xFF] | 0x04040404;
++      }
++
++      u32 third_block_indices = src2[5];
++      u32 fourth_block_indices = src2[7];
++      for (size_t i = 0; i < 4; ++i)
++      {
++        unpacked_indices[i * 2 + 8] =
++            unpack_2bit_table[(third_block_indices >> i * 8) & 0xFF] | 0x08080808;
++        unpacked_indices[i * 2 + 9] =
++            unpack_2bit_table[(fourth_block_indices >> i * 8) & 0xFF] | 0x0C0C0C0C;
++      }
++
++      // Finally, do the table lookup and store the result
++
++      uint8x16x4_t table_indices =
++          vld1q_u8_x4(reinterpret_cast<const u8*>(unpacked_indices.data()));
++      for (int i = 0; i < 4; ++i)
++      {
++        RGBAx16 rgba = {
++            vqtbl1q_u8(color.r, table_indices.val[i]),
++            vqtbl1q_u8(color.g, table_indices.val[i]),
++            vqtbl1q_u8(color.b, table_indices.val[i]),
++            vqtbl1q_u8(color.a, table_indices.val[i]),
++        };
++        Store8x2RGBA(dst, x, y + i * 2, width, rgba);
++      }
++    }
++  }
++}
++
++void _TexDecoder_DecodeImpl(u32* dst, const u8* src, int width, int height, TextureFormat texformat,
++                            const u8* tlut, TLUTFormat tlutfmt)
++{
++  const int Wsteps4 = (width + 3) / 4;
++  const int Wsteps8 = (width + 7) / 8;
++
++  switch (texformat)
++  {
++  case TextureFormat::I4:
++    TexDecoder_DecodeImpl_I4(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::I8:
++    TexDecoder_DecodeImpl_I8(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::IA4:
++    TexDecoder_DecodeImpl_IA4(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::IA8:
++    TexDecoder_DecodeImpl_IA8(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::RGB565:
++    TexDecoder_DecodeImpl_RGB565(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::RGB5A3:
++    TexDecoder_DecodeImpl_RGB5A3(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::RGBA8:
++    TexDecoder_DecodeImpl_RGBA8(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::C4:
++  {
++    RGBAx16 palette;
++    switch (tlutfmt)
++    {
++    default:
++    case TLUTFormat::IA8:
++      palette = Decode_IA8(vld2q_u8(tlut));
++      break;
++    case TLUTFormat::RGB565:
++      palette = Decode_RGB565(vld2q_u8(tlut));
++      break;
++    case TLUTFormat::RGB5A3:
++      palette = Decode_RGB5A3(vld2q_u8(tlut));
++      break;
++    }
++    TexDecoder_DecodeImpl_C4(dst, src, width, height, Wsteps4, Wsteps8, palette);
++    break;
++  }
++  case TextureFormat::C8:
++    switch (tlutfmt)
++    {
++    case TLUTFormat::IA8:
++      TexDecoder_DecodeImpl_C8(dst, src, width, height, Wsteps4, Wsteps8, tlut, Decode_IA8);
++      break;
++    case TLUTFormat::RGB565:
++      TexDecoder_DecodeImpl_C8(dst, src, width, height, Wsteps4, Wsteps8, tlut, Decode_RGB565);
++      break;
++    case TLUTFormat::RGB5A3:
++      TexDecoder_DecodeImpl_C8(dst, src, width, height, Wsteps4, Wsteps8, tlut, Decode_RGB5A3);
++      break;
++    }
++    break;
++  case TextureFormat::C14X2:
++    switch (tlutfmt)
++    {
++    case TLUTFormat::IA8:
++      TexDecoder_DecodeImpl_C14X2<true>(dst, src, width, height, Wsteps4, Wsteps8, tlut,
++                                        Decode_IA8);
++      break;
++    case TLUTFormat::RGB565:
++      TexDecoder_DecodeImpl_C14X2<true>(dst, src, width, height, Wsteps4, Wsteps8, tlut,
++                                        Decode_RGB565);
++      break;
++    case TLUTFormat::RGB5A3:
++      TexDecoder_DecodeImpl_C14X2<false>(dst, src, width, height, Wsteps4, Wsteps8, tlut,
++                                         Decode_RGB5A3);
++      break;
++    }
++    break;
++  case TextureFormat::CMPR:
++    TexDecoder_DecodeImpl_CMPR(dst, src, width, height, Wsteps4, Wsteps8);
++    break;
++  case TextureFormat::XFB:
++    TexDecoder_DecodeXFB(reinterpret_cast<u8*>(dst), src, width, height, width * 2);
++    break;
++  }
++}
+diff --git a/Source/Core/VideoCommon/TextureDecoder_Common.cpp b/Source/Core/VideoCommon/TextureDecoder_Common.cpp
+index 3506514a54..0557b39542 100644
+--- a/Source/Core/VideoCommon/TextureDecoder_Common.cpp
++++ b/Source/Core/VideoCommon/TextureDecoder_Common.cpp
+@@ -358,7 +358,7 @@ static inline u32 DecodePixel_Paletted(u16 pixel, TLUTFormat tlutfmt)
+   }
+ }
+ 
+-void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int imageWidth,
++void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int image_width_minus_1,
+                             TextureFormat texformat, std::span<const u8> tlut_, TLUTFormat tlutfmt)
+ {
+   /* General formula for computing texture offset
+@@ -378,7 +378,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 3;
+     u16 tBlk = t >> 3;
+-    u16 widthBlks = (imageWidth >> 3) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 3) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 5;
+     u16 blkS = s & 7;
+     u16 blkT = t & 7;
+@@ -397,7 +397,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 3;
+     u16 tBlk = t >> 3;
+-    u16 widthBlks = (imageWidth >> 3) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 3) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 5;
+     u16 blkS = s & 7;
+     u16 blkT = t & 7;
+@@ -418,7 +418,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 3;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 3) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 3) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 5;
+     u16 blkS = s & 7;
+     u16 blkT = t & 3;
+@@ -435,7 +435,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 3;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 3) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 3) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 5;
+     u16 blkS = s & 7;
+     u16 blkT = t & 3;
+@@ -451,7 +451,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 3;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 3) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 3) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 5;
+     u16 blkS = s & 7;
+     u16 blkT = t & 3;
+@@ -470,7 +470,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 2;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 2) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 4;
+     u16 blkS = s & 3;
+     u16 blkT = t & 3;
+@@ -486,7 +486,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 2;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 2) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 4;
+     u16 blkS = s & 3;
+     u16 blkT = t & 3;
+@@ -503,7 +503,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 2;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 2) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 4;
+     u16 blkS = s & 3;
+     u16 blkT = t & 3;
+@@ -519,7 +519,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 2;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 2) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 4;
+     u16 blkS = s & 3;
+     u16 blkT = t & 3;
+@@ -535,7 +535,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   {
+     u16 sBlk = s >> 2;
+     u16 tBlk = t >> 2;
+-    u16 widthBlks = (imageWidth >> 2) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 5;  // shift by 5 is correct
+     u16 blkS = s & 3;
+     u16 blkT = t & 3;
+@@ -556,7 +556,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+ 
+     u16 sBlk = sDxt >> 1;
+     u16 tBlk = tDxt >> 1;
+-    u16 widthBlks = (imageWidth >> 3) + 1;
++    u16 widthBlks = (image_width_minus_1 >> 3) + 1;
+     u32 base = (tBlk * widthBlks + sBlk) << 2;
+     u16 blkS = sDxt & 1;
+     u16 blkT = tDxt & 1;
+@@ -619,7 +619,7 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+   break;
+   case TextureFormat::XFB:
+   {
+-    size_t offset = (t * imageWidth + (s & (~1))) * 2;
++    size_t offset = (t * image_width_minus_1 + (s & (~1))) * 2;
+ 
+     // We do this one color sample (aka 2 RGB pixles) at a time
+     int Y = int((s & 1) == 0 ? src[offset] : src[offset + 2]) - 16;
+@@ -633,19 +633,19 @@ void TexDecoder_DecodeTexel(u8* dst, std::span<const u8> src, int s, int t, int
+     u8 R = std::clamp(int(1.164f * Y + 1.596f * V), 0, 255);
+     u8 G = std::clamp(int(1.164f * Y - 0.392f * U - 0.813f * V), 0, 255);
+     u8 B = std::clamp(int(1.164f * Y + 2.017f * U), 0, 255);
+-    dst[t * imageWidth + s] = 0xff000000 | B << 16 | G << 8 | R;
++    dst[t * image_width_minus_1 + s] = 0xff000000 | B << 16 | G << 8 | R;
+   }
+   break;
+   }
+ }
+ 
+ void TexDecoder_DecodeTexelRGBA8FromTmem(u8* dst, std::span<const u8> src_ar,
+-                                         std::span<const u8> src_gb, int s, int t, int imageWidth)
++                                         std::span<const u8> src_gb, int s, int t,
++                                         int image_width_minus_1)
+ {
+   u16 sBlk = s >> 2;
+   u16 tBlk = t >> 2;
+-  u16 widthBlks =
+-      (imageWidth >> 2) + 1;  // TODO: Looks wrong. Shouldn't this be ((imageWidth-1)>>2)+1 ?
++  u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+   u32 base_ar = (tBlk * widthBlks + sBlk) << 4;
+   u32 base_gb = (tBlk * widthBlks + sBlk) << 4;
+   u16 blkS = s & 3;
+@@ -662,12 +662,11 @@ void TexDecoder_DecodeTexelRGBA8FromTmem(u8* dst, std::span<const u8> src_ar,
+ }
+ 
+ void TexDecoder_DecodeTexelRGBA8FromTmem(u8* dst, const u8* src_ar, const u8* src_gb, int s, int t,
+-                                         int imageWidth)
++                                         int image_width_minus_1)
+ {
+   u16 sBlk = s >> 2;
+   u16 tBlk = t >> 2;
+-  u16 widthBlks =
+-      (imageWidth >> 2) + 1;  // TODO: Looks wrong. Shouldn't this be ((imageWidth-1)>>2)+1 ?
++  u16 widthBlks = (image_width_minus_1 >> 2) + 1;
+   u32 base_ar = (tBlk * widthBlks + sBlk) << 4;
+   u32 base_gb = (tBlk * widthBlks + sBlk) << 4;
+   u16 blkS = s & 3;
+diff --git a/Source/Core/VideoCommon/VertexLoaderARM64.cpp b/Source/Core/VideoCommon/VertexLoaderARM64.cpp
+index 9e0075f9a2..f7c89adb99 100644
+--- a/Source/Core/VideoCommon/VertexLoaderARM64.cpp
++++ b/Source/Core/VideoCommon/VertexLoaderARM64.cpp
+@@ -215,31 +215,44 @@ void VertexLoaderARM64::ReadColor(VertexComponentFormat attribute, ColorFormat f
+     break;
+ 
+   case ColorFormat::RGB565:
+-    //                   RRRRRGGG GGGBBBBB
+-    // AAAAAAAA BBBBBBBB GGGGGGGG RRRRRRRR
++    // Load 16 bits and zero-extend.
++    // 00000000 00000000 GGGBBBBB RRRRRGGG
+     LDURH(scratch3_reg, reg, offset);
+ 
+-    REV16(scratch3_reg, scratch3_reg);
+-
+-    // B
+-    AND(scratch2_reg, scratch3_reg, LogicalImm(0x1F, GPRSize::B32));
+-    ORR(scratch2_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 3));
+-    ORR(scratch2_reg, scratch2_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 5));
+-    ORR(scratch1_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 16));
+-
+-    // G
+-    UBFM(scratch2_reg, scratch3_reg, 5, 10);
+-    ORR(scratch2_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 2));
+-    ORR(scratch2_reg, scratch2_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 6));
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 8));
+-
+-    // R
+-    UBFM(scratch2_reg, scratch3_reg, 11, 15);
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 3));
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 2));
+-
+-    // A
++    // Byteswap to make all green bits sequential.
++    // 00000000 00000000 RRRRRGGG GGGBBBBB
++    REV16(scratch2_reg, scratch3_reg);
++
++    // Shift blue bits into position and combine with red bits.
++    // This also copies some other bits, which will be masked out shortly.
++    // 00000000 BBBBBRRR RRGGGBBB RRRRRGGG
++    BFI(scratch3_reg, scratch3_reg, 11, 13);
++    // Isolate red and blue.
++    // 00000000 BBBBB000 00000000 RRRRR000
++    AND(scratch1_reg, scratch3_reg, LogicalImm(0xF800F8, GPRSize::B32));
++    // Isolate most significant bits for red and blue.
++    // 00000000 BBB00000 00000000 RRR00000
++    AND(scratch3_reg, scratch3_reg, LogicalImm(0xE000E0, GPRSize::B32));
++    // Set alpha.
++    // AAAAAAAA BBBBB000 00000000 RRRRR000
+     ORR(scratch1_reg, scratch1_reg, LogicalImm(0xFF000000, GPRSize::B32));
++    // Duplicate most significant bits to form complete red and blue bytes.
++    // AAAAAAAA BBBBBBBB 00000000 RRRRRRRR
++    ORR(scratch1_reg, scratch1_reg, scratch3_reg, ArithOption(scratch3_reg, ShiftType::LSR, 5));
++
++    // Isolate green bits.
++    // 00000000 00000000 00000GGG GGG00000
++    AND(scratch3_reg, scratch2_reg, LogicalImm(0x7E0, GPRSize::B32));
++    // Isolate most significant bits for green.
++    // 00000000 00000000 00000GG0 00000000
++    AND(scratch2_reg, scratch2_reg, LogicalImm(0x600, GPRSize::B32));
++    // Duplicate most significant bits to form complete green byte.
++    // 00000000 00000000 00000GGG GGGGG000
++    ORR(scratch3_reg, scratch3_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 6));
++
++    // Shift green byte into position and combine.
++    // AAAAAAAA BBBBBBBB GGGGGGGG RRRRRRRR
++    ORR(scratch1_reg, scratch1_reg, scratch3_reg, ArithOption(scratch3_reg, ShiftType::LSL, 5));
+ 
+     STR(IndexType::Unsigned, scratch1_reg, dst_reg, m_dst_ofs);
+     load_bytes = 2;
+@@ -274,34 +287,48 @@ void VertexLoaderARM64::ReadColor(VertexComponentFormat attribute, ColorFormat f
+     break;
+ 
+   case ColorFormat::RGBA6666:
+-    //          RRRRRRGG GGGGBBBB BBAAAAAA
+-    // AAAAAAAA BBBBBBBB GGGGGGGG RRRRRRRR
++    // Load 32 bits. The actual color data is only 3 bytes, so we just load one extra byte and
++    // ignore it.
++    // BBAAAAAA GGGGBBBB RRRRRRGG xxxxxxxx
+     LDUR(scratch3_reg, reg, offset - 1);
+ 
+-    REV32(scratch3_reg, scratch3_reg);
+-
+-    // A
+-    UBFM(scratch2_reg, scratch3_reg, 0, 5);
+-    ORR(scratch2_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 2));
+-    ORR(scratch2_reg, scratch2_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 6));
+-    ORR(scratch1_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 24));
+-
+-    // B
+-    UBFM(scratch2_reg, scratch3_reg, 6, 11);
+-    ORR(scratch2_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 2));
+-    ORR(scratch2_reg, scratch2_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 6));
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 16));
++    // Byteswap to make blue and green bits sequential.
++    // xxxxxxxx RRRRRRGG GGGGBBBB BBAAAAAA
++    REV32(scratch2_reg, scratch3_reg);
++
++    // Isolate red bits.
++    // 00000000 00000000 RRRRRR00 00000000
++    AND(scratch1_reg, scratch3_reg, LogicalImm(0xFC00, GPRSize::B32));
++    // Isolate alpha bits.
++    // 00AAAAAA 00000000 00000000 00000000
++    AND(scratch3_reg, scratch3_reg, LogicalImm(0x3F000000, GPRSize::B32));
++    // Shift red bits into position.
++    // 00000000 00000000 00000000 RRRRRR00
++    LSR(scratch1_reg, scratch1_reg, 8);
++    // Shift alpha bits into position and combine with red bits.
++    // AAAAAA00 00000000 00000000 RRRRRR00
++    ORR(scratch1_reg, scratch1_reg, scratch3_reg, ArithOption(scratch3_reg, ShiftType::LSL, 2));
++
++    // Isolate blue bits.
++    // 00000000 00000000 0000BBBB BB000000
++    AND(scratch3_reg, scratch2_reg, LogicalImm(0xFC0, GPRSize::B32));
++    // Isolate green bits.
++    // 00000000 000000GG GGGG0000 00000000
++    AND(scratch2_reg, scratch2_reg, LogicalImm(0x3F000, GPRSize::B32));
++    // Shift blue bits so they are in the correct position relative to green.
++    // 000000BB BBBB00GG GGGG0000 00000000
++    ORR(scratch2_reg, scratch2_reg, scratch3_reg, ArithOption(scratch3_reg, ShiftType::LSL, 14));
++    // Shift both blue and green bits into position and combine with red and alpha.
++    // AAAAAA00 BBBBBB00 GGGGGG00 RRRRRR00
++    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 2));
+ 
+-    // G
+-    UBFM(scratch2_reg, scratch3_reg, 12, 17);
+-    ORR(scratch2_reg, ARM64Reg::WSP, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 2));
+-    ORR(scratch2_reg, scratch2_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 6));
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 8));
++    // Isolate highest bits of each component.
++    // AA000000 BB000000 GG000000 RR000000
++    AND(scratch2_reg, scratch1_reg, LogicalImm(0xC0C0C0C0, GPRSize::B32));
+ 
+-    // R
+-    UBFM(scratch2_reg, scratch3_reg, 18, 23);
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSL, 2));
+-    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 4));
++    // Shift the highest bits of each component to form full bytes.
++    // AAAAAAAA BBBBBBBB GGGGGGGG RRRRRRRR
++    ORR(scratch1_reg, scratch1_reg, scratch2_reg, ArithOption(scratch2_reg, ShiftType::LSR, 6));
+ 
+     STR(IndexType::Unsigned, scratch1_reg, dst_reg, m_dst_ofs);
  

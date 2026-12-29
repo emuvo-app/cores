@@ -1,11 +1,11 @@
-# Emuvo 0.2.2-7: open-source components
+# Emuvo 0.2.3-8: open-source components
 
 | | |
 |---|---|
-| App version | versionName 0.2.2, versionCode 7 |
+| App version | versionName 0.2.3, versionCode 8 |
 | Edition | prod |
-| Emuvo source commit | `9a932695cf1bbc083d101f5b1285e23a348aec45` |
-| Tag | `release/0.2.2-7` |
+| Emuvo source commit | `f0bd8240a1fb936cba92338a27f4488088b7173f` |
+| Tag | `release/0.2.3-8` |
 
 | Component | Licences | Upstream | Commit | Status |
 |---|---|---|---|---|
@@ -20,10 +20,10 @@
 | [melondsds](components/melondsds/) | GPL-3.0 | https://github.com/JesseTG/melonds-ds.git | `f394adbacb5722ee97c1b37c8064da9a25818310` | upstream tree: submodule / mirror |
 | [mgba](components/mgba/) | MPL-2.0 | https://github.com/libretro/mgba.git | `7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6` | upstream tree: submodule / mirror |
 | [mupen64plus_next_gles3](components/mupen64plus_next_gles3/) | GPL-2.0 | https://github.com/libretro/mupen64plus-libretro-nx.git | `15bada85906593376e8fd697f1b0b3af3a20f512` | upstream tree: submodule / mirror |
-| [ppsspp](components/ppsspp/) | GPL-2.0, GPL-3.0, LGPL-2.1 | https://github.com/hrydgard/ppsspp.git | `fa50bb1976065c4f8b1b47af227d367fe9771555` | upstream tree: submodule / mirror |
+| [ppsspp](components/ppsspp/) | GPL-2.0, GPL-3.0, LGPL-2.1 | https://github.com/hrydgard/ppsspp.git | `facf1f401c5fe1cf56c66463352c80ec1f2f7419` | upstream tree: submodule / mirror |
 | [flycast_engine](components/flycast_engine/) | GPL-2.0 | https://github.com/flyinghead/flycast.git | `3a5267a5e32438026e1c5b97d5de6cd77236f72c` | upstream tree: submodule / mirror |
 | [dolphin_engine](components/dolphin_engine/) | GPL-2.0 | https://github.com/dolphin-emu/dolphin.git | `f84df02055ab9610feec48e65648cac5a3c098fa` | upstream tree: submodule / mirror |
-| [armsx2](components/armsx2/) | GPL-3.0, LGPL-2.1 | https://github.com/ARMSX2/ARMSX2.git | `378e6bce00345886eb3f42851f8d8c8e7c29a99f` | upstream tree: submodule / mirror |
+| [armsx2](components/armsx2/) | GPL-3.0, LGPL-2.1 | https://github.com/ARMSX2/ARMSX2.git | `68122704675408cfb032120f91aada0998003a91` | upstream tree: submodule / mirror |
 | [ffmpeg-atrac](components/ffmpeg-atrac/) | LGPL-2.1 | https://github.com/FFmpeg/FFmpeg.git | `db69d06eeeab4f46da15030a80d539efb4503ca8` | upstream tree: submodule / mirror |
 | [sevenzip-archive](components/sevenzip-archive/) | LGPL-2.1 | https://github.com/ip7z/7zip.git | `5e96a8279489832924056b1fa82f29d5837c9469` (25.01) | upstream tree: submodule / mirror |
 | [ffmpegkit](components/ffmpegkit/) | LGPL-3.0, GPL-3.0 | https://github.com/nikita36078/ffmpeg-kit.git | `526cfb8df404a81ace3839bb0b346fd1ec707ec9` (6.0.LTS) | upstream tree: submodule / mirror |

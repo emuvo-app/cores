@@ -273,9 +273,48 @@ public final class GamepadBindings {
 		e.apply();
 	}
 
-	/** Battery charge 0..100 of a gamepad (Android 12+, if the gamepad reports it), else -1. */
-	public static int batteryPercent(InputDevice d) {
+	/** A gamepad's charge when Android has answered (on the main thread). */
+	public interface BatteryCallback {
+		void onPercent(int percent);
+	}
+
+	/** the last answer of each gamepad (its descriptor) in this process, shown until the next one comes */
+	private static final Map<String, Integer> BATTERY = new java.util.concurrent.ConcurrentHashMap<>();
+	private static final java.util.concurrent.ExecutorService BATTERY_EXEC = java.util.concurrent.Executors.newSingleThreadExecutor(r -> {
+		Thread t = new Thread(r, "pad battery");
+		t.setDaemon(true);
+		return t;
+	});
+
+	/**
+	 * Battery charge 0..100 of a gamepad known already, else -1; the charge now comes to {@code cb} (not called when the
+	 * gamepad reports none). Never waits: the system's answer is a call into another process, and on a player's console
+	 * (Play Console, 0.2.1, 2026-12-28) it did not come for seconds — asked on the main thread, «Управление» froze (ANR).
+	 */
+	public static int battery(InputDevice d, BatteryCallback cb) {
 		if (d == null || android.os.Build.VERSION.SDK_INT < 31) return -1;
+		String key = String.valueOf(d.getDescriptor());
+		BATTERY_EXEC.execute(() -> {
+			int p = readBattery(d);
+			if (p < 0) {
+				BATTERY.remove(key);
+				return;
+			}
+			BATTERY.put(key, p);
+			new android.os.Handler(android.os.Looper.getMainLooper()).post(() -> cb.onPercent(p));
+		});
+		Integer known = BATTERY.get(key);
+		return known != null ? known : -1;
+	}
+
+	private static int readBattery(InputDevice d) {
+		if (android.os.Build.VERSION.SDK_INT < 31) return -1;
+		// (tools/ci/play-crashes.sh) a system that answers late
+		if (BuildConfig.DEBUG && "1".equals(ProcessRules.sysProp("debug.emuvo.slowbattery"))) {
+			android.os.SystemClock.sleep(8000);
+			android.util.Log.d("MBTEST", "pad battery late answer on " + Thread.currentThread().getName());
+			return 77;
+		}
 		try {
 			android.hardware.BatteryState b = d.getBatteryState();
 			if (b == null || !b.isPresent()) return -1;

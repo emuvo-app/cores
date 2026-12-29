@@ -8,6 +8,20 @@ core_n64/src/mb/java/app/emuvo/n64/N64Retro.java
 core_n64/src/n64-manifest/AndroidManifest.xml
 tools/cores/mupen64/mb/TextureFilters_xbrz.h
 tools/cores/mupen64/mb/android-mk.patch.txt
+tools/ps2front/adrenotools/LICENSE
+tools/ps2front/adrenotools/include/adrenotools/driver.h
+tools/ps2front/adrenotools/include/adrenotools/priv.h
+tools/ps2front/adrenotools/lib/linkernsbypass/LICENSE
+tools/ps2front/adrenotools/lib/linkernsbypass/android_linker_ns.cpp
+tools/ps2front/adrenotools/lib/linkernsbypass/android_linker_ns.h
+tools/ps2front/adrenotools/lib/linkernsbypass/elf_soname_patcher.cpp
+tools/ps2front/adrenotools/lib/linkernsbypass/elf_soname_patcher.h
+tools/ps2front/adrenotools/src/driver.cpp
+tools/ps2front/adrenotools/src/hook/hook_impl.cpp
+tools/ps2front/adrenotools/src/hook/hook_impl.h
+tools/ps2front/adrenotools/src/hook/hook_impl_params.h
+tools/ps2front/adrenotools/src/hook/kgsl.h
+tools/ps2front/adrenotools/src/hook/main_hook.c
 tools/ps2front/build-ps2front.sh
 tools/ps2front/libretro.h
 tools/ps2front/libretro_vulkan.h
@@ -37,3 +51,5 @@ tools/ps2front/soundtouch/source/TDStretch.cpp
 tools/ps2front/soundtouch/source/TDStretch.h
 tools/ps2front/soundtouch/source/cpu_detect.h
 tools/ps2front/soundtouch/source/cpu_detect_x86.cpp
+tools/ps2front/turnip/README.md
+tools/ps2front/turnip/turnip-axfl3-012-android.zip

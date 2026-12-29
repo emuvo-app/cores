@@ -153,6 +153,7 @@ common/src/main/java/app/emuvo/common/RewindBuffer.java
 common/src/main/java/app/emuvo/common/SafeMode.java
 common/src/main/java/app/emuvo/common/SaveGuard.java
 common/src/main/java/app/emuvo/common/SaveVault.java
+common/src/main/java/app/emuvo/common/ScreenAlive.java
 common/src/main/java/app/emuvo/common/ScreenFormats.java
 common/src/main/java/app/emuvo/common/ScreenQuick.java
 common/src/main/java/app/emuvo/common/ScreenShare.java
